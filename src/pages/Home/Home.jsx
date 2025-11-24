@@ -1,5 +1,5 @@
-import "../components/header.css";
-import "../pages/home.css";
+import "../../components/header.css";
+import "./home.css";
 function Home() {
   return <div></div>;
 }

@@ -1,6 +1,6 @@
 import "./About.css";
-import "../styles/global.css";
-import PageMainTitle from "../components/PageMainTitle";
+import "../../styles/global.css";
+import PageMainTitle from "../../components/PageMainTitle";
 function About() {
   return (
     <>
