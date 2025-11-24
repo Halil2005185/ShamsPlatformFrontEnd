@@ -1,17 +1,14 @@
 header .img {
   width: 100%;
 }
-body {
-  position: relative;
-}
+
 header {
   width: 100%;
   position: fixed;
   top: 0;
   border-bottom: solid 1px var(--color-bg-box-border);
 }
-header .container {
-}
+
 .logo {
   width: 25%;
   justify-content: flex-start !important;
@@ -27,7 +24,9 @@ header .container {
 }
 .links ul li:hover a,
 .links ul li:hover .arrow-icon,
-.links ul .drawan .menu-list:hover {
+.links ul .drawan:hover p ,
+.links ul .drawan .menu-list:hover
+ {
   color: var(--color-text-muted);
 }
 .serch {
@@ -35,12 +34,11 @@ header .container {
   gap: 20px;
   justify-content: flex-end !important;
 }
-.arrow-icon {
+.arrow-icon, .drawan p {
   margin-right: 10px;
   opacity: 0.8;
   font-size: 13px;
   transition: all 0.7s;
-
   color: var(--color-text-light);
 }
 .try-free-box {
@@ -87,4 +85,34 @@ header .container {
 .drawan .menu .menu-list {
   padding: 16px 30px 16px 20px;
   color: var(--color-text-light);
+}
+
+.drawan{
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.drawan li:hover .drawan:hover,
+.drawan li:hover p{
+  color: var(--color-text-muted);
+
+}
+
+.page{
+  position: relative;
+  
+}
+.page-links{
+  position: absolute;
+ top: 70px;
+  width: 100px;
+  background-color: var(--color-bg-dark);
+  border-radius:  10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 10px 12px;
+  font-family: var();
+  color: var(--color-text-light);
+  font-weight: bold;
 }

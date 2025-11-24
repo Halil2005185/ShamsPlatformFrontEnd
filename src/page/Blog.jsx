@@ -1,9 +1,10 @@
-function Blog(){
-    return <>
-    
-    <h1>
-        Blog Page
-    </h1>
-    </>
+import "./Blog.css"
+function Blog() {
+    return <div className="cnt">
+
+        <h1>
+            Blog Page
+        </h1>
+    </div>
 }
 export default Blog

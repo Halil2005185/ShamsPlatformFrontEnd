@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../components/header.css"; // CSS خاص بالهدر
-import "../styls/global.css";
+import "../styles/global.css";
 import { FaSearch } from "react-icons/fa";
 import { FaChevronDown } from "react-icons/fa";
 
@@ -47,14 +47,20 @@ function Header() {
                 </Link>
               </div>
             </li>
-            <div style={{ background: "red" }}>
+            {/* Edited by Halil */}
+            <div className="page" style={{ background: "red" }}>
               <li className="drawan">
                 <p>
                   الصفحات
                 </p>
                 <FaChevronDown className="arrow-icon" />
               </li>
+              <div className="page-links">
+                <Link to={"/page/Team"}> <p> Team </p></Link>
+                <Link to={"/page/Blog"}> <p> Blog </p></Link>
+              </div>
             </div>
+            {/* Edited by Halil */}
             <li>
               <Link to="/Contacy">تواصل معنا</Link>
             </li>
