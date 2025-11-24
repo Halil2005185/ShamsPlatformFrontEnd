@@ -10,11 +10,6 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  direction: rtl;
-  margin: 0;
-}
-
 .flex {
   display: flex;
   align-items: center;
@@ -30,10 +25,9 @@ body {
 }
 
 /* Variables */
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap");
 :root {
   --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
-    "Segoe UI", Tahoma, "Segoe UI Emoji",  sans-serif;
+    "Segoe UI", Tahoma, "Segoe UI Emoji", sans-serif;
 
   /* ---------------------------------------------------
      🎨 الألوان الأساسية (Primary Colors)
@@ -65,6 +59,12 @@ body {
   --------------------------------------------------- */
   --box-shadow: 7px 7px 15px 0px #0e1015;
   /* sami */
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: #121212; /* خلفية داكنة */
+  color: #fff; /* لون النص */
 }
 
 /* Reset */
