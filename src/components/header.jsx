@@ -23,7 +23,7 @@ function Header() {
               <Link to="/about">نبذه عنه</Link>
             </li>
             <li className="drawan">
-              <Link to="/couree">
+              <Link to="/courses">
                 الدورات
                 <FaChevronDown className="arrow-icon" />
               </Link>
