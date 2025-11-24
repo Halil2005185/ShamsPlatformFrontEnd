@@ -13,6 +13,7 @@ function About() {
         <div className="sectionimg">
           <img src={aboutMadesign} alt="" />
         </div>
+        <div className="sectionContent"></div>
       </div>
     </>
   );
