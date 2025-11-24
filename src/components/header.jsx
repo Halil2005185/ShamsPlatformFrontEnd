@@ -6,7 +6,7 @@ import { FaSearch } from "react-icons/fa";
 import { FaChevronDown } from "react-icons/fa";
 
 function Header() {
-  
+
   return (
     <header>
       <div className="container flex">
@@ -47,12 +47,14 @@ function Header() {
                 </Link>
               </div>
             </li>
-            <li className="drawan">
-              <Link to="/pages">
-                الصفحات
+            <div style={{ background: "red" }}>
+              <li className="drawan">
+                <p>
+                  الصفحات
+                </p>
                 <FaChevronDown className="arrow-icon" />
-              </Link>
-            </li>
+              </li>
+            </div>
             <li>
               <Link to="/Contacy">تواصل معنا</Link>
             </li>
