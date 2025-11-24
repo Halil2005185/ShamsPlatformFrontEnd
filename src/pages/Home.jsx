@@ -1,21 +1,13 @@
 import { Link } from "react-router-dom";
 import CourseCard from "../components/CourseCard";
-
+import "../components/header.css"
+import "../pages/home.css"
 function Home() {
-  return (
-    <div>
-      <Link className="link" to="/about">
-        Click to go to about !
-      </Link>
-      <img src="/vite.svg" alt="vite image !" />
-      {[
-        { name: "Ali", textColor: "red" },
-        { name: "Sami", textColor: "yellow" },
-      ].map((item) => {
-        return <CourseCard name={item.name} textColor={item.textColor} />;
-      })}
-    </div>
-  );
+return(
+   <main>
+
+   </main>
+)
 }
 
 export default Home;

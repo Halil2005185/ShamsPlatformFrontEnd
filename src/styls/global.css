@@ -1,6 +1,37 @@
-:root {
-  @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap");
+/* --------------------------------------------- */
+/* Global Rules */
+/* --------------------------------------------- */
 
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+  margin: 0;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+/* Container */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+/* Variables */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap");
+:root {
   --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
     "Segoe UI", Tahoma, "Segoe UI Emoji",  sans-serif;
 
@@ -34,4 +65,46 @@
   --------------------------------------------------- */
   --box-shadow: 7px 7px 15px 0px #0e1015;
   /* sami */
+}
+
+/* Reset */
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* --------------------------------------------- */
+/* Responsive Layout (Fixed & Corrected) */
+/* --------------------------------------------- */
+
+/* Small Screens */
+@media (min-width: 576px) {
+  .container {
+    width: 540px;
+  }
+}
+
+/* Medium Screens */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
 }

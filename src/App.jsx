@@ -1,14 +1,18 @@
 import { Route, Routes } from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
+import Header from "./components/header";
+
 function App() {
   return (
-    <Routes>
-      {/* <Header /> */}
-      <Route path="/" element={<Home />} />
-      <Route path="/about" element={<About />} />
-      {/* <Footer /> */}
-    </Routes>
+    <>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+    </>
   );
 }
 
