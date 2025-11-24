@@ -1,9 +1,7 @@
 header .img {
   width: 100%;
 }
-body {
-  position: relative;
-}
+
 header {
   width: 100%;
   position: fixed;

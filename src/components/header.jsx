@@ -1,12 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "../components/header.css"; // CSS خاص بالهدر
-import "../styls/global.css";
+import "../styles/global.css";
 import { FaSearch } from "react-icons/fa";
 import { FaChevronDown } from "react-icons/fa";
 
 function Header() {
-  
   return (
     <header>
       <div className="container flex">
@@ -24,7 +23,6 @@ function Header() {
               <Link to="/about">نبذه عنه</Link>
             </li>
             <li className="drawan">
-
               <Link to="/couree">
                 الدورات
                 <FaChevronDown className="arrow-icon" />
