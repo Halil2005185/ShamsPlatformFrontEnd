@@ -1,8 +1,4 @@
-main {
-  width: 100% !important;
-  height: 100vh;
-  background-image: url(/public/Dark_10-1.jpg);
-  background-position: 0px 30%;
-  background-repeat: no-repeat;
-  background-size: cover;
+body {
+  background-color: #121212; /* لون داكن */
+  color: #ffffff; /* لون النص أبيض للوضوح */
 }
