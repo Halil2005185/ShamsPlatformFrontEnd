@@ -1,0 +1,30 @@
+.mainSection {
+  width: 100% !important;
+  height: 50vh;
+  background-size: cover;
+  color: white;
+}
+
+.sectionTitle {
+  width: fit-content;
+  transform: translate(-100px, 50px);
+  text-align: right;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sectionTitle h1 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+  line-height: 20px;
+  text-align: right;
+}
+
+.sectionTitle p {
+  font-size: 1.5em;
+  line-height: 18px;
+  text-align: right;
+  word-spacing: 2px;
+}

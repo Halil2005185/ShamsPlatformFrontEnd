@@ -4,7 +4,7 @@ header .img {
 
 header {
   width: 100%;
-  position: fixed;
+  position: auto;
   top: 0;
   border-bottom: solid 1px var(--color-bg-box-border);
 }
