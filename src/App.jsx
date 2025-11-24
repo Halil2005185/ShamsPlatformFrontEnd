@@ -15,9 +15,9 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
       </Routes>
-      <Header/>
-      <Contact/>
     </>
-);
+  );
 }
+
 export default App;
+
