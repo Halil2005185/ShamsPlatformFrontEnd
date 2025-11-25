@@ -1,55 +1,75 @@
 .card {
-  background-color: #121212;
-  color: white;
-  border-radius: 20px;
-  border: hsla(212, 7%, 63%, 0.16) 1px solid;
-  width: 380px; 
+  position: relative;
+  width: 380px;
   min-height: 600px;
   margin: 15px;
+  border-radius: 20px;
+  padding: 1px;
+  /* 
+  الطبقة الأولى (padding-box)
+
+هي خلفية المحتوى الداخلي.
+
+بتغطي كل مساحة الـ card بدون البوردر.
+
+اللون هون ثابت #121212.
+
+الطبقة التانية (border-box)
+
+تغطي كامل مساحة العنصر بما فيها البوردر.
+
+بتستخدم gradient لتشكيل البوردر الملون.
+
+النتيجة:
+
+البوردر رح يبين gradient.
+
+الـ content الداخلي اله خلفية ثابتة.
+
+كل شيء بحافظ على border-radius. */
+
+  background: linear-gradient(#121212, #121212) padding-box,
+    linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
+  border: 1px solid transparent;
+  color: white;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
-  background-color: var(--color-bg-dark);
   overflow: hidden;
- 
 }
 
-.card:hover{
-  border: 1px solid transparent; 
-  border-image: linear-gradient(90deg, #AC01FF, #1DCFFC) 1; 
+.card:hover {
+  background: linear-gradient(#121212, #121212) padding-box,
+    linear-gradient(90deg, #1dcffc, #ac01ff) border-box;
 }
-
 
 .card-image img {
   display: block;
-  margin: 0 auto; 
-  width: 92%; 
+  margin: 0 auto;
+  width: 92%;
   height: auto;
   padding: 20px 15px 5px 15px;
   border-radius: 35px;
-  
-  
 }
-.startsAndPrice{
-    display: flex;
-    gap: 200px;
-    padding-right: 30px;
+.startsAndPrice {
+  display: flex;
+  gap: 200px;
+  padding-right: 30px;
 }
-.starts{
-    color:#edb60a;
+.starts {
+  color: #edb60a;
 }
-.starts span{
-    color: white;
+.starts span {
+  color: white;
 }
-.price{
-font-weight: 500;
-font-size: 17px;
+.price {
+  font-weight: 500;
+  font-size: 17px;
 }
- 
-.price strong{
-    color: #1DCFFC;
+
+.price strong {
+  color: #1dcffc;
 }
-.card-contetn{
-    padding:  0 20px;
+.card-contetn {
+  padding: 0 20px;
 }
 .card-title {
   font-size: 18px;
