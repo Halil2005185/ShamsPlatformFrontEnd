@@ -1,31 +1,29 @@
 .Text-Contact-us{
-    display: flex;
+  display: flex;
   align-items: center;
   justify-content: center;
-    flex-direction: column;
-    text-align: center;
+  flex-direction: column;
+  text-align: center;
 }
 
 .Text-of-contact h1{
-    color: var(--color-text-light);
-    letter-spacing: 2px; 
-    font-size: 50px;
+  color: var(--color-text-light);
+  letter-spacing: 2px; 
+  font-size: 50px;
 }
 
 .Text-of-contact span{
-    color: var(--e-global-color-text ); 
-    letter-spacing: 2px;
-    font-size: 20px;
+  color: var(--e-global-color-text ); 
+  letter-spacing: 2px;
+  font-size: 20px;
 }
 .Cards-of-contact {
-    display: flex;
+  display: flex;
     justify-content: space-between;
     align-items: center;
     margin-top: 70px;
    gap: 50px;
 }
-
-
 .Card-info {
   position: relative;
   width: 350px;
@@ -35,7 +33,6 @@
   z-index: 1;
   overflow: hidden;
 }
-
 .Card-info::before {
   content: "";
   position: absolute;
@@ -134,7 +131,7 @@
  background: linear-gradient(135deg, #AC01FF,  #1DCFFC 70%);
 }
 .Section-next-to-the-form{
-  margin-left:17%;
+  margin-left:13%;
   text-align: right;
 }
 .Section-next-to-the-form h1{
