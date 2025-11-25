@@ -1,4 +1,4 @@
-import "./Blog.css"
+import "../Blog/Blog.css"
 function Blog() {
     return <div className="cnt">
 

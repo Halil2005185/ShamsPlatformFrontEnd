@@ -1,4 +1,4 @@
-import "../page/Team.css"
+import "../page/Team/Team.css"
 function GroupMembers({ img, text, title }) {
 
     return <div className="GroupMember">

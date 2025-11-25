@@ -1,7 +1,9 @@
 import { useState, useEffect } from "react"
 import { Link } from "react-router-dom"
-import img from "../img/handsome-guy.jpg"
-import GroupMembers from "./GroupMembers"
+import img from "../../img/handsome-guy.jpg"
+import GroupMembers from "../GroupMembers"
+import { Swiper, SwiperSlide } from 'swiper/react';
+import 'swiper/css';
 import "./Team.css"
 function Team() {
 
@@ -143,7 +145,23 @@ function Team() {
                 <Link to={"/"}>Read More</Link>
             </div>
 
-            <div className="Testimonial-right"></div>
+            <div className="Testimonial-right">
+
+                <Swiper
+                    style={{ width: "50vw", overflow: "hidden" }}
+                    slidesPerView={3}
+                    spaceBetween={20}
+                    loop={true}
+                >
+                    <SwiperSlide>Slide 1</SwiperSlide>
+                    <SwiperSlide>Slide 2</SwiperSlide>
+                    <SwiperSlide>Slide 3</SwiperSlide>
+                    <SwiperSlide>Slide 4</SwiperSlide>
+                </Swiper>
+
+
+
+            </div>
         </div>
     </div>
 }
