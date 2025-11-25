@@ -93,9 +93,50 @@ main .buttun:hover {
     flex-direction: column-reverse;
   }
   .main_img img {
-    width:70%;
+    width: 70%;
   }
   .main_text h3 {
     font-size: 34px;
   }
+}
+/* 3d-curses */
+.d3-curses {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.d3-curses .boxs_tob {
+  width: 100%;
+}
+.d3-curses .box img {
+  width: 100px;
+}
+.d3-curses .box {
+  width: 24%;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: var(--color-bg-dark);
+  box-shadow: var(--box-shadow);
+}
+.box_text {
+  width: 49%;
+  padding: 20px;
+}
+.d3-curses .box_text h5 {
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  -webkit-background-clip: text;
+  display: inline-block;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  margin: 0;
+}
+.d3-curses .box_text h3 {
+  font-size: 4px;
+  margin: 0;
+}
+.d3-curses .box_text span {
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  -webkit-background-clip: text;
+  display: inline-block;
+  -webkit-text-fill-color: transparent;
 }
