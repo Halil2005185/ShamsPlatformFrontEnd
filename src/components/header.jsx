@@ -1,12 +1,13 @@
 import React, { useState, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import "../components/header.css";
 import "../styles/global.css";
 import { FaSearch, FaChevronDown, FaBars, FaTimes } from "react-icons/fa";
-
+import { navLinks, dropdownLinks } from "../constants/Navlinks.js";
 function Header() {
   const [activeMenu, setActiveMenu] = useState(null);
   const closeTimer = useRef(null);
+  const location = useLocation();
 
   const handleMouseEnter = (menuName) => {
     clearTimeout(closeTimer.current);
@@ -17,6 +18,13 @@ function Header() {
     closeTimer.current = setTimeout(() => {
       setActiveMenu(null);
     }, 200);
+  };
+
+  const isActive = (path) => {
+    if (path === "/") {
+      return location.pathname === "/";
+    }
+    return location.pathname === path || location.pathname.startsWith(path);
   };
 
   return (
@@ -30,15 +38,17 @@ function Header() {
 
         <div className="links">
           <ul className="flex">
-            <li>
-              <Link to="/">الرئيسية</Link>
-            </li>
-            <li>
-              <Link to="/courses">الدورات</Link>
-            </li>
-            <li>
-              <Link to="/about">نبذة عنه</Link>
-            </li>
+            {navLinks.map((link) => (
+              <li key={link.path}>
+                <Link
+                  to={link.path}
+                  className={isActive(link.path) ? "active" : ""}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+
             <li
               className="drawan"
               onMouseEnter={() => handleMouseEnter("courses")}
@@ -49,21 +59,17 @@ function Header() {
               </Link>
 
               <div className={`menu ${activeMenu === "courses" ? "show" : ""}`}>
-                <Link className="menu-list " to="/prcing">
-                  الاسعار
-                </Link>
-                <Link className="menu-list" to="/team">
-                  الفريق
-                </Link>
-                <Link className="menu-list" to="/faq">
-                  الأسئلة الشائعة
-                </Link>
-                <Link className="menu-list" to="/blog">
-                  مدونة
-                </Link>
-                <Link className="menu-list" to="/singlePost">
-                  مقال واحد
-                </Link>
+                {dropdownLinks.map((link) => (
+                  <Link
+                    key={link.path}
+                    className={`menu-list ${
+                      isActive(link.path) ? "active" : ""
+                    }`}
+                    to={link.path}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
               </div>
             </li>
             {/* 
@@ -87,7 +93,12 @@ function Header() {
             </li> */}
 
             <li>
-              <Link to="/contact">تواصل معنا</Link>
+              <Link
+                to="/contact"
+                className={isActive("/contact") ? "active" : ""}
+              >
+                تواصل معنا
+              </Link>
             </li>
           </ul>
         </div>
