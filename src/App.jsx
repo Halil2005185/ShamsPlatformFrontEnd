@@ -3,7 +3,8 @@ import Header from "./components/header";
 import Contact from "./pages/Contact/Contact";
 import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
-import Courses from "./pages/courses/Courses"; 
+import Courses from "./pages/courses/Courses";
+import Footer from "./components/footer";
 
 function App() {
   return (
@@ -15,8 +16,8 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
       </Routes>
+      <Footer />
     </>
   );
 }
 export default App;
-
