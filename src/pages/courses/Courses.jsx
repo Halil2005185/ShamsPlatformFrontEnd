@@ -1,14 +1,20 @@
-import PageMainTitle from "../../components/PageMainTitle";
+import PageMainTitle from "../../components/PagemainTitle/PageMainTitle.jsx";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+
 
 export default function Courses() {
   return (
     <main className="coursesPage">
-      <PageMainTitle 
+      <PageMainTitle
         title="الدورات"
-        description="دورات المنصة"
+        description="كل الدورات المتاحة في المنصة"
       />
 
-      {/* باقي محتوى صفحة الدورات هون */}
+       <SectionTitle
+        subTitle="ميزات الدورات"
+        mainTitle="أفضل الدورات المتاحة لك"
+        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+      />
     </main>
   );
 }

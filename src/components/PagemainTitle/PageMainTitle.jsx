@@ -1,3 +1,5 @@
+import "./PageMainTitle.css"
+
 export default function PageMainTitle({title, description}){
     return(
         <section className="mainSection">
