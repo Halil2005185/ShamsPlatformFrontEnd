@@ -5,6 +5,8 @@ import GroupMembers from "../GroupMembers"
 import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import "./Team.css"
+import PersonRate from "../PersonRate";
+import { Autoplay } from "swiper/modules";
 function Team() {
 
     const GroubMb = [
@@ -139,24 +141,29 @@ function Team() {
         </div>
         <div className="Testimonial">
             <div className="Testimonial-left">
-                <p className="Testimonial-p1">Testimonial</p>
-                <p className="Testimonial-p2">Our Clients Said</p>
-                <p className="Testimonial-p3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna adipiscing elit.</p>
-                <Link to={"/"}>Read More</Link>
+                <p className="Testimonial-p1">شهادة العملاء</p>
+                <p className="Testimonial-p2">رأي عملائنا</p>
+                <p className="Testimonial-p3">
+                    خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+                </p>
+                <Link className="ReadMore" to={"/"}>اقرأ المزيد</Link>
+
             </div>
 
             <div className="Testimonial-right">
 
                 <Swiper
                     style={{ width: "50vw", overflow: "hidden" }}
-                    slidesPerView={3}
-                    spaceBetween={20}
+                    slidesPerView="auto"
+                    spaceBetween={0}
                     loop={true}
                 >
-                    <SwiperSlide>Slide 1</SwiperSlide>
-                    <SwiperSlide>Slide 2</SwiperSlide>
-                    <SwiperSlide>Slide 3</SwiperSlide>
-                    <SwiperSlide>Slide 4</SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
+                    <SwiperSlide><PersonRate /></SwiperSlide>
                 </Swiper>
 
 
