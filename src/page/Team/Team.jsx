@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react"
+import { useState } from "react"
 import { Link } from "react-router-dom"
 import img from "../../img/handsome-guy.jpg"
 import GroupMembers from "../GroupMembers"
@@ -26,26 +26,24 @@ function Team() {
         { id: 6, img, title: "Client", name: "maha", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod." },
     ]
 
-    const [Project, setProject] = useState(0)
-    const [YearExperience, SetYearExperience] = useState(0)
-    const [Money, SetMoney] = useState(0)
-    const [ExpertTeam, SetExpertTeam] = useState(0)
-    const [CreativePractice, SetCreativePractice] = useState(0)
+    const [Project, SetProject] = useState(80)
+    const [YearExperience, SetYearExperience] = useState(90)
+    const [Money, SetMoney] = useState(100)
+    const [ExpertTeam, SetExpertTeam] = useState(80)
+    const [CreativePractice, SetCreativePractice] = useState(280)
 
-    // Project
-    useEffect(() => {
-        const target = 128
-        if (Project >= target) return
+    // useEffect(() => {
+    //     const target = 128
+    //     if (Project >= target) return
 
-        const timer = setTimeout(() => {
-            setProject(prev => prev + 1)
-        }, 20)
+    //     const timer = setTimeout(() => {
+    //         setProject(prev => prev + 1)
+    //     }, 20)
 
-        return () => clearTimeout(timer)
-    }, [Project])
+    //     return () => clearTimeout(timer)
+    // }, [Project])
 
 
-    // Years
     // useEffect(() => {
     //     const target = 38
     //     if (YearExperience >= target) return
@@ -57,7 +55,6 @@ function Team() {
     //     return () => clearTimeout(timer)
     // }, [YearExperience])
 
-    // // Money
     // useEffect(() => {
     //     const target = 100
     //     if (Money >= target) return
@@ -69,7 +66,6 @@ function Team() {
     //     return () => clearTimeout(timer)
     // }, [Money])
 
-    // // ExpertTeam
     // useEffect(() => {
     //     const target = 63
     //     if (ExpertTeam >= target) return
@@ -81,7 +77,6 @@ function Team() {
     //     return () => clearTimeout(timer)
     // }, [ExpertTeam])
 
-    // // CreativePractice
     // useEffect(() => {
     //     const target = 270
     //     if (CreativePractice >= target) return
