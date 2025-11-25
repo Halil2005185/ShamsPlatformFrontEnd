@@ -4,11 +4,6 @@ import "../Home/home.css";
 import "..//../styles/global.css";
 import { FaPlay } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
-
-function App() {
-  return <FaPlay />;
-}
-
 function Home() {
   return (
     <div className="g-home">

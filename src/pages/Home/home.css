@@ -1,11 +1,12 @@
 .main_img {
-  width: 50%;
+  width: 40%;
 }
 .main_img img {
-  width: 80%;
+  width: 100%;
+  margin-right: 40px;
 }
 .main_text {
-  width: 50%;
+  width: 80%;
 }
 main {
   gap: 40px;
