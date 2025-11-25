@@ -52,7 +52,7 @@ function Header() {
               </Link>
             </li>
             <li>
-              <Link to="/Contacy">تواصل معنا</Link>
+              <Link to="/Contact">تواصل معنا</Link>
             </li>
           </ul>
         </div>
