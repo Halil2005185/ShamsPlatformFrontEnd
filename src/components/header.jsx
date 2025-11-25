@@ -38,18 +38,6 @@ function Header() {
 
         <div className="links">
           <ul className="flex">
-<<<<<<< HEAD
-            <li>
-              <Link to="/">الرئسيه</Link>
-            </li>
-            <li>
-              <Link to="/about">نبذه عنه</Link>
-            </li>
-            <li className="drawan">
-              <Link to="/courses">
-                الدورات
-                <FaChevronDown className="arrow-icon" />
-=======
             {navLinks.map((link) => (
               <li key={link.path}>
                 <Link
@@ -68,7 +56,6 @@ function Header() {
             >
               <Link className="dropdown-title">
                 مسارات التعلم <FaChevronDown className="arrow-icon" />
->>>>>>> a1de0109dbf2b33db7b6c52672eaac96fdf72ff8
               </Link>
 
               <div className={`menu ${activeMenu === "courses" ? "show" : ""}`}>

@@ -1,0 +1,63 @@
+.card {
+  background-color: #121212;
+  color: white;
+  border-radius: 20px;
+  border: hsla(212, 7%, 63%, 0.16) 1px solid;
+  width: 380px; 
+  min-height: 600px;
+  margin: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  background-color: var(--color-bg-dark);
+  overflow: hidden;
+ 
+}
+
+.card:hover{
+  border: 1px solid transparent; 
+  border-image: linear-gradient(90deg, #AC01FF, #1DCFFC) 1; 
+}
+
+
+.card-image img {
+  display: block;
+  margin: 0 auto; 
+  width: 92%; 
+  height: auto;
+  padding: 20px 15px 5px 15px;
+  border-radius: 35px;
+  
+  
+}
+.startsAndPrice{
+    display: flex;
+    gap: 200px;
+    padding-right: 30px;
+}
+.starts{
+    color:#edb60a;
+}
+.starts span{
+    color: white;
+}
+.price{
+font-weight: 500;
+font-size: 17px;
+}
+ 
+.price strong{
+    color: #1DCFFC;
+}
+.card-contetn{
+    padding:  0 20px;
+}
+.card-title {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.card-description {
+  font-size: 16px;
+  color: #9aa0a7;
+  margin-bottom: 10px;
+}
