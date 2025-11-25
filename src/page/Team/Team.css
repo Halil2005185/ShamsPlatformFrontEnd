@@ -84,10 +84,10 @@
 
 .Statistics .statis .numbers .nmb {
   font-weight: bold;
-  font-size: 25px;
+  font-size: 35px;
 }
 .Statistics .statis .numbers .operation {
-  font-size: 1.7rem;
+  font-size: 1.999rem;
   font-weight: bold;
   color: var(--color-primary-purple);
 }
@@ -98,7 +98,7 @@
 .Testimonial {
   display: flex;
   flex-direction: row-reverse;
-  gap: 5px;
+  gap: 50px;
   align-items: center;
   justify-content: space-between;
 }
@@ -141,10 +141,49 @@
 /* PersonRate */
 .Person {
   width: 350px;
+  height: 250px;
   border-radius: 10px;
-  height: 280px;
   background-color: var(--color-bg-dark);
-  margin: 10px 15px 15px 10px;
-  padding: 0px 30px 30px 30px;
+  padding: 10px 30px 30px 30px;
+  margin: 0;
   flex-shrink: 0;
+  box-shadow: 5px 5px 10px 0px #1b1e27c2;
+  border: 2px solid var(--color-bg-box-border);
+}
+
+.my-swiper {
+  width: 50vw;
+  overflow: hidden;
+}
+
+.my-swiper .swiper-slide {
+  width: auto;
+}
+.Person .person-p1 {
+  color: var(--color-text-muted);
+  user-select: none;
+}
+.Person .person-2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.Person .person-3 {
+  display: flex;
+  flex-direction: column;
+  line-height: 1px;
+  font-family: var(--font-primary);
+}
+.Person .person-3 .person-p2 {
+  font-family: var(--font-primary);
+  font-weight: bold;
+  font-size: 1.2rem;
+  line-height: 1px;
+  user-select: none;
+}
+.Person .person-3 .person-p3 {
+  font-family: var(--font-primary);
+  color: var(--color-text-muted);
+  line-height: 1px;
+  user-select: none;
 }
