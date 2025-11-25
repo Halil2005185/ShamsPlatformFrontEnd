@@ -1,0 +1,123 @@
+.cnt1 {
+  width: 99dv;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 400px;
+}
+
+.All-p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.All-p .our-team-p {
+  font-family: var(--font-primary);
+  color: #ac01ff;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  user-select: none;
+}
+.All-p .our-team-p1 {
+  font-size: 2rem;
+  font-family: var(--font-primary);
+  font-weight: bold;
+  user-select: none;
+}
+.All-p .div-p {
+  display: flex;
+  gap: 20px;
+  user-select: none;
+}
+.GroupMember {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1px;
+  user-select: none;
+}
+.GroupMember .title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  user-select: none;
+}
+.GroupMember .text {
+  padding-top: 5px;
+  font-family: var(--font-primary);
+  color: var(--color-text-light);
+  user-select: none;
+}
+.Members {
+  user-select: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.Statistics {
+  width: 60vw;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--color-bg-dark);
+  box-shadow: var(---box-shadow);
+  border-radius: 15px;
+  padding: 55px 0 40px 0;
+  border: 2px solid #313648;
+}
+.Statistics .statis {
+  display: flex;
+  flex-direction: column;
+  line-height: 20px;
+  align-items: center;
+}
+.Statistics .statis .numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.Statistics .statis .numbers .nmb {
+  font-weight: bold;
+  font-size: 25px;
+}
+.Statistics .statis .numbers .operation {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: var(--color-primary-purple);
+}
+.Statistics .statis .sta-p {
+  color: var(--color-text-muted);
+  font-weight: bold;
+}
+.Testimonial {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: space-between;
+}
+.Testimonial .Testimonial-left {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.Testimonial .Testimonial-left .Testimonial-p1 {
+  color: var(--color-primary-purple);
+}
+.Testimonial .Testimonial-left .Testimonial-p2 {
+  color: white;
+  font-size: var(--font-primary);
+  font-weight: bold;
+  font-size: 1.7rem;
+}
+.Testimonial .Testimonial-left .Testimonial-p3 {
+  color: var(--color-text-muted);
+}
