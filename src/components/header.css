@@ -14,37 +14,45 @@ header {
   width: 25%;
   justify-content: flex-start !important;
 }
+
 .links {
   width: 50%;
   margin-right: 50px;
   margin-left: 50px;
 }
+
 .links ul li a {
   font-weight: 500;
   font-size: 16px;
   transition: all 0.7s;
 }
+
 .links ul li:hover a,
 .links ul li:hover .arrow-icon,
+.links ul .drawan:hover p,
 .links ul .drawan .menu-list:hover {
   color: var(--color-text-muted);
 }
+
 .serch {
   width: 25%;
   gap: 40px;
   justify-content: flex-end !important;
 }
-.arrow-icon {
+
+.arrow-icon,
+.drawan p {
   margin-right: 10px;
   opacity: 0.8;
   font-size: 16px;
   transition: all 0.7s;
-
   color: var(--color-text-light);
 }
+
 .search-icon {
   font-size: 19px;
 }
+
 .try-free-box {
   border-radius: 16px;
   padding: 1px;
@@ -72,27 +80,14 @@ header {
 
 .drawan {
   position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
 }
 
-.drawan .menu {
-  position: absolute;
-  display: flex;
-  flex-direction: column;
-  top: 59px;
-  left: -3px;
-  background-color: var(--color-bg-dark);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-  border-radius: 8px;
-  z-index: 100;
-  min-width: 200px;
-}
-.drawan .menu .menu-list {
-  padding: 16px 30px 16px 20px;
-  color: var(--color-text-light);
-}
 .menu {
   position: absolute;
-  background: white;
+  background: var(--color-bg-dark);
   padding: 10px 0;
   border-radius: 8px;
 
@@ -111,33 +106,60 @@ header {
   max-height: 300px;
   pointer-events: auto;
 }
+
+.drawan .menu .menu-list {
+  padding: 16px 30px 16px 20px;
+  color: var(--color-text-light);
+}
+
 .mobile-menu {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
-  border-radius: 5px;
   padding: 12px 14px;
-  background-color: #ffffff00;
   background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%);
   border-radius: 12px;
   transition: all 1s;
 }
+
 .mobile-menu:hover {
   background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%);
 }
+
+.page {
+  position: relative;
+}
+
+.page-links {
+  position: absolute;
+  top: 70px;
+  width: 100px;
+  background-color: var(--color-bg-dark);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 10px 12px;
+  color: var(--color-text-light);
+  font-weight: bold;
+}
+
 @media (max-width: 1200px) {
   .links {
     display: none;
   }
+
   .container .serch {
     display: none;
   }
+
   .logo {
     width: 50%;
     justify-content: flex-start !important;
   }
 }
+
 @media (min-width: 1200px) {
   .mobile-menu {
     display: none;
