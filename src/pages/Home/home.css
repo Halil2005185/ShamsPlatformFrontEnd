@@ -112,12 +112,31 @@ main .buttun:hover {
 .d3-curses .box img {
   width: 100px;
 }
+.d3-curses .border_box {
+  background: var(--color-bg-dark);
+  color: white;
+  text-decoration: none;
+  border-radius: 15px;
+  padding: 25px;
+}
+
 .d3-curses .box {
   width: 24%;
-  padding: 20px;
-  border-radius: 20px;
-  background-color: var(--color-bg-dark);
-  box-shadow: var(--box-shadow);
+  border-radius: 15px;
+
+  padding: 0.3px;
+  border: solid 0.5px #efeff31c;
+}
+.d3-curses .box:hover {
+  padding: 0.3px;
+  background: linear-gradient(50deg, #1dcffc, #ac01ff);
+}
+.d3-curses .box:hover img {
+  transform: translateY(-10px);
+
+}
+.d3-curses .box img{
+  transition: all 0.5s;
 }
 .box_text {
   width: 49%;
@@ -140,4 +159,16 @@ main .buttun:hover {
   -webkit-background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
+}
+.d3-curses .border_box .ReadMore{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.d3-curses .box:hover .FaArrow {
+transform: translateX(-10px);
+}
+.d3-curses .box .FaArrow {
+  transition: all 0.5s;
+  font-size: 14px;
 }

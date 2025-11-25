@@ -3,7 +3,7 @@ import "..//../components/header";
 import "../Home/home.css";
 import "..//../styles/global.css";
 import { FaPlay } from "react-icons/fa";
-import { FaArrowLeft } from "react-icons/fa";
+import CourseCard from "../../components/Course3d.jsx";
 function Home() {
   return (
     <div className="g-home">
@@ -40,30 +40,18 @@ function Home() {
       </main>
       <div className="container d3-curses ">
         <div className="boxs_tob flex">
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس جافا سكريبت"
+            imgSrc="/icon-3.png"
+          />
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس React"
+            imgSrc="/icon-3.png"
+          />
           <div className="box_text">
             <h5>ماذا نقدمه</h5>
             <h3>
@@ -78,56 +66,31 @@ function Home() {
           </div>
         </div>
         <div className="boxs_tob flex">
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
-
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
-
-          <div className="box">
-            <img src="../../../public/icon-3.png" alt="" />
-            <h4>كورس جافا سكريبت </h4>
-            <p>
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال.
-            </p>
-            <Link className="ReadMore" to="/">
-              اقرأ المزيد
-              <FaArrowLeft />
-            </Link>
-          </div>
+          <CourseCard
+          className = ""
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس جافا سكريبت"
+            imgSrc="/icon-3.png"
+          />
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس React"
+            imgSrc="/icon-3.png"
+          />
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس React"
+            imgSrc="/icon-3.png"
+          />
+          <CourseCard
+            title="كورس التصميم 3D"
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            imgSrc="/icon-3.png"
+          />
         </div>
       </div>
     </div>
