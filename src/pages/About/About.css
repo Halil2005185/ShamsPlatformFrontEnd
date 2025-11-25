@@ -1,0 +1,342 @@
+section {
+  margin: 100px auto;
+  width: 90%;
+}
+
+.madisignSection {
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.sectionimg {
+  width: 100%;
+}
+
+.sectionimg img {
+  min-height: 100%;
+  height: 100%;
+  min-width: 100%;
+  width: 100%;
+}
+
+.sectionContent {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 40px;
+}
+
+section .smallTitle {
+  font-size: 1.1em;
+  font-weight: bolder;
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sectionMainTitle h2 {
+  font-size: 2em;
+}
+
+.sectionDescription {
+  width: 85%;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* Progress Bars */
+.progressItem {
+  height: 50px;
+  margin: 15px auto;
+}
+
+.label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 10px;
+  background: #3f3f46;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.progress1 {
+  width: 80%;
+  background: linear-gradient(
+    to left,
+    var(--color-primary-purple),
+    var(--color-primary-blue)
+  );
+}
+
+.progress2 {
+  width: 92%;
+  background: linear-gradient(
+    to left,
+    var(--color-primary-blue),
+    var(--color-primary-purple)
+  );
+}
+
+.progress3 {
+  width: 74%;
+  background: linear-gradient(
+    to left,
+    var(--color-primary-purple),
+    var(--color-primary-blue)
+  );
+}
+
+/* Button */
+.readMoreBtn {
+  margin-top: 30px;
+  padding: 12px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: linear-gradient(
+    45deg,
+    var(--color-primary-purple) 25%,
+    var(--color-primary-blue)
+  );
+  color: white;
+  transition: 0.3s;
+}
+
+.readMoreBtn:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+.whyChooseUs {
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.whyChooseUs .smallTitle,
+.whyChooseUs .sectionMainTitle,
+.whyChooseUs .sectionDescription {
+  margin: 5px auto;
+}
+
+.whyChooseUs div {
+  height: fit-content;
+  padding: 0;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.sectionCards {
+  width: 100%;
+  min-height: 300px;
+  padding: 0;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.sectionCards .card {
+  position: relative; /* needed for pseudo-elements */
+  min-width: 90%;
+  height: 45vh;
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  box-sizing: border-box;
+  padding: 25px 35px;
+  background-color: var(--color-bg-dark);
+  box-shadow: var(--box-shadow);
+  border: 2px solid var(--color-bg-box-border); /* normal border */
+  transition: transform 0.5s ease; /* keep your transform transition */
+  overflow: visible; /* keep pseudo elements visible */
+}
+
+/* pseudo-element: gradient ring (hidden by default) */
+.sectionCards .card::before {
+  content: '';
+  position: absolute;
+  inset: 0; /* full size of the card */
+  border-radius: inherit; /* matches the card radius */
+  background: linear-gradient(
+    45deg,
+    var(--color-primary-purple) 25%,
+    var(--color-primary-blue)
+  );
+  z-index: 0;
+  opacity: 0; /* hide until hover */
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+/* pseudo-element: inner cover that forms the "content area" */
+.sectionCards .card::after {
+  content: '';
+  position: absolute;
+  inset: 2px; /* thickness of the gradient "border" */
+  border-radius: calc(
+    20px - 2px
+  ); /* inner radius = outer radius - border width */
+  background: var(--color-bg-dark); /* same as card background */
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* make content appear above the layers */
+.sectionCards .card > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* on hover: show the gradient ring and (optionally) hide the original border */
+.sectionCards .card:hover {
+  border-color: transparent; /* optional: hide the solid border when gradient appears */
+}
+
+.sectionCards .card:hover::before {
+  opacity: 1;
+}
+
+.sectionCards .card * {
+  text-align: right;
+  margin: 0;
+}
+
+.cardImg {
+  transition: transform 0.5s ease;
+}
+
+.cardImg img {
+  height: 75px;
+  width: 75px;
+}
+
+.card:hover .cardImg {
+  transform: translateY(-5px) scale(1.1);
+}
+
+.cardSub {
+  color: var(--color-text-muted);
+}
+
+.readMoreLink {
+  width: 100%;
+  margin: 0 auto;
+  justify-content: right;
+}
+.readMoreLink a {
+  width: 35%;
+}
+
+@media (min-width: 576px) {
+  .container {
+    width: 540px;
+  }
+}
+
+/* Medium Screens */
+@media (min-width: 768px) {
+  section {
+    min-width: 90%;
+  }
+
+  .sectionimg {
+    width: 100%;
+    height: 75vh;
+  }
+
+  .madisignSection .sectionimg img {
+    height: 100%;
+    min-width: 100%;
+  }
+
+  .container {
+    width: 750px;
+  }
+  .sectionCards {
+    gap: 0;
+    height: 130vh !important;
+  }
+
+  .card {
+    min-width: 40% !important;
+    max-width: 45%;
+    height: 60vh !important;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 992px) {
+  .madisignSection {
+    flex-wrap: nowrap;
+  }
+
+  .sectionimg {
+    width: 110%;
+    height: 70vh;
+  }
+
+  .madisignSection .sectionimg img {
+    height: 100%;
+    min-width: 100%;
+  }
+
+  .sectionCards {
+    min-width: 100%;
+    gap: 0;
+    height: 70vh !important;
+  }
+
+  .card {
+    min-width: 30% !important;
+    max-width: 31%;
+    height: 60vh !important;
+  }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+
+  .sectionCards {
+    gap: 0;
+    height: 60vh !important;
+  }
+
+  .card {
+    min-width: 25% !important;
+    max-width: 30%;
+    height: 55vh !important;
+  }
+}
+
+/* Responsive */
+/* @media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .description {
+    width: 100%;
+  }
+
+  .about-image img {
+    width: 350px;
+  }
+} */
