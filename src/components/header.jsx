@@ -33,18 +33,19 @@ function Header() {
             <li>
               <Link to="/">الرئيسية</Link>
             </li>
-
+            <li>
+              <Link to="/courses">الدورات</Link>
+            </li>
             <li>
               <Link to="/about">نبذة عنه</Link>
             </li>
-
             <li
               className="drawan"
               onMouseEnter={() => handleMouseEnter("courses")}
               onMouseLeave={handleMouseLeave}
             >
               <Link className="dropdown-title">
-                الدورات <FaChevronDown className="arrow-icon" />
+                مسارات التعلم <FaChevronDown className="arrow-icon" />
               </Link>
 
               <div className={`menu ${activeMenu === "courses" ? "show" : ""}`}>
@@ -65,7 +66,7 @@ function Header() {
                 </Link>
               </div>
             </li>
-
+            {/* 
             <li
               className="drawan"
               onMouseEnter={() => handleMouseEnter("pages")}
@@ -83,7 +84,7 @@ function Header() {
                   معلومات عن الدوره
                 </Link>
               </div>
-            </li>
+            </li> */}
 
             <li>
               <Link to="/contact">تواصل معنا</Link>
@@ -101,8 +102,8 @@ function Header() {
           </div>
 
           <div className="try-free-box">
-            <Link to="/contact" className="inner">
-              النسخة التجريبية
+            <Link to="/courses" className="inner">
+              الدورات
             </Link>
           </div>
         </div>
