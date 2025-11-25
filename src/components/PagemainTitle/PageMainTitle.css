@@ -3,6 +3,7 @@
   height: 50vh;
   background-size: cover;
   color: white;
+  margin: 0 auto;
 }
 
 .sectionTitle {
@@ -16,15 +17,53 @@
 }
 
 .sectionTitle h1 {
-  font-size: 4rem;
+  font-size: 2.5rem;
   letter-spacing: 2px;
   line-height: 20px;
-  text-align: right;
+  text-align: center;
 }
 
 .sectionTitle p {
-  font-size: 1.5em;
+  font-size: 1rem;
   line-height: 18px;
-  text-align: right;
+  text-align: center;
   word-spacing: 2px;
+}
+
+@media (min-width: 578px) {
+  .sectionTitle h1 {
+    font-size: 3rem;
+    text-align: center;
+  }
+
+  .sectionTitle p {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .sectionTitle h1 {
+    font-size: 3.5rem;
+    text-align: right;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sectionTitle p {
+    font-size: 2rem;
+    text-align: right;
+  }
+}
+@media (min-width: 920px) {
+  .sectionTitle h1 {
+    font-size: 4.5rem;
+    text-align: right;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sectionTitle p {
+    font-size: 1.5rem;
+    text-align: right;
+  }
 }
