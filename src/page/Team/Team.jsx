@@ -108,35 +108,35 @@ function Team() {
                     <span className="operation">k</span>
                     <span className="nmb">{Project}</span>
                 </div>
-                <p className="sta-p">Project Completed</p>
+                <p className="sta-p">اكتمال المشروع</p>
             </div >
             <div className="statis">
                 <div className="numbers">
                     <span className="operation">+</span>
                     <span className="nmb">{YearExperience}</span>
                 </div>
-                <p className="sta-p">Years Experience</p>
+                <p className="sta-p">سنوات خبرة</p>
             </div>
             <div className="statis">
                 <div className="numbers">
                     <span className="operation">%</span>
                     <span className="nmb">{Money}</span>
                 </div >
-                <p className="sta-p">Money Back</p>
+                <p className="sta-p">استرجاع المال</p>
             </div>
             <div className="statis">
                 <div className="numbers">
                     <span className="operation">+</span>
                     <span className="nmb">{ExpertTeam}</span>
                 </div>
-                <p className="sta-p">Expert Team</p>
+                <p className="sta-p">فريق خبير</p>
             </div>
             <div className="statis">
                 <div className="numbers">
                     <span className="operation">k</span>
                     <span className="nmb">{CreativePractice}</span>
                 </div>
-                <p className="sta-p">Creative Practice</p>
+                <p className="sta-p">ممارسة إبداعية</p>
             </div>
         </div>
         <div className="Testimonial">
@@ -147,9 +147,7 @@ function Team() {
                     خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
                 </p>
                 <Link className="ReadMore" to={"/"}>اقرأ المزيد</Link>
-
             </div>
-
             <div className="Testimonial-right">
                 <Swiper
                     className="my-swiper"
