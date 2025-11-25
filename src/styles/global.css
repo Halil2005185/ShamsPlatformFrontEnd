@@ -26,14 +26,14 @@ html {
 
 /* Variables */
 :root {
-  --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
-    "Segoe UI", Tahoma, "Segoe UI Emoji", sans-serif;
+  --font-primary: 'Oswald', 'Tajawal', 'Noto Sans Arabic', 'Noto Naskh Arabic',
+    'Segoe UI', Tahoma, 'Segoe UI Emoji', sans-serif;
 
   /* ---------------------------------------------------
      🎨 الألوان الأساسية (Primary Colors)
   --------------------------------------------------- */
-  --color-primary-purple: #7c4dff; /* بنفسجي Gradient */
-  --color-primary-blue: #00b4ff; /* أزرق سماوي */
+  --color-primary-purple: #AC01FF; /* بنفسجي Gradient */
+  --color-primary-blue: #1DCFFC; /* أزرق سماوي */
   /* استخدم الالون هدول مشان تسوي الحواف و الازرار بس اعمل دمج */
   /* ---------------------------------------------------
    (Typography Colors)
