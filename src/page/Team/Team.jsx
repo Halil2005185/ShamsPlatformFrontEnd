@@ -6,6 +6,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
 import "./Team.css"
 import PersonRate from "../PersonRate"
+import Subscribe from "../../components/Subscribe/Subscribe"
 
 function Team() {
     const GroubMb = [
@@ -169,6 +170,7 @@ function Team() {
                 </Swiper>
             </div>
         </div>
+        <Subscribe></Subscribe>
     </div>
 }
 export default Team

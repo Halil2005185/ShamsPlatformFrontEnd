@@ -1,0 +1,100 @@
+.outerContainer {
+  flex-direction: column;
+  gap: 30px;
+  margin: 0 auto !important;
+}
+
+.partnersContainer {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.companiesLogoImgs {
+  gap: 30px;
+  width: 90%;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.companiesLogoImgs img {
+  height: 50px;
+  min-width: 32%;
+  max-width: 100%;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.companiesLogoImgs img:hover {
+  opacity: 0.9;
+}
+
+.elementorDivider {
+  width: 100%;
+  background-color: #ffffff1f;
+  height: 1px;
+}
+
+.contact {
+  text-align: center;
+  color: var(--e-global-color-text);
+}
+
+@media (min-width: 576px) {
+  .container {
+    width: 540px;
+  }
+
+  .companiesLogoImgs {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .companiesLogoImgs img {
+    height: 40px;
+    min-width: 33%;
+  }
+}
+
+/* Medium Screens */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+
+/* Large Screens */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+
+  .partnersContainer {
+    gap: 0;
+    flex-wrap: nowrap;
+    flex-direction: row;
+  }
+
+  .partnersContainer {
+    max-width: 100%;
+    gap: 20px;
+  }
+
+  .companiesLogoImgs {
+    gap: 0px;
+    width: 100%;
+  }
+
+  .companiesLogoImgs img {
+    height: 40px;
+    min-width: 25% !important;
+  }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
