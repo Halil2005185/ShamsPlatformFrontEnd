@@ -1,16 +1,26 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt , FaHeadset} from "react-icons/fa";
+import { useState } from "react";
 export default function Contact() {
+  let [formInput , setFormInput ]=useState({
+    Name :"",
+    Email:"",
+    YourSubject:"",
+    YourMessage:""
+  })
+  let handelFormsubmit =(event)=>{
+    event.preventDefault();
+    console.log(formInput)
+  }
   return (
      <section className="Text-Contact-us ">
-
       <div className="Text-of-contact">
         <h1>تواصل معنا</h1>
       <span>يسعدنا أن نسمع منك، أرسل لنا رسالة أو تواصل معنا عبر الوسائل التالية</span>
       </div>
 
     <div className="Cards-of-contact">
-    <div id="id" className="Card-info ">
+    <div className="Card-info ">
 
     <FaEnvelope size={50}  style={{ color: "var(--color-text-light)" }} className="icon-shadow " />
     <p>الايميل</p>
@@ -18,14 +28,14 @@ export default function Contact() {
     </div>
 
 
-     <div id="id" className="Card-info ">
+     <div className="Card-info ">
      <FaPhone size={50}  style={{ color: "var(--color-text-light)" }}  className="icon-shadow"/>
     <p>اتصل بنا</p>
     <span>98 74 912 539 90+ </span>
     </div>
 
 
-     <div id="id" className="Card-info ">
+     <div className="Card-info ">
      <FaMapMarkerAlt size={50}  style={{ color: "var(--color-text-light)" }}  className=" icon-shadow"/>
     <p>موقعنا</p>
     <span>123 desing strell, Creativille ,CA</span>
@@ -33,20 +43,41 @@ export default function Contact() {
     </div>
 
   <div className="Contact-layout">
-  <form className="form-login">
+  <form onSubmit={handelFormsubmit}
+   className="form-login">
     <div className="inputs">
-      <input type="text" placeholder="الاسم" />
+      <input value={formInput.Name} 
+      onChange={(event)=>{
+        setFormInput({...formInput,Name: event.target.value})
+      }}
+      type="text" placeholder="الاسم" />
       <br></br>
       <br></br>
-      <input type="text" placeholder="الايميل" />
+
+      <input value={formInput.Email} 
+      onChange={(event)=>{
+        setFormInput({...formInput,Email: event.target.value})
+      }}
+      type="text" placeholder="الايميل" />
       <br></br>
       <br></br>
-      <input type="text" placeholder="الموضوع" />
+
+      <input value={formInput.YourSubject}
+      onChange={(event)=>{
+        setFormInput({...formInput, YourSubject: event.target.value})
+      }}
+      type="text" placeholder="الموضوع" />
       <br></br>
       <br></br>
-      <textarea placeholder="الرسالة" rows="10"></textarea>
+
+      <textarea value={formInput.YourMessage}
+      onChange={(event)=>{
+        setFormInput({...formInput,YourMessage:event.target.value})
+      }}
+      placeholder="الرسالة" rows="10"></textarea>
       <br></br>
       <br></br>
+
       <input type="submit" value="إرسال" className="submit" />
     </div>
   </form>
@@ -54,7 +85,6 @@ export default function Contact() {
   <div className="Section-next-to-the-form ">
     <h1>تواصل معنا</h1>
     <span>تواصلك معنا هو خطوتك الأولى نحو تجربة أفضل , نحن بانتظار رسالتك . </span>
-
   
  <div className="Icon-container">
   <div className="icon-box">
