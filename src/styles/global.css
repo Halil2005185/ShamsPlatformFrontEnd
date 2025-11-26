@@ -1,39 +1,13 @@
-/* --------------------------------------------- */
-/* Global Rules */
-/* --------------------------------------------- */
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-.flex {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-/* Container */
-.container {
-  padding-left: 15px;
-  padding-right: 15px;
-  margin-left: auto;
-  margin-right: auto;
-  position: relative;
-}
-
 /* Variables */
 :root {
-  --font-primary: 'Oswald', 'Tajawal', 'Noto Sans Arabic', 'Noto Naskh Arabic',
-    'Segoe UI', Tahoma, 'Segoe UI Emoji', sans-serif;
+  --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
+    "Segoe UI", Tahoma, "Segoe UI Emoji", sans-serif;
 
   /* ---------------------------------------------------
      🎨 الألوان الأساسية (Primary Colors)
   --------------------------------------------------- */
-  --color-primary-purple: #AC01FF; /* بنفسجي Gradient */
-  --color-primary-blue: #1DCFFC; /* أزرق سماوي */
+  --color-primary-purple: #ac01ff; /* بنفسجي Gradient */
+  --color-primary-blue: #1dcffc; /* أزرق سماوي */
   /* استخدم الالون هدول مشان تسوي الحواف و الازرار بس اعمل دمج */
   /* ---------------------------------------------------
    (Typography Colors)
@@ -61,6 +35,14 @@ html {
   /* sami */
 }
 
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: var(--font-primary);
   background-color: #121212; /* خلفية داكنة */
@@ -75,6 +57,20 @@ li {
 a {
   text-decoration: none;
   color: #ffffff;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+/* Container */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
 }
 
 /* --------------------------------------------- */

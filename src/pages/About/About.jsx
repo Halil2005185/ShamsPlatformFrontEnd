@@ -1,7 +1,7 @@
 import "./About.css";
 import "../../styles/global.css";
 
-import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
+import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies"
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
 import MethodologySection from "../../components/MethodologySection/MethodologySection";
 import Subscribe from "../../components/Subscribe/Subscribe";
