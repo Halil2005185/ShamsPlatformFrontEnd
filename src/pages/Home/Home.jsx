@@ -4,10 +4,14 @@ import "../Home/home.css";
 import "..//../styles/global.css";
 import { FaPlay } from "react-icons/fa";
 import CourseCard from "../../components/Course3d.jsx";
+import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies";
 function Home() {
   return (
     <div className="g-home">
       <main className="container flex">
+        <div className="main_img">
+          <img src="../../../public/Working-at-Office.png" alt="" />
+        </div>
         <div className="main_text">
           <p>اصنع تصميمًا مثاليًا</p>
           <h3>
@@ -33,9 +37,6 @@ function Home() {
               <span>البدا</span>
             </Link>
           </div>
-        </div>
-        <div className="main_img">
-          <img src="../../../public/Working-at-Office.png" alt="" />
         </div>
       </main>
       <div className="container d3-curses ">
@@ -93,6 +94,7 @@ function Home() {
           />
         </div>
       </div>
+      <PartnerCompanies />
     </div>
   );
 }
