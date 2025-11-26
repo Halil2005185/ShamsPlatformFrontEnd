@@ -40,18 +40,6 @@ function Home() {
       </main>
       <div className="container d3-curses ">
         <div className="boxs_tob flex">
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس جافا سكريبت"
-            imgSrc="/icon-3.png"
-          />
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس React"
-            imgSrc="/icon-3.png"
-          />
           <div className="box_text">
             <h5>ماذا نقدمه</h5>
             <h3>
@@ -64,10 +52,22 @@ function Home() {
             </p>
             <button>اقرا المزيد</button>
           </div>
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس جافا سكريبت"
+            imgSrc="/icon-1.png"
+          />
+          <CourseCard
+            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              المتخصصين في المجال."
+            title="كورس React"
+            imgSrc="/icon-2.png"
+          />
         </div>
         <div className="boxs_tob flex">
           <CourseCard
-          className = ""
+            className=""
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
               المتخصصين في المجال."
             title="كورس جافا سكريبت"
@@ -77,19 +77,19 @@ function Home() {
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
               المتخصصين في المجال."
             title="كورس React"
-            imgSrc="/icon-3.png"
+            imgSrc="/icon-6.png"
           />
           <CourseCard
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
               المتخصصين في المجال."
             title="كورس React"
-            imgSrc="/icon-3.png"
+            imgSrc="/icon-7.png"
           />
           <CourseCard
             title="كورس التصميم 3D"
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
               المتخصصين في المجال."
-            imgSrc="/icon-3.png"
+            imgSrc="/icon-5.png"
           />
         </div>
       </div>

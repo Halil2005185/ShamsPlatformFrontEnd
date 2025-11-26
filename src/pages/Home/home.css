@@ -1,12 +1,12 @@
 .main_img {
-  width: 40%;
+  width: 50%;
 }
 .main_img img {
   width: 100%;
   margin-right: 40px;
 }
 .main_text {
-  width: 80%;
+  width: 50%;
 }
 main {
   gap: 40px;
@@ -133,9 +133,8 @@ main .buttun:hover {
 }
 .d3-curses .box:hover img {
   transform: translateY(-10px);
-
 }
-.d3-curses .box img{
+.d3-curses .box img {
   transition: all 0.5s;
 }
 .box_text {
@@ -151,7 +150,7 @@ main .buttun:hover {
   margin: 0;
 }
 .d3-curses .box_text h3 {
-  font-size: 4px;
+  font-size: 45px;
   margin: 0;
 }
 .d3-curses .box_text span {
@@ -160,15 +159,56 @@ main .buttun:hover {
   display: inline-block;
   -webkit-text-fill-color: transparent;
 }
-.d3-curses .border_box .ReadMore{
+.d3-curses .border_box .ReadMore {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 .d3-curses .box:hover .FaArrow {
-transform: translateX(-10px);
+  transform: translateX(-10px);
 }
 .d3-curses .box .FaArrow {
   transition: all 0.5s;
   font-size: 14px;
+}
+.d3-curses .box_text button {
+  padding: 15px 35px;
+  background: linear-gradient(to left, #1dcffc, #ac01ff);
+  border: none;
+  font-size: 18px;
+  color: var(--color-text-light);
+
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.d3-curses .box_text button:hover {
+  transform: scale(0.9);
+}
+.d3-curses .box_text p {
+  margin-bottom: 30px;
+}
+@media (max-width: 1000px) {
+  .d3-curses .boxs_tob {
+    gap: 14px;
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .d3-curses .box {
+    width: 48%;
+  }
+  .d3-curses .box_text {
+    width: 100%;
+    padding: 20px;
+}
+.d3-curses .boxs_tob{
+  flex-wrap: wrap;
+}
+}
+@media (max-width: 600px) {
+  .d3-curses .box {
+    width: 100%;
+  }
 }
