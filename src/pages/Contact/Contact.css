@@ -22,34 +22,25 @@
     justify-content: space-between;
     align-items: center;
     margin-top: 70px;
-   gap: 50px;
+   gap: 40px;
 }
 .Card-info {
   position: relative;
   width: 350px;
-  padding: 35px;
+  height: 190px;
+  margin: 15px;
   border-radius: 20px;
-  background:  #121212;
-  z-index: 1;
+  padding: 1px; 
+  background: 
+    linear-gradient(#121212, #121212) padding-box,
+    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box; 
+  border: 1px solid transparent; 
+  color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
   overflow: hidden;
 }
-.Card-info::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 1.4px; 
-  border-radius: 20px;
-  background: linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF);
-  z-index: -1;
-  pointer-events: none;
-  -webkit-mask: 
-    linear-gradient(#fff 0 0) content-box, 
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: destination-out;
-  mask-composite: exclude;
+.Card-info{
+  padding: 30px;
 }
 .Card-info p{
  color: var(--color-text-light);
@@ -74,27 +65,13 @@
   width: 45%;
   height: 580px;
   border-radius: 26px;
+  padding: 1px; /* سماكة البوردر */
+  background: 
+    linear-gradient(#0f131b, #0f131b) padding-box, /* خلفية المحتوى */
+    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box; /* البوردر */
+  border: 1px solid transparent; /* ضروري حتى يظهر الـ border-box */
   z-index: 1;
   overflow: hidden;
-  
-}
-.form-login::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 1.4px;
-  border-radius: 26px;
-  background: linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF);
-  z-index: -1;
-  pointer-events: none;
-  -webkit-mask: 
-    linear-gradient(#fff 0 0) content-box, 
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: destination-out;
-  mask-composite: exclude;
 }
 .inputs{
   padding-top: 50px;

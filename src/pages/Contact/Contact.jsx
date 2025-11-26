@@ -8,6 +8,10 @@ export default function Contact() {
     YourSubject:"",
     YourMessage:""
   })
+  let handelFormsubmit =(event)=>{
+    event.preventDefault();
+    console.log(formInput)
+  }
   return (
      <section className="Text-Contact-us ">
       <div className="Text-of-contact">
@@ -39,10 +43,7 @@ export default function Contact() {
     </div>
 
   <div className="Contact-layout">
-  <form
-  onSubmit={(event)=>{
-event.preventDefault()
-  }}
+  <form onSubmit={handelFormsubmit}
    className="form-login">
     <div className="inputs">
       <input value={formInput.Name} 

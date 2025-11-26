@@ -3,6 +3,9 @@ import "../../styles/global.css";
 
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
+import MethodologySection from "../../components/MethodologySection/MethodologySection";
+import Subscribe from "../../components/Subscribe/Subscribe";
+
 import aboutMadesign from "../../../public/aboutMadesign.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
@@ -31,8 +34,7 @@ function About() {
           <div className="sectionDescription">
             <p>
               لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيان
-              كومودو ليجولا eget dolor. ماسا ايني. مع وجود مجتمع طبيعي عقابي
-              عظيم منذ الولادة، أصبح الأمر مثيرًا للسخرية.
+              كومودو ليجولا 
             </p>
           </div>
           <div className="progressItem">
@@ -139,6 +141,9 @@ function About() {
           </div>     
       </section>
       <PartnerCompanies />
+      <MethodologySection />
+
+      <Subscribe />
     </>
   );}
 

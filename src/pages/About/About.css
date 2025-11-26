@@ -324,19 +324,3 @@ section .smallTitle {
     height: 55vh !important;
   }
 }
-
-/* Responsive */
-/* @media (max-width: 900px) {
-  .about-container {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .description {
-    width: 100%;
-  }
-
-  .about-image img {
-    width: 350px;
-  }
-} */
