@@ -67,13 +67,13 @@ function Header() {
                 <Link className="menu-list " to="/prcing">
                   الاسعار
                 </Link>
-                <Link className="menu-list" to="/page/Team">
+                <Link className="menu-list" to="/pages/Team">
                   الفريق
                 </Link>
                 <Link className="menu-list" to="/faq">
                   الأسئلة الشائعة
                 </Link>
-                <Link className="menu-list" to="/page/Blog">
+                <Link className="menu-list" to="/pages/Blog">
                   مدونة
                 </Link>
                 <Link className="menu-list" to="/singlePost">

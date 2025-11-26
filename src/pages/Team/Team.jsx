@@ -1,11 +1,11 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
-import img from "../../img/handsome-guy.jpg"
-import GroupMembers from "../GroupMembers"
+import img from "../../../public/handsome-guy.jpg"
+import GroupMembers from "../../components/Team/GroupMemberCard"
 import { Swiper, SwiperSlide } from "swiper/react"
 import "swiper/css"
-import "./Team.css"
-import PersonRate from "../PersonRate"
+import "../Team/Team.css"
+import PersonRate from "../../components/Team/PersonRate"
 import Subscribe from "../../components/Subscribe/Subscribe"
 
 function Team() {

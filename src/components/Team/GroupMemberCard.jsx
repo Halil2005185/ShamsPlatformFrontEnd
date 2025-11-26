@@ -1,5 +1,5 @@
-import "../page/Team/Team.css"
-function GroupMembers({ img, text, title }) {
+import "../../pages/Team/Team.css"
+function GroupMemberCard({ img, text, title }) {
 
     return <div className="GroupMember">
         <img className="GroupMemberImg" src={img} alt={img} />
@@ -7,4 +7,4 @@ function GroupMembers({ img, text, title }) {
         <p className="title">{title}</p>
     </div>
 }
-export default GroupMembers
+export default GroupMemberCard

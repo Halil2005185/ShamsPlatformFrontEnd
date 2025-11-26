@@ -1,4 +1,4 @@
-import "../page/Team/Team.css"
+import "../../pages/Team/Team.css"
 import { FaStar } from "react-icons/fa";
 function PersonRate({ img, text, title, name }) {
 
@@ -14,7 +14,7 @@ function PersonRate({ img, text, title, name }) {
                 <FaStar color="#FFD700" />
             </div>
             <div className="person-2">
-                <img src={img} alt="" width={"50px"} style={{ borderRadius: "50%" , userSelect : "none"}} />
+                <img src={img} alt="" width={"50px"} style={{ borderRadius: "50%", userSelect: "none" }} />
                 <div className="person-3">
                     <p className="person-p2">{name}</p>
                     <p className="person-p3">{title}</p>
