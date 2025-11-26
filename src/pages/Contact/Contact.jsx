@@ -1,6 +1,7 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt , FaHeadset} from "react-icons/fa";
 import { useState } from "react";
+import Subscribe from "../../components/Subscribe/Subscribe";
 export default function Contact() {
   let [formInput , setFormInput ]=useState({
     Name :"",
@@ -13,12 +14,13 @@ export default function Contact() {
     console.log(formInput)
   }
   return (
+      //  القسم الرئيسي للصفحة (يحتوي كل محتوى صفحة Contact)
      <section className="Text-Contact-us ">
       <div className="Text-of-contact">
         <h1>تواصل معنا</h1>
       <span>يسعدنا أن نسمع منك، أرسل لنا رسالة أو تواصل معنا عبر الوسائل التالية</span>
       </div>
-
+     {/* قسم كروت التواصل (ايميل - هاتف - موقع) */}
     <div className="Cards-of-contact">
     <div className="Card-info ">
 
@@ -41,7 +43,7 @@ export default function Contact() {
     <span>123 desing strell, Creativille ,CA</span>
     </div>
     </div>
-
+      {/* سكشن يحتوي الفورم + القسم الجانبي (layout) */}
   <div className="Contact-layout">
   <form onSubmit={handelFormsubmit}
    className="form-login">
@@ -81,11 +83,12 @@ export default function Contact() {
       <input type="submit" value="إرسال" className="submit" />
     </div>
   </form>
-
+    {/* القسم الجانبي بجانب الفورم (معلومات إضافية + أيقونات التواصل) */}
   <div className="Section-next-to-the-form ">
     <h1>تواصل معنا</h1>
     <span>تواصلك معنا هو خطوتك الأولى نحو تجربة أفضل , نحن بانتظار رسالتك . </span>
-  
+
+       {/*  أيقونات التواصل داخل القسم الجانبي */}
  <div className="Icon-container">
   <div className="icon-box">
     <div className="icon-circle">
@@ -129,6 +132,9 @@ export default function Contact() {
 </div>
  </div>
   </div>
+    {/*  سكشن الاشتراك بالنشرة البريدية */}
+  <Subscribe/>
     </section>
+
   )
 }

@@ -1,12 +1,47 @@
 import { useParams } from "react-router-dom"
+import "./InformationAboutTheWeb.css"
+import { CardPage } from "../InformationAboutTheWeb/Information"
+import { FaCalendar } from "react-icons/fa";
+
 
 useParams
 function InformationAboutTheWeb() {
     const { id } = useParams();
     const PageId = Number(id);
-    return <div>
-        {PageId}
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Amet praesentium ratione sunt debitis at sit sequi perspiciatis libero ducimus magni vero labore reiciendis, eos laboriosam aperiam numquam quidem omnis repellat.
+    const date = new Date();
+    const CurentDate = `${date.getDate()}-${date.getMonth() + 1}-${date.getFullYear()}`
+
+
+    return <div className="InformationDiv">
+        <div className="Right-div">
+            <div className="Rt-1">
+                <p className="p p-1">Recent News</p>
+                {CardPage.map((card) => {
+                    const Div = <div>
+                        <div className="Card-div-1">
+                            <img className="CardImg" src={card.img} alt="Photo" />
+                            <div className="Card-div-2">
+                                <p className="p p-2">{card.title}</p>
+                                <div className="Card-div-3">
+                                    <p className="p p-3">{CurentDate}</p>
+                                    <FaCalendar />
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    if (card.id <= 3) {
+                        return Div
+                    }
+                })}
+            </div>
+            <div className="Rt-1"></div>
+            <div className="Rt-1"></div>
+        </div>
+        <div className="Left-div">
+
+        </div>
+
     </div>
 }
 export default InformationAboutTheWeb
