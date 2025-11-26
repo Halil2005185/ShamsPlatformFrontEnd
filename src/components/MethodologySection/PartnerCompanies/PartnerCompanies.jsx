@@ -1,8 +1,8 @@
 import "./PartnerCompanies.css"
 
-import companies1 from "../../../public/companies1.png"
-import companies2 from "../../../public/companies2.png"
-import companies3 from "../../../public/companies3.png"
+import companies1 from "/public/companies1.png"
+import companies2 from "/public/companies2.png"
+import companies3 from "/public/companies3.png"
 import { Link } from 'react-router-dom'
 export default function PartnerCompanies(){
     return(
