@@ -11,6 +11,7 @@ import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
 import CourseDetails from "./pages/courses/courseDetails.jsx";
 import Footer from "./components/footer";
+import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/InformationAboutTheWeb.jsx";
 
 function App() {
   return (
@@ -24,6 +25,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/course-details" element={<CourseDetails />} />
+        <Route path="/pages/Blog/BlogCard/:id" element={<InformationAboutTheWeb />} />
       </Routes>
       <Footer />
     </>

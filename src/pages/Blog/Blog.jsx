@@ -6,6 +6,7 @@ import img3 from "../../../public/house-interior.jpg"
 import img4 from "../../../public/printers-text-white-color.jpg"
 import img5 from "../../../public/empty-office.jpg"
 import img6 from "../../../public/architectural-technical.jpg"
+import { Link } from "react-router-dom"
 
 const BlogsCard = [
     { id: 1, img: img1, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
@@ -24,7 +25,9 @@ function Blog() {
         </div>
         <div className="down-card">
             {BlogsCard.map((card) =>
-                <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} />
+                <Link to={`/pages/Blog/BlogCard/${card.id}`}>
+                    <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} />
+                </Link>
             )}
         </div>
     </div>
