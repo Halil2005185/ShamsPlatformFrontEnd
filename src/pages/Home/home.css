@@ -17,6 +17,7 @@ main {
 .main_text p:first-child {
   font-size: 23px;
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   display: inline-block;
   margin: 0;
@@ -33,6 +34,8 @@ main {
 }
 .main_text h3 span {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
   -webkit-background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
@@ -147,6 +150,7 @@ main .buttun:hover {
 }
 .d3-curses .box_text h5 {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  background-clip: text;
   -webkit-background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
@@ -160,6 +164,7 @@ main .buttun:hover {
 .d3-curses .box_text span {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
 }
