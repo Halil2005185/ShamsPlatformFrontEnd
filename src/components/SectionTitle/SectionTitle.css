@@ -9,31 +9,27 @@
   font-size: 22px;
   font-weight: 600;
   margin-bottom: 10px;
-  background: linear-gradient(90deg, #AC01FF, #1DCFFC);
+  background: linear-gradient(90deg, #ac01ff, #1dcffc);
   -webkit-background-clip: text;
   color: transparent;
-  display: inline-block;  
+  display: inline-block;
 }
-
 
 .mainTitle {
   font-size: 42px;
   font-weight: 600;
   line-height: 1.2;
-  margin-top: 8px;     
+  margin-top: 8px;
   margin-bottom: 14px;
   color: #fff;
 }
 
-
 .description {
-  max-width: 600px;          
-  margin: 0 auto;            
+  max-width: 600px;
+  margin: 0 auto;
   text-align: center;
-  font-size: 17px;           
-  font-weight: 300;          
-  line-height: 1.7;           
-  color: #9AA0A7; 
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #9aa0a7;
 }
-
-
