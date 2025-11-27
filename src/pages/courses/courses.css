@@ -1,6 +1,137 @@
-.cards{
+.coursesPage {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+
+.coursesMainSection {
+  display: flex;
+  width: 100%;
+  padding-top: 20px;
+  background-size: cover;
+  color: #ffffff;
+  direction: rtl;
+}
+
+.coursesSectionTitle {
+  max-width: 700px;
+  text-align: right;
+  padding-right: 20px;
+  margin-left: auto; 
+  margin-right: 80px;
+
+}
+
+.coursesSectionTitle h1 {
+  font-size: 3.8rem;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.coursesSectionTitle p {
+  font-size: 1.6rem;
+  margin-top: 12px;
+  color: #8f9499;
+}
+
+/* الكروت  */
+.cards {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  
+  gap: 24px;
+}
+
+.pageMainTitle {
+  padding-top: 0;
+  margin-top: 0;
+}
+
+/* شاشة كبيرة جداً */
+@media (min-width: 1200px) {
+  .cards {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .coursesPage {
+    padding: 0 16px;
+   
+  }
+
+  .coursesMainSection {
+    justify-content: center;
+    text-align: center;
+    padding-top: 30px;
+    direction: ltr; 
+  }
+
+  .coursesSectionTitle {
+    max-width: 100%;
+    padding-right: 0;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .coursesSectionTitle h1,
+  .coursesSectionTitle p {
+    text-align: center;
+  }
+
+  .coursesSectionTitle h1 {
+    font-size: 3rem;
+  }
+
+  .coursesSectionTitle p {
+    font-size: 1.3rem;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+}
+
+/* جوال كبير */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .coursesPage {
+    padding: 0 20px;
+  }
+
+  .coursesSectionTitle h1 {
+    font-size: 2.6rem;
+  }
+
+  .coursesSectionTitle p {
+    font-size: 1.1rem;
+  }
+}
+
+/* جوال صغير */
+@media (max-width: 480px) {
+  .cards {
+    gap: 15px;
+  }
+
+  .coursesPage {
+    padding: 0 15px;
+  }
+
+  .card {
+    width: 100% !important;
+  }
+
+  .coursesSectionTitle h1 {
+    font-size: 2.2rem;
+  }
+
+  .coursesSectionTitle p {
+    font-size: 1.05rem;
+  }
 }
