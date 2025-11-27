@@ -1,35 +1,33 @@
 .methodologyStatss {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: grid; /* شبكة للدوائر */
+  grid-template-columns: repeat(2, 1fr); /* عمودين متساويين */
   gap: 25px;
   margin-top: 20px;
 }
-
 .methodologySecti_contacht {
-  width: 50%;
+  width: 50%; /* نص العرض */
 }
 .methodologyStatss {
-  width: 50%;
+  width: 50%; /* نص العرض */
 }
 
 .methodologySection_text {
-  background-color: var(--color-bg-dark);
-  padding: 30px 50px;
-  border-radius: 30px;
+  background-color: var(--color-bg-dark); /* لون الخلفية */
+  padding: 30px 50px; /* مساحة داخل الصندوق */
+  border-radius: 30px; /* حواف مدورة */
   margin-top: 100px;
   margin-bottom: 100px;
 }
 
 .statBoxx {
   display: flex;
-  text-align: center;
+  flex-direction: column; /* ترتيب عمودي */
+  align-items: center; /* تمركز */
   text-align: center;
   color: white;
-  flex-direction: column;
-  align-items: center;
 }
 
-/* الحلقة الخارجية */
+/* الدائرة */
 .circlee {
   width: 140px;
   height: 140px;
@@ -37,30 +35,23 @@
   display: flex;
   justify-content: center;
   align-items: center;
-
-  /* حواف خارجية خفيفة */
-
   position: relative;
   overflow: visible;
 }
-
-/* الدائرة الداخلية */
 .circlee::before {
   content: "";
   position: absolute;
   width: 132px;
   height: 132px;
-  background: var(--color-bg-dark);
+  background: var(--color-bg-dark); /* حلقة داخلية */
   border-radius: 50%;
   z-index: 1;
 }
-
-/* الرقم داخل المنتصف */
 .circlee span {
   font-size: 26px;
   font-weight: bold;
   color: white;
-  z-index: 2; /* فوق الدائرة الداخلية */
+  z-index: 2;
 }
 
 .core-titel {
@@ -82,6 +73,7 @@
 .text_more {
   color: var(--color-text-muted);
 }
+
 .featureLists {
   padding: 0;
 }
@@ -89,7 +81,6 @@
   margin: 0;
   padding: 5px;
 }
-
 .featureLists .featurimg {
   position: relative;
 }
@@ -101,15 +92,15 @@
 .featureLists .flex {
   justify-content: flex-start;
 }
+
+/* ===== Responsive ===== */
 @media (max-width: 1200px) {
   .featurimg img {
     width: 182px;
-    position: absolute;
     right: 187px;
     bottom: -43px;
   }
 }
-
 @media (max-width: 800px) {
   .methodologySecti_container {
     flex-direction: column;
@@ -117,14 +108,12 @@
   .methodologySecti_contacht {
     width: 100%;
   }
-
   .methodologyStatss {
     width: 100%;
   }
   .featurimg img {
     top: 290px;
     width: 178px;
-    position: absolute;
     right: 219px;
   }
 }
@@ -143,12 +132,10 @@
     height: 200px;
   }
   .circlee::before {
-    content: "";
-    position: absolute;
     width: 189px;
     height: 190px;
   }
-.more_baout-titel {
+  .more_baout-titel {
     font-size: 39px;
   }
 }
