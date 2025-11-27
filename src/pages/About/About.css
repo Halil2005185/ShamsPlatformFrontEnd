@@ -413,6 +413,23 @@ hr {
   border: none;
 }
 
+.ourTeam {
+  margin: 50px auto;
+}
+
+.ourTeam .aboutMembers {
+  margin: 30px auto;
+  display: flex;
+  justify-content: center; /* space between cards */
+  align-items: stretch;
+  flex-wrap: nowrap; /* keep all in one row */
+  gap: 25px; /* spacing between cards */
+}
+
+.aboutMembers * {
+  width: fit-content;
+}
+
 @media (min-width: 576px) {
   .container {
     width: 540px;

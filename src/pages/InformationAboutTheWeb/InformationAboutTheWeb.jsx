@@ -1,17 +1,17 @@
-import { Link, useParams } from "react-router-dom"
+import { Link } from "react-router-dom"
 import "./InformationAboutTheWeb.css"
 import { CardPage } from "../InformationAboutTheWeb/Information"
 import { FaCalendar, FaPhone, FaEnvelope, FaArrowRight, FaCheck, FaFacebookF, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { FaLocationDot, FaXTwitter } from "react-icons/fa6";
 import Planet from "../../../public/download.jpg"
+import { useParams } from "react-router-dom";
 
-
-useParams
 function InformationAboutTheWeb() {
     const { id } = useParams();
     const PageId = Number(id);
     const date = new Date();
-    const CurentDate = `${date.getDate()}-${date.getMonth() + 1}-${date.getFullYear()}`
+    const CurentDate = `${date.getDate()}-${date.getMonth() + 1
+        }-${date.getFullYear()}`;
 
 
     return <div className="InformationDiv">
@@ -181,5 +181,6 @@ function InformationAboutTheWeb() {
         </div>
 
     </div >
+
 }
-export default InformationAboutTheWeb
+export default InformationAboutTheWeb;

@@ -1,7 +1,7 @@
 .card {
   position: relative;
-  width: 380px;
-  min-height: 610px;
+  width: 370px;
+  min-height: 580px;
   margin: 15px;
   border-radius: 20px;
   padding: 1px;
@@ -27,11 +27,12 @@
 
 .card-image img {
   display: block;
-  width: 100%;
+  width: 95%;
   height: auto;
   padding: 20px 15px 5px 15px;
   border-radius: 35px;
   object-fit: cover;
+  margin: auto;
 }
 
 /* قسم النجوم والسعر */

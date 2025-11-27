@@ -5,11 +5,15 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import Subscribe from "../../components/Subscribe/Subscribe";
+import About3dDesignCard from "../../components/About3dDesignCard/About3dDesignCard"
+import GroupMemberCard from "../../components/Team/GroupMemberCard"
+
 
 import aboutMadesign from "../../../public/aboutMadesign.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
+import img from "../../../public/handsome-guy.jpg"
 
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
@@ -45,6 +49,14 @@ function PricingCard({ title, price, features }) {
 }
 
 function About() {
+
+    const GroubMb = [
+        { id: 2, img: img, title: "Arwa", text: "software Eng" },
+        { id: 5, img: img, title: "Lujain", text: "software Eng" },
+        { id: 6, img: img, title: "sheyma", text: "software Eng" },
+        { id: 7, img: img, title: "maha", text: "software Eng" },
+  ];
+
   return (
     <>
       <PageMainTitle
@@ -171,6 +183,7 @@ function About() {
 
           </div>     
       </section>
+
       <PartnerCompanies />
       <MeethodsCries />
 
@@ -229,6 +242,36 @@ function About() {
         </div>
       </section>
 
+      <About3dDesignCard />
+
+     
+     <div className="ourTeam container">
+             <div className="sectionHeader flex">
+          
+          <div className="headerText flex">
+            <div className="smallTitle"><span>فريقنا</span></div>
+            <div className="sectionMainTitle">
+              <h2>الالتقاء بفريق الخبراء</h2>
+            </div>
+          </div>
+          
+          <div className="loadMoreBtn">
+            <button>تحميل المزيد</button>
+          </div>
+        </div>
+
+      <div className="aboutMembers">
+          {GroubMb.map((person) => (
+            <GroupMemberCard
+              key={person.id}
+              img={person.img}
+              title={person.title}
+              text={person.text}
+            />
+          ))}
+        </div>
+     </div>
+      
       <Subscribe />
     </>
   );}
