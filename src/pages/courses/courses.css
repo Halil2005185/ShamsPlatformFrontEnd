@@ -4,23 +4,36 @@
   align-items: stretch;
 }
 
-
+/* حذف  المساحة يلي  فوق الهيدر */
+.coursesMainSection {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+/*قسم الهيرو*/
+.pageMainTitle {
+  width: 100%;
+  padding-top: 0;
+  margin-top: 0;
+}
+/* الدورات*/
 .coursesMainSection {
   display: flex;
+  align-items: center;                
+  justify-content: space-evenly;
   width: 100%;
-  padding-top: 20px;
+  padding: 0 !important;
   background-size: cover;
   color: #ffffff;
+  gap: 40px;
   direction: rtl;
 }
 
 .coursesSectionTitle {
+  flex: 1;
   max-width: 700px;
+  direction: rtl;
   text-align: right;
-  padding-right: 20px;
-  margin-left: auto; 
-  margin-right: 80px;
-
+  padding-right: 100px;
 }
 
 .coursesSectionTitle h1 {
@@ -35,7 +48,23 @@
   color: #8f9499;
 }
 
-/* الكروت  */
+/* صورة الهيرو  */
+
+.heroImage {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.heroImage img {
+  display: block;
+  max-width: 750px !important;
+  width: 100%;
+  height: auto;
+}
+
+/* الكروت*/
+
 .cards {
   display: flex;
   justify-content: center;
@@ -43,41 +72,30 @@
   gap: 24px;
 }
 
-.pageMainTitle {
-  padding-top: 0;
-  margin-top: 0;
-}
+/*  شاشة كبيرة جداً  */
 
-/* شاشة كبيرة جداً */
 @media (min-width: 1200px) {
   .cards {
     gap: 30px;
   }
 }
 
+/*شاشة متوسطة*/
 @media (max-width: 1024px) {
-  .coursesPage {
-    padding: 0 16px;
-   
-  }
 
   .coursesMainSection {
+    flex-direction: column;        
+    align-items: center;
     justify-content: center;
+    padding: 40px 20px 30px !important;
+    gap: 24px;
     text-align: center;
-    padding-top: 30px;
-    direction: ltr; 
   }
 
   .coursesSectionTitle {
     max-width: 100%;
-    padding-right: 0;
-    margin: 0 auto;
     text-align: center;
-  }
-
-  .coursesSectionTitle h1,
-  .coursesSectionTitle p {
-    text-align: center;
+    padding-right: 0;              
   }
 
   .coursesSectionTitle h1 {
@@ -88,12 +106,17 @@
     font-size: 1.3rem;
   }
 
+  .heroImage img {
+    max-width: 350px;
+  }
+
   .cards {
     gap: 20px;
   }
 }
 
-/* جوال كبير */
+/*جوال كبير  */
+
 @media (max-width: 768px) {
   .cards {
     flex-direction: column;
@@ -111,9 +134,14 @@
   .coursesSectionTitle p {
     font-size: 1.1rem;
   }
+
+  .heroImage img {
+    max-width: 300px;
+  }
 }
 
 /* جوال صغير */
+
 @media (max-width: 480px) {
   .cards {
     gap: 15px;
@@ -133,5 +161,9 @@
 
   .coursesSectionTitle p {
     font-size: 1.05rem;
+  }
+
+  .heroImage img {
+    max-width: 240px;
   }
 }
