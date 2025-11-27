@@ -1,0 +1,61 @@
+.About3dDesignCard {
+  min-height: 50vh;
+  max-height: 55vh;
+  height: auto;
+  flex-direction: column;
+  box-sizing: border-box;
+  justify-content: center !important;
+  text-align: center;
+  padding: 30px 0;
+  border-radius: 25px;
+  gap: 0;
+  background-color: var(--color-bg-dark);
+  box-shadow: var(--box-shadow);
+  border: 2px solid var(--color-bg-box-border);
+}
+
+.cardContent {
+  max-height: 40vh;
+}
+
+.cardContent * {
+  margin: 0;
+  margin-top: 10px;
+}
+
+.smallTitle span {
+  font-size: 1.1em;
+  font-weight: bolder;
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contactUs button {
+  margin-top: 30px;
+  padding: 15px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  text-align: center;
+  color: white;
+  transition: 0.3s;
+  background: linear-gradient(
+    45deg,
+    var(--color-primary-purple) 25%,
+    var(--color-primary-blue)
+  );
+}
+
+@media (min-width: 768px) {
+  .emailContainer {
+    max-width: 70%;
+  }
+}
+@media (min-width: 920px) {
+  .emailContainer {
+    max-width: 60%;
+  }
+}

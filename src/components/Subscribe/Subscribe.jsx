@@ -20,7 +20,6 @@ export default function Subscribe(){
                 <div className="emailContainer flex">
                     <input type="email" placeholder="بريدك الإلكتروني" required/>
                     <button type="submit">اشترِك</button>
-
                 </div>
             </section>
         </>
