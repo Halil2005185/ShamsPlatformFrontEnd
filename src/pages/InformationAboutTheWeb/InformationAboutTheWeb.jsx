@@ -13,6 +13,11 @@ function InformationAboutTheWeb() {
 
 
     return <div className="InformationDiv">
+       
+        <h1>
+<span>Post Number :</span>
+            {PageId}
+        </h1>
         <div className="Right-div">
             <div className="Rt-1">
                 <p className="p p-1">Recent News</p>
