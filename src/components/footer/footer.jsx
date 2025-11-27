@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import "../components/footer.css";
-import "../styles/global.css";
+import "../footer/footer.css";
+import "../../styles/global.css";
 import {
   FaFacebookF,
   FaInstagram,

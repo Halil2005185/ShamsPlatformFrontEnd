@@ -5,16 +5,18 @@
   margin: 15px;
   border-radius: 20px;
   padding: 1px;
-  background: linear-gradient(#121212, #121212) padding-box,
+  background: linear-gradient( #1f232f, #1f232f) padding-box,
     linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
   border: 1px solid transparent;
   color: white;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
   overflow: hidden;
+   
+
 }
 
 .card:hover {
-  background: linear-gradient(#121212, #121212) padding-box,
+  background: linear-gradient( #1f232f, #1f232f) padding-box,
     linear-gradient(90deg, #1dcffc, #ac01ff) border-box;
 }
 

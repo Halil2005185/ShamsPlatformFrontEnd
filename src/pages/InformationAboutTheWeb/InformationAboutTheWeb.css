@@ -1,0 +1,49 @@
+.InformationDiv {
+  display: grid;
+  grid-template-columns: repeat(2 minmax(0, 1fr));
+}
+.Right-div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Right-div .Rt-1 {
+  width: 380px;
+  max-height: 400px;
+  border-radius: 10px;
+  background: var(--color-bg-dark);
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+  padding: 30px 30px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 20px;
+}
+.p {
+  margin: 0;
+}
+.Card-div-1 {
+  display: flex;
+  gap: 10px;
+}
+.Card-div-1 .CardImg {
+  width: 100px;
+  border-radius: 10px;
+}
+.Rt-1 .p-1 {
+  font-weight: bold;
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+}
+.Card-div-1 .Card-div-2 {
+  display: flex;
+  font-weight: bold;
+  font-family: var(--font-primary);
+  flex-direction: column;
+  gap: 5px;
+}
+.Card-div-1 .Card-div-2 .Card-div-3 {
+  display: flex;
+  gap: 5px;
+  color: var(--e-global-color-text);
+}

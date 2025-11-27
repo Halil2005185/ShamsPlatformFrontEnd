@@ -14,23 +14,23 @@ export default function MethodologySection() {
 
           <ul className="featureList flex">
             <li className="flex">
-              <FaCheck color="green" size={20} />
+              <FaCheck color="sykblue" size={20} />
               <p>   منصة موثوقة</p>
             </li>
             <li className="flex">
-              <FaCheck color="green" size={20} />
+              <FaCheck color="skyblue" size={20} />
              <p> متعددة الأغراض</p>
               </li>
             <li className="flex">
-              <FaCheck color="green" size={20} />
+              <FaCheck color="skyblue" size={20} />
              <p> أمان مضمون</p>
               </li>
             <li className="flex">
-              <FaCheck color="green" size={20} />
+              <FaCheck color="skyblue" size={20} />
               <p> تفاعلات حقيقية</p>
              </li>
             <li className="flex">
-              <FaCheck color="green" size={20} />
+              <FaCheck color="skyblue" size={20} />
               <p> تجربة مستخدم</p>
               </li>
           </ul>

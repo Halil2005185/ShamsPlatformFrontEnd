@@ -1,39 +1,13 @@
-/* --------------------------------------------- */
-/* Global Rules */
-/* --------------------------------------------- */
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-.flex {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-/* Container */
-.container {
-  padding-left: 15px;
-  padding-right: 15px;
-  margin-left: auto;
-  margin-right: auto;
-  position: relative;
-}
-
 /* Variables */
 :root {
-  --font-primary: 'Oswald', 'Tajawal', 'Noto Sans Arabic', 'Noto Naskh Arabic',
-    'Segoe UI', Tahoma, 'Segoe UI Emoji', sans-serif;
+  --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
+    "Segoe UI", Tahoma, "Segoe UI Emoji", sans-serif;
 
   /* ---------------------------------------------------
      🎨 الألوان الأساسية (Primary Colors)
   --------------------------------------------------- */
-  --color-primary-purple: #AC01FF; /* بنفسجي Gradient */
-  --color-primary-blue: #1DCFFC; /* أزرق سماوي */
+  --color-primary-purple: #ac01ff; /* بنفسجي Gradient */
+  --color-primary-blue: #1dcffc; /* أزرق سماوي */
   /* استخدم الالون هدول مشان تسوي الحواف و الازرار بس اعمل دمج */
   /* ---------------------------------------------------
    (Typography Colors)
@@ -61,9 +35,19 @@ html {
   /* sami */
 }
 
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: var(--font-primary);
-  background-color: #121212; /* خلفية داكنة */
+  background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(102, 34, 75, 0.475) 0%, transparent 40%),
+    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010; /* خلفية */
   color: #fff; /* لون النص */
 }
 
@@ -75,6 +59,20 @@ li {
 a {
   text-decoration: none;
   color: #ffffff;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+/* Container */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
 }
 
 /* --------------------------------------------- */

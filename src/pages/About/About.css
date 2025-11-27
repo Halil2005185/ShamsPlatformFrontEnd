@@ -2,7 +2,7 @@ section {
   margin: 100px auto;
   width: 90%;
 }
-
+/* 130vh*/
 .madisignSection {
   gap: 30px;
   flex-wrap: wrap;
@@ -141,19 +141,21 @@ section .smallTitle {
 }
 
 .sectionCards {
+  flex-wrap: wrap;
   width: 100%;
   min-height: 300px;
   padding: 0;
   gap: 15px;
-  flex-wrap: wrap;
 }
 
-.sectionCards .card {
+.sectionCards .cardContainer {
   position: relative; /* needed for pseudo-elements */
   min-width: 90%;
-  height: 45vh;
+  height: auto;
+  max-height: 400px !important;
   border-radius: 20px;
   flex-direction: column;
+  justify-content: center;
   align-items: flex-start;
   gap: 10px;
   box-sizing: border-box;
@@ -166,7 +168,7 @@ section .smallTitle {
 }
 
 /* pseudo-element: gradient ring (hidden by default) */
-.sectionCards .card::before {
+.sectionCards .cardContainer::before {
   content: '';
   position: absolute;
   inset: 0; /* full size of the card */
@@ -183,7 +185,7 @@ section .smallTitle {
 }
 
 /* pseudo-element: inner cover that forms the "content area" */
-.sectionCards .card::after {
+.sectionCards .cardContainer::after {
   content: '';
   position: absolute;
   inset: 2px; /* thickness of the gradient "border" */
@@ -196,21 +198,21 @@ section .smallTitle {
 }
 
 /* make content appear above the layers */
-.sectionCards .card > * {
+.sectionCards .cardContainer > * {
   position: relative;
   z-index: 2;
 }
 
 /* on hover: show the gradient ring and (optionally) hide the original border */
-.sectionCards .card:hover {
+.sectionCards .cardContainer:hover {
   border-color: transparent; /* optional: hide the solid border when gradient appears */
 }
 
-.sectionCards .card:hover::before {
+.sectionCards .cardContainer:hover::before {
   opacity: 1;
 }
 
-.sectionCards .card * {
+.sectionCards .cardContainer * {
   text-align: right;
   margin: 0;
 }
@@ -224,7 +226,7 @@ section .smallTitle {
   width: 75px;
 }
 
-.card:hover .cardImg {
+.cardContainer:hover .cardContainerImg {
   transform: translateY(-5px) scale(1.1);
 }
 
@@ -237,6 +239,7 @@ section .smallTitle {
   margin: 0 auto;
   justify-content: right;
 }
+
 .readMoreLink a {
   width: 35%;
 }
@@ -245,9 +248,16 @@ section .smallTitle {
   .container {
     width: 540px;
   }
+
+  /* .sectionCards {
+    flex-wrap: wrap !important;
+  }
+
+  .sectionCards .cardContainer {
+    width: 45%;
+  } */
 }
 
-/* Medium Screens */
 @media (min-width: 768px) {
   section {
     min-width: 90%;
@@ -266,19 +276,19 @@ section .smallTitle {
   .container {
     width: 750px;
   }
+
   .sectionCards {
     gap: 0;
     height: 130vh !important;
   }
 
-  .card {
-    min-width: 40% !important;
-    max-width: 45%;
+  .cardContainer {
+    min-width: 20% !important;
+    max-width: 30%;
     height: 60vh !important;
   }
 }
 
-/* Large Screens */
 @media (min-width: 992px) {
   .madisignSection {
     flex-wrap: nowrap;
@@ -295,19 +305,19 @@ section .smallTitle {
   }
 
   .sectionCards {
+    flex-wrap: nowrap;
     min-width: 100%;
     gap: 0;
     height: 70vh !important;
   }
 
-  .card {
+  .cardContainer {
     min-width: 30% !important;
-    max-width: 31%;
+    max-width: 31% !important;
     height: 60vh !important;
   }
 }
 
-/* Extra Large Screens */
 @media (min-width: 1200px) {
   .container {
     width: 1170px;

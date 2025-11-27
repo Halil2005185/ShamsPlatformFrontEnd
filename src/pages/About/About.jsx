@@ -1,7 +1,7 @@
 import "./About.css";
 import "../../styles/global.css";
 
-import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
+import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies"
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
 import MethodologySection from "../../components/MethodologySection/MethodologySection";
 import Subscribe from "../../components/Subscribe/Subscribe";
@@ -84,7 +84,7 @@ function About() {
 
         <div className="sectionCards flex container">
 
-            <div className="card flex">
+            <div className="cardContainer flex">
               <div className="cardImg">
                   <img src={whatWedo1} alt="who are we card img" />
               </div>
@@ -102,7 +102,7 @@ function About() {
               </div>
             </div>
 
-            <div className="card flex">
+            <div className="cardContainer flex">
               <div className="cardImg">
                   <img src={whatWedo2} alt="our vision card img" />
               </div>
@@ -120,7 +120,7 @@ function About() {
               </div>
             </div>
 
-            <div className="card flex">
+            <div className="cardContainer flex" >
               <div className="cardImg">
                   <img src={whatWedo3} alt="our mission card img" />
               </div>
