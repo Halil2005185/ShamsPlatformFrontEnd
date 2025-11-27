@@ -1,0 +1,129 @@
+/*Blog page*/
+.cnt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cnt .up-part {
+  display: flex;
+  flex-direction: column;
+}
+.cnt .up-part .up-part-p1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: transparent;
+  background: 000;
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  display: inline-block;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-family: var(--font-primary);
+  margin-bottom: 10px;
+}
+.cnt .up-part .up-part-p2 {
+  font-weight: bold;
+  font-size: 2.5rem;
+  font-family: var(--font-primary);
+  color: white;
+  text-align: center;
+  margin: 5px;
+}
+
+.cnt .up-part .up-part-p3 {
+  color: var(--e-global-color-text);
+}
+
+.cnt .down-card {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+/* BlogCard page */
+.BlogCard {
+  max-width: 350px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+}
+.BlogCard .imgCard {
+  width: 100%;
+  height: 225px;
+  border-radius: 15px;
+}
+.BlogCard .BlogDiv1 {
+  position: relative;
+}
+.BlogCard .BlogDiv1 p {
+  position: absolute;
+  bottom: 3px;
+  left: 30px;
+  color: white;
+  font-weight: bold;
+  font-family: var(--font-primary);
+  background-image: radial-gradient(at top left, #1dcffc 0%, #ac01ff 100%);
+  padding: 2px 8px;
+  border-radius: 8px;
+  user-select: none;
+}
+.BlogCard-p2 {
+  color: white;
+  font-family: var(--font-primary);
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+.BlogCard-p3 {
+  color: var(--e-global-color-text);
+  font-family: var(--font-primary);
+  margin: 5px 0;
+}
+.BlogCard .BlogDiv2 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.BlogCard .BlogDiv2 .ArrowIcon {
+  transform: translateX(0px);
+  transition: transform 150ms ease;
+}
+.BlogCard .BlogDiv2:hover .ArrowIcon {
+  transform: translateX(10px);
+}
+@media screen and (max-width: 1124px) {
+  .cnt .down-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 87%;
+  }
+  .BlogCard .BlogDiv1 .imgCard {
+    width: 100%;
+  }
+
+  .up-part-p3 {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .cnt .down-card {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    width: 100%;
+    margin-top: 15px;
+  }
+  .BlogCard .BlogDiv1 .imgCard {
+    width: 100%;
+  }
+  .up-part-p2 {
+    text-align: center;
+    margin: 0 auto;
+  }
+  .BlogDiv2{
+    padding-right: 10px;
+  }
+}

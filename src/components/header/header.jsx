@@ -1,9 +1,9 @@
 import React, { useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
-import "../components/header.css";
-import "../styles/global.css";
+import "./header.css";
+import "../../styles/global.css";
 import { FaSearch, FaChevronDown, FaBars } from "react-icons/fa";
-import { navLinks, dropdownLinks } from "../constants/Navlinks.js";
+import { navLinks, dropdownLinks } from "../../constants/Navlinks";
 
 function Header() {
   const [activeMenu, setActiveMenu] = useState(null);
@@ -64,6 +64,21 @@ function Header() {
               </Link>
 
               <div className={`menu ${activeMenu === "courses" ? "show" : ""}`}>
+                <Link className="menu-list " to="/prcing">
+                  الاسعار
+                </Link>
+                <Link className="menu-list" to="/pages/Team">
+                  الفريق
+                </Link>
+                <Link className="menu-list" to="/faq">
+                  الأسئلة الشائعة
+                </Link>
+                <Link className="menu-list" to="/pages/Blog">
+                  مدونة
+                </Link>
+                <Link className="menu-list" to="/singlePost">
+                  مقال واحد
+                </Link>
                 {dropdownLinks.map((link) => (
                   <Link
                     key={link.path}

@@ -1,28 +1,35 @@
-.Text-Contact-us{
+body{
+  overflow-x: hidden;
+}
+/* قسم النص */
+.Text-Contact-us {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
   text-align: center;
+  width: 100%;
+  overflow-x: hidden;
 }
-
-.Text-of-contact h1{
+.Text-of-contact h1 {
   color: var(--color-text-light);
-  letter-spacing: 2px; 
+  letter-spacing: 2px;
   font-size: 50px;
 }
-
-.Text-of-contact span{
-  color: var(--e-global-color-text ); 
+.Text-of-contact span {
+  color: var(--e-global-color-text);
   letter-spacing: 2px;
   font-size: 20px;
 }
+
+/* قسم الكروت */
 .Cards-of-contact {
   display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 70px;
-   gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 70px;
+  gap: 40px;
+  width: 100%;
 }
 .Card-info {
   position: relative;
@@ -30,33 +37,34 @@
   height: 190px;
   margin: 15px;
   border-radius: 20px;
-  padding: 1px; 
-  background: 
-    linear-gradient(#121212, #121212) padding-box,
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box; 
-  border: 1px solid transparent; 
+  padding: 1px;
+  background: linear-gradient(#121212, #121212) padding-box,
+      linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  border: 1px solid transparent;
   color: white;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
   overflow: hidden;
+  text-align: center;
 }
-.Card-info{
+.Card-info {
   padding: 30px;
 }
-.Card-info p{
- color: var(--color-text-light);
- line-height: 1.1;
- font-size: 18px;
-} 
+.Card-info p {
+  color: var(--color-text-light);
+  line-height: 1.1;
+  font-size: 18px;
+}
+.Card-info span {
+  color: var(--e-global-color-text);
+  font-size: 16px;
+}
 
-.Card-info span{
- color: var(--e-global-color-text );
- font-size:16px; 
-} 
+/* قسم الفورم والسكشن جانبه */
 .Contact-layout {
   display: flex;
-  flex-direction: row; 
-  justify-content: space-between;
+  justify-content: center;
   align-items: flex-start;
+  gap: 50px;
   margin-top: 140px;
   width: 80%;
 }
@@ -65,75 +73,71 @@
   width: 45%;
   height: 580px;
   border-radius: 26px;
-  padding: 1px; /* سماكة البوردر */
-  background: 
-    linear-gradient(#0f131b, #0f131b) padding-box, /* خلفية المحتوى */
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box; /* البوردر */
-  border: 1px solid transparent; /* ضروري حتى يظهر الـ border-box */
+  padding: 1px;
+  background: linear-gradient(#0f131b, #0f131b) padding-box,
+        linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  border: 1px solid transparent;
   z-index: 1;
   overflow: hidden;
 }
-.inputs{
+.inputs {
   padding-top: 50px;
 }
-.inputs input, textarea {
+.inputs input,
+textarea {
   font-family: var(--font-primary);
   width: 80%;
   height: 55px;
   border-radius: 12px;
   outline: none;
-  border:none;
+  border: none;
   padding: 20px;
-  font-size: 16px; 
-  background-color: #151825 ;
+  font-size: 16px;
+  background-color: var(--color-bg-dark);
   color: var(--color-text-light);
 }
-
 .inputs textarea {
   width: 80%;
-  height: 180px; 
-  resize: none; 
-  overflow: auto; 
+  height: 180px;
+  resize: none;
+  overflow: auto;
 }
 .inputs input::placeholder,
 .inputs textarea::placeholder {
   color: var(--color-text-light);
 }
 .submit {
-  background: linear-gradient(135deg, #1DCFFC , #AC01FF 70%);
+  background: linear-gradient(135deg, #1DCFFC, #AC01FF 70%);
   cursor: pointer;
-
 }
 .submit:hover {
- background: linear-gradient(135deg, #AC01FF,  #1DCFFC 70%);
-}
-.Section-next-to-the-form{
-  margin-left:13%;
-  text-align: right;
-}
-.Section-next-to-the-form h1{
-  color: var(--color-text-light);
+  background: linear-gradient(135deg, #AC01FF, #1DCFFC 70%);
 }
 
-.Section-next-to-the-form span{
-  color: var(--e-global-color-text ); 
+/* السكشن جانب الفورم */
+.Section-next-to-the-form {
+  text-align: right;
+  width: 45%;
+}
+.Section-next-to-the-form h1 {
+  color: var(--color-text-light);
+}
+.Section-next-to-the-form span {
+  color: var(--e-global-color-text);
   font-size: 15px;
   margin-bottom: 20px;
 }
-
 .Icon-container {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 20px;
   margin-top: 40px;
 }
-
 .icon-box {
   display: flex;
   align-items: center;
   gap: 20px;
 }
-
 .icon-circle {
   width: 60px;
   height: 60px;
@@ -142,7 +146,6 @@
   justify-content: center;
   align-items: center;
   background-color: #151825;
- 
 }
 .icon-text h4 {
   margin: 0;
@@ -150,7 +153,51 @@
   color: var(--color-text-light);
 }
 .icon-text p {
-  margin:  5px  0 0;
+  margin: 5px 0 0;
   font-size: 14px;
   color: var(--e-global-color-text);
+}
+
+/* الميديا كويري */
+@media (max-width: 992px) {
+.Cards-of-contact {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.Card-info {
+  width: 300px;
+}
+.Contact-layout {
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.form-login,
+.Section-next-to-the-form {
+  width: 90%;
+}
+.Section-next-to-the-form {
+  text-align: center;
+}
+}
+
+/* الميديا كويري */
+@media (max-width: 576px) {
+.Cards-of-contact {
+  flex-direction: column;
+  width: 100%;
+}
+.Card-info {
+  width: 90%;
+}
+.form-login,
+.Section-next-to-the-form {
+  width: 100%;
+}
+.Text-of-contact h1 {
+  font-size: 35px;
+}
+.Text-of-contact span {
+  font-size: 14px;
+}
 }
