@@ -1,0 +1,154 @@
+.methodologyStatss {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.methodologySecti_contacht {
+  width: 50%;
+}
+.methodologyStatss {
+  width: 50%;
+}
+
+.methodologySection_text {
+  background-color: var(--color-bg-dark);
+  padding: 30px 50px;
+  border-radius: 30px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.statBoxx {
+  display: flex;
+  text-align: center;
+  text-align: center;
+  color: white;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* الحلقة الخارجية */
+.circlee {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* حواف خارجية خفيفة */
+
+  position: relative;
+  overflow: visible;
+}
+
+/* الدائرة الداخلية */
+.circlee::before {
+  content: "";
+  position: absolute;
+  width: 132px;
+  height: 132px;
+  background: var(--color-bg-dark);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* الرقم داخل المنتصف */
+.circlee span {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+  z-index: 2; /* فوق الدائرة الداخلية */
+}
+
+.core-titel {
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 20px;
+  margin: 0;
+}
+.more_baout-titel {
+  font-size: 42px;
+  margin: 5px;
+}
+.more_baout-titel span {
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text_more {
+  color: var(--color-text-muted);
+}
+.featureLists {
+  padding: 0;
+}
+.featureLists .flex p {
+  margin: 0;
+  padding: 5px;
+}
+
+.featureLists .featurimg {
+  position: relative;
+}
+.featurimg img {
+  position: absolute;
+  right: 250px;
+  bottom: -80px;
+}
+.featureLists .flex {
+  justify-content: flex-start;
+}
+@media (max-width: 1200px) {
+  .featurimg img {
+    width: 182px;
+    position: absolute;
+    right: 187px;
+    bottom: -43px;
+  }
+}
+
+@media (max-width: 800px) {
+  .methodologySecti_container {
+    flex-direction: column;
+  }
+  .methodologySecti_contacht {
+    width: 100%;
+  }
+
+  .methodologyStatss {
+    width: 100%;
+  }
+  .featurimg img {
+    top: 290px;
+    width: 178px;
+    position: absolute;
+    right: 219px;
+  }
+}
+@media (max-width: 500px) {
+  .featurimg img {
+    display: none;
+  }
+  .methodologySection_text {
+    padding: 30px 24px;
+  }
+  .methodologyStatss {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .circlee {
+    width: 200px;
+    height: 200px;
+  }
+  .circlee::before {
+    content: "";
+    position: absolute;
+    width: 189px;
+    height: 190px;
+  }
+.more_baout-titel {
+    font-size: 39px;
+  }
+}

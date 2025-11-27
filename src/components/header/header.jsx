@@ -1,9 +1,9 @@
 import React, { useState, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
-import "../components/header.css";
-import "../styles/global.css";
+import "./header.css";
+import "../../styles/global.css";
 import { FaSearch, FaChevronDown, FaBars } from "react-icons/fa";
-import { navLinks, dropdownLinks } from "../constants/Navlinks.js";
+import { navLinks, dropdownLinks } from "../../constants/Navlinks";
 
 function Header() {
   const [activeMenu, setActiveMenu] = useState(null);
