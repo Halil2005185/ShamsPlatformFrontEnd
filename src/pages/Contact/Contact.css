@@ -9,7 +9,6 @@ body{
   flex-direction: column;
   text-align: center;
   width: 100%;
-  overflow-x: hidden;
 }
 .Text-of-contact h1 {
   color: var(--color-text-light);
@@ -38,15 +37,15 @@ body{
   margin: 15px;
   border-radius: 20px;
   padding: 1px;
-  background: linear-gradient(#121212, #121212) padding-box,
-      linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  background: 
+    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
+    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
   border: 1px solid transparent;
+  box-shadow: var(--box-shadow);
   color: white;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
-  overflow: hidden;
   text-align: center;
 }
-.Card-info {
+.Card-info{
   padding: 30px;
 }
 .Card-info p {
@@ -64,21 +63,17 @@ body{
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  gap: 50px;
+  gap: 40px;
   margin-top: 140px;
-  width: 80%;
+  width: 70%;
 }
 .form-login {
-  position: relative;
-  width: 45%;
-  height: 580px;
+  width: 57%;
+  height: 590px;
   border-radius: 26px;
-  padding: 1px;
-  background: linear-gradient(#0f131b, #0f131b) padding-box,
-        linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
-  border: 1px solid transparent;
-  z-index: 1;
-  overflow: hidden;
+  border: 2px solid var(--color-bg-box-border);
+  background-color: var(--color-bg-dark);
+   box-shadow: var(--box-shadow);
 }
 .inputs {
   padding-top: 50px;
@@ -90,25 +85,26 @@ textarea {
   height: 55px;
   border-radius: 12px;
   outline: none;
-  border: none;
+  border: 1px solid var(--color-bg-box-border);
+  background-color: var(--color-bg-dark);
   padding: 20px;
   font-size: 16px;
-  background-color: var(--color-bg-dark);
-  color: var(--color-text-light);
 }
 .inputs textarea {
   width: 80%;
   height: 180px;
   resize: none;
   overflow: auto;
+   color: var(--color-text-light);
 }
 .inputs input::placeholder,
 .inputs textarea::placeholder {
-  color: var(--color-text-light);
+  color: var(--e-global-color-text);
 }
 .submit {
   background: linear-gradient(135deg, #1DCFFC, #AC01FF 70%);
   cursor: pointer;
+  color: var(--color-text-light);
 }
 .submit:hover {
   background: linear-gradient(135deg, #AC01FF, #1DCFFC 70%);
@@ -117,7 +113,7 @@ textarea {
 /* السكشن جانب الفورم */
 .Section-next-to-the-form {
   text-align: right;
-  width: 45%;
+  width: 30%;
 }
 .Section-next-to-the-form h1 {
   color: var(--color-text-light);
@@ -139,13 +135,18 @@ textarea {
   gap: 20px;
 }
 .icon-circle {
-  width: 60px;
-  height: 60px;
-  border-radius: 16px;
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #151825;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  padding: 1px;
+  background: 
+    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
+    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  border: 1px solid transparent;
 }
 .icon-text h4 {
   margin: 0;
@@ -156,6 +157,18 @@ textarea {
   margin: 5px 0 0;
   font-size: 14px;
   color: var(--e-global-color-text);
+}
+
+.Contact-us-img {
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.Contact-us-img img {
+  width: 60%;   
+  height: auto;
 }
 
 /* الميديا كويري */

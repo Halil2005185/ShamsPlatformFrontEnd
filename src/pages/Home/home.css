@@ -1,19 +1,23 @@
 .main_img {
   width: 50%;
-}
+} /* هون عامل عرض للصورة 50% من المساحة */
+
 .main_img img {
   width: 100%;
   margin-left: 40px;
-}
+} /* تكبير الصورة بعرض كامل وتحريكها شوي لليسار */
+
 .main_text {
   width: 50%;
-}
+} /* النص ياخد نص الشاشة */
+
 main {
   height: 74vh;
   gap: 40px;
   height: 100%;
   margin: 102px 0 153px 0;
-}
+} /* تنسيق الفراغات والمسافات حوالين المحتوى */
+
 .main_text p:first-child {
   font-size: 23px;
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
@@ -22,16 +26,18 @@ main {
   display: inline-block;
   margin: 0;
   -webkit-text-fill-color: transparent;
-}
+} /* أول سطر نص عم تعملو بتدرج لوني */
+
 .main_text p {
   margin: 30px 0;
   color: var(--color-text-muted);
-}
+} /* المسافة بين الفقرات ولون خفيف للنص */
 
 .main_text h3 {
   font-size: 50px;
   margin: 10px 0;
-}
+} /* العنوان الكبير */
+
 .main_text h3 span {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   background-clip: text;
@@ -39,16 +45,18 @@ main {
   -webkit-background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
-}
+} /* الكلمة الملونة بتدرج */
 
 .startd_box {
   display: flex;
   gap: 20px;
   margin-top: 37px;
-}
+} /* ترتيب الزر مع الأيقونة جنب بعض */
+
 main .learn_more {
   gap: 10px;
-}
+} /* فراغ بسيط بين النص وزر التشغيل */
+
 main .play {
   width: 50px;
   height: 50px;
@@ -57,7 +65,8 @@ main .play {
   background: linear-gradient(to left, #1dcffc, #ac01ff);
   box-shadow: var(--box-shadow);
   transition: all 1s;
-}
+} /* شكل دائرة الزر الي فيه السهم */
+
 .play span {
   width: 48px;
   height: 48px;
@@ -67,136 +76,158 @@ main .play {
   background: var(--color-bg-dark);
   border-radius: 50%;
   color: white;
-  text-decoration: none;
   font-weight: bold;
-  text-align: center;
-}
+} /* وسط الدائرة الي فيه أيقونة التشغيل */
 
 main .play:hover {
   cursor: pointer;
   transform: rotate(180deg);
-}
+} /* لما تمرر الماوس تلف الدائرة */
+
 main .buttun {
   transition: all 1s;
   font-size: 18px;
   padding: 12px 40px;
   border-radius: 15px;
   background: linear-gradient(to left, #1dcffc, #ac01ff);
-}
+} /* زر البداية */
+
 main .buttun:hover {
   transform: scale(0.8);
   background: linear-gradient(60deg, #1dcffc, #ac01ff);
-}
+} /* تأثير تكبير/تصغير عند الهوفر */
+
 @media (max-width: 1300px) {
   .main_img {
     width: 100%;
     text-align: center;
-  }
+  } /* لما تصغر الشاشة الصورة تصير فوق وتأخذ عرض كامل */
+
   .main_text {
     width: 100%;
-  }
+  } /* النص تحت الصورة وياخد عرض كامل */
+
   main {
     display: flex;
     flex-wrap: wrap;
-  }
+  } /* المحتوى يصير سطرين */
+  
   .main_img img {
     width: 70%;
-  }
+  } /* تصغير الصورة */
+
   .main_text h3 {
     font-size: 34px;
-  }
+  } /* العنوان يصغر */
 }
+
 /* 3d-curses */
 .d3-curses {
   margin-bottom: 50px;
   display: flex;
   flex-direction: column;
   gap: 18px;
-}
+} /* قسم الكورسات */
+
 .d3-curses .boxs_tob {
   width: 100%;
-}
+} /* الصف الي فيه الكروت */
+
 .d3-curses .box img {
   width: 100px;
-}
+} /* حجم صورة كل كورس */
+
 .d3-curses .border_box {
   background: var(--color-bg-dark);
   color: white;
-  text-decoration: none;
-  border-radius: 15px;
+  border-radius: 30px;
   padding: 25px;
-}
+} /* شكل البوكس الي فيه قراءة المزيد */
 
 .d3-curses .box {
   width: 24%;
-  border-radius: 15px;
-
+  border-radius: 30px;
   padding: 0.3px;
   border: solid 0.5px #efeff31c;
-}
+} /* كل كرت كورس 4 كروت بالصف */
+
 .d3-curses .box:hover {
   padding: 0.3px;
   background: linear-gradient(50deg, #1dcffc, #ac01ff);
-}
+} /* لما تمرر الماوس يصير له تدرج لوني */
+
 .d3-curses .box:hover img {
   transform: translateY(-10px);
-}
+} /* الصورة تطلع لفوق شوي */
+
 .d3-curses .box img {
   transition: all 0.5s;
-}
+} /* حركة الصورة ناعمة */
+
 .box_text {
   width: 49%;
   padding: 20px;
-}
+} /* النص الي مع الكروت */
+
 .d3-curses .box_text h5 {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   background-clip: text;
   -webkit-background-clip: text;
-  display: inline-block;
   -webkit-text-fill-color: transparent;
   font-size: 20px;
   margin: 0;
-}
+} /* العنوان الصغير */
+
 .d3-curses .box_text h3 {
-  font-size: 45px;
+  font-size: 47px;
   margin: 0;
-}
+} /* عنوان الكورسات */
+
 .d3-curses .box_text span {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
+<<<<<<< HEAD
+=======
   background-clip: text;
   display: inline-block;
+>>>>>>> 6d2e79a2c774935a78143a0a3d2c4cc92fb2591c
   -webkit-text-fill-color: transparent;
-}
+} /* تدرج داخل النص */
+
 .d3-curses .border_box .ReadMore {
   display: flex;
   align-items: center;
   gap: 10px;
-}
+} /* نص اقرأ المزيد مع السهم */
+
 .d3-curses .box:hover .FaArrow {
   transform: translateX(-10px);
-}
+} /* السهم يتحرك عند الهوفر */
+
 .d3-curses .box .FaArrow {
   transition: all 0.5s;
   font-size: 14px;
-}
+} /* أنميشن السهم */
+
 .d3-curses .box_text button {
   padding: 15px 35px;
   background: linear-gradient(to left, #1dcffc, #ac01ff);
   border: none;
   font-size: 18px;
   color: var(--color-text-light);
-
   border-radius: 15px;
   cursor: pointer;
   transition: all 0.5s;
-}
+} /* زر اقرأ المزيد */
+
 .d3-curses .box_text button:hover {
   transform: scale(0.9);
-}
+} /* الزر يصغر شوي عند الهوفر */
+
 .d3-curses .box_text p {
   margin-bottom: 30px;
-}
+} /* تحت النص مسافة */
+
 @media (max-width: 1300px) {
   .d3-curses .boxs_tob {
     gap: 14px;
@@ -204,20 +235,19 @@ main .buttun:hover {
     width: 100%;
     flex-wrap: wrap;
     justify-content: center;
-  }
+  } /* الكروت تنزل تحت بعض على الشاشات الصغيرة */
+
   .d3-curses .box {
     width: 48%;
-  }
+  } /* كل كرت ياخد نص العرض */
+
   .d3-curses .box_text {
     width: 100%;
-    padding: 20px;
-  }
-  .d3-curses .boxs_tob {
-    flex-wrap: wrap;
   }
 }
+
 @media (max-width: 600px) {
   .d3-curses .box {
     width: 100%;
-  }
+  } /* على الموبايل كل كرت عرض كامل */
 }
