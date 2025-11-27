@@ -4,7 +4,7 @@ import "../Home/home.css";
 import "..//../styles/global.css";
 import { FaPlay } from "react-icons/fa";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
-import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies";
+import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 function Home() {
   return (
