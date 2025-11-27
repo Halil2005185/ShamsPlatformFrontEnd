@@ -2,6 +2,8 @@ import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt , FaHeadset} from "react-icons/fa";
 import { useState } from "react";
 import Subscribe from "../../components/Subscribe/Subscribe";
+import photoOfContact from "../../assets/Images/photoOfContact.png";
+
 export default function Contact() {
   let [formInput , setFormInput ]=useState({
     Name :"",
@@ -24,25 +26,26 @@ export default function Contact() {
     <div className="Cards-of-contact">
     <div className="Card-info ">
 
-    <FaEnvelope size={50}  style={{ color: "var(--color-text-light)" }} className="icon-shadow " />
+    <FaEnvelope size={28}  style={{ color: "var(--color-text-light)" }} />
     <p>الايميل</p>
     <span>contact@contact.com</span>
     </div>
 
 
      <div className="Card-info ">
-     <FaPhone size={50}  style={{ color: "var(--color-text-light)" }}  className="icon-shadow"/>
+     <FaPhone size={28}  style={{ color: "var(--color-text-light)" }}/>
     <p>اتصل بنا</p>
     <span>98 74 912 539 90+ </span>
     </div>
 
 
      <div className="Card-info ">
-     <FaMapMarkerAlt size={50}  style={{ color: "var(--color-text-light)" }}  className=" icon-shadow"/>
+     <FaMapMarkerAlt size={28}  style={{ color: "var(--color-text-light)" }}/>
     <p>موقعنا</p>
     <span>123 desing strell, Creativille ,CA</span>
     </div>
     </div>
+
       {/* سكشن يحتوي الفورم + القسم الجانبي (layout) */}
   <div className="Contact-layout">
   <form onSubmit={handelFormsubmit}
@@ -102,7 +105,7 @@ export default function Contact() {
 
   <div className="icon-box">
     <div className="icon-circle">
-      <FaEnvelope size={28} />
+      <FaEnvelope size={24} />
     </div>
     <div className="icon-text">
       <h4>البريد الإلكتروني</h4>
@@ -112,7 +115,7 @@ export default function Contact() {
 
   <div className="icon-box">
     <div className="icon-circle">
-      <FaPhone size={28} />
+      <FaPhone size={24} />
     </div>
     <div className="icon-text">
       <h4>الهاتف</h4>
@@ -132,6 +135,8 @@ export default function Contact() {
 </div>
  </div>
   </div>
+<img src={photoOfContact} alt="صورة التواصل" className="contact-image" />
+
     {/*  سكشن الاشتراك بالنشرة البريدية */}
   <Subscribe/>
     </section>

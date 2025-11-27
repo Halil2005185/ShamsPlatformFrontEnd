@@ -4,7 +4,7 @@ import "../Home/home.css";
 import "..//../styles/global.css";
 import { FaPlay } from "react-icons/fa";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
-import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies";
+import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Card from "../../components/Card/card.jsx";
@@ -122,9 +122,33 @@ function Home() {
         description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
       />
       <div className="cards">
-        <Card />
-        <Card />
-        <Card />
+        <Card
+          imageSrc="/courses-image3.jpg"
+          price="72.00"
+          rating={4}
+          title="كرت الدورات"
+          description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
+          link="/courses/1"
+        />
+        <Card
+          imageSrc="/courses-image2.jpg"
+          price="72.00"
+          rating={4}
+          title="كرت الدورات"
+          description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
+          link="/courses/1"
+        />
+        <Card
+          imageSrc="/courses-image1.jpg"
+          price="72.00"
+          rating={4}
+          title="كرت الدورات"
+          description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
+          link="/courses/1"
+        />
+
+
+
       </div>
       <div className="our_working">
         <div className="working_img">

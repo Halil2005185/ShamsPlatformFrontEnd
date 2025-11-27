@@ -1,9 +1,9 @@
 import "./About.css";
 import "../../styles/global.css";
 
-import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies"
+import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
-import MethodologySection from "../../components/MethodologySection/MethodologySection";
+import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import Subscribe from "../../components/Subscribe/Subscribe";
 
 import aboutMadesign from "../../../public/aboutMadesign.png";
@@ -13,6 +13,37 @@ import whatWedo3 from "../../../public/whatWedo3.png";
 
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
+import { FaAngleLeft } from "react-icons/fa";
+
+
+function PricingCard({ title, price, features }) {
+  // Split price and period for styling
+  const [amount, period] = price.split("/");
+
+  return (
+    <div className="pricingCard flex">
+      <h3 className="pricingtitle">{title}</h3>
+
+      <p className="pricingPrice">
+        <span className="priceAmount">{amount}</span>
+        <span className="pricePeriod">/{period}</span>
+      </p>
+
+      <hr />
+      <ul className="flex">
+        {features.map((item, index) => (
+          <li key={index} className="flex">
+            <FaAngleLeft className="angleIcon" />
+            {item}
+          </li>
+        ))}
+      </ul>
+
+      <button className="pricingBtn">اشتري الآن</button>
+    </div>
+  );
+}
+
 function About() {
   return (
     <>
@@ -84,7 +115,7 @@ function About() {
 
         <div className="sectionCards flex container">
 
-            <div className="card flex">
+            <div className="cardContainer flex">
               <div className="cardImg">
                   <img src={whatWedo1} alt="who are we card img" />
               </div>
@@ -102,7 +133,7 @@ function About() {
               </div>
             </div>
 
-            <div className="card flex">
+            <div className="cardContainer flex">
               <div className="cardImg">
                   <img src={whatWedo2} alt="our vision card img" />
               </div>
@@ -120,7 +151,7 @@ function About() {
               </div>
             </div>
 
-            <div className="card flex">
+            <div className="cardContainer flex" >
               <div className="cardImg">
                   <img src={whatWedo3} alt="our mission card img" />
               </div>
@@ -141,7 +172,62 @@ function About() {
           </div>     
       </section>
       <PartnerCompanies />
-      <MethodologySection />
+      <MeethodsCries />
+
+      <section className="pricingSection">
+        <div className="sectionHeader flex">
+          
+          <div className="headerText flex">
+            <div className="smallTitle"><span>عرض خاص</span></div>
+            <div className="sectionMainTitle">
+              <h2>أسعارنا وخططنا</h2>
+            </div>
+          </div>
+          
+          <div className="loadMoreBtn">
+            <button>تحميل المزيد</button>
+          </div>
+        </div>
+        <div className="priceCards flex">
+          <PricingCard
+            btnClass="odd"
+            title="فضي"
+            price="$29.99/شهر"
+            features={[
+              "أسئلة تدريبية",
+              "ملخص المعلومات الرسومية",
+              "الوصول مدى الحياة",
+              "فيديوهات تعليمية متحركة",
+              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+            ]}
+          />
+
+          <PricingCard
+            btnClass="even"
+            title="ذهبي"
+            price="$59.99/شهر"
+            features={[
+              "أسئلة تدريبية متقدمة",
+              "ملخص المعلومات الرسومية",
+              "الوصول مدى الحياة",
+              "فيديوهات تعليمية متحركة",
+              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+            ]}
+          />
+           <PricingCard
+            btnClass="odd"
+            title="فضة"
+            price="$79.99/شهر"
+            features={[
+              "كل الميزات السابقة",
+              "جلسات تعليمية مباشرة",
+              "شهادات بعد الانتهاء",
+              "وصول غير محدود للمحتوى",
+              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+            ]}
+          />
+        </div>
+      </section>
 
       <Subscribe />
     </>
