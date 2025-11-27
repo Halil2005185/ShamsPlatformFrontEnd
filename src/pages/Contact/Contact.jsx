@@ -2,7 +2,6 @@ import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt , FaHeadset} from "react-icons/fa";
 import { useState } from "react";
 import Subscribe from "../../components/Subscribe/Subscribe";
-import photoOfContact from "../../assets/Images/photoOfContact.png";
 
 export default function Contact() {
   let [formInput , setFormInput ]=useState({
@@ -135,7 +134,11 @@ export default function Contact() {
 </div>
  </div>
   </div>
-<img src={photoOfContact} alt="صورة التواصل" className="contact-image" />
+
+  <div className="Contact-us-img">
+    <img src="/photoOfContact.png" alt="صورة التواصل" />
+  </div>
+
 
     {/*  سكشن الاشتراك بالنشرة البريدية */}
   <Subscribe/>

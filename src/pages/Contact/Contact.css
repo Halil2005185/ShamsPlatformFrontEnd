@@ -65,11 +65,11 @@ body{
   align-items: flex-start;
   gap: 40px;
   margin-top: 140px;
-  width: 60%;
+  width: 70%;
 }
 .form-login {
-  width: 45%;
-  height: 580px;
+  width: 57%;
+  height: 590px;
   border-radius: 26px;
   border: 2px solid var(--color-bg-box-border);
   background-color: var(--color-bg-dark);
@@ -113,7 +113,7 @@ textarea {
 /* السكشن جانب الفورم */
 .Section-next-to-the-form {
   text-align: right;
-  width: 45%;
+  width: 30%;
 }
 .Section-next-to-the-form h1 {
   color: var(--color-text-light);
@@ -157,6 +157,18 @@ textarea {
   margin: 5px 0 0;
   font-size: 14px;
   color: var(--e-global-color-text);
+}
+
+.Contact-us-img {
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+.Contact-us-img img {
+  width: 60%;   
+  height: auto;
 }
 
 /* الميديا كويري */
