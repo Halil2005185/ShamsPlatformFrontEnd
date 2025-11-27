@@ -6,6 +6,25 @@ import { FaPlay } from "react-icons/fa";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
 import PartnerCompanies from "../../components/MethodologySection/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+import Card from "../../components/Card/card.jsx";
+
+function Our_lis({ imgs, our_titel, our_p }) {
+  return (
+    <div className="our_list">
+      <ul>
+        <li>
+          <div className="liner"></div>
+          <div className="our_creis">{imgs}</div>
+          <div className="text_our">
+            <h2> {our_titel} </h2>
+            <p>{our_p}</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  );
+}
 function Home() {
   return (
     <div className="g-home">
@@ -97,6 +116,53 @@ function Home() {
       </div>
       <PartnerCompanies />
       <MethodologyS />
+      <SectionTitle
+        subTitle="ميزات الدورات"
+        mainTitle="أفضل الدورات المتاحة لك"
+        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+      />
+      <div className="cards">
+        <Card />
+        <Card />
+        <Card />
+      </div>
+      <div className="our_working">
+        <div className="working_img">
+          <img src="/public/Team-Work-WR9ZE5V.png" width={"300px"} alt="" />
+        </div>
+        <div className="our_container">
+          <p>كيف نعمل؟</p>
+          <h3>آلية سير العمل</h3>
+          <p>
+            نقدّم لك طريقة عمل بسيطة وواضحة تساعدك على فهم خطواتنا من البداية
+            وحتى النهاية. نحرص على أن تكون كل مرحلة منظمة وسهلة لضمان تجربة سلسة
+            وفعّالة للمستخدم.
+          </p>
+          <Our_lis
+            imgs={<img src="/icons/select.png" alt="" />}
+            our_titel="اختر دورتك"
+            our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع المستويات..."
+          />
+
+          <Our_lis
+            imgs={<img src="/icons/calendar.png" alt="" />}
+            our_titel="احجز موعدك"
+            our_p="بعد اختيار الدورة، يمكنك حجز موعد بدء التعلم بسهولة..."
+          />
+
+          <Our_lis
+            imgs={<img src="/icons/payment.png" alt="" />}
+            our_titel="أكمل عملية الشراء"
+            our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
+          />
+
+          <Our_lis
+            imgs={<img src="/icons/play.png" alt="" />}
+            our_titel="ابدأ رحلتك وتعلم"
+            our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
+          />
+        </div>
+      </div>
     </div>
   );
 }
