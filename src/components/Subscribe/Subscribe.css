@@ -1,5 +1,7 @@
 .subscribeSection {
-  min-height: 60vh;
+  min-height: 50vh;
+  max-height: 55vh;
+  height: auto;
   flex-direction: column;
   box-sizing: border-box;
   justify-content: center;
