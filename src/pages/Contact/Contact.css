@@ -127,7 +127,7 @@ textarea {
 .Icon-container {
   display: flex;
   flex-direction: column;
-  gap: 60px;
+  gap: 42px;
   margin-top: 40px;
 }
 .icon-box {
@@ -140,8 +140,9 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 60px;
-  height: 60px;
+  min-width: 60px;
+  min-height: 60px;
+  box-sizing: border-box;
   border-radius: 16px;
   padding: 1px;
   background: 
@@ -149,6 +150,7 @@ textarea {
     linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
   border: 1px solid transparent;
 }
+
 .icon-text h4 {
   margin: 0;
   font-size: 18px;
@@ -224,3 +226,4 @@ textarea {
   .Contact-us-img img {
     width: 100%; 
 }}
+

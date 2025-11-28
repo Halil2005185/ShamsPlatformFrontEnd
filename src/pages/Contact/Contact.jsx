@@ -24,8 +24,7 @@ export default function Contact() {
      {/* قسم كروت التواصل (ايميل - هاتف - موقع) */}
     <div className="Cards-of-contact">
     <div className="Card-info ">
-
-    <FaEnvelope size={28}  style={{ color: "var(--color-text-light)" }} />
+<FaEnvelope size={28}  style={{ color: "var(--color-text-light)" }} />
     <p>الايميل</p>
     <span>contact@contact.com</span>
     </div>
@@ -90,7 +89,7 @@ export default function Contact() {
     <h1>تواصل معنا</h1>
     <span>تواصلك معنا هو خطوتك الأولى نحو تجربة أفضل , نحن بانتظار رسالتك . </span>
 
-       {/*  أيقونات التواصل داخل القسم الجانبي */}
+      {/*  أيقونات التواصل داخل القسم الجانبي */}
  <div className="Icon-container">
   <div className="icon-box">
     <div className="icon-circle">
@@ -104,7 +103,8 @@ export default function Contact() {
 
   <div className="icon-box">
     <div className="icon-circle">
-      <FaEnvelope size={24} />
+  
+<FaEnvelope size={24}/>
     </div>
     <div className="icon-text">
       <h4>البريد الإلكتروني</h4>
