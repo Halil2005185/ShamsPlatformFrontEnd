@@ -188,7 +188,7 @@ function About() {
       <MeethodsCries />
 
       <section className="pricingSection">
-        <div className="sectionHeader flex">
+        <div className="sectionHeader container flex">
           
           <div className="headerText flex">
             <div className="smallTitle"><span>عرض خاص</span></div>
@@ -246,7 +246,7 @@ function About() {
 
      
      <div className="ourTeam container">
-             <div className="sectionHeader flex">
+             <div className="sectionHeader container flex">
           
           <div className="headerText flex">
             <div className="smallTitle"><span>فريقنا</span></div>
@@ -260,7 +260,7 @@ function About() {
           </div>
         </div>
 
-      <div className="aboutMembers">
+      <div className="aboutGroupMembers">
           {GroubMb.map((person) => (
             <GroupMemberCard
               key={person.id}
