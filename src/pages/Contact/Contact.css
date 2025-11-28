@@ -20,7 +20,6 @@ body{
   letter-spacing: 2px;
   font-size: 20px;
 }
-
 /* قسم الكروت */
 .Cards-of-contact {
   display: flex;
@@ -42,7 +41,7 @@ body{
     linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
   border: 1px solid transparent;
   box-shadow: var(--box-shadow);
-  color: white;
+  color: var(--color-text-light);
   text-align: center;
 }
 .Card-info{
@@ -89,13 +88,14 @@ textarea {
   background-color: var(--color-bg-dark);
   padding: 20px;
   font-size: 16px;
+  color: var(--color-text-light);
 }
 .inputs textarea {
   width: 80%;
   height: 180px;
   resize: none;
   overflow: auto;
-   color: var(--color-text-light);
+  color: var(--color-text-light);
 }
 .inputs input::placeholder,
 .inputs textarea::placeholder {
@@ -127,7 +127,7 @@ textarea {
 .Icon-container {
   display: flex;
   flex-direction: column;
-  gap: 60px;
+  gap: 42px;
   margin-top: 40px;
 }
 .icon-box {
@@ -140,8 +140,9 @@ textarea {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 60px;
-  height: 60px;
+  min-width: 60px;
+  min-height: 60px;
+  box-sizing: border-box;
   border-radius: 16px;
   padding: 1px;
   background: 
@@ -149,6 +150,7 @@ textarea {
     linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
   border: 1px solid transparent;
 }
+
 .icon-text h4 {
   margin: 0;
   font-size: 18px;
@@ -224,3 +226,4 @@ textarea {
   .Contact-us-img img {
     width: 100%; 
 }}
+

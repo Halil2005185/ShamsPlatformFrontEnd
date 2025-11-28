@@ -14,9 +14,7 @@ function InformationAboutTheWeb() {
         }-${date.getFullYear()}`;
 
 
-    return <div className="InformationDiv">
-
-
+    return <div className="Halil-InformationDiv">
         <div className="Right-div">
             <div className="Rt-1">
                 <p className="p p-1">Recent News</p>
@@ -41,7 +39,7 @@ function InformationAboutTheWeb() {
                 })}
             </div>
             <div className="bgForRightDiv">
-                <div className="Rt-1 Right-div2">
+                <div className="Rt-2 Right-div2">
                     <p className="p Rt-p1">Try Our Services</p>
                     <p className="p Rt-p2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis pulvinar.</p>
                     <div className="Right-div3">
@@ -60,7 +58,7 @@ function InformationAboutTheWeb() {
                     </div>
                 </div>
             </div>
-            <div className="Rt-1 Right-div5">
+            <div className="Rt-3 Right-div5">
                 <p className="Rt-p6">Categories</p>
                 <div className=" Right-div6">
                     <Link className="Link Right-div7">

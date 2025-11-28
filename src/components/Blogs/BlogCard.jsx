@@ -1,10 +1,9 @@
-import "./BlogCard.css"
 import { FaArrowRight } from "react-icons/fa";
 
 
 function BlogCard({ img, title, text }) {
 
-    return <div className="BlogCard">
+    return <div className="Halil-BlogCard">
         <div className="BlogDiv1">
             <img src={img} alt="" className="imgCard" />
             <p className="BlogCard-p1">Funding</p>

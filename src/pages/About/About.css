@@ -273,6 +273,7 @@ section .smallTitle span {
 
 .pricingSection button,
 .sectionHeader button {
+  font-family: var(--font-primary);
   margin-top: 30px;
   padding: 15px 35px;
   font-size: 18px;
@@ -416,10 +417,6 @@ hr {
   flex-wrap: wrap !important;
   margin: 100px auto;
 }
-/* 
-.ourTeam > div {
-  border: 1px solid green;
-} */
 
 .ourTeam .sectionMainTitle h2 {
   font-size: 2.3em !important;
@@ -436,7 +433,7 @@ hr {
   gap: 25px; /* spacing between cards */
 }
 
-.aboutMembers * {
+.ourTeam .aboutMembers * {
   width: fit-content;
 }
 
@@ -564,7 +561,7 @@ hr {
     flex-wrap: nowrap !important;
   }
 
-  .GroupMember {
+  .ourTeam .GroupMember {
     max-width: calc(85% / 4) !important;
   }
 }
