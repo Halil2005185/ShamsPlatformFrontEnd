@@ -3,6 +3,8 @@ import "../../components/meethodeCreis/meethodecreis.jsx"; // جايب الكو�
 import "../../components/meethodeCreis/metehddresi.css"; // جايب ملف الCSS اللي فيه ستايلات الدوائر
 import Illustration from "../../../public/Illustration.png"; // جايب صورة ممكن تستخدمها
 import { FaCheck } from "react-icons/fa"; // جايب الايقونة تبع الصح من مكتبة React Icons
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+
 
 // كومبوننت صغير لكل دائرة فيها النسبة
 function StatCircle({ percent, title }) {

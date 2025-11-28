@@ -89,6 +89,7 @@ main .buttun {
   font-size: 18px;
   padding: 12px 40px;
   border-radius: 15px;
+  box-shadow: var(--box-shadow);
   background: linear-gradient(to left, #1dcffc, #ac01ff);
 } /* زر البداية */
 
@@ -111,7 +112,7 @@ main .buttun:hover {
     display: flex;
     flex-wrap: wrap;
   } /* المحتوى يصير سطرين */
-  
+
   .main_img img {
     width: 70%;
   } /* تصغير الصورة */
@@ -149,6 +150,7 @@ main .buttun:hover {
   border-radius: 30px;
   padding: 0.3px;
   border: solid 0.5px #efeff31c;
+  box-shadow: var(--box-shadow);
 } /* كل كرت كورس 4 كروت بالصف */
 
 .d3-curses .box:hover {
@@ -186,11 +188,8 @@ main .buttun:hover {
 .d3-curses .box_text span {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
-<<<<<<< HEAD
-=======
   background-clip: text;
   display: inline-block;
->>>>>>> 6d2e79a2c774935a78143a0a3d2c4cc92fb2591c
   -webkit-text-fill-color: transparent;
 } /* تدرج داخل النص */
 
@@ -250,4 +249,166 @@ main .buttun:hover {
   .d3-curses .box {
     width: 100%;
   } /* على الموبايل كل كرت عرض كامل */
+  .elementor-section {
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* our  */
+.cardss {
+  display: flex;
+  margin-top: 100px;
+  flex-wrap: wrap;
+  margin-bottom: 100px;
+}
+.our_working .our_container p:first-child {
+  font-size: 20px;
+  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-background-clip: text;
+  display: inline-block;
+  -webkit-text-fill-color: transparent;
+}
+.our_list ul {
+  padding: 0;
+}
+.our_container h3 {
+  font-size: 40px;
+  margin: 0;
+}
+.our_container .pour {
+  color: var(--color-text-muted);
+}
+.our_list li {
+  display: flex;
+  align-items: center;
+}
+.our_list .our_creis {
+  min-width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  border-radius: 50%;
+  justify-content: center;
+  background-color: var(--color-bg-box-border);
+  border: solid 1px rgba(221, 221, 221, 0.123);
+  box-shadow: var(--box-shadow);
+  transition: all 1s;
+}
+.our_list .our_creis.akivs {
+  transition: all 1s;
+
+  background: linear-gradient(50deg, #7c4dff 40%, #00b4ff 100%);
+}
+.our_list .our_creis:hover {
+  background: linear-gradient(80deg, #7c4dff 60%, #00b4ff 100%);
+}
+.our_list .our_creis svg {
+  font-size: 25px;
+}
+.our_list .text_our p {
+  color: var(--color-text-muted);
+}
+.liner {
+  height: 60%;
+  opacity: 0.8;
+  background-color: var(--color-text-muted);
+  bottom: 40px;
+  width: 1px;
+  right: 49px;
+  position: absolute;
+}
+.our_list {
+  position: relative;
+}
+.text_our {
+  margin-right: 30px;
+}
+.working_img {
+  width: 50%;
+}
+.working_img img {
+  width: 100%;
+}
+.our_container {
+  width: 50%;
+}
+@media (max-width: 1300px) {
+  .our_working {
+    flex-direction: column;
+  }
+  .our_container {
+    width: 100%;
+  }
+  .working_img {
+    text-align: center;
+    width: 100%;
+  }
+  .working_img img {
+    width: 50%;
+  }
+  .liner {
+    height: 35%;
+    opacity: 0.8;
+    background-color: var(--color-text-muted);
+    top: 200px;
+    width: 1px;
+    right: 50px;
+    position: absolute;
+  }
+}
+@media (max-width: 1200px) {
+  .liner {
+    height: 35%;
+    opacity: 0.8;
+    background-color: var(--color-text-muted);
+    top: 280px;
+    width: 1px;
+    right: 50px;
+    position: absolute;
+  }
+}
+@media (max-width: 800px) {
+  .liner {
+    height: 42.5%;
+    opacity: 0.8;
+    background-color: var(--color-text-muted);
+    top: 290px;
+    width: 1px;
+    right: 50px;
+    position: absolute;
+  }
+}
+/* elementor-section */
+
+.elementor-section {
+
+  flex-wrap: wrap;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  box-shadow: var(--box-shadow);
+  border-radius: 26px;
+  background-color: var(--color-bg-box-border);
+  padding: 50px;
+  border: solid 0.5px rgba(173, 170, 170, 0.342);
+}
+.elementor-section .num_number {
+  font-size: 42px;
+  font-weight: 700;
+}
+.elementor-section .num_icon {
+  font-size: 33px;
+  margin-left: 11px;
+  font-weight: 500;
+}
+.elementor-section .num_box {
+  padding: 14px;
+}
+.elementor-section .num_box {
+  text-align: center;
+}
+.elementor-section .el_text {
+  color: var(--color-text-muted);
 }
