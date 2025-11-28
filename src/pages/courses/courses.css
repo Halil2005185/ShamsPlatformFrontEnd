@@ -2,23 +2,24 @@
   display: flex;
   flex-direction: column;
   align-items: stretch;
+  margin-top: 0;
 }
 
 /* حذف  المساحة يلي  فوق الهيدر */
-.coursesMainSection {
+/* .coursesMainSection {
   margin-top: 0 !important;
   padding-top: 0 !important;
-}
+} */
 /*قسم الهيرو*/
-.pageMainTitle {
+/* .pageMainTitle {
   width: 100%;
   padding-top: 0;
   margin-top: 0;
 }
-/* الدورات*/
+/* الدورات
 .coursesMainSection {
   display: flex;
-  align-items: center;                
+  align-items: center;
   justify-content: space-evenly;
   width: 100%;
   padding: 0 !important;
@@ -47,9 +48,10 @@
   margin-top: 12px;
   color: #8f9499;
 }
+*/
 
 /* صورة الهيرو  */
-
+/* 
 .heroImage {
   flex: 0 0 auto;
   display: flex;
@@ -61,7 +63,7 @@
   max-width: 830px !important;
   width: 100%;
   height: auto;
-}
+} */
 
 /* الكروت*/
 
@@ -82,9 +84,8 @@
 
 /*شاشة متوسطة*/
 @media (max-width: 1024px) {
-
   .coursesMainSection {
-    flex-direction: column;        
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     padding: 40px 20px 30px !important;
@@ -95,7 +96,7 @@
   .coursesSectionTitle {
     max-width: 100%;
     text-align: center;
-    padding-right: 0;              
+    padding-right: 0;
   }
 
   .coursesSectionTitle h1 {
