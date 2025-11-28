@@ -1,6 +1,6 @@
 section {
   margin: 100px auto;
-  width: 90%;
+  width: 100%;
 }
 /* button*/
 .madisignSection {
@@ -246,21 +246,33 @@ section .smallTitle span {
 
 .sectionHeader {
   align-items: flex-end;
-  height: 100px;
+  flex-wrap: wrap;
+  height: fit-content;
 }
 
 .sectionHeader .headerText {
   flex-direction: column;
   align-items: flex-start;
   max-height: 100px;
+  width: 100%;
 }
 
 .sectionHeader .headerText .sectionMainTitle h2 {
-  font-size: 3rem;
+  font-size: 1.7rem;
   margin: 0 !important;
 }
 
-.pricingSection button {
+.pricingSection {
+  min-height: 320vh;
+}
+
+.priceCards .pricingCard,
+.priceCards .cardContainer {
+  min-height: 100vh !important;
+}
+
+.pricingSection button,
+.sectionHeader button {
   margin-top: 30px;
   padding: 15px 35px;
   font-size: 18px;
@@ -273,19 +285,6 @@ section .smallTitle span {
   background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
 }
 
-.pricingSection button {
-  margin-top: 30px;
-  padding: 15px 35px;
-  font-size: 18px;
-  border: none;
-  border-radius: 15px;
-  cursor: pointer;
-  text-align: center;
-  color: white;
-  transition: 0.3s;
-}
-
-/* Odd button: gradient border + dark inner background */
 .pricingCard:nth-child(odd) button {
   background: linear-gradient(#121212, #121212) padding-box,
     linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
@@ -317,7 +316,7 @@ section .smallTitle span {
 .priceCards {
   flex-wrap: wrap;
   min-height: 79vh;
-  max-height: 80vh;
+  max-height: 300vh;
   margin: 30px auto;
   justify-content: space-around;
 }
@@ -331,7 +330,6 @@ section .smallTitle span {
   gap: 15px;
   box-sizing: border-box;
   min-height: inherit !important;
-
   position: relative;
   min-height: 600px;
   margin: 15px;
@@ -415,11 +413,23 @@ hr {
 
 .ourTeam {
   margin: 50px auto;
+  flex-wrap: wrap !important;
+  margin: 100px auto;
+}
+/* 
+.ourTeam > div {
+  border: 1px solid green;
+} */
+
+.ourTeam .sectionMainTitle h2 {
+  font-size: 2.3em !important;
 }
 
-.ourTeam .aboutMembers {
-  margin: 30px auto;
+.ourTeam .aboutGroupMembers {
+  margin: 50px auto !important;
   display: flex;
+  flex-wrap: wrap !important;
+  margin: 0;
   justify-content: center; /* space between cards */
   align-items: stretch;
   flex-wrap: nowrap; /* keep all in one row */
@@ -433,6 +443,14 @@ hr {
 @media (min-width: 576px) {
   .container {
     width: 540px;
+  }
+
+  .pricingSection {
+    min-height: 250vh;
+  }
+
+  .pricingSection .headerText {
+    width: fit-content;
   }
 
   .pricingSection .priceCards {
@@ -467,12 +485,16 @@ hr {
     width: 750px;
   }
 
-  .sectionCards {
+  .pricingSection {
+    min-height: 180vh !important;
+  }
+
+  .pricingSection .sectionCards {
     gap: 0;
     height: 130vh !important;
   }
 
-  .cardContainer {
+  .pricingSection .cardContainer {
     min-width: 20% !important;
     max-width: 30%;
     height: 60vh !important;
@@ -488,6 +510,14 @@ hr {
     min-width: 45%;
     width: 45%;
     min-height: 100px !important;
+  }
+
+  .ourTeam .sectionHeader .headerText {
+    width: fit-content;
+  }
+
+  .aboutGroupMembers .GroupMember {
+    width: 45%;
   }
 }
 
@@ -506,7 +536,12 @@ hr {
     min-width: 100%;
   }
 
-  .sectionCards {
+  .pricingSection {
+    max-height: 110vh;
+    min-height: 200vh !important;
+  }
+
+  .pricingSection .sectionCards {
     flex-wrap: nowrap;
     min-width: 100%;
     gap: 0;
@@ -518,6 +553,20 @@ hr {
     max-width: 31% !important;
     height: 60vh !important;
   }
+
+  .ourTeam {
+    min-width: 90%;
+  }
+
+  .aboutGroupMembers {
+    justify-content: space-between !important;
+    width: 100%;
+    flex-wrap: nowrap !important;
+  }
+
+  .GroupMember {
+    max-width: calc(85% / 4) !important;
+  }
 }
 
 @media (min-width: 1200px) {
@@ -525,7 +574,7 @@ hr {
     width: 1170px;
   }
 
-  .sectionCards {
+  .pricingSection .sectionCards {
     gap: 0;
     height: 60vh !important;
   }
@@ -536,6 +585,10 @@ hr {
     height: 55vh !important;
   }
 
+  .pricingSection {
+    min-height: 100vh !important;
+  }
+
   .pricingSection .priceCards {
     flex-wrap: nowrap;
   }
@@ -543,5 +596,9 @@ hr {
   .pricingSection .priceCards .pricingCard {
     min-width: 30%;
     width: 31%;
+  }
+
+  .aboutGroupMembers {
+    justify-content: center !important;
   }
 }
