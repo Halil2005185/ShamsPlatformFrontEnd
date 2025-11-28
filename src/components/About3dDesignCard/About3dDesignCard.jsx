@@ -1,0 +1,25 @@
+import "./About3dDesignCard.css"
+
+export default function About3dDesignCard(){
+    return(
+        <>
+            <div className="About3dDesignCard container flex">
+                <div className="cardContent">
+                    <div className="smallTitle">
+                      <span>أعط تعليقك</span>
+                    </div>
+                    <div className="sectionMainTitle">
+                      <h2>دعونا نكتب عن التصميم ثلاثي الأبعاد؟</h2>
+                    </div>
+                    <div className="sectionDescription">
+                      <p>لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيان كومودو ليجولا</p>
+                    </div>
+        
+                    <div className="contactUs">
+                      <button>تواصل معنا</button>
+                    </div>
+                </div>
+            </div>
+        </>
+    )
+}

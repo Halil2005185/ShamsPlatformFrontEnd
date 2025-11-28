@@ -8,14 +8,16 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Card from "../../components/Card/card.jsx";
-
-function Our_lis({ imgs, our_titel, our_p }) {
+import { FaRunning } from "react-icons/fa";
+import { FaRegFileAlt } from "react-icons/fa";
+import { FaRegCreditCard } from "react-icons/fa";
+import { FaTools } from "react-icons/fa";
+function Our_lis({ imgs, our_titel, our_p, classNamess }) {
   return (
     <div className="our_list">
       <ul>
         <li>
-          <div className="liner"></div>
-          <div className="our_creis">{imgs}</div>
+          <div className={`our_creis ${classNamess}`}>{imgs}</div>
           <div className="text_our">
             <h2> {our_titel} </h2>
             <p>{our_p}</p>
@@ -25,6 +27,21 @@ function Our_lis({ imgs, our_titel, our_p }) {
     </div>
   );
 }
+function Elementor({ namber, el_icon, eltext, color }) {
+  return (
+    <div className="num_box">
+      <div className="num">
+        <span className="num_number">{namber}</span>
+        <span className="num_icon" style={{ color }}>
+          {el_icon}
+        </span>
+      </div>
+
+      <div className="el_text">{eltext}</div>
+    </div>
+  );
+}
+
 function Home() {
   return (
     <div className="g-home">
@@ -121,7 +138,7 @@ function Home() {
         mainTitle="أفضل الدورات المتاحة لك"
         description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
       />
-      <div className="cards">
+      <div className="cardss container">
         <Card
           imageSrc="/courses-image3.jpg"
           price="72.00"
@@ -146,47 +163,87 @@ function Home() {
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
           link="/courses/1"
         />
-
-
-
       </div>
-      <div className="our_working">
-        <div className="working_img">
-          <img src="/public/Team-Work-WR9ZE5V.png" width={"300px"} alt="" />
-        </div>
+      <div className="our_working container flex">
+        <div className="liner"></div>
         <div className="our_container">
           <p>كيف نعمل؟</p>
           <h3>آلية سير العمل</h3>
-          <p>
+          <p className="pour">
             نقدّم لك طريقة عمل بسيطة وواضحة تساعدك على فهم خطواتنا من البداية
             وحتى النهاية. نحرص على أن تكون كل مرحلة منظمة وسهلة لضمان تجربة سلسة
             وفعّالة للمستخدم.
           </p>
           <Our_lis
-            imgs={<img src="/icons/select.png" alt="" />}
+            classNamess="akivs"
+            imgs={<FaRunning />}
             our_titel="اختر دورتك"
-            our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع المستويات..."
+            our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع ..."
           />
 
           <Our_lis
-            imgs={<img src="/icons/calendar.png" alt="" />}
+            imgs={<FaRegFileAlt />}
             our_titel="احجز موعدك"
             our_p="بعد اختيار الدورة، يمكنك حجز موعد بدء التعلم بسهولة..."
           />
 
           <Our_lis
-            imgs={<img src="/icons/payment.png" alt="" />}
+            imgs={<FaRegCreditCard />}
             our_titel="أكمل عملية الشراء"
             our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
           />
 
           <Our_lis
-            imgs={<img src="/icons/play.png" alt="" />}
+            imgs={<FaTools />}
             our_titel="ابدأ رحلتك وتعلم"
             our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
           />
         </div>
+        <div className="working_img">
+          <img src="/public/Team-Work-WR9ZE5V.png" width={"300px"} alt="" />
+        </div>
       </div>
+      <div className="elementor-section container flex ">
+        <Elementor
+          color={"#00b4ff"}
+          namber="80"
+          el_icon="k"
+          eltext="سنوات الخبرة
+  "
+        />
+        <Elementor
+          color={"#7c4dff"}
+          namber="710"
+          el_icon="$"
+          eltext="تم انهاء المشروع"
+        />
+        <Elementor
+          color={"#00b4ff"}
+          namber="20"
+          el_icon="%"
+          eltext="استعادة الأموال
+  "
+        />
+        <Elementor
+          color={"#00b4ff"}
+          namber="45"
+          el_icon="k"
+          eltext="  فريق الخبراء
+"
+        />
+        <Elementor
+          color={"#7c4dff"}
+          namber="45"
+          el_icon="k"
+          eltext="الممارسة الإبداعية
+"
+        />
+      </div>
+      <SectionTitle
+        subTitle="ميزات الدورات"
+        mainTitle="أفضل الدورات المتاحة لك"
+        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+      />
     </div>
   );
 }

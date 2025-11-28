@@ -9,12 +9,15 @@ export default function Courses() {
     <main className="coursesPage">
         {/*page main title */}
       <div className="pageMainTitle">
-       <section className="coursesMainSection">
-       <div className="coursesSectionTitle">
-      <h1>الدورات</h1>
-      <p>كل الدورات المتاحة في المنصة</p>
-    </div>
-  </section>
+     <section className="coursesMainSection">
+      <div className="coursesSectionTitle">
+        <h1>الدورات</h1>
+        <p>كل الدورات المتاحة في المنصة</p>
+      </div>
+      <div className="heroImage">
+        <img src="/courses-heroImage.png" alt="الدورات" />
+      </div>
+    </section>
 </div>
 
    {/*section title  component*/}
