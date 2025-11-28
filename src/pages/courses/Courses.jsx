@@ -1,6 +1,7 @@
 
 import "./courses.css";
 import "../../styles/global.css";
+import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import Card from "../../components/Card/card.jsx";
@@ -8,18 +9,24 @@ export default function Courses() {
   return (
     <main className="coursesPage">
         {/*page main title */}
-      <div className="pageMainTitle">
-     <section className="coursesMainSection">
+      
+            <PageMainTitle
+              title=" الدورات"
+              description="كل الدورات المتاحة في المنصة"
+            />
+            
+     {/* <div className="pageMainTitle"><section className="coursesMainSection">
       <div className="coursesSectionTitle">
         <h1>الدورات</h1>
         <p>كل الدورات المتاحة في المنصة</p>
       </div>
-      <div className="heroImage">
+      {/* <div className="heroImage">
         <img src="/courses-heroImage.png" alt="الدورات" />
       </div>
     </section>
-</div>
+</div> */}
 
+ 
    {/*section title  component*/}
        <SectionTitle
         subTitle="ميزات الدورات"
