@@ -15,7 +15,7 @@ export default function Contact() {
     console.log(formInput)
   }
   return (
-      //  القسم الرئيسي للصفحة (يحتوي كل محتوى صفحة Contact)
+    //المحتوى الرئيسشي بصفحة تواصل معنا
      <section className="Text-Contact-us ">
       <div className="Text-of-contact">
         <h1>تواصل معنا</h1>
@@ -24,18 +24,16 @@ export default function Contact() {
      {/* قسم كروت التواصل (ايميل - هاتف - موقع) */}
     <div className="Cards-of-contact">
     <div className="Card-info ">
-<FaEnvelope size={28}  style={{ color: "var(--color-text-light)" }} />
+      <FaEnvelope size={28}  style={{ color: "var(--color-text-light)" }} />
     <p>الايميل</p>
     <span>contact@contact.com</span>
     </div>
-
 
      <div className="Card-info ">
      <FaPhone size={28}  style={{ color: "var(--color-text-light)" }}/>
     <p>اتصل بنا</p>
     <span>98 74 912 539 90+ </span>
     </div>
-
 
      <div className="Card-info ">
      <FaMapMarkerAlt size={28}  style={{ color: "var(--color-text-light)" }}/>
@@ -139,10 +137,8 @@ export default function Contact() {
     <img src="/photoOfContact.png" alt="صورة التواصل" />
   </div>
 
-
     {/*  سكشن الاشتراك بالنشرة البريدية */}
   <Subscribe/>
     </section>
-
   )
 }

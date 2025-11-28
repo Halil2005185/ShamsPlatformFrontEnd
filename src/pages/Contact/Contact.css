@@ -20,7 +20,6 @@ body{
   letter-spacing: 2px;
   font-size: 20px;
 }
-
 /* قسم الكروت */
 .Cards-of-contact {
   display: flex;
@@ -42,7 +41,7 @@ body{
     linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
   border: 1px solid transparent;
   box-shadow: var(--box-shadow);
-  color: white;
+  color: var(--color-text-light);
   text-align: center;
 }
 .Card-info{
@@ -89,13 +88,14 @@ textarea {
   background-color: var(--color-bg-dark);
   padding: 20px;
   font-size: 16px;
+  color: var(--color-text-light);
 }
 .inputs textarea {
   width: 80%;
   height: 180px;
   resize: none;
   overflow: auto;
-   color: var(--color-text-light);
+  color: var(--color-text-light);
 }
 .inputs input::placeholder,
 .inputs textarea::placeholder {

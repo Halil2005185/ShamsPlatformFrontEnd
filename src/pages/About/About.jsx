@@ -51,10 +51,10 @@ function PricingCard({ title, price, features }) {
 function About() {
 
     const GroubMb = [
-        { id: 2, img: img, title: "Arwa", text: "software Eng" },
-        { id: 5, img: img, title: "Lujain", text: "software Eng" },
-        { id: 6, img: img, title: "sheyma", text: "software Eng" },
-        { id: 7, img: img, title: "maha", text: "software Eng" },
+        { id: 2, img: img, title: "Arwa", text: "Software Eng" },
+        { id: 5, img: img, title: "Lujain", text: "Software Eng" },
+        { id: 6, img: img, title: "Sheyma", text: "Software Eng" },
+        { id: 7, img: img, title: "Maha", text: "Software Eng" },
   ];
 
   return (
