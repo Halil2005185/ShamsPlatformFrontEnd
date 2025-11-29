@@ -1,6 +1,7 @@
 section {
   margin: 100px auto;
   width: 100%;
+  overflow: visible;
 }
 /* button*/
 .madisignSection {
@@ -8,15 +9,14 @@ section {
   flex-wrap: wrap;
 }
 
-.sectionimg {
-  width: 100%;
+.madisignSectionImg {
+  /* width: 100%; */
+  max-width: 40%;
 }
 
-.sectionimg img {
-  min-height: 100%;
-  height: 100%;
-  min-width: 100%;
-  width: 100%;
+.madisignSectionImg img {
+  max-height: 80%;
+  object-fit: contain;
 }
 
 .sectionContent {
@@ -99,7 +99,6 @@ section .smallTitle span {
   );
 }
 
-/* Button */
 .readMoreBtn {
   margin-top: 30px;
   padding: 12px 35px;
@@ -119,6 +118,18 @@ section .smallTitle span {
 .readMoreBtn:hover {
   transform: translateY(-3px);
   opacity: 0.9;
+}
+
+.madisignSectionImg {
+  min-width: 100%;
+  height: 45vh;
+  justify-content: center;
+}
+
+.madisignSection .madisignSectionImg img {
+  min-height: 100%;
+  min-width: 50%;
+  max-width: 70%;
 }
 
 .whyChooseUs {
@@ -234,14 +245,15 @@ section .smallTitle span {
   color: var(--color-text-muted);
 }
 
-.readMoreLink {
+.sectionCards .cardContainer .readMoreLink {
   width: 100%;
   margin: 0 auto;
   justify-content: right;
+  align-items: center;
 }
 
-.readMoreLink a {
-  width: 35%;
+.sectionCards .cardContainer .readMoreLink a {
+  width: 45%;
 }
 
 .sectionHeader {
@@ -263,7 +275,7 @@ section .smallTitle span {
 }
 
 .pricingSection {
-  min-height: 320vh;
+  min-height: 280vh;
 }
 
 .priceCards .pricingCard,
@@ -442,6 +454,22 @@ hr {
     width: 540px;
   }
 
+  .madisignSectionImg {
+    min-width: 100%;
+    height: 45vh;
+    justify-content: center;
+  }
+
+  .madisignSection .madisignSectionImg img {
+    min-height: 100%;
+    min-width: 50%;
+    max-width: 70%;
+  }
+
+  .whyChooseUs .sectionCards .cardContainer {
+    max-width: 90%;
+  }
+
   .pricingSection {
     min-height: 250vh;
   }
@@ -468,18 +496,23 @@ hr {
     min-width: 90%;
   }
 
-  .sectionimg {
-    width: 100%;
-    height: 75vh;
+  .madisignSectionImg {
+    min-width: 100%;
+    height: 50vh;
+    justify-content: center;
   }
 
-  .madisignSection .sectionimg img {
-    height: 100%;
+  .madisignSection .madisignSectionImg img {
+    min-height: 100%;
     min-width: 100%;
   }
 
   .container {
     width: 750px;
+  }
+
+  .whyChooseUs .sectionCards .cardContainer {
+    max-width: 90%;
   }
 
   .pricingSection {
@@ -489,12 +522,6 @@ hr {
   .pricingSection .sectionCards {
     gap: 0;
     height: 130vh !important;
-  }
-
-  .pricingSection .cardContainer {
-    min-width: 20% !important;
-    max-width: 30%;
-    height: 60vh !important;
   }
 
   .pricingSection .priceCards {
@@ -507,6 +534,15 @@ hr {
     min-width: 45%;
     width: 45%;
     min-height: 100px !important;
+    max-height: 100vh;
+  }
+
+  .pricingCard ul {
+    gap: 10px;
+  }
+
+  .pricingCard button {
+    padding: 10px 0;
   }
 
   .ourTeam .sectionHeader .headerText {
@@ -520,35 +556,57 @@ hr {
 
 @media (min-width: 992px) {
   .madisignSection {
+    flex-wrap: nowrap !important;
+  }
+
+  .madisignSectionImg {
+    min-width: 40%;
+    max-width: 100%;
+    height: 75vh;
+  }
+
+  .madisignSection .madisignSectionImg img {
+    min-height: 100%;
+    max-width: 100%;
+  }
+
+  .whyChooseUs .sectionCards {
+    width: 100%;
+    min-height: 70vh;
     flex-wrap: nowrap;
+    max-height: 75vh;
   }
 
-  .sectionimg {
-    width: 110%;
-    height: 70vh;
+  .whyChooseUs .cardContainer {
+    width: 33%;
+    max-height: 65vh !important;
+    min-width: 30%;
+    max-width: 31%;
   }
 
-  .madisignSection .sectionimg img {
-    height: 100%;
-    min-width: 100%;
-  }
-
-  .pricingSection {
+  .whyChooseUs .cardContainer .pricingSection {
     max-height: 110vh;
     min-height: 200vh !important;
+    min-width: 90%;
+    max-width: 90%;
   }
 
-  .pricingSection .sectionCards {
-    flex-wrap: nowrap;
-    min-width: 100%;
+  .pricingSection .sectionHeader {
+    min-width: 90%;
+  }
+
+  .pricingSection .priceCards {
+    flex-wrap: wrap;
+    min-width: 90%;
     gap: 0;
-    height: 70vh !important;
+    min-height: 180vh;
+    height: 185vh;
   }
 
-  .cardContainer {
+  .pricingSection .pricingCard {
     min-width: 30% !important;
-    max-width: 31% !important;
-    height: 60vh !important;
+    max-width: 45% !important;
+    min-height: 100vh !important;
   }
 
   .ourTeam {
@@ -571,15 +629,41 @@ hr {
     width: 1170px;
   }
 
-  .pricingSection .sectionCards {
-    gap: 0;
-    height: 60vh !important;
+  .madisignSectionImg {
+    min-width: 40%;
+    max-width: 100%;
+    height: 75vh;
   }
 
-  .card {
-    min-width: 25% !important;
+  .madisignSection .madisignSectionImg img {
+    min-height: 100%;
+    max-width: 100%;
+  }
+
+  .whyChooseUs .sectionCards {
+    width: 90%;
+    min-height: 50vh;
+    height: 60vh;
+  }
+
+  /*madisignSectionImg*/
+  .whyChooseUs .cardContainer {
+    width: 30%;
+  }
+
+  .pricingSection {
+    width: 90%;
+  }
+
+  .pricingSection .priceCards {
+    gap: 0;
+    height: 60vh;
+  }
+
+  .pricingSection .pricingCard {
+    min-width: 25%;
     max-width: 30%;
-    height: 55vh !important;
+    min-height: 55vh;
   }
 
   .pricingSection {
@@ -587,7 +671,11 @@ hr {
   }
 
   .pricingSection .priceCards {
+    max-width: 85%;
     flex-wrap: nowrap;
+    gap: 0;
+    justify-content: center;
+    padding: 0;
   }
 
   .pricingSection .priceCards .pricingCard {
