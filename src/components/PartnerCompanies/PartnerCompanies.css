@@ -70,10 +70,16 @@
     width: 970px;
   }
 
+  .outerContainer {
+    min-width: 90%;
+  }
+
   .partnersContainer {
     gap: 0;
     flex-wrap: nowrap;
     flex-direction: row;
+    min-width: 100%;
+    width: 100%;
   }
 
   .partnersContainer {
@@ -94,6 +100,18 @@
 
 /* Extra Large Screens */
 @media (min-width: 1200px) {
+  .partnersContainer {
+    gap: 0;
+    flex-wrap: nowrap;
+  }
+
+  .partnercontainerTitle {
+    width: 40%;
+  }
+
+  .companiesLogoImgs {
+    width: 60%;
+  }
   .container {
     width: 1170px;
   }

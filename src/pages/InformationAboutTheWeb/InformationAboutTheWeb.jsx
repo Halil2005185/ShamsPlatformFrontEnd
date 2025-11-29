@@ -24,31 +24,81 @@ function InformationAboutTheWeb() {
   }-${date.getFullYear()}`;
 
   return (
-    <div className="InformationDiv">
-      <div className="Right-div">
-        <div className="Rt-1">
-          <p className="p p-1">Recent News</p>
-          {CardPage.map((card) => {
-            const Div = (
-              <div>
-                <Link to={`/pages/Blog/BlogCard/${card.id}`}>
-                  <div className="Card-div-1">
-                    <img className="CardImg" src={card.img} alt="Photo" />
-                    <div className="Card-div-2">
-                      <p className="p p-2">{card.title}</p>
-                      <div className="Card-div-3">
-                        <p className="p p-3">{CurentDate}</p>
-                        <FaCalendar />
+    <>
+      <div className="Halil-InformationDiv">
+        <div className="Right-div">
+          <div className="Rt-1">
+            <p className="p p-1">Recent News</p>
+            {CardPage.map((card) => {
+              const Div = (
+                <div>
+                  <Link to={`/pages/Blog/BlogCard/${card.id}`}>
+                    <div className="Card-div-1">
+                      <img className="CardImg" src={card.img} alt="Photo" />
+                      <div className="Card-div-2">
+                        <p className="p p-2">{card.title}</p>
+                        <div className="Card-div-3">
+                          <p className="p p-3">{CurentDate}</p>
+                          <FaCalendar />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                </Link>
+                  </Link>
+                </div>
+              );
+              if (card.id <= 3) {
+                return Div;
+              }
+            })}
+          </div>
+          <div className="bgForRightDiv">
+            <div className="Rt-2 Right-div2">
+              <p className="p Rt-p1">Try Our Services</p>
+              <p className="p Rt-p2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                tellus, luctus nec ullamcorper mattis pulvinar.
+              </p>
+              <div className="Right-div3">
+                <div className="Right-div4">
+                  <FaLocationDot />
+                  <p className="p Rt-p3">Hasan Kalyoncu University</p>
+                </div>
+                <div className="Right-div4">
+                  <FaPhone />
+                  <p className="p Rt-p4">(+62) 123-321-543</p>
+                </div>
+                <div className="Right-div4">
+                  <FaEnvelope />
+                  <p className="p Rt-p5">madesign@support.com</p>
+                </div>
               </div>
-            );
-            if (card.id <= 3) {
-              return Div;
-            }
-          })}
+            </div>
+          </div>
+          <div className="Rt-3 Right-div5">
+            <p className="Rt-p6">Categories</p>
+            <div className=" Right-div6">
+              <Link className="Link Right-div7">
+                <FaArrowRight className="arrow" />
+                <p className="Link-p">Technology</p>
+              </Link>
+              <Link className="Link Right-div8">
+                <FaArrowRight className="arrow" />
+                <p className="Link-p">Sketch</p>
+              </Link>
+              <Link className="Link Right-div9">
+                <FaArrowRight className="arrow" />
+                <p className="Link-p">Project</p>
+              </Link>
+              <Link className="Link Right-div10">
+                <FaArrowRight className="arrow" />
+                <p className="Link-p">Funding</p>
+              </Link>
+              <Link className="Link Right-div11">
+                <FaArrowRight className="arrow" />
+                <p className="Link-p">Design</p>
+              </Link>
+            </div>
+          </div>
         </div>
         <div className="bgForRightDiv">
           <div className="Rt-1 Right-div2">
@@ -243,7 +293,7 @@ function InformationAboutTheWeb() {
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 export default InformationAboutTheWeb;

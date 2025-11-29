@@ -9,7 +9,7 @@ export default function PartnerCompanies(){
         <>
             <div className="outerContainer container flex">
                 <div className="partnersContainer container flex">
-                    <div className="title">
+                    <div className="partnercontainerTitle">
                         <h2>نحن نتعاون مع المصممين المحترفين في جميع أنحاء العالم</h2>
                     </div>
                     <div className="companiesLogoImgs flex">

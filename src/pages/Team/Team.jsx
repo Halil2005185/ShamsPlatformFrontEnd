@@ -90,7 +90,7 @@ function Team() {
     // }, [CreativePractice])
     console.log(TotalPersonRate);
 
-    return <div className="cnt1">
+    return <div className="Halil">
 
         <div className="All-p">
             <p className="our-team-p">فريقنا</p>

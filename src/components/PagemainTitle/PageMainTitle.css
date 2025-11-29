@@ -1,5 +1,5 @@
 .mainSection {
-  width: 100% !important;
+  max-width: 90%;
   height: 30vh;
   background-size: cover;
   color: white;
@@ -7,7 +7,6 @@
 }
 
 .sectionTitle {
-  width: fit-content;
   text-align: right;
   height: 100% !important;
   width: 90%;
@@ -18,17 +17,18 @@
 
 .sectionTitle .heroImg {
   margin-top: -20;
-  width: 80%;
+  min-width: fit-content;
   height: 100% !important;
   justify-content: center;
   opacity: 0.3;
   position: absolute;
   top: 0px;
+  max-width: 30%;
 }
 
 .heroImg img {
-  width: 100% !important;
-  height: 100% !important;
+  object-fit: contain;
+  max-width: 100%;
 }
 
 .title {
@@ -40,7 +40,13 @@
   font-size: 2.5rem;
   letter-spacing: 2px;
   line-height: 20px;
+  height: 50px;
   text-align: center;
+  font-weight: bolder;
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .sectionTitle p {
@@ -51,6 +57,9 @@
 }
 
 @media (min-width: 578px) {
+  .mainSection {
+    min-height: 40vh;
+  }
   .sectionTitle {
     flex-wrap: wrap;
     justify-content: center !important;
@@ -77,14 +86,18 @@
     height: 100% !important;
   }
 
-  .title {
+  .mainSection .title {
     position: absolute;
-    top: 100px;
+    top: 150px;
+    width: fit-content;
   }
 
   .sectionTitle h1 {
     font-size: 3rem;
     text-align: center;
+    width: fit-content;
+    margin: 0 auto;
+    min-height: 50px;
   }
 
   .sectionTitle p {
@@ -93,6 +106,9 @@
 }
 
 @media (min-width: 768px) {
+  .mainSection {
+    min-height: 40vh;
+  }
   .sectionTitle .heroImg {
     margin-top: -20;
     width: 60%;
@@ -110,7 +126,8 @@
 
   .title {
     position: absolute;
-    top: 100px;
+    top: 150px;
+    max-width: fit-content;
   }
 
   .sectionTitle h1 {
@@ -177,6 +194,7 @@
     text-align: center;
     margin-left: auto;
     margin-right: auto;
+    min-height: 50px;
   }
 
   .sectionTitle p {

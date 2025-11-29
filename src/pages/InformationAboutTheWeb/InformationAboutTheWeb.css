@@ -1,9 +1,11 @@
-.InformationDiv {
+.Halil-InformationDiv {
   display: flex;
   gap: 50px;
   width: 60vw;
   margin: 0 auto;
+  margin-top: 20px;
 }
+
 .Right-div {
   display: flex;
   flex-direction: column;
@@ -11,14 +13,38 @@
 }
 .Right-div .Rt-1 {
   width: 380px;
-  max-height: 400px;
+  max-height: 500px;
   border-radius: 10px;
   background: var(--color-bg-dark);
-  padding: 20px 22px 20px 10px;
+  padding: 15px;
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  gap: 20px;
+  gap: 15px;
+  box-shadow: var(--box-shadow);
+}
+.Right-div .Rt-2 {
+  width: 380px;
+  max-height: 500px;
+  border-radius: 10px;
+  background: var(--color-bg-dark);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 15px;
+  box-shadow: var(--box-shadow);
+}
+.Right-div .Rt-3 {
+  width: 380px;
+  max-height: 500px;
+  border-radius: 10px;
+  background: var(--color-bg-dark);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 15px;
   box-shadow: var(--box-shadow);
 }
 .bgForRightDiv {
@@ -113,7 +139,7 @@
 .Right-div6 .Link .Link-p {
   font-size: 1.1rem;
   font-family: var(--font-primary);
-  margin: 10px 0;
+  margin: 7px 0;
 }
 .Right-div6 .Link .Link-p:hover {
   color: var(--e-global-color-text);

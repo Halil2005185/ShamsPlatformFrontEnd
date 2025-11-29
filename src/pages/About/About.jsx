@@ -9,11 +9,12 @@ import About3dDesignCard from "../../components/About3dDesignCard/About3dDesignC
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
 
-import aboutMadesign from "../../../public/aboutMadesign.png";
+import aboutMadesign from "../../../public/aboutMadesign2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
 import img from "../../../public/handsome-guy.jpg"
+// import teamGirlProfile from "../../../public/teamGirlProfile3.png"
 
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
@@ -49,13 +50,47 @@ function PricingCard({ title, price, features }) {
 }
 
 function About() {
+    const whatWeDoCards = [
+      {
+        id: 1,
+        img: whatWedo1,
+        alt: "who are we card img",
+        title: "من نحن",
+        description: [
+          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+        ],
+        link: ""
+      },
+      {
+        id: 2,
+        img: whatWedo2,
+        alt: "our vision card img",
+        title: "رؤيتنا",
+        description: [          
+          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+        ],
+        link: ""
+      },
+      {
+        id: 3,
+        img: whatWedo3,
+        alt: "our mission card img",
+        title: "مهمتنا",
+        description: [          
+          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+        ],
+        link: ""
+      }
+    ];
+    
 
-    const GroubMb = [
-        { id: 2, img: img, title: "Arwa", text: "Software Eng" },
-        { id: 5, img: img, title: "Lujain", text: "Software Eng" },
-        { id: 6, img: img, title: "Sheyma", text: "Software Eng" },
-        { id: 7, img: img, title: "Maha", text: "Software Eng" },
-  ];
+  const GroubMb = [
+  { id: 2, img: img, title: "Arwa", text: "Software Eng" },
+  { id: 5, img: img, title: "Lujain", text: "Software Eng" },
+  { id: 6, img: img, title: "Sheyma", text: "Software Eng" },
+  { id: 7, img: img, title: "Maha", text: "Software Eng" },
+];
+
 
   return (
     <>
@@ -64,7 +99,7 @@ function About() {
         description=" الصفحة الرئيسية. نبذه عنه"
       />
       <section className="container madisignSection flex">
-        <div className="sectionimg">
+        <div className="madisignSectionImg flex">
           <img src={aboutMadesign} alt="about Madesign img" />
         </div>
         <div className="sectionContent">
@@ -83,7 +118,7 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>وظائف عن بُعد</span>
-              <span>٨٠٪</span>
+              <span>80%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress1"></div>
@@ -93,7 +128,7 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>التصميم والرسوم المتحركة</span>
-              <span>٩٢٪</span>
+              <span>92%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress2"></div>
@@ -103,14 +138,14 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>طالب ناجح</span>
-              <span>٧٤٪</span>
+              <span>74%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress3"></div>
             </div>
           </div>
 
-          <button className="readMoreBtn">اقرأ المزيد</button>
+          <button className="readMore">اقرأ المزيد</button>
         </div>
       </section>
 
@@ -126,61 +161,30 @@ function About() {
         </div>
 
         <div className="sectionCards flex container">
+            {whatWeDoCards.map((card) =>(
+              <div className="cardContainer flex">
+                <div className="cardImg">
+                  <img src={card.img} alt={card.alt} />
+                </div>
 
-            <div className="cardContainer flex">
-              <div className="cardImg">
-                  <img src={whatWedo1} alt="who are we card img" />
-              </div>
-              <div className="cardFeatureName">
-                <h2>من نحن</h2>
-              </div>
-              <div className="cardSub">
-                <p>لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor.</p>
-              </div>
-              <div className="readMoreLink flex">
-                <Link to={""} className="flex">
+                <div className="cardFeatureName">
+                  <h2>{card.title}</h2>
+                </div>
+                          
+                <div className="cardSub">
+                  {card.description.map((line, index) => (
+                    <p key={index}>{line}</p>
+                  ))}
+                </div>
+
+                <div className="readMoreLink flex">
+                  <Link to={card.link} className="flex">
                     <p>اقرأ المزيد</p>
                     <FaArrowLeft />
-                </Link>
+                  </Link>
+                </div>
               </div>
-            </div>
-
-            <div className="cardContainer flex">
-              <div className="cardImg">
-                  <img src={whatWedo2} alt="our vision card img" />
-              </div>
-              <div className="cardFeatureName">
-                <h2>رؤيتنا</h2>
-              </div>
-              <div className="cardSub">
-                <p>لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor.</p>
-              </div>
-              <div className="readMoreLink flex">
-                <Link to={""} className="flex">
-                    <p>اقرأ المزيد</p>
-                    <FaArrowLeft />
-                </Link>
-              </div>
-            </div>
-
-            <div className="cardContainer flex" >
-              <div className="cardImg">
-                  <img src={whatWedo3} alt="our mission card img" />
-              </div>
-              <div className="cardFeatureName">
-                <h2>مهمتنا</h2>
-              </div>
-              <div className="cardSub">
-                <p>لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor.</p>
-              </div>
-              <div className="readMoreLink flex">
-                <Link to={""} className="flex">
-                    <p>اقرأ المزيد</p>
-                    <FaArrowLeft />
-                </Link>
-              </div>
-            </div>
-
+            ))}
           </div>     
       </section>
 
@@ -201,7 +205,7 @@ function About() {
             <button>تحميل المزيد</button>
           </div>
         </div>
-        <div className="priceCards flex">
+        <div className="priceCards container flex">
           <PricingCard
             btnClass="odd"
             title="فضي"
