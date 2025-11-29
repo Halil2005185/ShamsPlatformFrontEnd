@@ -3,7 +3,11 @@ section {
   width: 100%;
   overflow: visible;
 }
-/* button*/
+
+button {
+  font-family: var(--font-primary);
+}
+
 .madisignSection {
   gap: 30px;
   flex-wrap: wrap;
@@ -99,7 +103,7 @@ section .smallTitle span {
   );
 }
 
-.readMoreBtn {
+.readMore {
   margin-top: 30px;
   padding: 12px 35px;
   font-size: 18px;

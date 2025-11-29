@@ -145,7 +145,7 @@ function About() {
             </div>
           </div>
 
-          <button className="readMoreBtn">اقرأ المزيد</button>
+          <button className="readMore">اقرأ المزيد</button>
         </div>
       </section>
 
