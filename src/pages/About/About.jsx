@@ -118,7 +118,7 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>وظائف عن بُعد</span>
-              <span>٨٠٪</span>
+              <span>80%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress1"></div>
@@ -128,7 +128,7 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>التصميم والرسوم المتحركة</span>
-              <span>٩٢٪</span>
+              <span>92%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress2"></div>
@@ -138,7 +138,7 @@ function About() {
           <div className="progressItem">
             <div className="label">
               <span>طالب ناجح</span>
-              <span>٧٤٪</span>
+              <span>74%</span>
             </div>
             <div className="progressBar">
               <div className="progress progress3"></div>
