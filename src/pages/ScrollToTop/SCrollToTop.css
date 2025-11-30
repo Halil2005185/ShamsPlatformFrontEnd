@@ -1,0 +1,27 @@
+.Halil-scrollTop {
+  position: fixed;
+  bottom: 15px;
+  background: linear-gradient(90deg, #ac01ff, #1dcffc);
+  font-size: 1.9rem;
+  padding: 15px 12px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  transition: all;
+  transition-duration: 150ms;
+  z-index: 10;
+}
+.right15 {
+  right: 15px;
+}
+.right-15 {
+  right: -75px;
+}
+@media (max-width: 800px) {
+  .Halil-scrollTop {
+    font-size: 1.5rem;
+  }
+}

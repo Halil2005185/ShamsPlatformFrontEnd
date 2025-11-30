@@ -7,21 +7,28 @@ import img4 from "../../../public/printers-text-white-color.jpg"
 import img5 from "../../../public/empty-office.jpg"
 import img6 from "../../../public/architectural-technical.jpg"
 import { Link } from "react-router-dom"
-
+import { useEffect } from "react"
 const BlogsCard = [
-    { id: 1, img: img1, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
-    { id: 2, img: img2, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
-    { id: 3, img: img3, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
-    { id: 4, img: img4, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
-    { id: 5, img: img5, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
-    { id: 6, img: img6, title: " Lorem ipsum dolor sit amet ", text: "Lorem ip, adipisicing elit. Vel " },
+    { id: 1, img: img1, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 2, img: img2, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 3, img: img3, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 4, img: img4, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 5, img: img5, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 6, img: img6, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
 ]
+
 function Blog() {
+    useEffect(() => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        })
+    }, [])
     return <div className="cnt">
         <div className="up-part">
-            <p className="up-part-p1">Our Blog</p>
-            <p className="up-part-p2">Lates Blog & Articles</p>
-            <p className="up-part-p3"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua veniam.</p>
+            <p className="up-part-p1">مدوّنتنا</p>
+            <p className="up-part-p2">آخر المقالات والأخبار</p>
+            <p className="up-part-p3">نقدّم لك مجموعة من المقالات والأفكار التي نسلّط فيها الضوء على أحدث مشاريعنا، تجارب عملائنا، وأهم المعلومات في مجالات التصميم، التكنولوجيا، ريادة الأعمال، وغيرها. تصفّح آخر التحديثات وتعرّف على المزيد.</p>
         </div>
         <div className="down-card">
             {BlogsCard.map((card) =>
