@@ -184,6 +184,7 @@
   width: 90%;
   text-align: justify;
   margin-right: 10px;
+  font-size: 18px;
 }
 .Main-Left .Left-img {
   width: 100%;
@@ -192,7 +193,7 @@
 .Left-plan-div {
   display: flex;
   gap: 10px;
-  max-height: 290px;
+  max-height: 350px;
 }
 .Left-plan-div-1 {
   display: flex;

@@ -11,7 +11,7 @@ import Courses from "./pages/courses/Courses";
 import CourseDetails from "./pages/courses/Courses.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
-import ScrollToTop from "./pages/ScrollToTop/ScrollToTop.jsx";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 function App() {
   return (
     <>
