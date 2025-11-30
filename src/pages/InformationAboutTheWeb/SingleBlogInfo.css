@@ -293,6 +293,8 @@
   width: 100%;
   min-height: 150px;
   resize: vertical;
+  border-radius: 15px;
+  border: 1px solid #2a2e3b;
 }
 .textArea:focus,
 .Name:focus,
@@ -313,6 +315,8 @@
 }
 .CheckBox {
   display: flex;
+  align-items: center;
+  gap: 10px;
 }
 .CheckBox-p {
   font-weight: bold;
@@ -350,10 +354,10 @@
   .Main-Left .Left-p2,
   .Main-Left .Left-p3,
   .Main-Left .Left-p4 {
-    width: 100%;
+    width: 93%;
     text-align: justify;
     margin: 20px 0;
-    margin-right: 0px;
+    margin-right: 6px;
   }
 
   .Right-div .Rt-1 {
@@ -364,6 +368,15 @@
   }
   .Right-div .Rt-3 {
     max-width: 100%;
+  }
+  .CheckBox-p {
+    font-size: 15px;
+    text-align: justify;
+  }
+  .CheckBox-Link {
+    font-weight: bold;
+    font-size: 14px;
+    background: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
   }
 }
 @media (max-width: 690px) {
