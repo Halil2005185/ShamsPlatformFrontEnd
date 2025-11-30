@@ -14,7 +14,8 @@ import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
 import img from "../../../public/handsome-guy.jpg"
-// import teamGirlProfile from "../../../public/teamGirlProfile3.png"
+import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
+import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
 
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
@@ -85,11 +86,11 @@ function About() {
     
 
   const GroubMb = [
-  { id: 2, img: img, title: "Arwa", text: "Software Eng" },
-  { id: 5, img: img, title: "Lujain", text: "Software Eng" },
-  { id: 6, img: img, title: "Sheyma", text: "Software Eng" },
-  { id: 7, img: img, title: "Maha", text: "Software Eng" },
-];
+    { id: 2, img: teamGirlProfile3, title: "Halil", text: "Software Eng" },
+    { id: 5, img: teamGirlProfile2, title: "Lujain", text: "Software Eng" },
+    { id: 6, img: teamGirlProfile2, title: "Sheyma", text: "Software Eng" },
+    { id: 7, img: teamGirlProfile3, title: "Sami", text: "Software Eng" },
+  ];
 
 
   return (

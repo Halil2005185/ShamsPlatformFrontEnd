@@ -93,7 +93,7 @@
 
   #threeDLastImg {
     display: block;
-    left: 0;
+    left: -50px;
   }
 
   #threeDFirstImg {
