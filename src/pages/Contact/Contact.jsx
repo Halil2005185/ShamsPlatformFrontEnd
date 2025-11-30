@@ -4,17 +4,17 @@ import { useState } from "react";
 import Subscribe from "../../components/Subscribe/Subscribe";
 export default function Contact() {
   let [formInput, setFormInput] = useState({
-    Name: "",
-    Email: "",
-    YourSubject: "",
-    YourMessage: ""
-  });
+  Name: "",
+  Email: "",
+  YourSubject: "",
+  YourMessage: ""
+});
   let handelFormsubmit = (event) => {
-    event.preventDefault();
-    console.log(formInput);
-  };
+  event.preventDefault();
+  console.log(formInput);
+};
 
-return (
+return(
 <section className="Text-Contact-us">
   <div className="Text-of-contact">
     <h1>تواصل معنا</h1>
@@ -36,7 +36,7 @@ return (
     <div className="Card-info">
   <FaMapMarkerAlt size={28} style={{ color: "var(--color-text-light)" }} />
     <p>موقعنا</p>
-    <span>123 desing strell, Creativille ,CA</span>
+    <span>123 desing strell,</span>
   </div>
   </div>
 
@@ -78,41 +78,41 @@ return (
     <div className="icon-text">
       <h4>مكتبنا</h4>
       <p>شارع رينون 1190، بالي</p>
-      </div>
-      </div>
+    </div>
+    </div>
 
   <div className="icon-box">
   <div className="icon-circle"><FaEnvelope size={24} /></div>
     <div className="icon-text">
         <h4>البريد الإلكتروني</h4>
         <p>madesign@support.com</p>
-          </div>
-          </div>
+      </div>
+      </div>
 
   <div className="icon-box">
   <div className="icon-circle"><FaPhone size={24} /></div>
     <div className="icon-text">
       <h4>الهاتف</h4>
         <p>(+62) 123-321-543</p>
-          </div>
-          </div>
+      </div>
+      </div>
 
   <div className="icon-box">
     <div className="icon-circle"><FaHeadset size={28} /></div>
     <div className="icon-text">
       <h4>الخط الساخن</h4>
       <p>1280-0821</p>
-        </div>
-      </div>
-      </div>
+    </div>
+    </div>
+    </div>
 
-    {/* الصورة المثبتة داخل الفورم */}
+  {/* الصورة المثبتة داخل الفورم */}
   <div className="Contact-us-img">
     <img src="/photoOfContact.png" alt="صورة التواصل" />
     </div>
-        </form>
-        </div>
-<Subscribe />
+    </form>
+    </div>
+<Subscribe/>
 </section>
   );
 }
