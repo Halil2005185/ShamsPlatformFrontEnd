@@ -107,6 +107,8 @@
 }
 .Right-div2 .Rt-p2 {
   color: var(--e-global-color-text);
+  text-align: justify;
+  margin: 2px 0;
 }
 .Right-div2 p {
   margin: 0;
@@ -151,9 +153,7 @@
   font-family: var(--font-primary);
   margin: 7px 0;
 }
-.Right-div6 .Link .Link-p:hover {
-  color: var(--e-global-color-text);
-}
+
 .Link .arrow {
   transform: translateX(5);
   transition: all;
@@ -162,6 +162,10 @@
 
 .Link:hover .arrow {
   transform: translateX(10px);
+  color: var(--e-global-color-text);
+}
+.Link:hover .Link-p {
+  color: var(--e-global-color-text);
 }
 /*Left Part*/
 .Main-Left .Left-p1 {
@@ -362,17 +366,16 @@
   }
 }
 @media (max-width: 690px) {
-.Left-plan-div{
-  flex-direction: column;
-  max-height: 1000px;
-}
-.planet-img{
-  width: 100%;
-  height: 250px;
-  background-position: center;
-  background-size: contain;
-}
-
+  .Left-plan-div {
+    flex-direction: column;
+    max-height: 1000px;
+  }
+  .planet-img {
+    width: 100%;
+    height: 250px;
+    background-position: center;
+    background-size: contain;
+  }
 }
 @media (min-width: 1200px) {
   .Halil-InformationDiv {

@@ -15,7 +15,7 @@ function SingleBlogInfo() {
     const CurrentDate = `${date.getDate()}-${date.getMonth() + 1
         }-${date.getFullYear()}`;
 
-
+    //ScrollToTop
     useEffect(() => {
         window.scrollTo({
             top: 0,
@@ -47,8 +47,8 @@ function SingleBlogInfo() {
                     </div>
                     <div className="bgForRightDiv">
                         <div className="Rt-2 Right-div2">
-                            <p className="p Rt-p1">Try Our Services</p>
-                            <p className="p Rt-p2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis pulvinar.</p>
+                            <p className="p Rt-p1">جرّب خدماتنا</p>
+                            <p className="p Rt-p2">أنت تحصل على خدمة سريعة وواضحة تلبي حاجتك بدون تعقيد. نركز على الجودة، ونهتم بالتفاصيل، ونقدّم حلول جاهزة تساعدك تنجز شغلك بسهولة. كل ما عليك هو التواصل معنا، والباقي نكمله لك.</p>
                             <div className="Right-div3">
                                 <div className="Right-div4">
                                     <FaLocationDot />
@@ -66,27 +66,29 @@ function SingleBlogInfo() {
                         </div>
                     </div>
                     <div className="Rt-3 Right-div5">
-                        <p className="Rt-p6">Categories</p>
+                        <p className="Rt-p6">الفئات</p>
                         <div className=" Right-div6">
-                            <Link className="Link Right-div7">
+                            <Link to={"/"} className="Link Right-div7">
                                 <FaArrowRight className="arrow" />
-                                <p className="Link-p">Technology</p>
+                                <p className="Link-p">الرئيسية</p>
                             </Link>
-                            <Link className="Link Right-div8">
+                            <Link to={"/courses"} className="Link Right-div8">
                                 <FaArrowRight className="arrow" />
-                                <p className="Link-p">Sketch</p>
+                                <p className="Link-p">
+                                    الدورات</p>
                             </Link>
-                            <Link className="Link Right-div9">
+                            <Link to={"/about"} className="Link Right-div9">
                                 <FaArrowRight className="arrow" />
-                                <p className="Link-p">Project</p>
+                                <p className="Link-p">نبذة عنه
+                                </p>
                             </Link>
-                            <Link className="Link Right-div10">
+                            <Link to={"/contact"} className="Link Right-div10">
                                 <FaArrowRight className="arrow" />
-                                <p className="Link-p">Funding</p>
+                                <p className="Link-p">تواصل معنا</p>
                             </Link>
-                            <Link className="Link Right-div11">
+                            <Link to={"/courses"} className="Link Right-div11">
                                 <FaArrowRight className="arrow" />
-                                <p className="Link-p">Design</p>
+                                <p className="Link-p">الدورات</p>
                             </Link>
                         </div>
                     </div>
@@ -187,7 +189,7 @@ function SingleBlogInfo() {
                 </div>
             </div>
         </div >
-            <Subscribe />
+        <Subscribe />
     </>
 
 
