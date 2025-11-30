@@ -8,12 +8,12 @@
 .cnt .up-part {
   display: flex;
   flex-direction: column;
+  gap: 10px;
 }
 .cnt .up-part .up-part-p1 {
   font-size: 1.5rem;
   font-weight: bold;
   color: transparent;
-  background: 000;
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -29,28 +29,34 @@
   font-family: var(--font-primary);
   color: white;
   text-align: center;
-  margin: 5px;
+  margin: 0;
 }
 
 .cnt .up-part .up-part-p3 {
   color: var(--e-global-color-text);
+  text-align: center;
+  margin-bottom: 15px;
+  width: 80%;
+  margin: 15px auto;
 }
 
 .cnt .down-card {
+  margin-top: 10px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  gap: 30px;
   justify-content: center;
   align-items: center;
 }
 /* BlogCard page */
 .Halil-BlogCard {
   max-width: 350px;
-  max-height: 350px;
+  max-height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   margin: 0 auto;
+  gap: 5px;
 }
 .Halil-BlogCard .imgCard {
   width: 100%;
