@@ -12,6 +12,7 @@ import CourseDetails from "./pages/courses/Courses.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
+import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 function App() {
   return (
     <>
@@ -24,15 +25,11 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/course-details" element={<CourseDetails />} />
-        <Route
-          path="/pages/Blog/BlogCard/:id"
-          element={<InformationAboutTheWeb />}
-        />
-        <Route
-          path="/pages/Blog/BlogCard/:id"
-          element={<InformationAboutTheWeb />}
-        />
+        <Route path="/pages/Blog/BlogCard/:id" element={<InformationAboutTheWeb />} />
+        <Route path="/NotFoundPage" element={<NotFoundPage />} />
+        <Route path="*" element={<NotFoundPage />}></Route>
       </Routes>
+
       <ScrollToTop />
       <Footer />
     </>
