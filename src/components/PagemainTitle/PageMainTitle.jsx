@@ -3,7 +3,7 @@ import coursesHeroImage from "../../../public/courses-heroImage2.png"
 import courseHeroImg from "../../../public/courseHeroImg-removebg-preview.png"
 export default function PageMainTitle({title, description}){
     return(
-      <section className="mainSection container flex">
+      <section className="pageMainSection container flex">
         <div className="sectionTitle flex">
           <div className="title">
             <h1 className="flex">{title}</h1>
