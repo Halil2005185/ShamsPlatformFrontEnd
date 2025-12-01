@@ -39,10 +39,6 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   font-family: var(--font-primary);
   background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
@@ -84,27 +80,28 @@ a {
 /* --------------------------------------------- */
 
 /* Small Screens */
- @media (min-width: 576px) {
-.container{
- width: 540px; 
-}
+@media (min-width: 576px) {
+  .container {
+    width: 540px;
+  }
 }
 /* Medium Screens */
- @media (min-width: 768px){ 
-.container{ 
-width: 750px
-}} 
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
 /* Large Screens */
 
-@media (min-width: 992px){ 
-.container{ 
-width: 970px; 
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
 }
 
-} 
-
-/* Extra Large Screens */ 
-@media (min-width: 1200px){ 
-.container { 
-width: 1170px; 
-} }
+/* Extra Large Screens */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
