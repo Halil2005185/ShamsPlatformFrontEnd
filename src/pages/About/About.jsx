@@ -13,7 +13,6 @@ import aboutMadesign from "../../../public/aboutMadesign2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
-import img from "../../../public/handsome-guy.jpg"
 import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
 import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
 import { useEffect } from "react";
@@ -53,7 +52,9 @@ function PricingCard({ title, price, features }) {
         ))}
       </ul>
 
-      <button className="pricingBtn">اشتري الآن</button>
+      <Link to="/courses">
+        <button className="pricingBtn">اشتري الآن</button>
+      </Link>
     </div>
   );
 }
@@ -209,10 +210,10 @@ function About() {
               <h2>أسعارنا وخططنا</h2>
             </div>
           </div>
-
-          <div className="loadMoreBtn">
+          
+          <Link to="/courses" className="loadMoreBtn">
             <button>تحميل المزيد</button>
-          </div>
+          </Link>
         </div>
         <div className="priceCards container flex">
           <PricingCard
@@ -268,9 +269,9 @@ function About() {
             </div>
           </div>
 
-          <div className="loadMoreBtn">
+          <Link to="/pages/team" className="loadMoreBtn">
             <button>تحميل المزيد</button>
-          </div>
+          </Link>
         </div>
 
         <div className="aboutGroupMembers">

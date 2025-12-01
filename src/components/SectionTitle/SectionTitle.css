@@ -34,3 +34,15 @@
   line-height: 1.7;
   color: #9aa0a7;
 }
+.sectionTitleWrapper{
+    margin-top: 70px;
+  }
+
+/*جوال كبير  */
+
+@media (max-width: 768px) {
+.sectionTitleWrapper{
+    margin-top: 100px;
+  }
+ 
+}
