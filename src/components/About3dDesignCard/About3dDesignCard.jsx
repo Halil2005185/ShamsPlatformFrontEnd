@@ -1,5 +1,7 @@
 import "./About3dDesignCard.css"
 import threeDCardImg from "../../../public/3dCard-removebg-preview.png"
+import { Link } from "react-router-dom";
+
 export default function About3dDesignCard(){
     return(
         <>
@@ -18,9 +20,9 @@ export default function About3dDesignCard(){
                     <p>لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيان كومودو ليجولا</p>
                   </div>
       
-                  <div className="contactUs">
+                  <Link to="/contact" className="contactUs">
                     <button>تواصل معنا</button>
-                  </div>
+                  </Link>
               </div>
               <div className="sectionImg">
                 <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDLastImg"/>
