@@ -10,8 +10,8 @@ import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
 import CourseDetails from "./pages/courses/Courses.jsx";
 import Footer from "./components/footer/footer";
-import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/InformationAboutTheWeb.jsx";
-
+import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
+import ScrollToTop from "./pages/ScrollToTop/ScrollToTop.jsx";
 function App() {
   return (
     <>
@@ -33,6 +33,7 @@ function App() {
           element={<InformationAboutTheWeb />}
         />
       </Routes>
+      <ScrollToTop />
       <Footer />
     </>
   );
