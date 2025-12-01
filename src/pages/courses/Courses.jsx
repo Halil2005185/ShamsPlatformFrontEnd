@@ -16,7 +16,7 @@ export default function Courses() {
             />
         
    {/*section title  component*/}
-       <SectionTitle
+       <SectionTitle 
         subTitle="ميزات الدورات"
         mainTitle="أفضل الدورات المتاحة لك"
         description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
