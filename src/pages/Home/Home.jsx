@@ -18,9 +18,9 @@ function Our_lis({ imgs, our_titel, our_p, classNamess }) {
   useEffect(() => {
     window.scrollTo({
       top: 0,
-      behavior: "instant"
-    })
-  }, [])
+      behavior: "instant",
+    });
+  }, []);
   return (
     <div className="our_list">
       <ul>
