@@ -1,15 +1,12 @@
 import "../Subscribe/Subscribe.css"
-import designImg4 from "../../../public/subscribeCardBackImg4.png"
-import designImg1 from "../../../public/subscribeCardBackImg1.png"
-import designImg from "../../../public/subscribeCardBackImg.png"
-import designImg3 from "../../../public/subscribeCardBackImg3.png"
+import threeDCardImg from "../../../public/3dCard-removebg-preview.png"
+
 export default function Subscribe(){
     return (
         <>
             <section className="subscribeSection container flex">
-              <div className="subscribeSectionImg flex">
-                <img src={designImg} alt="design img" id="subscribeOne"/>
-                <img src={designImg1} alt="design img" id="subscribeTwo"/>
+              <div className="sectionImg">
+                <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDFirstImg"/>
               </div>
                 <div className="subsucriptionCardContent">
                   <div className="smallTitle">
@@ -29,10 +26,9 @@ export default function Subscribe(){
                     <button type="submit">اشترِك</button>
                 </div>
                 </div>
-                <div className="subscribeSectionImg flex">
-                <img src={designImg3} alt="design img" id="subscribeThree"/>
-                <img src={designImg4} alt="design img" id="subscribeFour"/>
-              </div>
+                <div className="sectionImg">
+                  <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDLastImg"/>
+                </div>
             </section>
         </>
     )
