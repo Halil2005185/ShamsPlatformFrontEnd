@@ -9,7 +9,7 @@ import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
 import Sadaqah from "./pages/Sadaqah/Sadaqah.jsx"
-import CourseDetails from "./pages/courses/Courses.jsx";
+import CourseDetails from "./pages/CourseDetails/CourseDetails.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
@@ -26,7 +26,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
          <Route path="/Sadaqah" element={<Sadaqah />} />
-        <Route path="/course-details" element={<CourseDetails />} />
+        <Route path="/CourseDetails/:id" element={<CourseDetails />} />
         <Route path="/pages/Blog/BlogCard/:id" element={<InformationAboutTheWeb />} />
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />}></Route>

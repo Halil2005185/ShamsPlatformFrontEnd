@@ -45,6 +45,7 @@ function Card({ imageSrc, price, rating, title, description, link }) {
         </div>
       </div>
     </div>
+
   );
 }
 
