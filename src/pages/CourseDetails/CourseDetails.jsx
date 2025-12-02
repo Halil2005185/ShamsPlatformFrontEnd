@@ -27,6 +27,7 @@ let course = courses[id]
 
 return(
     <div className="course-details">
+         <img src="/shared-course-image.jpg" alt="صورة ثابتة" className="fixed-image" />
       <h1>{course.title}</h1>
       <p>{course.description}</p>
     </div>
