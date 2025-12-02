@@ -34,50 +34,50 @@ export default function Courses() {
           imageSrc="/courses-image3.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title="HTML"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/html"
+          link="/courses/html"
         />
         <Card
           imageSrc="/courses-image2.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title="CSS"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/css"
+          link="/courses/css"
         />
         <Card
           imageSrc="/courses-image1.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title="javascript"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/js"
+          link="/courses/javascript"
         />
 
         <Card
           imageSrc="/courses-image4.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title="csharp"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/csharp"
+          link="/courses/csharp"
         />
         <Card
           imageSrc="/courses-image5.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title= "physics"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/tailwind"
+          link="/courses/physics"
         />
         <Card
           imageSrc="/courses-image6.jpg"
           price="72.00"
           rating={4}
-          title="كرت الدورات"
+          title= "mechanics"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/CourseDetails/Algorithms"
+          link="/courses/mechanics"
         />
       </div>
       {/*Subscribe component */}

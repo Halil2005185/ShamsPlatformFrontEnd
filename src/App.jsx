@@ -25,8 +25,8 @@ function App() {
         <Route path="/pages/Blog" element={<Blog />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
-         <Route path="/Sadaqah" element={<Sadaqah />} />
-        <Route path="/CourseDetails/:id" element={<CourseDetails />} />
+        <Route path="/Sadaqah" element={<Sadaqah />} />
+        <Route path="/courses/:id" element={<CourseDetails />} />
         <Route path="/pages/Blog/BlogCard/:id" element={<InformationAboutTheWeb />} />
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />}></Route>
