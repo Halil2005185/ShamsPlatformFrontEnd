@@ -41,7 +41,7 @@ function Header() {
         <div className="links">
           <ul className="flex">
 
-            {/* روابط عادية */}
+            {/* روابط عادية من الـ navLinks */}
             {navLinks.map((link) => (
               <li key={link.path}>
                 <Link
@@ -76,8 +76,17 @@ function Header() {
                 <Link className="menu-list" to="/singlePost">
                   مقال واحد
                 </Link>
-
               </div>
+            </li>
+
+            {/* صدقة جارية */}
+            <li>
+              <Link
+                to="/sadaqah"
+                className={isActive("/sadaqah") ? "active" : ""}
+              >
+                صدقة جارية
+              </Link>
             </li>
 
             {/* تواصل معنا */}
@@ -89,6 +98,7 @@ function Header() {
                 تواصل معنا
               </Link>
             </li>
+
           </ul>
         </div>
 

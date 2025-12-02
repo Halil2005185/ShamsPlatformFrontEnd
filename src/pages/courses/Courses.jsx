@@ -36,7 +36,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/html"
         />
         <Card
           imageSrc="/courses-image2.jpg"
@@ -44,7 +44,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/css"
         />
         <Card
           imageSrc="/courses-image1.jpg"
@@ -52,7 +52,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/js"
         />
 
         <Card
@@ -61,7 +61,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/csharp"
         />
         <Card
           imageSrc="/courses-image5.jpg"
@@ -69,7 +69,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/tailwind"
         />
         <Card
           imageSrc="/courses-image6.jpg"
@@ -77,7 +77,7 @@ export default function Courses() {
           rating={4}
           title="كرت الدورات"
           description="لوريم إيبسوم نص تجريبي لتجربة الكرت."
-          link="/courses/1"
+          link="/CourseDetails/Algorithms"
         />
       </div>
       {/*Subscribe component */}
