@@ -147,7 +147,6 @@ function Team() {
                 <p className="sta-p">ممارسة إبداعية</p>
             </div>
         </div>
-        
         <div className="Testimonial">
             <div className="Testimonial-left">
                 <p className="Testimonial-p1">شهادة العملاء</p>

@@ -7,7 +7,6 @@ import { useState } from "react";
 import { FaPlus, FaMinus } from "react-icons/fa";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Blogcard from "../../components/Blogs/BlogCard";
-
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
@@ -15,50 +14,6 @@ const Blog_cardd = [
   { id: 1, img: img1, title: "عنوان المقال 1", text: "هذا نص تعريفي قصير..." },
   { id: 2, img: img2, title: "عنوان المقال 2", text: "هذا نص تعريفي قصير..." },
   { id: 3, img: img3, title: "عنوان المقال 3", text: "هذا نص تعريفي قصير..." },
-];
-const TotalPersonRate = [
-  {
-    id: 1,
-    img,
-    title: "Client",
-    name: "Halil",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 2,
-    img,
-    title: "Client",
-    name: "Arwa",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 3,
-    img,
-    title: "Client",
-    name: "Sami",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 4,
-    img,
-    title: "Client",
-    name: "Lujain",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 5,
-    img,
-    title: "Client",
-    name: "sheyma",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 6,
-    img,
-    title: "Client",
-    name: "maha",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
 ];
 
 function FAQ_card({ card_text, card_body }) {
@@ -142,38 +97,6 @@ export default function FAQ() {
         <Link className="button-style" to="/Contact">
           تواصل معنا
         </Link>
-      </div>
-      <div className="Testimonial">
-        <div className="Testimonial-left">
-          <p className="Testimonial-p1">شهادة العملاء</p>
-          <p className="Testimonial-p2">رأي عملائنا</p>
-          <p className="Testimonial-p3">
-            خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-          </p>
-          <Link className="ReadMore" to={"/"}>
-            اقرأ المزيد
-          </Link>
-        </div>
-        <div className="Testimonial-right">
-          <Swiper
-            className="my-swiper"
-            slidesPerView="auto"
-            spaceBetween={25}
-            loop={true}
-            freeMode={true}
-          >
-            {TotalPersonRate.map((person) => (
-              <SwiperSlide key={person.id}>
-                <PersonRate
-                  img={person.img}
-                  name={person.name}
-                  text={person.text}
-                  title={person.title}
-                />
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </div>
       </div>
       <div className="bolg_header_text">
         <SectionTitle

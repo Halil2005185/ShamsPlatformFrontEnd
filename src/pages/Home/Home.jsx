@@ -12,6 +12,56 @@ import { FaRunning } from "react-icons/fa";
 import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
+import { Swiper, SwiperSlide } from "swiper/react"
+import img from "../../../public/handsome-guy.jpg"
+import PersonRate from "../../components/Team/PersonRate"
+import "swiper/css"
+import "../Team/team.css"
+const TotalPersonRate = [
+  {
+    id: 1,
+    img,
+    title: "Client",
+    name: "Halil",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+  {
+    id: 2,
+    img,
+    title: "Client",
+    name: "Arwa",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+  {
+    id: 3,
+    img,
+    title: "Client",
+    name: "Sami",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+  {
+    id: 4,
+    img,
+    title: "Client",
+    name: "Lujain",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+  {
+    id: 5,
+    img,
+    title: "Client",
+    name: "sheyma",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+  {
+    id: 6,
+    img,
+    title: "Client",
+    name: "maha",
+    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+  },
+];
+
 function Our_lis({ imgs, our_titel, our_p, classNamess }) {
   return (
     <div className="our_list">
@@ -47,7 +97,7 @@ function Home() {
     <div className="g-home">
       <main className="container flex">
         <div className="main_img">
-          <img src="../../../public/Working-at-Office.png" alt="" />
+          <img src="/Working-at-Office.png" alt="" />
         </div>
         <div className="main_text">
           <p>معنا ل بناء مستقبل مشرق</p>
@@ -244,6 +294,39 @@ function Home() {
         mainTitle="أفضل الدورات المتاحة لك"
         description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
       />
+
+      <div className="Testimonial">
+        <div className="Testimonial-left">
+          <p className="Testimonial-p1">شهادة العملاء</p>
+          <p className="Testimonial-p2">رأي عملائنا</p>
+          <p className="Testimonial-p3">
+            خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+          </p>
+          <Link className="ReadMore" to={"/"}>
+            اقرأ المزيد
+          </Link>
+        </div>
+        <div className="Testimonial-right">
+          <Swiper
+            className="my-swiper"
+            slidesPerView="auto"
+            spaceBetween={25}
+            loop={true}
+            freeMode={true}
+          >
+            {TotalPersonRate.map((person) => (
+              <SwiperSlide key={person.id}>
+                <PersonRate
+                  img={person.img}
+                  name={person.name}
+                  text={person.text}
+                  title={person.title}
+                />
+              </SwiperSlide>
+            ))}
+          </Swiper>
+        </div>
+      </div>
     </div>
   );
 }
