@@ -1,30 +1,29 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaHeadset } from "react-icons/fa";
-import { useState, } from "react";
+import { useState, useEffect } from "react"; // أضفنا useEffect
 import Subscribe from "../../components/Subscribe/Subscribe";
+
 export default function Contact() {
   let [formInput, setFormInput] = useState({
-  Name: "",
-  Email: "",
-  YourSubject: "",
-  YourMessage: ""
-});
+    Name: "",
+    Email: "",
+    YourSubject: "",
+    YourMessage: ""
+  });
+
   let handelFormsubmit = (event) => {
-  event.preventDefault();
-  console.log(formInput);
-};
+    event.preventDefault();
+    console.log(formInput);
+  };
 
-<<<<<<< HEAD
-
-=======
-  //ScrollToTop
-useEffect(() => {
+  // ScrollToTop
+  useEffect(() => {
     window.scrollTo({
       top: 0,
       behavior: "instant"
-    })
-}, [])
->>>>>>> 52012f46ebbc76fc3ae61da3af0cf3cf9a2af6e2
+    });
+  }, []);
+
   return (
     <section className="Text-Contact-us">
       <div className="Text-of-contact">
@@ -44,6 +43,7 @@ useEffect(() => {
           <p>اتصل بنا</p>
           <span>98 74 912 539 90+</span>
         </div>
+
         <div className="Card-info">
           <FaMapMarkerAlt size={28} style={{ color: "var(--color-text-light)" }} />
           <p>موقعنا</p>
@@ -58,25 +58,30 @@ useEffect(() => {
               value={formInput.Name}
               onChange={(e) => setFormInput({ ...formInput, Name: e.target.value })}
               type="text"
-              placeholder="الاسم" />
+              placeholder="الاسم"
+            />
 
             <input
               value={formInput.Email}
               onChange={(e) => setFormInput({ ...formInput, Email: e.target.value })}
               type="text"
-              placeholder="الايميل" />
+              placeholder="الايميل"
+            />
 
             <input
               value={formInput.YourSubject}
               onChange={(e) => setFormInput({ ...formInput, YourSubject: e.target.value })}
               type="text"
-              placeholder="الموضوع" />
+              placeholder="الموضوع"
+            />
 
             <textarea
               value={formInput.YourMessage}
               onChange={(e) => setFormInput({ ...formInput, YourMessage: e.target.value })}
               placeholder="الرسالة"
-              rows="10"></textarea>
+              rows="10"
+            ></textarea>
+
             <input type="submit" value="إرسال" className="submit" />
           </div>
 
@@ -117,7 +122,6 @@ useEffect(() => {
             </div>
           </div>
 
-          {/* الصورة المثبتة داخل الفورم */}
           <div className="Contact-us-img">
             <img src="/photoOfContact.png" alt="صورة التواصل" />
           </div>

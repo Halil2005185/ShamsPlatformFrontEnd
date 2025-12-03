@@ -390,7 +390,7 @@ main .buttun:hover {
   margin-bottom: 100px;
   box-shadow: var(--box-shadow);
   border-radius: 26px;
-  background-color: var(--color-bg-box-border);
+  background-color: var(--color-bg-dark);
   padding: 50px;
   border: solid 0.5px rgba(173, 170, 170, 0.342);
 }
