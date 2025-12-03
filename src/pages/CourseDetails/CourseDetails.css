@@ -1,26 +1,33 @@
 .course-details {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
   min-height: 120vh;
   margin-top: 60px;
 }
+
 .courseDetails-title h1 {
-  background: linear-gradient(45deg, #ac01ff, #1dcffc); 
+  background: linear-gradient(45deg, #ac01ff, #1dcffc);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
 .course-details .right-col {
   flex: 1;
+  order: 1;
 }
+
 .right-col .courseDetails-description {
   max-width: 90%;
 }
+
 .course-info-box {
   margin-top: 25px;
   display: flex;
   flex-direction: column;
   gap: 15px;
 }
+
 .course-info-box .line-one,
 .course-info-box .line-two {
   display: flex;
@@ -28,15 +35,18 @@
   flex-wrap: wrap;
   gap: 25px;
 }
+
 .course-info-box .item {
   display: flex;
   align-items: center;
   gap: 6px;
   font-size: 17px;
 }
-.item .icon-star{
+
+.item .icon-star {
   color: #edb60a;
 }
+
 .course-info-box .Text-color {
   color: var(--e-global-color-text);
   font-size: 13px;
@@ -56,10 +66,9 @@
   box-sizing: border-box;
   padding: 0 50px 20px;
   border-radius: 30px;
-  background-color: var(--color-bg-dark);
-  box-shadow: var(--box-shadow);
-}
-.left-col div {
+  background-color: #4348591c;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  order: 0;
 }
 
 .left-col .course-img {
@@ -77,11 +86,12 @@
   font-weight: bold;
   line-height: 10px;
   height: 70px;
-  color:  var( --color-text-light);
+  color: var(--color-text-light);
 }
-.left-col .get-course span{
+.left-col .get-course span {
   color: var(--e-global-color-text);
 }
+
 .left-col .course-details-buttons {
   justify-content: center;
   gap: 10px;
@@ -92,21 +102,33 @@
 .course-details-buttons div {
   min-width: 50%;
 }
+
 .course-details-buttons div button {
   border-radius: 10px;
   min-width: 100%;
   padding: 10px;
   font-size: 1rem;
   border: none;
-  color: var(--color-text-muted );
+  transition: 1s;
+  color: var(--color-text-muted);
 }
+
+.course-details-buttons div button:hover {
+  transform: scale(1.02);
+}
+
 .course-details-buttons div:first-child button {
-  background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
+  background: linear-gradient(45deg, #ac01ff, #1dcffc) border-box;
   color: white;
 }
+
+.course-details-buttons div:first-child button:hover {
+  background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
+}
+
 .course-details-buttons div:last-child button {
   border: 1px solid var(--color-text-muted);
- background-color: var(--color-bg-dark);
+  background-color: var(--color-bg-dark);
 }
 
 .course-details .listItems p {
@@ -146,4 +168,31 @@
   border: 1px solid var(--color-text-muted);
   background-color: var(--color-bg-dark);
   outline: none;
+}
+
+@media (min-width: 576px) {
+  .course-details {
+    min-width: 90%;
+    align-items: center;
+  }
+  .course-details .left-col {
+    width: 90%;
+  }
+}
+
+@media (min-width: 920px) {
+  .course-details {
+    width: 90%;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .course-details .left-col {
+    order: 1;
+    max-width: 50%;
+  }
+
+  .course-details .right-col {
+    order: 0;
+  }
 }

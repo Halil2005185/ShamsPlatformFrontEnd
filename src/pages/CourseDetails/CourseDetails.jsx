@@ -232,39 +232,37 @@ return(
         <div className="courseDetails-description">
           <span className="course-description">{course.description}</span>
         </div>
-        
-
      
-<div className="course-info-box">
+        <div className="course-info-box">
 
-  {/* السطر الأول */}
-  <div className="line-one">
-    <div className="item">
-      <FaStar className="icon-star" />
-      <span>4.9</span>
-      <span className=" Text-color">(المراجعات)</span>
-    </div>
+          {/* السطر الأول */}
+          <div className="line-one">
+            <div className="item">
+              <FaStar className="icon-star" />
+              <span>4.9</span>
+              <span className=" Text-color">(المراجعات)</span>
+            </div>
 
-    <div className="item">
-      < AiOutlineUsergroupAdd className="icon" />
-      <span>5200+</span>
-      <span className=" Text-color">اعضاء</span>
-    </div>
-  </div>
+            <div className="item">
+              < AiOutlineUsergroupAdd className="icon" />
+              <span>5200+</span>
+              <span className=" Text-color">اعضاء</span>
+            </div>
+          </div>
 
-  {/* السطر الثاني */}
-  <div className="line-two">
-    <div className="item">
-      <FaCheck className="icon" />
-      <span className="Text-color">لا حاجة لخبرة سابقة</span>
-    </div>
+          {/* السطر الثاني */}
+          <div className="line-two">
+            <div className="item">
+              <FaCheck className="icon" />
+              <span className="Text-color">لا حاجة لخبرة سابقة</span>
+            </div>
 
-    <div className="item">
-      <FaClock className="icon" />
-      <span className="Text-color ">4 أسابيع • بوتيرة ذاتية</span>
-    </div>
-  </div>
-</div>
+            <div className="item">
+              <FaClock className="icon" />
+              <span className="Text-color ">4 أسابيع • بوتيرة ذاتية</span>
+            </div>
+          </div>
+        </div>
 
 
        </div>
