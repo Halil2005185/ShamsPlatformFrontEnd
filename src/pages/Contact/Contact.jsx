@@ -8,11 +8,7 @@ export default function Contact() {
     Name: "",
     Email: "",
     YourSubject: "",
-<<<<<<< HEAD
     YourMessage: ""
-=======
-    YourMessage: "",
->>>>>>> 11fed0e
   });
 
   let handelFormsubmit = (event) => {
@@ -20,20 +16,12 @@ export default function Contact() {
     console.log(formInput);
   };
 
-<<<<<<< HEAD
-  // ScrollToTop
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "instant"
-=======
-  //ScrollToTop
+
 
   useEffect(() => {
     window.scrollTo({
       top: 0,
       behavior: "instant",
->>>>>>> 11fed0e
     });
   }, []);
 
