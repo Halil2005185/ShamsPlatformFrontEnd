@@ -1,5 +1,8 @@
 import "./CourseDetails.css";
 import { useParams } from "react-router-dom"
+import { FaCheck } from "react-icons/fa";
+import { FaArrowLeft } from "react-icons/fa";
+import { AiOutlineUsergroupAdd } from "react-icons/ai";
 
 import courseImg from "../../../public/courseImg.png"
 
@@ -9,10 +12,10 @@ export default function CourseDetails() {
 let courses ={
   id: "html",
   title: "دورة HTML",
-  description: "تعلم أساسيات بناء صفحات الويب باستخدام HTML.",
+  description: "تعلم أساسيات بناء مواقع الويب من الصفر عبر HTML. ستتعرف على البنية الصحيحة للصفحات، العناصر الدلالية، وإدارة المحتوى بشكل منظم. خلال الدورة ستقوم ببناء صفحات كاملة خطوة بخطوة، مع تطبيقات عملية على النماذج والجداول والوسائط. بنهاية الدورة ستكون قادراً على إنشاء صفحات متوافقة مع محركات البحث وقابلة للتطوير.",
   image: courseImg,
   price: "$49",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "إتقان العناصر الدلالية وتنظيم هيكل الصفحة.",
     "التعامل مع النماذج وإضافة حقول الإدخال والتحقق الأساسي.",
@@ -32,15 +35,16 @@ let courses ={
       "المصممون الذين يريدون فهم البنية الأساسية للصفحات.",
       "أي شخص يسعى لتأسيس قاعدة متينة في تطوير الويب."
     ]
-  },
+  }
+,
 
   css:{
   id: "css",
   title: "دورة CSS",
-  description: "أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة.",
+  description: "أضف الجمال والاحترافية إلى صفحاتك عبر تعلم CSS بطرق بسيطة ومتدرجة. تبدأ الدورة بأساسيات التنسيق ثم تنتقل بك إلى تقنيات متقدمة مثل Flexbox وGrid. ستقوم ببناء صفحات متجاوبة تعمل على جميع الأجهزة مع تطبيقات عملية على الألوان، التأثيرات، والمسافات. كل درس مبني على الذي قبله لضمان فهم عميق وسهل للتصميم.",
   image: courseImg,
   price: "$59",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "تعلم أنظمة التخطيط الحديثة (Flexbox وGrid).",
     "إنشاء تصميمات متجاوبة تناسب جميع الأجهزة.",
@@ -62,13 +66,14 @@ let courses ={
     ]
   }
 },
+
 js: {
   id: "javascript",
   title: "دورة JavaScript",
-  description: "حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript.",
+  description: "حوّل صفحاتك من ثابتة إلى تفاعلية عبر منهج عملي لتعلم JavaScript. نبدأ بالأساسيات مثل المتغيرات والدوال، ثم ننتقل تدريجياً للتعامل مع DOM وبناء وظائف حقيقية. ستقوم بإنشاء مشاريع صغيرة في كل مرحلة، مما يعزز الفهم ويجعلك تتعلم من خلال التجربة. الدورة تأخذك من مبتدئ إلى قادر على بناء صفحات ديناميكية بالكامل.",
   image: courseImg,
   price: "$69",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "إتقان أساسيات اللغة مثل المتغيرات والدوال.",
     "التحكم في واجهة المستخدم عبر DOM والأحداث.",
@@ -93,10 +98,10 @@ js: {
 csharp: {
   id: "csharp",
   title: "دورة C#",
-  description: "تعلم لغة C# لبناء تطبيقات قوية ومتعددة الاستخدامات.",
+  description: "تعلم لغة C# بطريقة واضحة تعتمد على التطبيق العملي منذ اليوم الأول. تبدأ الدورة بالأساسيات وتنتقل بك تدريجياً إلى مبادئ البرمجة الكائنية (OOP) وبناء مشاريع حقيقية. ستعمل على مهام متنوعة تشمل التعامل مع البيانات، التحكم في التدفق، واستخدام LINQ. بنهاية الدورة ستكون قادرًا على إنشاء برامج قوية وتنظيم كودك بشكل احترافي.",
   image: courseImg,
   price: "$79",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "فهم البنية الأساسية للغة C#.",
     "إتقان مفاهيم البرمجة الكائنية (OOP).",
@@ -121,10 +126,10 @@ csharp: {
 physics:{
   id: "physics",
   title: "دورة الفيزياء",
-  description: "اكتشف القوانين التي تحكم الحركة والطاقة والقوى.",
+  description: "اكتشف عالم الفيزياء بطريقة سهلة ومنهجية تساعدك على فهم الحركة والقوى والطاقة. تعتمد الدورة على الشرح المبسط ثم التطبيق من خلال مسائل تدريبية ومشاريع قصيرة. نستخدم الرسوم البيانية والأمثلة الواقعية لتوضيح الأفكار المعقدة وتسهيل الاستيعاب. الهدف هو تحويل الفيزياء من مادة صعبة إلى علم ممتع وسهل الفهم.",
   image: courseImg,
   price: "$39",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "وصول كامل إلى جميع المحاضرات.",
     "واجبات ومسائل تدريبية مع حلول.",
@@ -149,10 +154,10 @@ physics:{
 mechanics: {
   id: "mechanics",
   title: "دورة الميكانيك",
-  description: "افهم كيف تتحرك الأجسام وتتوازن القوى عبر الميكانيك الكلاسيكي.",
+  description: "تعلم أساسيات الميكانيك بشكل عملي يبدأ بالسكونيات ثم ينتقل إلى الديناميكيات. الدورة تقدم شروحات واضحة مدعومة بأمثلة هندسية واقعية، مع تطبيقات فورية لكل قانون تتعلمه. ستتدرّب على تحليل القوى، التوازن، الحركة، والدوران عبر مسائل عملية ومشاريع قصيرة. أسلوب الدورة يجعل المفاهيم المعقدة بسيطة ومباشرة.",
   image: courseImg,
   price: "$59",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "واجبات عملية على مسائل السكونيات والديناميكيات.",
     "مشاريع جماعية لحل مشاكل هندسية.",
@@ -176,10 +181,10 @@ mechanics: {
   figma: {
   id: "figma",
   title: "دورة Figma",
-  description: "صمم واجهات مستخدم احترافية من الفكرة إلى النموذج التفاعلي.",
+  description: "صمّم واجهات مستخدم احترافية خطوة بخطوة باستخدام Figma. نبدأ بتعلم الأدوات الأساسية ثم ننتقل إلى بناء مكونات وأطر عمل قابلة لإعادة الاستخدام. ستعمل على مشاريع تصميم حقيقية تشمل تطبيقات كاملة وصفحات متعددة. الدورة تركّز على التفكير التصميمي وتنظيم العمل وإنشاء نماذج تفاعلية عالية الجودة.",
   image: courseImg,
   price: "$69",
-  paymentType: "One Time Payment",
+  paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "واجبات عملية على تصميم واجهات.",
     "مشاريع جماعية لتصميم تطبيقات كاملة.",
@@ -203,74 +208,6 @@ mechanics: {
 }}
 };
 
-
-// css:{
-//     title: "دورة CSS",
-//     description: "تعلم تنسيق صفحات الويب باستخدام CSS.",
-//     image: courseImg,
-//     price: "$49",
-//     paymentTimes: "One Time Payment",
-//     whatYouWillGet :{
-//       "تعلم أنظمة التخطيط الحديثة (Flexbox وGrid).",
-//       "إنشاء تصميمات متجاوبة تناسب جميع الأجهزة.",
-//       "تحسين النصوص والألوان والمسافات والتأثيرات البصرية.",
-//       "أنماط جاهزة لعناصر شائعة مثل القوائم والبطاقات والنوافذ المنبثقة.",
-//       "نصائح لتحسين الأداء وسهولة الصيانة."
-//     },
-//     overView : "إذا كان HTML هو الهيكل، فإن CSS هو الألوان والحياة. في هذه الدورة ستتعلم كيف تجعل صفحاتك أكثر جاذبية باستخدام أنماط التصميم الحديثة. سنغطي أساسيات التنسيق، أنظمة التخطيط مثل Flexbox وGrid، تصميم متجاوب يعمل على مختلف الأجهزة، بالإضافة إلى تحسين النصوص والألوان والتأثيرات البصرية. ستتعلم أيضًا كيفية بناء أنظمة تصميم متكاملة وقابلة لإعادة الاستخدام، مما يمنحك القدرة على إنشاء واجهات احترافية بسرعة وكفاءة."
-// },
-// js:{
-//     title: "دورة JavaScript",
-//     description: "تعلم برمجة صفحات الويب باستخدام JavaScript.",
-//     image: courseImg,
-//     price: "$49",
-//     paymentTimes: "One Time Payment",
-//     whatYouWillGet :{
-//       "أساسيات اللغة: المتغيرات، الدوال، الكائنات والمصفوفات.",
-//       "التحكم في واجهة المستخدم عبر DOM والأحداث.",
-//       "التعامل مع البيانات باستخدام Fetch وPromises.",
-//       "كتابة كود منظم وقابل لإعادة الاستخدام.",
-//       "مشاريع صغيرة عملية لتطبيق المفاهيم."
-//     },
-//     overView: "JavaScript هي لغة التفاعل في الويب، ومن دونها تبقى الصفحات ساكنة. في هذه الدورة ستتعلم كيف تضيف الحيوية لمواقعك عبر التحكم في عناصر الصفحة، التعامل مع الأحداث، وإضافة وظائف ديناميكية. سنغطي أساسيات اللغة، البرمجة غير المتزامنة (Async)، التعامل مع واجهات برمجية (APIs)، وبناء تطبيقات صغيرة عملية. ستكتسب القدرة على تحويل الأفكار إلى وظائف حقيقية، مما يجعلك قادرًا على تطوير مواقع وتطبيقات ويب متكاملة."
-// },
-// cSharp:{
-//     title: "دورة c#",
-//     description: "تعلم برمجة صفحات الويب باستخدام c#.",
-//     image: courseImg,
-//     price: "$49",
-//     paymentTimes: "One Time Payment",
-//     whatYouWillGet :{
-//         "فهم البنية الأساسية للغة C#.",
-//         "إتقان مفاهيم البرمجة الكائنية (Classes, Interfaces, Inheritance).",
-//         "التعامل مع المجموعات وLINQ للاستعلام عن البيانات.",
-//         "إدارة الأخطاء وكتابة كود آمن.",
-//         "مشاريع عملية مثل أدوات Console أو تطبيقات سطح المكتب."
-//     },
-//     overView : "C# هي لغة قوية ومتعددة الاستخدامات، تُستخدم في تطوير تطبيقات سطح المكتب، الويب، وحتى الألعاب عبر Unity. في هذه الدورة ستتعلم أساسيات اللغة، البرمجة الكائنية (OOP)، التعامل مع البيانات باستخدام LINQ، وإدارة الأخطاء. سنركز على كيفية كتابة كود منظم وقابل للتوسع، مع تطبيقات عملية مثل أدوات Console وتطبيقات سطح المكتب. هذه الدورة تمثل مدخلًا مثاليًا لعالم البرمجة الاحترافية باستخدام تقنيات مايكروسوفت."
-// },
-// js:{
-//     title: "دورة الميكانيك",
-//     description: "تعلم برمجة صفحات الويب باستخدام mechanic.",
-//     image: courseImg,
-//     price: "$49",
-//     paymentTimes: "One Time Payment",
-//     whatYouWillGet :{
-
-//     }
-// },
-// js:{
-//     title: "دورة c++",
-//     description: "تعلم برمجة صفحات الويب باستخدام ++c.",
-//     image: "/courses-image1.jpg",
-//     price: "$49",
-//     paymentTimes: "One Time Payment",
-//     whatYouWillGet :{
-
-//     }
-// },
-// };
-
 let course = courses[id]
   if (!course){
     return <p></p>
@@ -278,69 +215,74 @@ let course = courses[id]
 
 return(
     <div className="course-details container flex">
-      
-
       <div className="right-col">
+       <div className="left-side-header">
+        <div className="courseDetails-title">
+          <h1>{course.title}</h1>
+        </div>
+        <div className="courseDetails-description">
+          <span className="course-description">{course.description}</span>
+        </div>
+        
+       </div>
+       <div className="left-side-overview">
+        <h2>نظرة عامة على الدورة</h2>
+        <div className="overview-container flex">
+          <div className="what-you-learn">
+            <h3>ما سوف تتعلمه</h3>
+            <div className="listItems">
+              {course.overview.whatYouWillLearn.map((item, index) => (
+                <p key={index} className="flex"> <FaCheck className="icon" />  {item}</p>
+              ))}
+            </div>
+          </div>
+          <div className="who-this-course-for">
+            <h3>لمن هذه الدورة؟</h3>
+            <div className="listItems">
+              {course.overview.whoIsThisFor.map((item, index) => (
+                <p key={index} className="flex"> <AiOutlineUsergroupAdd className="icon" size={20}/>  {item}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+       </div>
+      </div>
+
+       <div className="left-col">
         <div className="course-img">
           <img src={courseImg} alt="course img" />
         </div>
 
         <div className="get-course">
-          <div className="price">
+          <div className="courseDetails-price flex">
             <p>{course.price}</p>
           </div>
-          <div className="course-details-buttons">
+          <div className="course-details-buttons flex">
             <div className="add-to-cart">
-              <button>Add To Cart</button>
+              <button>أضف إلى السلة</button>
             </div>
             <div className="enroll-now">
-              <button>Enroll Now</button>
+              <button>سجل الآن</button>
             </div>
           </div>
 
           <div className="what-you-get">
-            <h3>What Youl'll Get</h3>
+            <h3>ما ستحصل عليه</h3>
             <div className="listItems">
               {course.whatYouWillGet.map((item, index) =>(
-                <p key={index}>{item} </p>
+                <p key={index} className="flex"> <FaArrowLeft className="icon"  size={20}/> {item} </p>
               ))}
             </div>
           </div>
 
-          <div className="use-coupon">
-              <button>Redeem</button>
-
-              <input type="text" className="write-coupon"/>
-          </div>
-        </div>
-      </div>
-      <div className="left-col">
-       <div className="left-side-header">
-         <h1>{course.title}</h1>
-        <span className="course-description">{course.description}</span>
-        
-       </div>
-       <div className="left-side-overview">
-        <h2>Course Overview</h2>
-        <div className="overview-container">
-          <div className="what-you-learn">
-            <h3>What you'll Learn</h3>
-            <div className="listItems">
-              {course.overview.whatYouWillLearn.map((item, index) => (
-                <p key={index}>{item}</p>
-              ))}
-            </div>
-          </div>
-          <div className="who-this-course-for">
-            <h3>Who This Course is For</h3>
-            <div className="listItems">
-              {course.overview.whoIsThisFor.map((item, index) => (
-                <p key={index}>{item}</p>
-              ))}
+          <div className="use-coupon flex">
+            <h4>استخدم القسيمة</h4>
+            <div className="coupon-input flex">
+              <input type="text" className="write-coupon" placeholder="أدخل القسيمة"/>
+              <button>استرداد</button>
             </div>
           </div>
         </div>
-       </div>
       </div>
     </div>
   );
