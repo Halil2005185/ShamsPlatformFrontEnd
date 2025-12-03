@@ -66,7 +66,7 @@ let courses ={
     ]
   }
 },
-
+  
 js: {
   id: "javascript",
   title: "دورة JavaScript",
