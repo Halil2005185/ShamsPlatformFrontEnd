@@ -13,10 +13,8 @@ import aboutMadesign from "../../../public/aboutMadesign2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
-import img from "../../../public/handsome-guy.jpg"
 import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
 import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
-
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
 import { FaAngleLeft } from "react-icons/fa";
@@ -25,6 +23,7 @@ import { FaAngleLeft } from "react-icons/fa";
 function PricingCard({ title, price, features }) {
   // Split price and period for styling
   const [amount, period] = price.split("/");
+
 
   return (
     <div className="pricingCard flex">
@@ -45,45 +44,47 @@ function PricingCard({ title, price, features }) {
         ))}
       </ul>
 
-      <button className="pricingBtn">اشتري الآن</button>
+      <Link to="/courses">
+        <button className="pricingBtn">اشتري الآن</button>
+      </Link>
     </div>
   );
 }
 
 function About() {
-    const whatWeDoCards = [
-      {
-        id: 1,
-        img: whatWedo1,
-        alt: "who are we card img",
-        title: "من نحن",
-        description: [
-          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-        ],
-        link: ""
-      },
-      {
-        id: 2,
-        img: whatWedo2,
-        alt: "our vision card img",
-        title: "رؤيتنا",
-        description: [          
-          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-        ],
-        link: ""
-      },
-      {
-        id: 3,
-        img: whatWedo3,
-        alt: "our mission card img",
-        title: "مهمتنا",
-        description: [          
-          "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-        ],
-        link: ""
-      }
-    ];
-    
+  const whatWeDoCards = [
+    {
+      id: 1,
+      img: whatWedo1,
+      alt: "who are we card img",
+      title: "من نحن",
+      description: [
+        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+      ],
+      link: ""
+    },
+    {
+      id: 2,
+      img: whatWedo2,
+      alt: "our vision card img",
+      title: "رؤيتنا",
+      description: [
+        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+      ],
+      link: ""
+    },
+    {
+      id: 3,
+      img: whatWedo3,
+      alt: "our mission card img",
+      title: "مهمتنا",
+      description: [
+        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
+      ],
+      link: ""
+    }
+  ];
+
 
   const GroubMb = [
     { id: 2, img: teamGirlProfile3, title: "Halil", text: "Software Eng" },
@@ -113,7 +114,7 @@ function About() {
           <div className="sectionDescription">
             <p>
               لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيان
-              كومودو ليجولا 
+              كومودو ليجولا
             </p>
           </div>
           <div className="progressItem">
@@ -162,31 +163,31 @@ function About() {
         </div>
 
         <div className="sectionCards flex container">
-            {whatWeDoCards.map((card) =>(
-              <div className="cardContainer flex">
-                <div className="cardImg">
-                  <img src={card.img} alt={card.alt} />
-                </div>
-
-                <div className="cardFeatureName">
-                  <h2>{card.title}</h2>
-                </div>
-                          
-                <div className="cardSub">
-                  {card.description.map((line, index) => (
-                    <p key={index}>{line}</p>
-                  ))}
-                </div>
-
-                <div className="readMoreLink flex">
-                  <Link to={card.link} className="flex">
-                    <p>اقرأ المزيد</p>
-                    <FaArrowLeft />
-                  </Link>
-                </div>
+          {whatWeDoCards.map((card) => (
+            <div className="cardContainer flex">
+              <div className="cardImg">
+                <img src={card.img} alt={card.alt} />
               </div>
-            ))}
-          </div>     
+
+              <div className="cardFeatureName">
+                <h2>{card.title}</h2>
+              </div>
+
+              <div className="cardSub">
+                {card.description.map((line, index) => (
+                  <p key={index}>{line}</p>
+                ))}
+              </div>
+
+              <div className="readMoreLink flex">
+                <Link to={card.link} className="flex">
+                  <p>اقرأ المزيد</p>
+                  <FaArrowLeft />
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
       </section>
 
       <PartnerCompanies />
@@ -194,7 +195,7 @@ function About() {
 
       <section className="pricingSection">
         <div className="sectionHeader container flex">
-          
+
           <div className="headerText flex">
             <div className="smallTitle"><span>عرض خاص</span></div>
             <div className="sectionMainTitle">
@@ -202,9 +203,9 @@ function About() {
             </div>
           </div>
           
-          <div className="loadMoreBtn">
+          <Link to="/courses" className="loadMoreBtn">
             <button>تحميل المزيد</button>
-          </div>
+          </Link>
         </div>
         <div className="priceCards container flex">
           <PricingCard
@@ -232,7 +233,7 @@ function About() {
               "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
             ]}
           />
-           <PricingCard
+          <PricingCard
             btnClass="odd"
             title="فضة"
             price="$79.99/شهر"
@@ -249,23 +250,23 @@ function About() {
 
       <About3dDesignCard />
 
-     
-     <div className="ourTeam container">
-             <div className="sectionHeader container flex">
-          
+
+      <div className="ourTeam container">
+        <div className="sectionHeader container flex">
+
           <div className="headerText flex">
             <div className="smallTitle"><span>فريقنا</span></div>
             <div className="sectionMainTitle">
               <h2>الالتقاء بفريق الخبراء</h2>
             </div>
           </div>
-          
-          <div className="loadMoreBtn">
+
+          <Link to="/pages/team" className="loadMoreBtn">
             <button>تحميل المزيد</button>
-          </div>
+          </Link>
         </div>
 
-      <div className="aboutGroupMembers">
+        <div className="aboutGroupMembers">
           {GroubMb.map((person) => (
             <GroupMemberCard
               key={person.id}
@@ -275,12 +276,10 @@ function About() {
             />
           ))}
         </div>
-     </div>
-      
+      </div>
+
       <Subscribe />
     </>
-  );}
-
-
-
+  );
+}
 export default About;

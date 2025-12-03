@@ -1,4 +1,4 @@
-import { useState ,useEffect } from "react"
+import { useState } from "react"
 import { Link } from "react-router-dom"
 import img from "../../../public/handsome-guy.jpg"
 import GroupMembers from "../../components/Team/GroupMemberCard"
@@ -32,13 +32,8 @@ function Team() {
     const [Money, SetMoney] = useState(100)
     const [ExpertTeam, SetExpertTeam] = useState(80)
     const [CreativePractice, SetCreativePractice] = useState(280)
+    //ScrollToTop
 
-    useEffect(() => {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        })
-    }, [])
 
     // useEffect(() => {
     //     const target = 128

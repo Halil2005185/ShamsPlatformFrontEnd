@@ -11,20 +11,23 @@ header {
 }
 
 .logo {
-  width: 25%;
+  width: 20%;
   justify-content: flex-start !important;
 }
+
 .links {
-  width: 50%;
-  margin-right: 50px;
-  margin-left: 50px;
+  width: 55%;
+  margin-right: 30px;
+  margin-left: 30px;
 }
+
 .links ul li a {
   font-weight: 500;
   font-size: 16px;
   transition: all 0.7s;
   position: relative;
 }
+
 .links ul li a.active {
   background: linear-gradient(to right, #1dcffc, #ac01ff);
   -webkit-background-clip: text;
@@ -32,6 +35,7 @@ header {
   background-clip: text;
   font-weight: 600;
 }
+
 .links ul li a.active::after {
   content: "";
   position: absolute;
@@ -42,27 +46,31 @@ header {
   background: linear-gradient(to right, #1dcffc, #ac01ff);
   border-radius: 2px;
 }
+
 .links ul li:hover a,
 .links ul li:hover .arrow-icon,
 .links ul .drawan .menu-list:hover {
   color: var(--color-text-muted);
 }
+
 .serch {
   width: 25%;
   gap: 40px;
   justify-content: flex-end !important;
 }
+
 .arrow-icon {
   margin-right: 10px;
   opacity: 0.8;
   font-size: 16px;
   transition: all 0.7s;
-
   color: var(--color-text-light);
 }
+
 .search-icon {
   font-size: 19px;
 }
+
 .try-free-box {
   border-radius: 16px;
   padding: 1px;
@@ -104,11 +112,13 @@ header {
   z-index: 100;
   min-width: 200px;
 }
+
 .drawan .menu .menu-list {
   padding: 16px 30px 16px 20px;
   color: var(--color-text-light);
   transition: all 0.3s;
 }
+
 .drawan .menu .menu-list.active {
   background: linear-gradient(to right, #1dcffc15, #ac01ff15);
   font-weight: 600;
@@ -119,18 +129,17 @@ header {
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+
 .menu {
   position: absolute;
   background: white;
   padding: 10px 0;
   border-radius: 8px;
-
   opacity: 0;
   transform: translateY(10px);
   max-height: 0;
   overflow: hidden;
   pointer-events: none;
-
   transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.4s ease;
 }
 
@@ -140,6 +149,7 @@ header {
   max-height: 300px;
   pointer-events: auto;
 }
+
 .mobile-menu {
   display: flex;
   align-items: center;
@@ -152,9 +162,11 @@ header {
   border-radius: 12px;
   transition: all 1s;
 }
+
 .mobile-menu:hover {
   background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%);
 }
+
 @media (max-width: 1200px) {
   .links {
     display: none;
@@ -167,6 +179,7 @@ header {
     justify-content: flex-start !important;
   }
 }
+
 @media (min-width: 1200px) {
   .mobile-menu {
     display: none;
