@@ -28,6 +28,7 @@
 .description {
   max-width: 600px;
   margin: 0 auto;
+  margin-bottom: 22px;
   text-align: center;
   font-size: 17px;
   font-weight: 300;

@@ -1,4 +1,4 @@
-import { FaArrowRight } from "react-icons/fa";
+import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 
 function BlogCard({ img, title, text }) {
@@ -11,8 +11,8 @@ function BlogCard({ img, title, text }) {
         <p className="BlogCard-p2">{title}</p>  
         <p className="BlogCard-p3">{text}</p>
         <div className="BlogDiv2">
-            <FaArrowRight className="ArrowIcon" />
             <p className="BlogCard-p4">اقرأ المزيد</p>
+            <FaArrowLeft className="ArrowIcon" />
         </div>
     </div>
 }
