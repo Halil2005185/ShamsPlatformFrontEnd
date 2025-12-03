@@ -1,6 +1,6 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaHeadset } from "react-icons/fa";
-import { useState, useEffect } from "react";
+import { useState, } from "react";
 import Subscribe from "../../components/Subscribe/Subscribe";
 export default function Contact() {
   let [formInput, setFormInput] = useState({
@@ -14,6 +14,9 @@ export default function Contact() {
   console.log(formInput);
 };
 
+<<<<<<< HEAD
+
+=======
   //ScrollToTop
 useEffect(() => {
     window.scrollTo({
@@ -21,6 +24,7 @@ useEffect(() => {
       behavior: "instant"
     })
 }, [])
+>>>>>>> 52012f46ebbc76fc3ae61da3af0cf3cf9a2af6e2
   return (
     <section className="Text-Contact-us">
       <div className="Text-of-contact">

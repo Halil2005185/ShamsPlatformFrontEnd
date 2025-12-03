@@ -12,15 +12,7 @@ import { FaRunning } from "react-icons/fa";
 import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
-import { useEffect } from "react";
 function Our_lis({ imgs, our_titel, our_p, classNamess }) {
-  //ScrollToTop
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "instant"
-    })
-  }, [])
   return (
     <div className="our_list">
       <ul>

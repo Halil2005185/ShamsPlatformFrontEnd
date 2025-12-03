@@ -4,6 +4,9 @@ import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import Card from "../../components/Card/card.jsx";
+<<<<<<< HEAD
+export default function Courses() {
+=======
 import { useEffect } from "react";
 
 export default function Courses() {
@@ -66,6 +69,7 @@ export default function Courses() {
       link: "/courses/mechanics",
     },
   ];
+>>>>>>> 52012f46ebbc76fc3ae61da3af0cf3cf9a2af6e2
 
   return (
     <main className="coursesPage">
