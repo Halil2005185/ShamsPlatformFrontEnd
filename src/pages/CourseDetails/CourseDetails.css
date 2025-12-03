@@ -92,43 +92,29 @@
   color: var(--e-global-color-text);
 }
 
-.left-col .course-details-buttons {
-  justify-content: center;
+.left-col .enroll-now {
   gap: 10px;
-  min-width: 90%;
+  max-width: 50%;
   padding-top: 20px;
 }
 
-.course-details-buttons div {
-  min-width: 50%;
+.enroll-now {
 }
 
-.course-details-buttons div button {
+.enroll-now button {
   border-radius: 10px;
   min-width: 100%;
   padding: 10px;
   font-size: 1rem;
   border: none;
   transition: 1s;
-  color: var(--color-text-muted);
-}
-
-.course-details-buttons div button:hover {
-  transform: scale(1.02);
-}
-
-.course-details-buttons div:first-child button {
   background: linear-gradient(45deg, #ac01ff, #1dcffc) border-box;
   color: white;
 }
 
-.course-details-buttons div:first-child button:hover {
+.enroll-now button:hover {
+  transform: scale(1.02);
   background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
-}
-
-.course-details-buttons div:last-child button {
-  border: 1px solid var(--color-text-muted);
-  background-color: var(--color-bg-dark);
 }
 
 .course-details .listItems p {

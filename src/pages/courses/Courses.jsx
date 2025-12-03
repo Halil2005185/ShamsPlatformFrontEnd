@@ -18,7 +18,7 @@ export default function Courses() {
   const courses = [
     {
       imageSrc: "/courses-image3.jpg",
-      price: "72.00",
+      price: "$49",
       rating: 4,
       title: "HTML",
       description: "تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط.",
@@ -26,7 +26,7 @@ export default function Courses() {
     },
     {
       imageSrc: "/courses-image2.jpg",
-      price: "72.00",
+      price: "$59",
       rating: 4,
       title: "CSS",
       description: "أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة.",
@@ -35,7 +35,7 @@ export default function Courses() {
     
     {
       imageSrc: "/courses-image1.jpg",
-      price: "72.00",
+      price: "69.00",
       rating: 4,
       title: "JavaScript",
       description: "حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل.",
@@ -43,7 +43,7 @@ export default function Courses() {
     },
     {
       imageSrc: "/courses-image4.jpg",
-      price: "72.00",
+      price: "79.00",
       rating: 4,
       title: "C#",
       description: "تعلم لغة C# لبناء تطبيقات قوية ومتعددة الاستخدامات عبر منهج عملي متدرج. تبدأ الدورة بأساسيات اللغة، ثم تنتقل إلى مفاهيم البرمجة الكائنية OOP وإدارة البيانات باستخدام LINQ. ستعمل على مشاريع تطبيقية تشمل أدوات Console وتطبيقات سطح المكتب، مع تعلم كيفية كتابة كود منظم وقابل للتوسع بطريقة احترافية.",
@@ -51,7 +51,7 @@ export default function Courses() {
     },
     {
       imageSrc: "/courses-image5.jpg",
-      price: "72.00",
+      price: "39.00",
       rating: 4,
       title: "Figma",
       description: "صمّم واجهات مستخدم احترافية خطوة بخطوة باستخدام Figma. نبدأ بتعلم الأدوات الأساسية ثم ننتقل إلى بناء مكونات وأطر عمل قابلة لإعادة الاستخدام.",
@@ -59,7 +59,7 @@ export default function Courses() {
     },
     {
       imageSrc: "/courses-image6.jpg",
-      price: "72.00",
+      price: "69.00",
       rating: 4,
       title: "Mechanics",
       description: "افهم كيف تتحرك الأجسام وتتوازن القوى عبر الميكانيك الكلاسيكي بطريقة منهجية وعملية. تبدأ الدورة بالأساسيات مثل السكونيات، ثم تنتقل إلى الديناميكيات وقوانين الحركة والدوران. ",
