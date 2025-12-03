@@ -1,0 +1,117 @@
+.course-details {
+  align-items: flex-start;
+  min-height: 120vh;
+  border: 1px solid red;
+}
+
+.course-details .right-col {
+  flex: 1;
+}
+
+.right-col .courseDetails-description {
+  max-width: 90%;
+}
+
+.overview-container {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.course-details .left-col {
+  width: fit-content;
+  height: fit-content;
+  position: relative;
+  top: 50px;
+  left: 50px;
+  box-sizing: border-box;
+  padding: 0 20px 20px;
+  border-radius: 30px;
+  background-color: rgb(232, 232, 232);
+  color: black;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.left-col div {
+}
+
+.left-col .course-img {
+  margin: 0 auto;
+  max-width: 60%;
+  height: fit-content;
+}
+
+.left-col .course-img img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.left-col .courseDetails-price {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 10px;
+  height: 50px;
+}
+
+.left-col .course-details-buttons {
+  justify-content: center;
+  gap: 5px;
+  min-width: 90%;
+}
+
+.course-details-buttons div {
+  min-width: 50%;
+}
+.course-details-buttons div button {
+  border-radius: 10px;
+  min-width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+}
+.course-details-buttons div:first-child button {
+  background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
+  color: white;
+}
+.course-details-buttons div:last-child button {
+  border: 1px solid var(--color-text-muted);
+}
+
+.course-details .listItems p {
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+}
+
+.use-coupon {
+  height: 60px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.use-coupon .coupon-input {
+  gap: 5px;
+  height: 35px;
+  padding: 2px;
+  border: 1px solid red;
+  width: 100%;
+}
+
+.use-coupon .coupon-input button {
+  width: 30%;
+  height: inherit;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
+}
+
+.use-coupon .coupon-input input {
+  flex: 1;
+  height: inherit;
+  padding-right: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--color-text-muted);
+}

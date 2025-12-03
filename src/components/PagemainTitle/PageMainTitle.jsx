@@ -1,5 +1,4 @@
 import "./PageMainTitle.css"
-import coursesHeroImage from "../../../public/courses-heroImage2.png"
 import courseHeroImg from "../../../public/courseHeroImg-removebg-preview.png"
 export default function PageMainTitle({title, description}){
     return(

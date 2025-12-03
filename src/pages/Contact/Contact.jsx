@@ -4,17 +4,27 @@ import { useState, } from "react";
 import Subscribe from "../../components/Subscribe/Subscribe";
 export default function Contact() {
   let [formInput, setFormInput] = useState({
-    Name: "",
-    Email: "",
-    YourSubject: "",
-    YourMessage: ""
-  });
+  Name: "",
+  Email: "",
+  YourSubject: "",
+  YourMessage: ""
+});
   let handelFormsubmit = (event) => {
-    event.preventDefault();
-    console.log(formInput);
-  };
+  event.preventDefault();
+  console.log(formInput);
+};
 
+<<<<<<< HEAD
 
+=======
+  //ScrollToTop
+useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      behavior: "instant"
+    })
+}, [])
+>>>>>>> 52012f46ebbc76fc3ae61da3af0cf3cf9a2af6e2
   return (
     <section className="Text-Contact-us">
       <div className="Text-of-contact">

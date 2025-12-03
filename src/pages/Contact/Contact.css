@@ -177,7 +177,8 @@ body {
 .Contact-us-img {
   position: absolute;
   bottom: -30px;
-  right: 240px;
+  right: 30%;
+  transform: translateX(2%);
   width: 100%;
 }
 .Contact-us-img img {
