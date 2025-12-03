@@ -14,13 +14,7 @@ export default function Contact() {
   console.log(formInput);
 };
 
-  //ScrollToTop
-useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "instant"
-    })
-}, [])
+
   return (
     <section className="Text-Contact-us">
       <div className="Text-of-contact">

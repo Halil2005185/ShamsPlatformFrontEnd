@@ -5,9 +5,8 @@ import { FaArrowLeft } from "react-icons/fa";
 import {FaStar} from "react-icons/fa";
 import{FaClock} from "react-icons/fa";
 import { AiOutlineUsergroupAdd } from "react-icons/ai";
-
-
 import courseImg from "../../../public/courseImg.png"
+import Subscribe from "../../components/Subscribe/Subscribe";
 
 export default function CourseDetails() {
   let {id} = useParams();
@@ -235,7 +234,6 @@ return(
      
         <div className="course-info-box">
 
-          {/* السطر الأول */}
           <div className="line-one">
             <div className="item">
               <FaStar className="icon-star" />
@@ -250,7 +248,6 @@ return(
             </div>
           </div>
 
-          {/* السطر الثاني */}
           <div className="line-two">
             <div className="item">
               <FaCheck className="icon" />
@@ -293,7 +290,7 @@ return(
         <div className="course-img">
           <img src={courseImg} alt="course img" />
         </div>
-
+ 
         <div className="get-course">
           <div className="courseDetails-price flex">
             <p>{course.price}</p>
