@@ -5,15 +5,8 @@ import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import Card from "../../components/Card/card.jsx";
-import { useEffect } from "react";
 export default function Courses() {
-  //ScrollToTOp
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "instant"
-    })
-  }, [])
+
   return (
     <main className="coursesPage">
       {/*page main title */}

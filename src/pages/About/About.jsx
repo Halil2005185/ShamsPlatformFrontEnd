@@ -16,7 +16,6 @@ import whatWedo3 from "../../../public/whatWedo3.png";
 import img from "../../../public/handsome-guy.jpg"
 import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
 import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { FaArrowLeft } from "react-icons/fa";
 import { FaAngleLeft } from "react-icons/fa";
@@ -26,13 +25,6 @@ function PricingCard({ title, price, features }) {
   // Split price and period for styling
   const [amount, period] = price.split("/");
 
-  //ScrollToTop
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "instant"
-    })
-  }, [])
 
   return (
     <div className="pricingCard flex">

@@ -244,6 +244,10 @@
   .Halil .Testimonial .Testimonial-left {
     width: 100%;
     text-align: center;
+    line-height: 25px;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore {
+    margin: 0 auto;
   }
 }
 @media (min-width: 780px) {

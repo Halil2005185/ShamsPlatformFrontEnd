@@ -7,7 +7,6 @@ import img4 from "../../../public/printers-text-white-color.jpg"
 import img5 from "../../../public/empty-office.jpg"
 import img6 from "../../../public/architectural-technical.jpg"
 import { Link } from "react-router-dom"
-import { useEffect } from "react"
 const BlogsCard = [
     { id: 1, img: img1, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
     { id: 2, img: img2, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
@@ -18,12 +17,8 @@ const BlogsCard = [
 ]
 
 function Blog() {
-    useEffect(() => {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        })
-    }, [])
+
+
     return <div className="cnt">
         <div className="up-part">
             <p className="up-part-p1">مدوّنتنا</p>
