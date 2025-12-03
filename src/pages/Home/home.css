@@ -20,7 +20,7 @@ main {
 
 .main_text p:first-child {
   font-size: 23px;
-  background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
+  background: linear-gradient(50deg, #3201b8 0%, #00b4ff 100%);
   background-clip: text;
   -webkit-background-clip: text;
   display: inline-block;

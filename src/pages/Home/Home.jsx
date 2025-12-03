@@ -50,7 +50,7 @@ function Home() {
           <img src="../../../public/Working-at-Office.png" alt="" />
         </div>
         <div className="main_text">
-          <p>اصنع تصميمًا مثاليًا</p>
+          <p>معنا ل بناء مستقبل مشرق</p>
           <h3>
             دعونا نتعلم <span> التصميم 3D </span> بسرعة وبطريقة إبداعية
           </h3>

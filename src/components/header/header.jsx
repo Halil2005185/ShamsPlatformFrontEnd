@@ -29,18 +29,20 @@ function Header() {
   return (
     <header>
       <div className="container flex">
-
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src="./headerlogo.png" alt="logo" className="img" />
+            <img
+              src="/public/headerlogo.png"
+              alt="logo"
+              className="img"
+            />
           </Link>
         </div>
 
         {/* Links */}
         <div className="links">
           <ul className="flex">
-
             {/* روابط عادية */}
             {navLinks.map((link) => (
               <li key={link.path}>
@@ -67,7 +69,7 @@ function Header() {
                 <Link className="menu-list" to="/pages/Team">
                   الفريق
                 </Link>
-                <Link className="menu-list" to="/faq">
+                <Link className="menu-list" to="/pages/FAQ">
                   الأسئلة الشائعة
                 </Link>
                 <Link className="menu-list" to="/pages/Blog">
@@ -76,7 +78,6 @@ function Header() {
                 <Link className="menu-list" to="/singlePost">
                   مقال واحد
                 </Link>
-
               </div>
             </li>
 
@@ -115,7 +116,6 @@ function Header() {
             <FaBars />
           </div>
         </div>
-
       </div>
     </header>
   );
