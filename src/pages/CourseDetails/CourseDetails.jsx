@@ -7,6 +7,7 @@ export default function CourseDetails() {
   let {id} = useParams();
 
 let courses ={
+ html:{
   id: "html",
   title: "دورة HTML",
   description: "تعلم أساسيات بناء صفحات الويب باستخدام HTML.",
@@ -32,8 +33,8 @@ let courses ={
       "المصممون الذين يريدون فهم البنية الأساسية للصفحات.",
       "أي شخص يسعى لتأسيس قاعدة متينة في تطوير الويب."
     ]
+ }
   },
-
   css:{
   id: "css",
   title: "دورة CSS",
@@ -62,7 +63,7 @@ let courses ={
     ]
   }
 },
-js: {
+javascript: {
   id: "javascript",
   title: "دورة JavaScript",
   description: "حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript.",
