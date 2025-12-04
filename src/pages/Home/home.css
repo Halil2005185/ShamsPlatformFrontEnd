@@ -124,7 +124,7 @@ main .buttun:hover {
 
 /* 3d-curses */
 .d3-curses {
-  margin-bottom: 50px;
+  margin-bottom: 95px;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -384,13 +384,12 @@ main .buttun:hover {
 /* elementor-section */
 
 .elementor-section {
-
   flex-wrap: wrap;
   margin-top: 100px;
   margin-bottom: 100px;
   box-shadow: var(--box-shadow);
   border-radius: 26px;
-  background-color: var(--color-bg-box-border);
+  background-color: var(--color-bg-dark);
   padding: 50px;
   border: solid 0.5px rgba(173, 170, 170, 0.342);
 }

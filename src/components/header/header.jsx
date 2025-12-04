@@ -4,6 +4,7 @@ import "./header.css";
 import "../../styles/global.css";
 import { FaSearch, FaChevronDown, FaBars } from "react-icons/fa";
 import { navLinks } from "../../constants/Navlinks";
+import { MdClose } from "react-icons/md";
 
 function Header() {
   const [activeMenu, setActiveMenu] = useState(null);
@@ -25,6 +26,17 @@ function Header() {
     if (path === "/") return location.pathname === "/";
     return location.pathname === path || location.pathname.startsWith(path);
   };
+  const [openMenu, setOpenMenu] = useState(false);
+
+  const toggleMenu = () => {
+    setOpenMenu(!openMenu);
+  };
+  // داخل الـ Header function
+  const [openDropdown, setOpenDropdown] = useState(false);
+
+  const toggleDropdown = () => {
+    setOpenDropdown(!openDropdown);
+  };
 
   return (
     <header>
@@ -32,11 +44,7 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img
-              src="/public/headerlogo.png"
-              alt="logo"
-              className="img"
-            />
+            <img src="/public/headerlogo.png" alt="logo" className="img" />
           </Link>
         </div>
 
@@ -69,7 +77,6 @@ function Header() {
 
               <div className={`menu ${activeMenu === "courses" ? "show" : ""}`}>
                 <Link className="menu-list" to="/pages/Team">
-                
                   الفريق
                 </Link>
                 <Link className="menu-list" to="/pages/FAQ">
@@ -103,7 +110,6 @@ function Header() {
                 تواصل معنا
               </Link>
             </li>
-
           </ul>
         </div>
 
@@ -126,13 +132,97 @@ function Header() {
 
         {/* Mobile Menu */}
         <div>
-          <div className="mobile-menu">
-            <FaBars />
+          <div className="mobile-menu" onClick={toggleMenu}>
+            <FaBars className="fabars" />
+          </div>
+
+          {/* mobile menu links */}
+          <div className={`side-menu ${openMenu ? "show" : ""}`}>
+            <div className="side-header">
+              <div className="logo">
+                <img src="/public/headerlogo.png" alt="logo" />
+              </div>
+              <div className="close-btn" onClick={toggleMenu}>
+                <MdClose className="MdClose"  />
+              </div>
+            </div>
+
+            <div className="side-links">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  className={`side-link ${isActive(link.path) ? "active" : ""}`}
+                  onClick={toggleMenu}
+                >
+                  {link.label}
+                </Link>
+              ))}
+
+              {/* Accordion Dropdown */}
+              <div className="side-dropdown">
+                <div className="dropdown-header" onClick={toggleDropdown}>
+                  <span className={openDropdown ? "active-text" : ""}>
+                    مسارات التعلم
+                  </span>
+                  <FaChevronDown
+                    className={`drop-icon ${openDropdown ? "rotate" : ""}`}
+                  />
+                </div>
+
+                <div className={`dropdown-menu ${openDropdown ? "show" : ""}`}>
+                  <Link
+                    to="/pages/Team"
+                    className="dropdown-item"
+                    onClick={toggleMenu}
+                  >
+                    الفريق
+                  </Link>
+                  <Link
+                    to="/pages/FAQ"
+                    className="dropdown-item"
+                    onClick={toggleMenu}
+                  >
+                    الأسئلة الشائعة
+                  </Link>
+                  <Link
+                    to="/pages/Blog"
+                    className="dropdown-item"
+                    onClick={toggleMenu}
+                  >
+                    مدونة
+                  </Link>
+                  <Link
+                    to="/singlePost"
+                    className="dropdown-item"
+                    onClick={toggleMenu}
+                  >
+                    مقال واحد
+                  </Link>
+                </div>
+              </div>
+
+              <Link
+                to="/sadaqah"
+                className={`side-link ${isActive("/sadaqah") ? "active" : ""}`}
+                onClick={toggleMenu}
+              >
+                صدقة جارية
+              </Link>
+
+              <Link
+                to="/contact"
+                className={`side-link ${isActive("/contact") ? "active" : ""}`}
+                onClick={toggleMenu}
+              >
+                تواصل معنا
+              </Link>
+            </div>
           </div>
         </div>
       </div>
     </header>
-  )
+  );
 }
 
 export default Header;
