@@ -44,7 +44,6 @@
   text-align: center;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
-
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
