@@ -152,10 +152,10 @@
 /* PersonRate */
 .Halil .Person {
   width: 350px;
-  height: 250px;
+  height: 280px;
   border-radius: 10px;
   background-color: var(--color-bg-dark);
-  padding: 10px 30px 30px 30px;
+  padding: 10px 30px 0 30px;
   margin: 0;
   flex-shrink: 0;
   box-shadow: 5px 5px 10px 0px #1b1e27c2;
@@ -207,6 +207,14 @@
   border-radius: 10px;
 }
 
+.swipe-hint {
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: var(--font-primary);
+  margin: 0 auto;
+  display: none;
+}
+
 @media (max-width: 600px) {
   .Halil .Members {
     grid-template-columns: 1fr;
@@ -237,6 +245,9 @@
 @media (max-width: 779px) {
   .Halil .GroupMemberImg {
     max-width: 500px;
+  }
+  .swipe-hint {
+    display: block;
   }
   .Halil .Testimonial {
     flex-direction: column;

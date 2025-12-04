@@ -1,4 +1,6 @@
 import { useState } from "react"
+import "swiper/css/free-mode";
+import "swiper/css/pagination";
 import { Link } from "react-router-dom"
 import img from "../../../public/handsome-guy.jpg"
 import GroupMembers from "../../components/Team/GroupMemberCard"
@@ -7,6 +9,7 @@ import "swiper/css"
 import "../Team/Team.css"
 import PersonRate from "../../components/Team/PersonRate"
 import Subscribe from "../../components/Subscribe/Subscribe"
+import { FreeMode, Pagination } from "swiper/modules"
 
 function Team() {
     const GroubMb = [
@@ -157,7 +160,9 @@ function Team() {
                     slidesPerView="auto"
                     spaceBetween={25}
                     loop={true}
+                    modules={[FreeMode, Pagination]}
                     freeMode={true}
+                    pagination={{ clickable: true }}
                 >
                     {TotalPersonRate.map(person => (
                         <SwiperSlide key={person.id}>
@@ -172,6 +177,7 @@ function Team() {
                 </Swiper>
             </div>
         </div>
+        <div className="swipe-hint">→ اسحب ←</div>
         <Subscribe></Subscribe>
     </div>
 }
