@@ -234,8 +234,6 @@ return(
         </div>
      
         <div className="course-info-box">
-
-          {/* السطر الأول */}
           <div className="line-one">
             <div className="item">
               <FaStar className="icon-star" />
@@ -250,7 +248,6 @@ return(
             </div>
           </div>
 
-          {/* السطر الثاني */}
           <div className="line-two">
             <div className="item">
               <FaCheck className="icon" />

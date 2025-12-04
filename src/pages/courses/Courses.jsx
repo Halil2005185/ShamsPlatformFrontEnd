@@ -4,7 +4,6 @@ import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
-
 import { useEffect } from "react";
 export default function Courses() {
   //ScrollToTOp
