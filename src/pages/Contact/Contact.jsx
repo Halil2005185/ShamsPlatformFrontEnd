@@ -16,6 +16,7 @@ export default function Contact() {
     console.log(formInput);
   };
 
+
   return (
     <section className="Text-Contact-us">
       <div className="Text-of-contact">
