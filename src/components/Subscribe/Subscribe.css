@@ -12,6 +12,13 @@
   border: 2px solid var(--color-bg-box-border);
 }
 
+.subscribeSection * {
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .subscribeSection .emailContainer {
   height: 50px;
   gap: 0px;
@@ -67,14 +74,13 @@ input::placeholder {
   min-height: auto;
   height: auto;
   flex-direction: column;
-  opacity: 0.6;
 }
 
 .subscribeSection .sectionImg img {
   min-height: auto;
   min-width: auto;
-  max-width: 15%;
-  opacity: 0.6;
+  min-width: 20%;
+  opacity: 0.4;
   position: absolute;
   display: none;
 }
@@ -84,20 +90,6 @@ input::placeholder {
     min-height: auto;
     max-height: none;
     height: auto;
-  }
-
-  .subscribeSection .sectionImg img {
-    min-height: auto;
-    min-width: auto;
-    max-width: 30%;
-  }
-}
-
-@media (min-width: 600px) {
-  .subscribeSection .sectionImg img {
-    min-height: auto;
-    min-width: auto;
-    max-width: 30%;
   }
 }
 
@@ -109,19 +101,19 @@ input::placeholder {
   .subscribeSection .sectionImg img {
     min-height: auto;
     min-width: auto;
-    max-width: 25%;
+    max-width: 35%;
   }
 
   .subscribeSection .sectionImg .subsucribeFirstImg {
-    top: -12%;
+    top: -5%;
     right: 0%;
     display: block;
   }
 
   .subscribeSection .sectionImg .subsucribeLastImg {
-    bottom: 5%;
-    right: 0%;
-    display: none;
+    top: -5%;
+    left: 0%;
+    display: block;
   }
 }
 
@@ -129,7 +121,6 @@ input::placeholder {
   .subscribeSection {
     max-height: 55vh;
     min-height: 45vh;
-    border: 1px solid red;
   }
 
   .subsucriptionCardContent {
@@ -158,32 +149,23 @@ input::placeholder {
   }
 
   .subscribeSection .sectionImg {
-    max-width: 30%;
-    max-height: 100%;
-    min-height: auto;
-    height: auto;
-    flex-direction: column;
     opacity: 0.6;
   }
 
   .subscribeSection .sectionImg img {
-    min-height: auto;
-    min-width: auto;
-    max-width: 20%;
-    opacity: 0.7;
+    max-width: 40%;
+    min-width: 30%;
     position: absolute;
   }
 
   .subscribeSection .sectionImg .subsucribeFirstImg {
     top: 0%;
-    right: 10%;
+    right: -5%;
     display: block;
-    border: 1px solid red !important;
   }
   .subscribeSection .sectionImg .subsucribeLastImg {
-    bottom: 0%;
-    left: 0% !important;
+    top: 0%;
+    left: -5%;
     display: block;
-    border: 1px solid purple !important;
   }
 }
