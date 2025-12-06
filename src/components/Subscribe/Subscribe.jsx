@@ -6,7 +6,7 @@ export default function Subscribe(){
         <>
             <section className="subscribeSection container flex">
               <div className="sectionImg">
-                <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDFirstImg"/>
+                <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeFirstImg"/>
               </div>
                 <div className="subsucriptionCardContent">
                   <div className="smallTitle">
@@ -27,7 +27,7 @@ export default function Subscribe(){
                 </div>
                 </div>
                 <div className="sectionImg">
-                  <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDLastImg"/>
+                  <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeLastImg" />
                 </div>
             </section>
         </>

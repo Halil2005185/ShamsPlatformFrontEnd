@@ -61,7 +61,7 @@ input::placeholder {
   );
 }
 
-.subscribeSectionImg {
+.subscribeSection .sectionImg {
   max-width: 30%;
   max-height: 100%;
   min-height: auto;
@@ -70,7 +70,7 @@ input::placeholder {
   opacity: 0.6;
 }
 
-.subscribeSectionImg img {
+.subscribeSection .sectionImg img {
   min-height: auto;
   min-width: auto;
   max-width: 15%;
@@ -79,15 +79,6 @@ input::placeholder {
   display: none;
 }
 
-.subscribeSectionImg #subscribeOne {
-  top: 0%;
-  right: 10%;
-  display: none;
-}
-
-.subscribeSectionImg #subscribeThree {
-  display: none;
-}
 @media (max-width: 570px) {
   .subscribeSection {
     min-height: auto;
@@ -95,52 +86,18 @@ input::placeholder {
     height: auto;
   }
 
-  .subscribeSectionImg img {
+  .subscribeSection .sectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 30%;
-  }
-
-  .subscribeSectionImg #subscribeOne {
-    top: -10%;
-    right: 5%;
-    display: block;
-  }
-  .subscribeSectionImg #subscribeTwo {
-    display: none;
-  }
-  .subscribeSectionImg #subscribeThree {
-    top: -8%;
-    left: 5%;
-    display: block;
-  }
-  .subscribeSectionImg #subscribeFour {
-    display: none;
   }
 }
 
 @media (min-width: 600px) {
-  .subscribeSectionImg img {
+  .subscribeSection .sectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 30%;
-  }
-
-  .subscribeSectionImg #subscribeOne {
-    top: -8%;
-    right: 5%;
-    display: block;
-  }
-  .subscribeSectionImg #subscribeTwo {
-    display: none;
-  }
-  .subscribeSectionImg #subscribeThree {
-    top: -5%;
-    left: 5%;
-    display: block;
-  }
-  .subscribeSectionImg #subscribeFour {
-    display: none;
   }
 }
 
@@ -149,31 +106,22 @@ input::placeholder {
     max-width: 70%;
   }
 
-  .subscribeSectionImg img {
+  .subscribeSection .sectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 25%;
   }
 
-  .subscribeSectionImg #subscribeOne {
+  .subscribeSection .sectionImg .subsucribeFirstImg {
     top: -12%;
     right: 0%;
     display: block;
   }
-  .subscribeSectionImg #subscribeTwo {
+
+  .subscribeSection .sectionImg .subsucribeLastImg {
     bottom: 5%;
     right: 0%;
     display: none;
-  }
-  .subscribeSectionImg #subscribeThree {
-    top: -10%;
-    left: 0%;
-    display: block;
-  }
-  .subscribeSectionImg #subscribeFour {
-    bottom: 25%;
-    left: 0%;
-    display: block;
   }
 }
 
@@ -181,6 +129,7 @@ input::placeholder {
   .subscribeSection {
     max-height: 55vh;
     min-height: 45vh;
+    border: 1px solid red;
   }
 
   .subsucriptionCardContent {
@@ -208,7 +157,7 @@ input::placeholder {
     height: 50px;
   }
 
-  .subscribeSectionImg {
+  .subscribeSection .sectionImg {
     max-width: 30%;
     max-height: 100%;
     min-height: auto;
@@ -217,32 +166,24 @@ input::placeholder {
     opacity: 0.6;
   }
 
-  .subscribeSectionImg img {
+  .subscribeSection .sectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 20%;
-    opacity: 0.6;
+    opacity: 0.7;
     position: absolute;
   }
 
-  .subscribeSectionImg #subscribeOne {
-    top: -10%;
+  .subscribeSection .sectionImg .subsucribeFirstImg {
+    top: 0%;
     right: 10%;
     display: block;
+    border: 1px solid red !important;
   }
-  .subscribeSectionImg #subscribeTwo {
-    bottom: -5%;
-    right: 0%;
+  .subscribeSection .sectionImg .subsucribeLastImg {
+    bottom: 0%;
+    left: 0% !important;
     display: block;
-  }
-  .subscribeSectionImg #subscribeThree {
-    top: -5%;
-    display: block;
-    left: 10%;
-  }
-  .subscribeSectionImg #subscribeFour {
-    bottom: 0;
-    left: 2%;
-    display: block;
+    border: 1px solid purple !important;
   }
 }
