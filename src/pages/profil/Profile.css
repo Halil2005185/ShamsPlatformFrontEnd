@@ -1,0 +1,66 @@
+.profil .profil_header {
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  border: solid 1px  #1dcffc;
+  justify-content: space-between;
+  background: linear-gradient(to left, #005d747e, #5a0186); /* تدرج للنص */
+
+  mask-image: linear-gradient(to right, transparent, black);
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black
+  ); /* للمتصفحات */
+  border-radius: 50px;
+}
+.profil .profil_header .profilimg {
+  width: 300px;
+  border-radius: 50%;
+}
+.user-card {
+  display: flex;
+  padding: 50px;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+}
+.user-card .user-box {
+  display: flex;
+
+  gap: 20px;
+}
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.user-info h2 {
+  margin-bottom: 5px;
+}
+.user-info .stats {
+  display: flex;
+  gap: 20px;
+}
+.avatar {
+  width: 100px;
+  margin: 3px;
+  border-radius: 50%;
+}
+
+.banner {
+  display: flex;
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+  border-radius: 50%;
+}
+
+.dashboard-sidebae {
+    width: 20%;
+    padding: 1px;
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+}
+.dashboard-sidebae .menu-item{
+    background-color:var(--color-bg-dark);
+}
+.dashboard-sidebae .menu-item ul li{
+    margin-bottom: 20px;
+}
