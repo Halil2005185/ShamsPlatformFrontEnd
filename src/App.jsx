@@ -24,7 +24,7 @@ function App() {
         <Route path="/pages/Team" element={<Team />} />
         <Route path="/pages/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
-        <Route path="/Profil" element={<Profil />} />
+        <Route path="/profile" element={<Profil />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/Sadaqah" element={<Sadaqah />} />
@@ -34,7 +34,7 @@ function App() {
           element={<InformationAboutTheWeb />}
         />
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
-        <Route path="*" element={<NotFoundPage />}></Route>
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
 
       <ScrollToTop />
