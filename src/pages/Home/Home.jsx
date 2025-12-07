@@ -87,6 +87,7 @@ function Our_lis({ imgs, our_titel, our_p, classNamess }) {
     </div>
   );
 }
+
 function Elementor({ namber, el_icon, eltext, color }) {
   return (
     <div className="num_box">
@@ -176,7 +177,6 @@ function Home() {
               المتخصصين في المجال."
             title="كورس React"
             imgSrc="/icon-6.png"
-            
           />
           <CourseCard
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
@@ -201,28 +201,28 @@ function Home() {
       />
       <div className="cardss container">
         <Card
-          imageSrc= "/courses-image3.jpg"
-          price= "49.00"
-          rating= "4"
-          title= "HTML"
-          description= "تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
-          link= "/courses/html"
+          imageSrc="/courses-image3.jpg"
+          price="49.00"
+          rating="4"
+          title="HTML"
+          description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
+          link="/courses/html"
         />
         <Card
-         imageSrc= "/courses-image2.jpg"
-          price= "59.00"
-          rating= "4"
-          title= "CSS"
-          description= "أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
-          link= "/courses/css"
+          imageSrc="/courses-image2.jpg"
+          price="59.00"
+          rating="4"
+          title="CSS"
+          description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
+          link="/courses/css"
         />
         <Card
-         imageSrc= "/courses-image1.jpg"
-          price= "69.00"
-          rating= "5"
-          title= "JavaScript"
-          description= "حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
-          link= "/courses/javascript"
+          imageSrc="/courses-image1.jpg"
+          price="69.00"
+          rating="5"
+          title="JavaScript"
+          description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
+          link="/courses/javascript"
         />
       </div>
       <div className="our_working container flex">
