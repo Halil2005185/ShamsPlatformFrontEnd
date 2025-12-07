@@ -16,7 +16,7 @@ function Footer() {
         <div className="footer_tob flex">
           <div className="footer_logo">
             <Link to="/">
-              <img src="./headerlogo.png" alt="footer_img" className="img" />
+              <img src="/public/headerlogo.png" alt="footer_img" className="img" />
             </Link>
           </div>
           <div className="footer_links ">
@@ -27,22 +27,18 @@ function Footer() {
                 </Link>
               </li>
               <li>
-                <Link className="Flinks" to="/">
+                <Link className="Flinks" to="/About">
                   حول
                 </Link>
               </li>
+        
               <li>
-                <Link className="Flinks" to="/">
-                  الخدمات
-                </Link>
-              </li>
-              <li>
-                <Link className="Flinks" to="/">
+                <Link className="Flinks" to="/pages/Blog">
                   الأخبار
                 </Link>
               </li>
               <li>
-                <Link className="Flinks" to="/">
+                <Link className="Flinks" to="/Contact">
                   للتواصل
                 </Link>
               </li>

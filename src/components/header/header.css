@@ -1,130 +1,130 @@
-header .img {
-  width: 80%;
+header .img { 
+  width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
 
 header {
-  padding: 20px 0;
-  width: 100%;
-  position: auto;
-  top: 0;
-  border-bottom: solid 1px var(--color-bg-box-border);
+  padding: 20px 0; /* مسافة فوق وتحت الهيدر */
+  width: 100%; /* الهيدر ياخد كامل عرض الصفحة */
+  position: auto; /* مو ثابت ولا مطلق */
+  top: 0; /* حاطه فوق الصفحة */
+  border-bottom: solid 1px var(--color-bg-box-border); /* خط تحت الهيدر */
 }
 
 .logo {
-  width: 20%;              
-  justify-content: flex-start !important;
+  width: 20%; /* مساحة اللوجو داخل الهيدر 20% */
+  justify-content: flex-start !important; /* يحط اللوجو على اليسار */
 }
 
 .links {
-  width: 55%;              
-  margin-right: 30px;       
-  margin-left: 30px;        
+  width: 55%; /* عرض روابط الهيدر */
+  margin-right: 30px; /* مسافة من اليمين */
+  margin-left: 30px; /* مسافة من اليسار */
 }
 
 .links ul li a {
-  font-weight: 500;
-  font-size: 16px;
-  transition: all 0.7s;
-  position: relative;
+  font-weight: 500; /* سمك الخط */
+  font-size: 16px; /* حجم الخط */
+  transition: all 0.7s; /* تأثير سلس لما يتغير */
+  position: relative; /* عشان نقدر نحط ::after بالنسبة له */
 }
 
 .links ul li a.active {
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
-  -webkit-background-clip: text;
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* تدرج لوني */
+  -webkit-background-clip: text; /* تأثير على نص */
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  font-weight: 600;
+  font-weight: 600; /* خط اثقل شوي للنص النشط */
 }
 
 .links ul li a.active::after {
-  content: "";
+  content: ""; /* خط صغير تحت الرابط النشط */
   position: absolute;
-  bottom: -8px;
+  bottom: -8px; /* بعيد شوي عن النص */
   left: 0;
   right: 0;
-  height: 2px;
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
-  border-radius: 2px;
+  height: 2px; /* سمك الخط */
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* نفس تدرج النص */
+  border-radius: 2px; /* حواف خط ناعم */
 }
 
 .links ul li:hover a,
 .links ul li:hover .arrow-icon,
 .links ul .drawan .menu-list:hover {
-  color: var(--color-text-muted);
+  color: var(--color-text-muted); /* لما تمرر الماوس يتغير اللون */
 }
 
 .serch {
-  width: 25%;
-  gap: 40px;
-  justify-content: flex-end !important;
+  width: 25%; /* مساحة البحث */
+  gap: 40px; /* مسافة بين العناصر جوه البحث */
+  justify-content: flex-end !important; /* يحطه على اليمين */
 }
 
 .arrow-icon {
-  margin-right: 10px;
-  opacity: 0.8;
-  font-size: 16px;
-  transition: all 0.7s;
-  color: var(--color-text-light);
+  margin-right: 10px; /* مسافة يمين الايقونة */
+  opacity: 0.8; /* شوية شفافية */
+  font-size: 16px; /* حجم الايقونة */
+  transition: all 0.7s; /* حركة سلسة */
+  color: var(--color-text-light); /* لون الايقونة */
 }
 
 .search-icon {
-  font-size: 19px;
+  font-size: 19px; /* حجم ايقونة البحث */
 }
 
 .try-free-box {
-  border-radius: 16px;
-  padding: 1px;
-  display: inline-block;
-  background: linear-gradient(to left, #1dcffc, #ac01ff);
-  box-shadow: var(--box-shadow);
-  transition: all 0.7s;
+  border-radius: 16px; /* حواف مدورة */
+  padding: 1px; /* مساحة داخلية صغيرة */
+  display: inline-block; /* زي الزر */
+  background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج للغلاف */
+  box-shadow: var(--box-shadow); /* ظل */
+  transition: all 0.7s; /* حركة سلسة */
 }
 
 .try-free-box .inner {
   display: inline-block;
-  background: var(--color-bg-dark);
-  border-radius: 16px;
-  padding: 16px 19px;
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  text-align: center;
+  background: var(--color-bg-dark); /* لون خلفية داخلي */
+  border-radius: 16px; /* نفس حواف الغلاف */
+  padding: 16px 19px; /* مساحة داخلية للكتابة */
+  color: white; /* لون النص */
+  text-decoration: none; /* بدون خط تحت النص */
+  font-weight: bold; /* خط سميك */
+  text-align: center; /* النص في النص */
 }
 
 .try-free-box:hover {
-  transform: scale(0.88);
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
+  transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
 
 .drawan {
-  position: relative;
+  position: relative; /* عشان القائمة المنسدلة تتحدد بالنسبة له */
 }
 
 .drawan .menu {
-  position: absolute;
-  display: flex;
+  position: absolute; /* يطلع فوق باقي العناصر */
+  display: flex; /* عرض العناصر عمودي */
   flex-direction: column;
-  top: 59px;
-  left: -3px;
-  background-color: var(--color-bg-dark);
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-  border-radius: 8px;
-  z-index: 100;
-  min-width: 200px;
+  top: 59px; /* بعيد شوي عن الهيدر */
+  left: -3px; /* شوي لليسار */
+  background-color: var(--color-bg-dark); /* لون خلفية القائمة */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* ظل */
+  border-radius: 8px; /* حواف ناعمة */
+  z-index: 100; /* فوق باقي العناصر */
+  min-width: 200px; /* أقل عرض */
 }
 
 .drawan .menu .menu-list {
-  padding: 16px 30px 16px 20px;
-  color: var(--color-text-light);
-  transition: all 0.3s;
+  padding: 16px 30px 16px 20px; /* مساحة داخلية للقائمة */
+  color: var(--color-text-light); /* لون النص */
+  transition: all 0.3s; /* حركة سلسة */
 }
 
 .drawan .menu .menu-list.active {
-  background: linear-gradient(to right, #1dcffc15, #ac01ff15);
-  font-weight: 600;
-  border-right: 3px solid;
+  background: linear-gradient(to right, #1dcffc15, #ac01ff15); /* تدرج شفاف */
+  font-weight: 600; /* خط أثقل */
+  border-right: 3px solid; /* خط على اليمين */
   border-image: linear-gradient(to bottom, #1dcffc, #ac01ff) 1;
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* تدرج للنص */
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -132,22 +132,22 @@ header {
 
 .menu {
   position: absolute;
-  background: white;
+  background: white; /* خلفية بيضاء */
   padding: 10px 0;
-  border-radius: 8px;
-  opacity: 0;
-  transform: translateY(10px);
-  max-height: 0;
-  overflow: hidden;
-  pointer-events: none;
-  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.4s ease;
+  border-radius: 8px; /* حواف */
+  opacity: 0; /* مخفي بالبداية */
+  transform: translateY(10px); /* محاذاة تحت شوي */
+  max-height: 0; /* ما يبين */
+  overflow: hidden; /* يخفي الزيادة */
+  pointer-events: none; /* ما ينفع تضغط عليه */
+  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.4s ease; /* حركة سلسة */
 }
 
 .menu.show {
-  opacity: 1;
-  transform: translateY(0px);
-  max-height: 300px;
-  pointer-events: auto;
+  opacity: 1; /* يبين */
+  transform: translateY(0px); /* يرجع مكانه الطبيعي */
+  max-height: 300px; /* أقصى ارتفاع */
+  pointer-events: auto; /* ينفع تضغط عليه */
 }
 
 .mobile-menu {
@@ -157,31 +157,191 @@ header {
   width: 100%;
   border-radius: 5px;
   padding: 12px 14px;
-  background-color: #ffffff00;
-  background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%);
+  background-color: #ffffff00; /* شفاف */
+  background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%); /* تدرج */
   border-radius: 12px;
   transition: all 1s;
 }
 
 .mobile-menu:hover {
-  background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%);
+  background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%); /* يغير اتجاه التدرج */
 }
 
 @media (max-width: 1200px) {
   .links {
-    display: none;
+    display: none; /* يختفي روابط الهيدر لو الشاشة صغيرة */
   }
   .container .serch {
-    display: none;
+    display: none; /* يختفي البحث */
   }
   .logo {
-    width: 50%;
-    justify-content: flex-start !important;
+    width: 50%; /* يوسع اللوجو */
+    justify-content: flex-start !important; /* على اليسار */
   }
 }
 
 @media (min-width: 1200px) {
   .mobile-menu {
-    display: none;
+    display: none; /* يختفي زر الموبايل لو الشاشة كبيرة */
   }
+}
+.side-header .logo img {
+  width: 80%; /* صورة اللوجو بالقائمة الجانبية */
+}
+
+.side-header .logo {
+  width: 80%; /* عرض اللوجو */
+  justify-content: flex-start !important; /* على اليسار */
+}
+
+/* القائمة الجانبية */
+.side-menu {
+  position: fixed; /* ثابت عالصفحة */
+  top: 0;
+  right: -300px; /* مخفية برا الشاشة */
+  width: 280px; /* عرضها */
+  height: 100%; /* طول الشاشة */
+  background: #151a2d; /* لون الخلفية */
+  padding: 25px; /* مسافة داخلية */
+  transition: 0.4s ease; /* حركة سلسة */
+  z-index: 9999; /* فوق كل شيء */
+}
+
+.side-menu.show {
+  right: 0; /* تظهر من اليمين */
+}
+
+/* الهيدر بالقائمة */
+.side-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px; /* مسافة تحت الهيدر */
+}
+
+.close-btn {
+  font-size: 28px; /* حجم الايقونة */
+  cursor: pointer; /* شكل الماوس */
+  color: #fff; /* لونها أبيض */
+}
+
+/* الروابط */
+.side-link {
+  display: block;
+  color: #fff;
+  padding: 12px 0; /* مسافة فوق وتحت */
+  font-size: 18px; /* حجم النص */
+  transition: 0.3s;
+}
+
+.side-link:hover {
+  color: #6d5dfc; /* لون لما تمرر الماوس */
+}
+
+/* Dropdown */
+.side-dropdown {
+  margin-bottom: 20px; /* مسافة تحت */
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff; /* لون النص */
+  padding: 12px 0;
+  cursor: pointer; /* لما تضغط عليه */
+}
+
+.drop-icon {
+  font-size: 16px;
+}
+
+/* القائمة المنسدلة */
+.dropdown-menu {
+  padding-left: 10px; /* مسافة من اليسار */
+  display: flex;
+  flex-direction: column; /* العناصر فوق بعض */
+}
+
+.dropdown-item {
+  color: #cfcfcf; /* لون العناصر */
+  padding: 8px 0;
+  transition: 0.3s;
+}
+
+.dropdown-item:hover {
+  color: #6d5dfc; /* لما تمرر الماوس */
+}
+/* ACTIVE COLOR INSIDE SIDE MENU */
+.active-text {
+  background: linear-gradient(to right, #1dcffc, #ac01ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+/* ACCORDION DROPDOWN */
+.side-dropdown {
+  margin: 20px 0; /* مسافة فوق وتحت */
+  cursor: pointer;
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  color: white;
+  font-size: 18px;
+}
+
+.drop-icon {
+  transition: 0.3s; /* حركة سلسة */
+}
+
+.drop-icon.rotate {
+  transform: rotate(180deg); /* تدوير الايقونة */
+}
+
+.dropdown-menu {
+  max-height: 0; /* مخفية بالبداية */
+  overflow: hidden; /* يخفي الزائد */
+  transition: 0.3s ease; /* حركة سلسة */
+  display: flex;
+  flex-direction: column;
+  margin-left: 15px; /* مسافة من اليسار */
+  gap: 10px; /* مسافة بين العناصر */
+}
+
+.dropdown-menu.show {
+  max-height: 300px; /* لما تظهر */
+}
+
+.dropdown-item {
+  color: #d3d3d3; /* لون النص */
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.dropdown-item:hover {
+  color: var(--color-text-muted); /* لما تمرر الماوس */
+}
+.close-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  padding: 5px 7px;
+  background-color: #ffffff00; /* شفاف */
+  background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%);
+  border-radius: 12px;
+  transition: all 1s;
+}
+.close-btn:hover .MdClose{
+  transform: rotate(90deg);
+}
+.MdClose{
+  transition: all 1s;
+
+font-size: 24px; /* حجم ايقونة الإغلاق */
 }
