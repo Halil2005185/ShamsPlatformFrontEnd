@@ -7,12 +7,13 @@ import Contact from "./pages/Contact/Contact";
 import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
-import Sadaqah from "./pages/Sadaqah/Sadaqah.jsx"
+import Sadaqah from "./pages/Sadaqah/Sadaqah.jsx";
 import CourseDetails from "./pages/CourseDetails/CourseDetails.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
+import Profil from "./pages/profil/Profile.jsx";
 function App() {
   return (
     <>
@@ -23,11 +24,15 @@ function App() {
         <Route path="/pages/Team" element={<Team />} />
         <Route path="/pages/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
+        <Route path="/Profil" element={<Profil />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/Sadaqah" element={<Sadaqah />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
-        <Route path="/pages/Blog/BlogCard/:id" element={<InformationAboutTheWeb />} />
+        <Route
+          path="/pages/Blog/BlogCard/:id"
+          element={<InformationAboutTheWeb />}
+        />
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />}></Route>
       </Routes>
