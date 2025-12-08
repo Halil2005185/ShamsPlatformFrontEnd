@@ -71,7 +71,7 @@ function Footer() {
                 </Link>
               </li>
               <li>
-                <Link className="Flinks" to="/">
+                <Link className="Flinks" to="/TermsConditions">
                   الشروط والأحكام
                 </Link>
               </li>

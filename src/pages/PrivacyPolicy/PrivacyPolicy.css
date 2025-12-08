@@ -1,23 +1,24 @@
-.privacyPolicyHeader {
+.policyPage {
   height: 45vh;
   text-align: center;
   flex-direction: column;
   justify-content: center;
 }
 
-.privacyPolicyHeader h1 {
-  font-size: 2.5rem;
+.policyPage h1 {
+  font-size: 1.8rem;
   letter-spacing: 2px;
   line-height: 20px;
-  height: 50px;
+  min-height: 50px;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.privacyPolicyHeader p {
-  margin-top: -25px;
+.policyPage p {
+  font-size: 1rem;
+  margin-top: -10px;
 }
 
 .policyItem {
@@ -28,11 +29,49 @@
 }
 
 .policyItem h3 {
-  max-width: 31%;
-  min-width: 30%;
-  word-break: break-all;
+  max-width: 100%;
+  min-width: 90%;
 }
 
 .descriptons {
   flex: 1;
+}
+
+@media (min-width: 578px) {
+  .policyPage h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    line-height: 20px;
+    min-height: 50px;
+  }
+
+  .policyPage p {
+    font-size: 1.2rem;
+    margin-top: -25px;
+  }
+}
+
+@media (min-width: 768px) {
+  .policyPage p {
+  }
+}
+
+@media (min-width: 920px) {
+  .policyPage h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    line-height: 20px;
+    min-height: 50px;
+  }
+
+  .policyItem h3 {
+    max-width: 31%;
+    min-width: 30%;
+    height: fit-content;
+    word-break: break-all;
+  }
+
+  .descriptons {
+    flex: 1;
+  }
 }

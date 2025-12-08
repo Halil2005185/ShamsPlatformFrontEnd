@@ -20,7 +20,7 @@ function PrivacyPolicy() {
         <h3>{title}</h3>
         <div className="descriptons">
           <p className="description1">{description1}</p>
-        <p className="description2">{description2}</p>
+          <p className="description2">{description2}</p>
         </div>
       </div>
     );
@@ -36,8 +36,8 @@ function PrivacyPolicy() {
 
   return (
     <div className="container">
-      <div className="privacyPolicyHeader flex">
-        <h1> الخصوصية والسياسة</h1>
+      <div className="policyPage flex">
+        <h1 className="flex"> الخصوصية والسياسة</h1>
         <p>بياننا الشخصي، ملفات تعريف الارتباط (Cookies)</p>
       </div>
       <Terms />
