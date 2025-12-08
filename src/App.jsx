@@ -16,6 +16,7 @@ import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInf
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 import Profil from "./pages/profil/Profile.jsx";
+import LongIn from "./pages/LongIn/LongIn.jsx";
 function App() {
   return (
     <>
@@ -27,6 +28,7 @@ function App() {
         <Route path="/pages/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
         <Route path="/profile" element={<Profil />} />
+        <Route path="/LongIn" element={<LongIn />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/Sadaqah" element={<Sadaqah />} />
