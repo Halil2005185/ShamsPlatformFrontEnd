@@ -83,77 +83,8 @@ function Header() {
             </div>
           </div>
 
-<<<<<<< HEAD
-          {/* mobile menu links */}
-          <div className={`side-menu ${openMenu ? "show" : ""}`}>
-            <div className="side-header">
-              <div className="logo">
-                <img src="/public/headerlogo.png" alt="logo" />
-              </div>
-              <div className="close-btn" onClick={toggleMenu}>
-                <MdClose className="MdClose" />
-              </div>
-            </div>
-
-            <div className="side-links">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  to={link.path}
-                  className={`side-link ${isActive(link.path) ? "active" : ""}`}
-                  onClick={toggleMenu}
-                >
-                  {link.label}
-                </Link>
-              ))}
-
-              {/* Accordion Dropdown */}
-              <div className="side-dropdown">
-                <div className="dropdown-header" onClick={toggleDropdown}>
-                  <span className={openDropdown ? "active-text" : ""}>
-                    مسارات التعلم
-                  </span>
-                  <FaChevronDown
-                    className={`drop-icon ${openDropdown ? "rotate" : ""}`}
-                  />
-                </div>
-
-                <div className={`dropdown-menu ${openDropdown ? "show" : ""}`}>
-                  <Link
-                    to="/pages/Team"
-                    className="dropdown-item"
-                    onClick={toggleMenu}
-                  >
-                    الفريق
-                  </Link>
-                  <Link
-                    to="/pages/FAQ"
-                    className="dropdown-item"
-                    onClick={toggleMenu}
-                  >
-                    الأسئلة الشائعة
-                  </Link>
-                  <Link
-                    to="/pages/Blog"
-                    className="dropdown-item"
-                    onClick={toggleMenu}
-                  >
-                    مدونة
-                  </Link>
-                  <Link
-                    to="/singlePost"
-                    className="dropdown-item"
-                    onClick={toggleMenu}
-                  >
-                    مقال واحد
-                  </Link>
-                </div>
-              </div>
-
-=======
           <div className="side-links">
             {navLinks.map((link) => (
->>>>>>> b5dbb5a7e9223f6b564a9bde3c7d417e4f485c14
               <Link
                 key={link.path}
                 to={link.path}
