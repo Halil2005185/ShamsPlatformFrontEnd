@@ -8,6 +8,7 @@ import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
 import Sadaqah from "./pages/Sadaqah/Sadaqah.jsx";
+import PrivacyPolicy from "./pages/PrivacyPolicy/PrivacyPolicy.jsx"
 import CourseDetails from "./pages/CourseDetails/CourseDetails.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
@@ -28,6 +29,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/Sadaqah" element={<Sadaqah />} />
+        <Route path="/PrivacyPolicy" element={<PrivacyPolicy />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
         <Route
           path="/pages/Blog/BlogCard/:id"

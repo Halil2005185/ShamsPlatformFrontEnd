@@ -66,7 +66,7 @@ function Footer() {
           <div className="privacy">
             <ul>
               <li>
-                <Link className="Flinks" to="/">
+                <Link className="Flinks" to="/PrivacyPolicy">
                   الخصوصية والسياسة
                 </Link>
               </li>
