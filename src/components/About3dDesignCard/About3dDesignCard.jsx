@@ -7,7 +7,7 @@ export default function About3dDesignCard(){
         <>
             <div className="About3dDesignCard container flex">
               <div className="sectionImg">
-                <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDFirstImg"/>
+                <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeFirstImg"/>
               </div>
               <div className="cardContent">
                   <div className="smallTitle">
@@ -25,7 +25,7 @@ export default function About3dDesignCard(){
                   </Link>
               </div>
               <div className="sectionImg">
-                <img src={threeDCardImg} alt="threeDDesignImg"  className="threeDCardImg" id="threeDLastImg"/>
+                <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeLastImg" />
               </div>
             </div>
         </>

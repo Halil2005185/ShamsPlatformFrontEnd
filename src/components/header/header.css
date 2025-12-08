@@ -1,4 +1,4 @@
-header .img { 
+header .img {
   width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
 
@@ -21,30 +21,12 @@ header {
   margin-left: 30px; /* مسافة من اليسار */
 }
 
-.links ul li a {
-  font-weight: 500; /* سمك الخط */
-  font-size: 16px; /* حجم الخط */
-  transition: all 0.7s; /* تأثير سلس لما يتغير */
-  position: relative; /* عشان نقدر نحط ::after بالنسبة له */
-}
-
-.links ul li a.active {
+.active {
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* تدرج لوني */
   -webkit-background-clip: text; /* تأثير على نص */
   -webkit-text-fill-color: transparent;
   background-clip: text;
   font-weight: 600; /* خط اثقل شوي للنص النشط */
-}
-
-.links ul li a.active::after {
-  content: ""; /* خط صغير تحت الرابط النشط */
-  position: absolute;
-  bottom: -8px; /* بعيد شوي عن النص */
-  left: 0;
-  right: 0;
-  height: 2px; /* سمك الخط */
-  background: linear-gradient(to right, #1dcffc, #ac01ff); /* نفس تدرج النص */
-  border-radius: 2px; /* حواف خط ناعم */
 }
 
 .links ul li:hover a,
@@ -158,13 +140,21 @@ header {
   border-radius: 5px;
   padding: 12px 14px;
   background-color: #ffffff00; /* شفاف */
-  background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%); /* تدرج */
+  background-image: linear-gradient(
+    70deg,
+    #7c4dff 40%,
+    #00b4ff 100%
+  ); /* تدرج */
   border-radius: 12px;
   transition: all 1s;
 }
 
 .mobile-menu:hover {
-  background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%); /* يغير اتجاه التدرج */
+  background-image: linear-gradient(
+    100deg,
+    #7c4dff 40%,
+    #00b4ff 100%
+  ); /* يغير اتجاه التدرج */
 }
 
 @media (max-width: 1200px) {
@@ -337,11 +327,11 @@ header {
   border-radius: 12px;
   transition: all 1s;
 }
-.close-btn:hover .MdClose{
+.close-btn:hover .MdClose {
   transform: rotate(90deg);
 }
-.MdClose{
+.MdClose {
   transition: all 1s;
 
-font-size: 24px; /* حجم ايقونة الإغلاق */
+  font-size: 24px; /* حجم ايقونة الإغلاق */
 }

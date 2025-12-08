@@ -1,6 +1,6 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaHeadset } from "react-icons/fa";
-import { useState } from "react"; // أضفنا useEffect
+import { useState } from "react"; 
 import Subscribe from "../../components/Subscribe/Subscribe";
 
 export default function Contact() {

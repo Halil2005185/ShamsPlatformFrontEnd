@@ -69,8 +69,10 @@ body {
   width: 73%;
   min-height: 590px;
   border-radius: 26px;
-  border: 2px solid var(--color-bg-box-border);
-  background-color: var(--color-bg-dark);
+   background:
+    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
+    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  border: 1px solid transparent;
   box-shadow: var(--box-shadow);
   display: flex;
   flex-direction: row;

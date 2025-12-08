@@ -2,11 +2,10 @@
   min-height: 65vh;
   max-height: 70vh;
   height: auto;
-  /* flex-direction: column; */
   box-sizing: border-box;
   justify-content: center !important;
   text-align: center;
-  padding: 30px 0;
+  padding: 30px 20px;
   border-radius: 25px;
   gap: 0;
   background-color: var(--color-bg-dark);
@@ -50,25 +49,21 @@
   );
 }
 
-.threeDCardImg {
+.About3dDesignCard .sectionImg {
+  max-width: 30%;
+  min-width: 20%;
   max-height: 100%;
-  min-width: 100px;
+  min-height: fit-content;
+  height: auto;
+  flex-direction: column;
+}
+
+.About3dDesignCard .sectionImg img {
+  min-height: auto;
+  max-width: 100%;
+  min-width: 50%;
+  opacity: 0.4;
   position: absolute;
-  top: 0;
-  z-index: 1;
-  opacity: 0.5;
-}
-
-#threeDFirstImg {
-  right: 0%;
-  min-height: 100%;
-  min-width: 100%;
-  max-width: 21%;
-  opacity: 0.2;
-  object-fit: contain;
-}
-
-#threeDLastImg {
   display: none;
 }
 
@@ -76,12 +71,20 @@
   .About3dDesignCard {
     min-height: 55vh;
   }
+
+  .cardContent {
+    padding: 0px 20px !important;
+  }
+
   .cardContent * {
     margin: 5px auto;
   }
+}
 
-  #threeDFirstImg {
-    right: 0%;
+@media (min-width: 768px) {
+  .About3dDesignCard .cardContent {
+    position: absolute;
+    bottom: 10%;
   }
 }
 
@@ -91,18 +94,52 @@
     max-height: 45vh;
   }
 
-  #threeDLastImg {
-    display: block;
-    left: -50px;
+  .About3dDesignCard .cardContent {
+    position: relative;
   }
 
-  #threeDFirstImg {
-    right: 10px;
-    display: block;
+  .About3dDesignCard .sectionImg {
+    opacity: 0.6;
+  }
+
+  .About3dDesignCard .sectionImg img {
+    max-width: 40%;
     min-width: 30%;
-    opacity: 0.5;
+    position: absolute;
+  }
+
+  .About3dDesignCard .sectionImg .subsucribeFirstImg {
+    top: 0%;
+    right: -5%;
+    display: block;
+  }
+  .About3dDesignCard .sectionImg .subsucribeLastImg {
+    top: 0%;
+    left: -5%;
+    display: block;
   }
 }
+
+@media (min-width: 768px) {
+  .About3dDesignCard .sectionImg img {
+    min-height: auto;
+    min-width: auto;
+    max-width: 35%;
+  }
+
+  .About3dDesignCard .sectionImg .subsucribeFirstImg {
+    top: -5%;
+    right: 0%;
+    display: block;
+  }
+
+  .About3dDesignCard .sectionImg .subsucribeLastImg {
+    top: -5%;
+    left: 0%;
+    display: block;
+  }
+}
+
 @media (min-width: 1200px) {
   .About3dDesignCard {
     min-width: 90%;
