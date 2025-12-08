@@ -2,7 +2,7 @@
   padding: 10px;
   width: 100%;
   display: flex;
-  border: solid 1px  #1dcffc;
+  border: solid 1px #1dcffc;
   justify-content: space-between;
   background: linear-gradient(to left, #005d747e, #5a0186); /* تدرج للنص */
 
@@ -13,6 +13,10 @@
     black
   ); /* للمتصفحات */
   border-radius: 50px;
+}
+.profil {
+  gap: 30px;
+  flex-direction: column;
 }
 .profil .profil_header .profilimg {
   width: 300px;
@@ -46,7 +50,16 @@
   margin: 3px;
   border-radius: 50%;
 }
+.profil .mainn {
+  width: 80%;
+  border-radius: 15px;
 
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+}
+.profil .sidebae {
+  gap: 20px;
+  width: 100%;
+}
 .banner {
   display: flex;
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
@@ -54,13 +67,49 @@
 }
 
 .dashboard-sidebae {
-    width: 20%;
-    padding: 1px;
+  width: 20%;
+  padding: 2px;
+  border-radius: 15px;
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
-.dashboard-sidebae .menu-item{
-    background-color:var(--color-bg-dark);
+.dashboard-sidebae:hover {
+  background: linear-gradient(170deg, #1dcffc, #ac01ff); /* يغير التدرج */
 }
-.dashboard-sidebae .menu-item ul li{
-    margin-bottom: 20px;
+.dashboard-sidebae .menu-item {
+  background-color: var(--color-bg-dark);
+  padding: 18px;
+  border-radius: 11px;
+}
+.dashboard-sidebae .menu-item h4 {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+.dashboard-sidebae .menu-item ul li {
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.637);
+}
+.dashboard-sidebae .menu-item ul li:last-child {
+  margin-bottom: 0px;
+}
+.dashboard-sidebae .menu-item h4 {
+  margin: 0px 0px 10px 0px;
+}
+.dashboard-sidebae .menu-item ul {
+  padding: 0;
+
+  margin: 0;
+}
+.menu-item a {
+  display: flex;
+  align-items: center;
+  margin-bottom: 11px;
+  gap: 10px;
+}
+.menu-item li:last-child,
+.menu-item li:nth-child(7) {
+  border-bottom: none !important;
+}
+.menu-item a span {
+  font-size: 14px;
 }

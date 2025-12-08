@@ -1,5 +1,4 @@
 function UserInfoCard({
-  bannerImg, // صورة البانر الخلفية
   profileImg, // صورة المستخدم
   fullName, // اسم المستخدم
   coursesNum, // عدد الكورسات
