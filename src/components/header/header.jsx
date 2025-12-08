@@ -129,6 +129,10 @@ function Header() {
             </Link>
           </div>
         </div>
+        <Link to={"/LongIn"}>
+
+          <p>LongIn</p>
+        </Link>
 
         {/* Mobile Menu */}
         <div>
@@ -143,7 +147,7 @@ function Header() {
                 <img src="/public/headerlogo.png" alt="logo" />
               </div>
               <div className="close-btn" onClick={toggleMenu}>
-                <MdClose className="MdClose"  />
+                <MdClose className="MdClose" />
               </div>
             </div>
 
