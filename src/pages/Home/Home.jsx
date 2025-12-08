@@ -20,8 +20,8 @@ import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
 import Blogcard from "../../components/Blogs/BlogCard";
-
 import "swiper/css";
+
 const Blog_cardd = [
   { id: 1, img: img1, title: "عنوان المقال 1", text: "هذا نص تعريفي قصير..." },
   { id: 2, img: img2, title: "عنوان المقال 2", text: "هذا نص تعريفي قصير..." },
@@ -192,8 +192,11 @@ function Home() {
           />
         </div>
       </div>
+      {/*  */}
       <PartnerCompanies />
+      {/*  */}
       <MethodologyS />
+      {/*  */}
       <SectionTitle
         subTitle="ميزات الدورات"
         mainTitle="أفضل الدورات المتاحة لك"

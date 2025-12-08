@@ -1,17 +1,16 @@
 import "./Profile.css";
 import "../../styles/global.css";
 import UserInfoCard from "../../components/profil/UserInfoCard";
-import {FaUser, FaBook, FaCertificate } from "react-icons/fa";
+import { FaUser, FaBook, FaCertificate } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import Dashbord from "../../components/profil/dashbord/Dashbord";
 
 function Profil() {
   const FullName = "Sami Simeism";
-
   const dashbordData = [
-    { iconkreis: <FaBook />, number: 10, name: "الدورات" },
-    { iconkreis: <FaCertificate />, number: 4, name: "الشهادات" },
-    { iconkreis: <FaUser />, number: 1, name: "المستخدمين" },
+    { id: 1, iconkreis: <FaBook />, number: 10, name: "الدورات" },
+    { id: 2, iconkreis: <FaCertificate />, number: 4, name: "الشهادات" },
+    { id: 3, iconkreis: <FaUser />, number: 1, name: "المستخدمين" },
   ];
 
   const menuLinks = [
@@ -72,6 +71,7 @@ function Profil() {
             </ul>
           </div>
         </div>
+
         <div className="mainn">
           <Dashbord dashbordData={dashbordData} />
         </div>
