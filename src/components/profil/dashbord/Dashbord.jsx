@@ -1,5 +1,5 @@
 import "../dashbord/Dashbord.css";
-import DashbordBox from "../DashbordBox";
+import DashbordBox from "../dashbordbox/DashbordBox";
 
 function Dashbord({ dashbordData }) {
   return (
@@ -14,6 +14,7 @@ function Dashbord({ dashbordData }) {
             iconkreis={item.iconkreis}
             number={item.number}
             name={item.name}
+            color={item.color}
           />
         ))}
       </div>

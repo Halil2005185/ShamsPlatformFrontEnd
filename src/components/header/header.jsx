@@ -63,7 +63,6 @@ function Header() {
           </div>
         </div>
         <Link to={"/LongIn"}>
-
           <p>LongIn</p>
         </Link>
 
@@ -94,6 +93,11 @@ function Header() {
                 {link.label}
               </Link>
             ))}
+            <div className="try-free-box">
+              <Link to="/courses" className="inner">
+                الدورات
+              </Link>
+            </div>
           </div>
         </div>
       </div>
