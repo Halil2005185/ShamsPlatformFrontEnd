@@ -1,20 +1,26 @@
 import { Link } from "react-router-dom";
-import "..//../components/header/header.jsx";
+import { Swiper, SwiperSlide } from "swiper/react";
+
 import "../Team/Team.css";
 import "../Home/home.css";
 import "..//../styles/global.css";
-import { FaPlay } from "react-icons/fa";
+
+import "..//../components/header/header.jsx";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
+
+import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
 import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
-import { Swiper, SwiperSlide } from "swiper/react";
+import { FaArrowLeft } from "react-icons/fa";
+
+
 import img from "../../../public/handsome-guy.jpg";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -77,6 +83,20 @@ const TotalPersonRate = [
 function Home() {
   return (
     <div className="g-home">
+      <div class="team-banner flex">
+        <div class="team-glass flex">
+          <span class="team-dot"></span>
+          <p className="flex">
+            تم تطوير هذا الموقع بواسطة طلاب المنصة التعليمية
+            <a href="/team" className="flex">
+            تعرّف على الفريق
+            <FaArrowLeft className="team-arrow" />
+            
+            </a>
+          </p>
+        </div>
+      </div>
+
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
