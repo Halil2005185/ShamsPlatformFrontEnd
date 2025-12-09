@@ -11,13 +11,10 @@ export default function Contact() {
     YourSubject: "",
     YourMessage: ""
   });
-
   let handelFormsubmit = (event) => {
     event.preventDefault();
     console.log(formInput);
   };
-
-
   return (
       <section className="Text-Contact-us">
      <div className="Text-of-contact">

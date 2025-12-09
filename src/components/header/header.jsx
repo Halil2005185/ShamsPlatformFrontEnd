@@ -62,6 +62,10 @@ function Header() {
             </Link>
           </div>
         </div>
+        <Link to={"/LongIn"}>
+
+          <p>LongIn</p>
+        </Link>
 
         {/* Mobile Menu Button */}
         <div className="mobile-menu" onClick={toggleMenu}>
