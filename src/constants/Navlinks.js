@@ -1,6 +1,6 @@
 export const navLinks = [
-  { path: "/", label: "الرئيسية" },
-  { path: "/courses", label: "الدورات" },
-  { path: "/about", label: "نبذة عنه" },
+  { label: "الصفحة الرئيسية", path: "/" },
+  { label: "مدونة", path: "/pages/Blog" },
+  { label: "صدقة جارية", path: "/sadaqah" },
+  { label: "تواصل معنا", path: "/contact" },
 ];
-

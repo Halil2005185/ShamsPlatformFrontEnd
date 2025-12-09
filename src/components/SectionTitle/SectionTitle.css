@@ -3,7 +3,7 @@
   padding:  0;
   color: #fff;
   margin-bottom: 0;
-  margin-top: 0;
+  margin-top: 10px !important;
 }
 
 .subTitle {
@@ -43,7 +43,15 @@
 
 @media (max-width: 768px) {
 .sectionTitleWrapper{
-    margin-top: 100px;
+    margin-top: 50px !important;
+    
+
   }
- 
+}
+
+@media (max-width: 576px) {
+  .sectionTitleWrapper {
+    margin-top: 120px !important;  /* زوّد المساحة من فوق */
+  }
+  
 }

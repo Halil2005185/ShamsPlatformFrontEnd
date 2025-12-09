@@ -24,6 +24,7 @@
   position: absolute;
   top: 0px;
   max-width: 30%;
+ 
 }
 
 .heroImg img {
@@ -33,7 +34,10 @@
 
 .title {
   position: absolute;
-  top: 100px;
+  right: 20%;
+  top: 65%;      
+  text-align: right;
+ 
 }
 
 .sectionTitle h1 {
@@ -41,7 +45,7 @@
   letter-spacing: 2px;
   line-height: 20px;
   height: 50px;
-  text-align: center;
+  text-align: center ;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
   -webkit-background-clip: text;
@@ -102,6 +106,8 @@
   .sectionTitle p {
     font-size: 1.5rem;
   }
+
+  
 }
 
 @media (min-width: 768px) {
@@ -125,8 +131,11 @@
 
   .title {
     position: absolute;
-    top: 150px;
     max-width: fit-content;
+    right: 20% !important;
+    top: 65% !important;
+    transform: none !important;
+   
   }
 
   .sectionTitle h1 {
@@ -204,5 +213,10 @@
   .sectionTitle p {
     font-size: 1rem;
     text-align: center;
+  }
+   .title {
+    right: 20% !important;
+    top: 65% !important;
+    transform: none !important;
   }
 }

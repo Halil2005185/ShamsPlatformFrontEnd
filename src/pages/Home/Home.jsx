@@ -20,6 +20,8 @@ import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
 import Blogcard from "../../components/Blogs/BlogCard";
+import Our_lis from "../../components/home/Our_lis.jsx";
+import Elementor from "../../components/home/Elementor.jsx";
 
 import "swiper/css";
 const Blog_cardd = [
@@ -72,36 +74,6 @@ const TotalPersonRate = [
   },
 ];
 
-function Our_lis({ imgs, our_titel, our_p, classNamess }) {
-  return (
-    <div className="our_list">
-      <ul>
-        <li>
-          <div className={`our_creis ${classNamess}`}>{imgs}</div>
-          <div className="text_our">
-            <h2> {our_titel} </h2>
-            <p>{our_p}</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  );
-}
-function Elementor({ namber, el_icon, eltext, color }) {
-  return (
-    <div className="num_box">
-      <div className="num">
-        <span className="num_number">{namber}</span>
-        <span className="num_icon" style={{ color }}>
-          {el_icon}
-        </span>
-      </div>
-
-      <div className="el_text">{eltext}</div>
-    </div>
-  );
-}
-
 function Home() {
   return (
     <div className="g-home">
@@ -110,14 +82,15 @@ function Home() {
           <img src="/Working-at-Office.png" alt="" />
         </div>
         <div className="main_text">
-          <p>معنا ل بناء مستقبل مشرق</p>
+          <p>معًا لبناء مستقبلٍ رقميٍّ مشرق</p>
           <h3>
-            دعونا نتعلم <span> التصميم 3D </span> بسرعة وبطريقة إبداعية
+            دعونا نتعلم <span> البرمجة </span> بسرعة وبطريقة إبداعية
           </h3>
           <p>
-            نقدّم لك مجموعة متنوعة من الدورات التعليمية المصممة لمساعدتك على
-            تطوير مهاراتك في البرمجة، التصميم، اللغات، والمزيد. هدفنا هو توفير
-            محتوى بسيط، واضح، ومناسب لجميع المستويات—من المبتدئ إلى المتقدم.
+            نقدّم لك مجموعة متكاملة من الدورات التعليمية المصممة خصيصًا لمساعدتك
+            على تطوير مهاراتك في البرمجة، تطوير الويب، قواعد البيانات، الذكاء
+            جميع المستويات—من المبتدئ الذي يبدأ من الصفر، إلى المتقدم الذي يريد
+            الاحتراف.
           </p>
           <div className="startd_box">
             <div className="learn_more flex">
@@ -130,7 +103,7 @@ function Home() {
                 </span>
               </div>
             </div>
-            <Link className="buttun" to="/">
+            <Link className="buttun" to="/Courses">
               <span>البدا</span>
             </Link>
           </div>
@@ -139,13 +112,15 @@ function Home() {
       <div className="container d3-curses ">
         <div className="boxs_tob flex">
           <div className="box_text">
-            <h5>ماذا نقدمه</h5>
+            <h5>ماذا نقدّم؟</h5>
+
             <h3>
-              نحن نقدم لك دورة <span> تصميم 3D</span>
+              نحن نقدّم لك دورة
+              <span> شاملة ومتكاملة</span>
             </h3>
             <p>
               {" "}
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
               المتخصصين في المجال.
             </p>
             <button>اقرا المزيد</button>
@@ -176,7 +151,6 @@ function Home() {
               المتخصصين في المجال."
             title="كورس React"
             imgSrc="/icon-6.png"
-            
           />
           <CourseCard
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
@@ -201,28 +175,28 @@ function Home() {
       />
       <div className="cardss container">
         <Card
-          imageSrc= "/courses-image3.jpg"
-          price= "49.00"
-          rating= "4"
-          title= "HTML"
-          description= "تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
-          link= "/courses/html"
+          imageSrc="/courses-image3.jpg"
+          price="49.00"
+          rating="4"
+          title="HTML"
+          description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
+          link="/courses/html"
         />
         <Card
-         imageSrc= "/courses-image2.jpg"
-          price= "59.00"
-          rating= "4"
-          title= "CSS"
-          description= "أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
-          link= "/courses/css"
+          imageSrc="/courses-image2.jpg"
+          price="59.00"
+          rating="4"
+          title="CSS"
+          description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
+          link="/courses/css"
         />
         <Card
-         imageSrc= "/courses-image1.jpg"
-          price= "69.00"
-          rating= "5"
-          title= "JavaScript"
-          description= "حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
-          link= "/courses/javascript"
+          imageSrc="/courses-image1.jpg"
+          price="69.00"
+          rating="5"
+          title="JavaScript"
+          description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
+          link="/courses/javascript"
         />
       </div>
       <div className="our_working container flex">

@@ -1,0 +1,29 @@
+.dashobrd-contaniner {
+  padding: 20px 25px;
+  position: relative; /* مهم للماسك */
+  margin: 2px;
+  border-radius: 15px;
+  background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(102, 34, 75, 0.475) 0%,
+      transparent 100%
+    ),
+    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010;
+
+}
+
+
+.dashbord-header h4 {
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.288);
+}
+.dashbord-boxs {
+  padding-bottom: 50px;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+

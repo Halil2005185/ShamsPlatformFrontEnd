@@ -1,4 +1,4 @@
-header .img { 
+header .img {
   width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
 
@@ -16,35 +16,17 @@ header {
 }
 
 .links {
-  width: 55%; /* عرض روابط الهيدر */
+  width: 40%; /* عرض روابط الهيدر */
   margin-right: 30px; /* مسافة من اليمين */
   margin-left: 30px; /* مسافة من اليسار */
 }
 
-.links ul li a {
-  font-weight: 500; /* سمك الخط */
-  font-size: 16px; /* حجم الخط */
-  transition: all 0.7s; /* تأثير سلس لما يتغير */
-  position: relative; /* عشان نقدر نحط ::after بالنسبة له */
-}
-
-.links ul li a.active {
+.active {
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* تدرج لوني */
   -webkit-background-clip: text; /* تأثير على نص */
   -webkit-text-fill-color: transparent;
   background-clip: text;
   font-weight: 600; /* خط اثقل شوي للنص النشط */
-}
-
-.links ul li a.active::after {
-  content: ""; /* خط صغير تحت الرابط النشط */
-  position: absolute;
-  bottom: -8px; /* بعيد شوي عن النص */
-  left: 0;
-  right: 0;
-  height: 2px; /* سمك الخط */
-  background: linear-gradient(to right, #1dcffc, #ac01ff); /* نفس تدرج النص */
-  border-radius: 2px; /* حواف خط ناعم */
 }
 
 .links ul li:hover a,
@@ -54,8 +36,13 @@ header {
 }
 
 .serch {
+<<<<<<< HEAD
   width: 25%; /* مساحة البحث */
+  gap: 15px; /* مسافة بين العناصر جوه البحث */
+=======
+  width: 15%; /* مساحة البحث */
   gap: 40px; /* مسافة بين العناصر جوه البحث */
+>>>>>>> 1e8c8673b6708ce798cd27f6889a51c843318a5e
   justify-content: flex-end !important; /* يحطه على اليمين */
 }
 
@@ -92,6 +79,32 @@ header {
 }
 
 .try-free-box:hover {
+  transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+}
+/* --------------------------- */
+.LongIn-box {
+  border-radius: 16px; /* حواف مدورة */
+  padding: 1px; /* مساحة داخلية صغيرة */
+  display: inline-block; /* زي الزر */
+  background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج للغلاف */
+  box-shadow: var(--box-shadow); /* ظل */
+  transition: all 0.7s; /* حركة سلسة */
+}
+
+.LongIn-box .inner {
+  display: inline-block;
+  background: var(--color-bg-dark); /* لون خلفية داخلي */
+  border-radius: 16px; /* نفس حواف الغلاف */
+  color: white; /* لون النص */
+  text-decoration: none; /* بدون خط تحت النص */
+  font-weight: bold; /* خط سميك */
+  text-align: center; /* النص في النص */
+  min-width: 120px;
+  font-size: 16px;
+}
+
+.LongIn-box:hover {
   transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
@@ -154,21 +167,28 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
   border-radius: 5px;
   padding: 12px 14px;
   background-color: #ffffff00; /* شفاف */
-  background-image: linear-gradient(70deg, #7c4dff 40%, #00b4ff 100%); /* تدرج */
+  background-image: linear-gradient(
+    70deg,
+    #7c4dff 40%,
+    #00b4ff 100%
+  ); /* تدرج */
   border-radius: 12px;
   transition: all 1s;
 }
 
 .mobile-menu:hover {
-  background-image: linear-gradient(100deg, #7c4dff 40%, #00b4ff 100%); /* يغير اتجاه التدرج */
+  background-image: linear-gradient(
+    100deg,
+    #7c4dff 40%,
+    #00b4ff 100%
+  ); /* يغير اتجاه التدرج */
 }
 
-@media (max-width: 1200px) {
-  .links {
+@media (max-width: 1300px) {
+  header .links {
     display: none; /* يختفي روابط الهيدر لو الشاشة صغيرة */
   }
   .container .serch {
@@ -178,9 +198,26 @@ header {
     width: 50%; /* يوسع اللوجو */
     justify-content: flex-start !important; /* على اليسار */
   }
+  .try-free-box .inner {
+    margin-top: 10p;
+    width: 100%;
+    display: inline-block;
+    background: var(--color-bg-dark);
+    border-radius: 16px;
+    padding: 12px 87px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+  }
+  .try-free-box {
+    margin-top: 15px;
+    border-radius: 16px;
+    padding: 2px;
+  }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1300px) {
   .mobile-menu {
     display: none; /* يختفي زر الموبايل لو الشاشة كبيرة */
   }
@@ -198,7 +235,7 @@ header {
 .side-menu {
   position: fixed; /* ثابت عالصفحة */
   top: 0;
-  right: -300px; /* مخفية برا الشاشة */
+  right: -500px; /* مخفية برا الشاشة */
   width: 280px; /* عرضها */
   height: 100%; /* طول الشاشة */
   background: #151a2d; /* لون الخلفية */
@@ -337,11 +374,11 @@ header {
   border-radius: 12px;
   transition: all 1s;
 }
-.close-btn:hover .MdClose{
+.close-btn:hover .MdClose {
   transform: rotate(90deg);
 }
-.MdClose{
+.MdClose {
   transition: all 1s;
 
-font-size: 24px; /* حجم ايقونة الإغلاق */
+  font-size: 24px; /* حجم ايقونة الإغلاق */
 }
