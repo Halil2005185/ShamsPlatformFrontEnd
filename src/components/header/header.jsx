@@ -69,6 +69,8 @@ function Header() {
             </Link>
           </div>
         </div>
+
+
         {/* Mobile Menu Button */}
         <div className="mobile-menu" onClick={toggleMenu}>
           <FaBars className="fabars" />

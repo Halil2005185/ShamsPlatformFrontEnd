@@ -29,6 +29,8 @@
   font-family: var(--font-primary);
   font-weight: bold;
   user-select: none;
+  text-align: center;
+  margin: 0 auto;
 }
 .Halil .All-p .div-p {
   display: flex;
@@ -60,11 +62,13 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   padding: 0 25px;
+  align-items: center;  
+  justify-content: center;
 }
 .Halil .Statistics {
   width: 60vw;
   margin: 0 auto;
-  display: grid;
+  display: none;
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   align-items: center;
   justify-content: space-around;
@@ -102,19 +106,74 @@
   color: var(--color-text-muted);
   font-weight: bold;
 }
+
+/* Mobile screen */
+
+.Halil .Statistics-Mobile {
+  width: 80vw;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background-color: var(--color-bg-dark);
+  box-shadow: 10px 10px 25px 0px #0e1015;
+  border-radius: 15px;
+  padding: 55px 0 40px 0;
+  border: 2px solid #313648;
+  gap: 50px;
+}
+.Halil .Statistics-Mobile .statis {
+  display: flex;
+  flex-direction: column;
+  line-height: 20px;
+  align-items: center;
+}
+
+.Halil .Statistics-Mobile .statis .numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.Halil .Statistics-Mobile .statis .numbers .nmb {
+  font-weight: bold;
+  font-size: 35px;
+}
+.Halil .Statistics-Mobile .statis .numbers .operation {
+  font-size: 1.999rem;
+  font-weight: bold;
+  color: var(--color-primary-purple);
+}
+.Halil .Statistics-Mobile .statis .sta-p {
+  color: var(--color-text-muted);
+  font-weight: bold;
+}
+.Statistics-Mobile-div-1,
+.Statistics-Mobile-div-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 60px;
+}
+/*  */
 .Halil .Testimonial {
   display: flex;
-  flex-direction: row-reverse;
+  flex-direction: column;
   gap: 50px;
   align-items: center;
   justify-content: space-between;
 }
 .Halil .Testimonial .Testimonial-left {
-  width: 45%;
+  width: 95%;
   display: flex;
   flex-direction: column;
   gap: 4px;
   line-height: 10px;
+  text-align: center;
+  line-height: 25px;
 }
 .Halil .Testimonial .Testimonial-left .Testimonial-p1 {
   color: var(--color-primary-purple);
@@ -123,15 +182,15 @@
   line-height: 1px;
 }
 .Halil .Testimonial .Testimonial-left .Testimonial-p2 {
-  line-height: 1 px;
   color: white;
   font-size: var(--font-primary);
   font-weight: bold;
   font-size: 2.7rem;
+  margin: 15px 0;
 }
 .Halil .Testimonial .Testimonial-left .Testimonial-p3 {
   color: var(--color-text-muted);
-  font-size: 14px;
+  margin: 10px 0;
 }
 .Halil .Testimonial .Testimonial-left .ReadMore {
   background-color: transparent;
@@ -142,6 +201,7 @@
   border-radius: 10px;
   font-size: 1.4rem;
   font-weight: bold;
+  margin: 0 auto;
   margin-top: 5px;
   transition: all;
   transition-duration: 100ms;
@@ -163,10 +223,11 @@
   border: 2px solid #313648;
   box-shadow: 5px 5px 10px 0px #0e1015;
   cursor: grab;
+  margin-right: 10px;
 }
 
 .Halil .my-swiper {
-  width: 50vw;
+  width: 90vw;
   overflow: hidden;
 }
 
@@ -208,90 +269,89 @@
   border-radius: 10px;
 }
 
+.Halil .Members {
+  grid-template-columns: 1fr;
+}
+
 .swipe-hint {
   font-size: 2rem;
   font-weight: bold;
   font-family: var(--font-primary);
   margin: 0 auto;
-  display: none;
+  display: block;
 }
-
-@media (max-width: 600px) {
-  .Halil .Members {
-    grid-template-columns: 1fr;
-  }
-  .Halil .Statistics {
-    width: 75%;
+@media (min-width: 450px) {
+  .Statistics-Mobile-div-1,
+  .Statistics-Mobile-div-2 {
     display: flex;
-    flex-direction: column;
-    gap: 20px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 60px;
   }
-
-  .Halil .my-swiper {
-    width: 100vw;
-  }
-  .Halil .Person {
-    width: 300px;
-    margin-right: 10px;
-  }
-  .Halil .All-p .our-team-p1 {
-    font-size: 1.2rem;
-    text-align: center;
-  }
-  .Halil .Testimonial .Testimonial-left .ReadMore {
-    margin: 0 auto;
+  .Halil .Statistics-Mobile {
+    width: 55vw;
   }
 }
 
-@media (max-width: 779px) {
+/* من 700px وطالع */
+@media (min-width: 700px) {
+  .Halil .Statistics {
+    width: 70vw;
+  }
+
+  .Halil .Members {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .Halil .GroupMemberImg {
     max-width: 500px;
   }
-  .swipe-hint {
-    display: block;
+  .Halil .Statistics-Mobile {
+    display: none;
   }
-  .Halil .Testimonial {
-    flex-direction: column;
-  }
-  .Halil .Testimonial .Testimonial-left {
-    width: 100%;
-    text-align: center;
-    line-height: 25px;
-  }
-  .Halil .Testimonial .Testimonial-left .ReadMore {
-    margin: 0 auto;
-  }
-}
-@media (min-width: 780px) {
   .Halil .Statistics {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    width: 90vw;
+  }
+}
+/* من 780px وطالع */
+@media (min-width: 780px) {
+  .Halil .Statistics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 30px;
-    width: 60vw;
+    width: 90vw;
+    display: flex;
   }
 
   .Halil .Statistics > div {
     width: 150px;
     text-align: center;
   }
+
   .Halil .Testimonial {
     width: 90vw;
     margin: 0 auto;
   }
+
   .Halil .GroupMemberImg {
     width: 225px;
   }
 }
-
+/* من 1028px وطالع */
 @media (min-width: 1028px) {
+  .Halil .Members {
+    grid-template-columns: repeat(3, 1fr);
+  }
   .Halil .Statistics {
-    width: 80vw;
+    width: 65vw;
     grid-template-columns: repeat(3, 1fr);
   }
 }
+/* من 1228px وطالع */
 @media (min-width: 1228px) {
   .Halil .Statistics {
-    width: 60vw;
+    width: 70vw;
   }
 }
