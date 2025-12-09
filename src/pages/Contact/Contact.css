@@ -8,53 +8,35 @@ body {
   justify-content: center;
   flex-direction: column;
   text-align: center;
-  width: 100%;
 }
-.Text-of-contact h1 {
+.Text-of-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 70px;
+  margin: -30px;
+}
+
+.text-box {
+  text-align: right;
+  padding-top: 70px;
+}
+.Text-of-contact img {
+  width: 30%;
+}
+.text-box h1{
   color: var(--color-text-light);
   letter-spacing: 2px;
   font-size: 50px;
   margin: 0;
 }
-.Text-of-contact span {
+.text-box span {
   color: var(--e-global-color-text);
   letter-spacing: 2px;
   font-size: 20px;
-  margin: 0;
 }
-/* قسم الكروت */
-.Cards-of-contact {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 70px;
-  gap: 40px;
-  width: 100%;
-}
-.Card-info {
-  position: relative;
-  width: 350px;
-  height: 190px;
-  margin: 15px;
-  border-radius: 20px;
-  padding: 30px;
-  background:
-    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
-  border: 1px solid transparent;
-  box-shadow: var(--box-shadow);
-  color: var(--color-text-light);
-  text-align: center;
-}
-.Card-info p {
-  color: var(--color-text-light);
-  line-height: 1.1;
-  font-size: 18px;
-}
-.Card-info span {
-  color: var(--e-global-color-text);
-  font-size: 16px;
-}
+
+
 /* تخطيط الفورم */
 .Contact-layout {
   display: flex;
