@@ -30,9 +30,26 @@ import Elementor from "../../components/home/Elementor.jsx";
 
 import "swiper/css";
 const Blog_cardd = [
-  { id: 1, img: img1, title: "عنوان المقال 1", text: "هذا نص تعريفي قصير..." },
-  { id: 2, img: img2, title: "عنوان المقال 2", text: "هذا نص تعريفي قصير..." },
-  { id: 3, img: img3, title: "عنوان المقال 3", text: "هذا نص تعريفي قصير..." },
+  {
+    id: 1,
+    img: img1,
+    title: "أساسيات التعلّم الذاتي",
+    text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
+  },
+
+  {
+    id: 2,
+    img: img2,
+    title: "طرق فعّالة لتنظيم وقت الدراسة",
+    text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك في التعلم.",
+  },
+
+  {
+    id: 3,
+    img: img3,
+    title: "كيف تختار الدورة المناسبة لك؟",
+    text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة حسب مستواك واهتماماتك.",
+  },
 ];
 const TotalPersonRate = [
   {
@@ -235,8 +252,8 @@ function Home() {
 
           <Our_lis
             imgs={<FaRegFileAlt />}
-            our_titel="احجز موعدك"
-            our_p="بعد اختيار الدورة، يمكنك حجز موعد بدء التعلم بسهولة..."
+            our_titel=" ارسل معلوماتك "
+            our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
           />
 
           <Our_lis
@@ -258,35 +275,35 @@ function Home() {
       <div className="elementor-section container flex ">
         <Elementor
           color={"#00b4ff"}
-          namber="80"
-          el_icon="k"
+          namber="8"
+          el_icon=""
           eltext="سنوات الخبرة
   "
         />
         <Elementor
           color={"#7c4dff"}
-          namber="710"
-          el_icon="$"
+          namber="35"
+          el_icon=""
           eltext="تم انهاء المشروع"
         />
         <Elementor
           color={"#00b4ff"}
-          namber="20"
+          namber="80"
           el_icon="%"
           eltext="استعادة الأموال
   "
         />
         <Elementor
           color={"#00b4ff"}
-          namber="45"
-          el_icon="k"
+          namber="30"
+          el_icon=""
           eltext="  فريق الخبراء
 "
         />
         <Elementor
           color={"#7c4dff"}
-          namber="45"
-          el_icon="k"
+          namber="150"
+          el_icon="h"
           eltext="الممارسة الإبداعية
 "
         />
