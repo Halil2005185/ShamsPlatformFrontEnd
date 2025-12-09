@@ -5,7 +5,7 @@ export default function PageMainTitle({title, description}){
       <section className="pageMainSection container flex">
         <div className="sectionTitle flex">
           <div className="title">
-            <h1 className="flex">{title}</h1>
+            <h1>{title}</h1>
             <p>{description}</p>
           </div>
       
