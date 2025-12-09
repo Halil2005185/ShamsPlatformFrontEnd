@@ -58,9 +58,7 @@ function About() {
       img: whatWedo1,
       alt: "who are we card img",
       title: "من نحن",
-      description: [
-        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-      ],
+      description: ["نحن فريق يعمل على تقديم تجربة تعليمية حديثة ومتنوعة، تجمع بين الإبداع والمعرفة العملية، لنمنح المتعلمين فرصة لتطوير مهاراتهم في أكثر من مجال."],
       link: ""
     },
     {
@@ -106,20 +104,17 @@ function About() {
         </div>
         <div className="sectionContent">
           <div className="smallTitle">
-            <span>حول ماديزاين</span>
+            <span>تعلم وابتكر</span>
           </div>
           <div className="sectionMainTitle">
-            <h2>نحن نعمل في مجال الرسوم المتحركة والتصميم ثلاثي الأبعاد</h2>
+            <h2>تعليم عصري يفتح لك أبواب المعرفة في مجالات مختلفة</h2>
           </div>
           <div className="sectionDescription">
-            <p>
-              لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيان
-              كومودو ليجولا
-            </p>
+            <p>نوفر تجربة تعليمية حديثة تجمع بين عدة مجالات، لنساعد المتعلمين على تطوير مهاراتهم واكتساب المعرفة بطريقة واضحة وفعّالة.</p>
           </div>
           <div className="progressItem">
             <div className="label">
-              <span>وظائف عن بُعد</span>
+              <span>تعلّم عن بُعد</span>
               <span>80%</span>
             </div>
             <div className="progressBar">
@@ -129,7 +124,7 @@ function About() {
 
           <div className="progressItem">
             <div className="label">
-              <span>التصميم والرسوم المتحركة</span>
+              <span>مهارات إبداعية</span>
               <span>92%</span>
             </div>
             <div className="progressBar">
@@ -139,7 +134,7 @@ function About() {
 
           <div className="progressItem">
             <div className="label">
-              <span>طالب ناجح</span>
+              <span>رحلة ناجحة</span>
               <span>74%</span>
             </div>
             <div className="progressBar">
@@ -156,10 +151,10 @@ function About() {
           <span>ماذا نفعل</span>
         </div>
         <div className="sectionMainTitle">
-          <h2>لماذا يجب عليك استخدام خدمتنا؟</h2>
+          <h2>نساعدك على التعلم وتطوير مهاراتك في أكثر من </h2>
         </div>
         <div className="sectionDescription">
-          <p>الأخذ التجارية تحت في. ثم عدد هنا؟ لإنعدام الأبرياء, لفرنسا لمحاكم كل دنو. كل فاتّبع الشمال للسيطرة دار, ثم أصقاع وبريطانيا به،, مع كنقطة بالعمل دون. حدى قتيل، الشطر الأسيوي من</p>
+          <p>نوفّر محتوى تعليمي متنوع يجمع بين الإبداع والمعرفة العملية، لنمنح المتعلمين فرصة لاكتساب مهارات جديدة، تعزيز خبراتهم، والانطلاق نحو مستقبل أفضل.</p>
         </div>
 
         <div className="sectionCards flex container">

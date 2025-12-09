@@ -51,6 +51,11 @@ function Footer() {
                   الأسئلة الشائعة
                 </Link>
               </li>
+              <li>
+                <Link className="Flinks" to="/profile">
+                الملف الشخصي
+                </Link>
+              </li>
             </ul>
           </div>
           <div className="social_media">

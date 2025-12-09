@@ -1,23 +1,15 @@
 .dashobrd-contaniner {
+  padding: 20px 25px;
   position: relative; /* مهم للماسك */
   margin: 2px;
   border-radius: 15px;
-  background: linear-gradient(to left, #005d747e, #5a0186);
-  overflow: hidden; /* حتى يبقى الماسك داخل الإطار */
+
 }
-.dashobrd-contaniner::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.473); /* الشفافية – يمكنك تغييرها */
-  z-index: 1;
-}
-.dashbord-header {
-  padding: 25px;
-}
+
+
 .dashbord-header h4 {
   padding-bottom: 15px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.288);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
 }
 .dashbord-boxs {
   padding-bottom: 50px;
@@ -28,7 +20,3 @@
   gap: 20px;
 }
 
-.dashobrd-contaniner * {
-  position: relative;
-  z-index: 2;
-}

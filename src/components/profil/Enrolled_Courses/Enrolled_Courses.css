@@ -1,0 +1,124 @@
+.courses-container .courses-tabs {
+  justify-content: center !important;
+  gap: 50px;
+  text-align: start;
+  padding: 0 5px ;
+  margin: 10px 0;
+}
+.courses-container .courses-tabs li {
+  position: relative;
+  padding-bottom: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.courses-container .courses-tabs li.active::after {
+  content: "";
+  position: absolute;
+  width: 118%;
+  height: 2px;
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+  bottom: -11px;
+  left: -11px;
+  border-radius: 4px;
+}
+
+.courses-container .courses-header {
+  display: flex;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
+}
+.full,
+.half {
+  color: #ff9747;
+}
+.star{
+    font-size: 15px;
+}
+
+.reviews {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+
+.reviews span {
+  font-size: 14px;
+}
+.reviews .Fibookmark {
+  margin-right: 12px;
+}
+.enroled_couresescard .copleteline {
+  display: flex;
+  width: 100%;
+  height: 5px;
+  position: relative;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.212);
+}
+.enroled_couresescard .copleteline::after {
+  content: "";
+  position: absolute;
+  display: flex;
+  height: 5px;
+  transition: all 1s;
+
+  width: var(--lineWidth);
+  background-color: #3eb75e;
+  border-radius: 5px;
+}
+.enroled_couresescard {
+  width: 30%;
+}
+.enroled_couresescard img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.enroled_couresescard h2{
+    margin: 5px 0;
+}
+.numberOfStudents{
+    display: flex;
+    gap: 25px;
+    
+}
+.lessons,.stundents{
+    display: flex;
+    gap: 5px;
+}
+.completenamber{
+    margin: 2px 0;
+}
+.enroled_couresescard{
+    
+    box-shadow: var(--box-shadow);
+  background: radial-gradient(circle at 20% 30%, #283a6b17 0%, transparent 40%),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(102, 34, 75, 0.253) 0%,
+    ),
+    radial-gradient(circle at 80% 100%, #6f2b9617 0%, transparent 50%), #050010;border-radius: 20px;
+padding: 30px;
+gap: 12px;
+    flex-direction: column;
+    display: flex;
+}
+.courses-content{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.dawnlaad{
+    background-color: #aa01ff27;
+    border-radius: 5px;
+    text-align: center;
+
+}
+.dawnlaad a{
+    color: #efcfff;
+font-weight: 400;
+font-size: 13px;
+}

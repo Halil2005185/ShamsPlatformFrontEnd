@@ -1,5 +1,6 @@
 import "./Sadaqah.css";
 import "../../styles/global.css";
+
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
 
 import { FaPhone, FaComments, FaEnvelope } from "react-icons/fa";
@@ -64,6 +65,8 @@ export default function Sadaqah() {
 
          </div>
         </div>
+
+       
       </main>
     );
 }
