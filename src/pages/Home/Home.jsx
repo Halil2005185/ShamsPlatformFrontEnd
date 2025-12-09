@@ -87,7 +87,7 @@ function Home() {
         <div class="team-glass flex">
           <span class="team-dot"></span>
           <p className="flex">
-            تم تطوير هذا الموقع بواسطة طلاب المنصة التعليمية
+            تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
             <a href="/team" className="flex">
             تعرّف على الفريق
             <FaArrowLeft className="team-arrow" />

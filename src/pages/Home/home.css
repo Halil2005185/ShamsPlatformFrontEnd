@@ -2,14 +2,15 @@
   width: 100%;
   padding: 12px 0;
   justify-content: center;
+  margin-top: 20px;
 }
 
 .team-dot {
   width: 8px;
   height: 8px;
-  background: #a463ff;
+  background: #ac01ff;
   border-radius: 50%;
-  box-shadow: 0 0 10px #a463ff;
+  box-shadow: 0 0 10px #ac01ff;
 }
 
 .team-glass {
@@ -19,12 +20,12 @@
 
   backdrop-filter: blur(12px);
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(154, 90, 255, 0.15);
+  border: 1px solid #aa01ff42;
 
   justify-content: center;
   gap: 14px;
 
-  box-shadow: 0 0 25px rgba(154, 90, 255, 0.15);
+  box-shadow: 0 0 7px rgba(154, 90, 255, 0.15);
   animation: floatIn 0.6s ease;
 }
 
@@ -88,7 +89,6 @@
   }
 }
 
-/* ========== Small devices – ≥576px ========== */
 @media (min-width: 576px) {
   .team-glass {
     width: 90%;
@@ -106,7 +106,6 @@
   }
 }
 
-/* ========== Tablets and up – ≥768px ========== */
 @media (min-width: 768px) {
   .team-glass {
     width: 65%;
@@ -122,10 +121,6 @@
   .team-arrow {
     font-size: 18px;
   }
-}
-
-.g-home main {
-  margin-top: 75px;
 }
 
 .main_img {
@@ -145,7 +140,7 @@ main {
   height: 74vh;
   gap: 40px;
   height: 100%;
-  margin: 102px 0 153px 0;
+  margin: 50px 0 150px;
 } /* تنسيق الفراغات والمسافات حوالين المحتوى */
 
 .main_text p:first-child {
