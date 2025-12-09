@@ -1,7 +1,6 @@
 import "./Blog.css"
 import BlogCard from "../../components/Blogs/BlogCard"
 import img1 from "../../../public/tablet-and-computers.jpg"
-import img2 from "../../../public/printer-in-modern.jpg"
 import img3 from "../../../public/house-interior.jpg"
 import img4 from "../../../public/printers-text-white-color.jpg"
 import img5 from "../../../public/empty-office.jpg"
