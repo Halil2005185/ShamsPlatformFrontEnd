@@ -16,7 +16,7 @@ header {
 }
 
 .links {
-  width: 55%; /* عرض روابط الهيدر */
+  width: 40%; /* عرض روابط الهيدر */
   margin-right: 30px; /* مسافة من اليمين */
   margin-left: 30px; /* مسافة من اليسار */
 }
@@ -36,8 +36,13 @@ header {
 }
 
 .serch {
+<<<<<<< HEAD
   width: 25%; /* مساحة البحث */
   gap: 15px; /* مسافة بين العناصر جوه البحث */
+=======
+  width: 15%; /* مساحة البحث */
+  gap: 40px; /* مسافة بين العناصر جوه البحث */
+>>>>>>> 1e8c8673b6708ce798cd27f6889a51c843318a5e
   justify-content: flex-end !important; /* يحطه على اليمين */
 }
 
@@ -162,7 +167,6 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
   border-radius: 5px;
   padding: 12px 14px;
   background-color: #ffffff00; /* شفاف */
@@ -183,8 +187,8 @@ header {
   ); /* يغير اتجاه التدرج */
 }
 
-@media (max-width: 1200px) {
-  .links {
+@media (max-width: 1300px) {
+  header .links {
     display: none; /* يختفي روابط الهيدر لو الشاشة صغيرة */
   }
   .container .serch {
@@ -194,9 +198,26 @@ header {
     width: 50%; /* يوسع اللوجو */
     justify-content: flex-start !important; /* على اليسار */
   }
+  .try-free-box .inner {
+    margin-top: 10p;
+    width: 100%;
+    display: inline-block;
+    background: var(--color-bg-dark);
+    border-radius: 16px;
+    padding: 12px 87px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+  }
+  .try-free-box {
+    margin-top: 15px;
+    border-radius: 16px;
+    padding: 2px;
+  }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1300px) {
   .mobile-menu {
     display: none; /* يختفي زر الموبايل لو الشاشة كبيرة */
   }

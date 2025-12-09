@@ -59,6 +59,7 @@
 .profil .sidebae {
   gap: 20px;
   width: 100%;
+  align-items: flex-start;
 }
 .banner {
   display: flex;
@@ -72,13 +73,24 @@
   border-radius: 15px;
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
-.dashboard-sidebae:hover {
-  background: linear-gradient(170deg, #1dcffc, #ac01ff); /* يغير التدرج */
-}
+
 .dashboard-sidebae .menu-item {
-  background-color: var(--color-bg-dark);
+  background: linear-gradient(to left, #005d747e, #5a0186);
   padding: 18px;
+  position: relative; /* مهم للماسك */
+
   border-radius: 11px;
+}
+.menu-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.473); /* الشفافية – يمكنك تغييرها */
+  z-index: 1;
+}
+.menu-item * {
+  position: relative;
+  z-index: 2;
 }
 .dashboard-sidebae .menu-item h4 {
   font-size: 13px;

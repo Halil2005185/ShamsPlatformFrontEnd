@@ -20,7 +20,7 @@ main {
 
 .main_text p:first-child {
   font-size: 23px;
-  background: linear-gradient(50deg, #3201b8 0%, #00b4ff 100%);
+  background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج لوني */
   background-clip: text;
   -webkit-background-clip: text;
   display: inline-block;
@@ -34,7 +34,7 @@ main {
 } /* المسافة بين الفقرات ولون خفيف للنص */
 
 .main_text h3 {
-  font-size: 50px;
+  font-size: 60px;
   margin: 10px 0;
 } /* العنوان الكبير */
 
@@ -181,7 +181,7 @@ main .buttun:hover {
 } /* العنوان الصغير */
 
 .d3-curses .box_text h3 {
-  font-size: 47px;
+  font-size: 65px;
   margin: 0;
 } /* عنوان الكورسات */
 
@@ -225,6 +225,8 @@ main .buttun:hover {
 
 .d3-curses .box_text p {
   margin-bottom: 30px;
+  width: 70%;
+  color: var(--color-text-muted);
 } /* تحت النص مسافة */
 
 @media (max-width: 1300px) {
@@ -261,6 +263,7 @@ main .buttun:hover {
   margin-top: 100px;
   flex-wrap: wrap;
   margin-bottom: 100px;
+  justify-content: center;
 }
 .our_working .our_container p:first-child {
   font-size: 20px;
