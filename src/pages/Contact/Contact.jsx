@@ -2,6 +2,7 @@ import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaHeadset } from "react-icons/fa";
 import { useState } from "react"; 
 import Subscribe from "../../components/Subscribe/Subscribe";
+import "../../styles/global.css";
 
 export default function Contact() {
   let [formInput, setFormInput] = useState({
@@ -18,36 +19,18 @@ export default function Contact() {
 
 
   return (
-    <section className="Text-Contact-us">
-      <div className="Text-of-contact">
-        <h1>تواصل معنا</h1>
-        <span>
-          يسعدنا أن نسمع منك، أرسل لنا رسالة أو تواصل معنا عبر الوسائل التالية
-        </span>
-      </div>
-
-      <div className="Cards-of-contact">
-        <div className="Card-info">
-          <FaEnvelope size={28} style={{ color: "var(--color-text-light)" }} />
-          <p>الايميل</p>
-          <span>contact@contact.com</span>
-        </div>
-
-        <div className="Card-info">
-          <FaPhone size={28} style={{ color: "var(--color-text-light)" }} />
-          <p>اتصل بنا</p>
-          <span>98 74 912 539 90+</span>
-        </div>
-
-        <div className="Card-info">
-          <FaMapMarkerAlt
-            size={28}
-            style={{ color: "var(--color-text-light)" }}
-          />
-          <p>موقعنا</p>
-          <span>123 desing strell,</span>
-        </div>
-      </div>
+      <section className="Text-Contact-us">
+     <div className="Text-of-contact">
+    
+        <div className="text-box">
+      <h1>تواصل معنا</h1>
+     <br></br>
+      <span>يسعدنا أن نرى منك رسالة  لكي نبني مستقبل مشرق</span>
+    </div>
+  
+      <img src="/faq-AUCVSV9-800x962.png" alt="contact" />
+    
+  </div>
 
       <div className="Contact-layout">
         <form onSubmit={handelFormsubmit} className="form-login">
