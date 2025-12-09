@@ -14,7 +14,6 @@ function LongIn() {
                     <p className="Right-p1">أهلاً بك في منصة شمس التعليمية</p>
                     <p className="Right-p2">سجّل حسابك</p>
                 </div>
-
                 <form className="form">
                     <div className="form-div-1">
                         <label htmlFor="email">أدخل بريدك الإلكتروني</label>
@@ -25,9 +24,12 @@ function LongIn() {
                         <input type="password" id="password" placeholder="Password" />
                     </div>
                 </form>
-                <button className="Btn" type="submit">
-                    <p>تسجيل الدخول</p>
-                </button>
+                <div className="Div-Btn">
+                    <div></div>
+                    <button className="Btn" type="submit">
+                        <p>تسجيل الدخول</p>
+                    </button>
+                </div>
             </div>
             <div className="Left-Dev">
                 <div className="Left-Dev-1">

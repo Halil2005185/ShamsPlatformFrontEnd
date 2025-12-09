@@ -61,11 +61,15 @@ function Header() {
               الدورات
             </Link>
           </div>
-        </div>
-        <Link to={"/LongIn"}>
 
-          <p>LongIn</p>
-        </Link>
+          {/* LongIn Button */}
+          <div className="LongIn-box">
+            <Link to={"/LongIn"} className="inner">
+              <p>تسجيل الدخول</p>
+            </Link>
+          </div>
+        </div>
+
 
         {/* Mobile Menu Button */}
         <div className="mobile-menu" onClick={toggleMenu}>

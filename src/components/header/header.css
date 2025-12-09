@@ -37,7 +37,7 @@ header {
 
 .serch {
   width: 25%; /* مساحة البحث */
-  gap: 40px; /* مسافة بين العناصر جوه البحث */
+  gap: 15px; /* مسافة بين العناصر جوه البحث */
   justify-content: flex-end !important; /* يحطه على اليمين */
 }
 
@@ -74,6 +74,32 @@ header {
 }
 
 .try-free-box:hover {
+  transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
+}
+/* --------------------------- */
+.LongIn-box {
+  border-radius: 16px; /* حواف مدورة */
+  padding: 1px; /* مساحة داخلية صغيرة */
+  display: inline-block; /* زي الزر */
+  background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج للغلاف */
+  box-shadow: var(--box-shadow); /* ظل */
+  transition: all 0.7s; /* حركة سلسة */
+}
+
+.LongIn-box .inner {
+  display: inline-block;
+  background: var(--color-bg-dark); /* لون خلفية داخلي */
+  border-radius: 16px; /* نفس حواف الغلاف */
+  color: white; /* لون النص */
+  text-decoration: none; /* بدون خط تحت النص */
+  font-weight: bold; /* خط سميك */
+  text-align: center; /* النص في النص */
+  min-width: 120px;
+  font-size: 16px;
+}
+
+.LongIn-box:hover {
   transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
@@ -188,7 +214,7 @@ header {
 .side-menu {
   position: fixed; /* ثابت عالصفحة */
   top: 0;
-  right: -300px; /* مخفية برا الشاشة */
+  right: -500px; /* مخفية برا الشاشة */
   width: 280px; /* عرضها */
   height: 100%; /* طول الشاشة */
   background: #151a2d; /* لون الخلفية */
