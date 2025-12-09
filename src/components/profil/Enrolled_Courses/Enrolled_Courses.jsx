@@ -1,9 +1,44 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Enrolled_Courses.css";
+import Enroled_couresescard from "./enroled_couresescard";
 
 function Enrolled_Courses() {
   const [activeTab, setActiveTab] = useState(0);
+
+  // هنا البيانات
+  const coursesData = [
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 1,
+      reviewss: 3,
+      lessonsNum: 15,
+      titles: "PHP للمبتدئين والمتقدمين",
+      studentsNum: 54,
+      Percentage: 70,
+      reviews: 10,
+    },
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 1,
+      reviewss: 5,
+      lessonsNum: 10,
+      titles: "  دورت جافا CSS and HTML",
+      studentsNum: 44,
+      Percentage: 50,
+      reviews: 150,
+    },
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 1,
+      reviewss: 4,
+      lessonsNum: 110,
+      titles: "دورات تمريض  و اسعافات اوليه ",
+      studentsNum: 120,
+      Percentage: 21,
+      reviews: 11,
+    },
+  ];
 
   return (
     <div className="courses-container">
@@ -32,7 +67,21 @@ function Enrolled_Courses() {
         </ul>
       </div>
 
-      <div className="courses-content">{/* محتوى كل تبويب */}</div>
+      <div className="courses-content">
+        {coursesData.map((course) => (
+          <Enroled_couresescard
+            key={course.id}
+            couresesImg={course.couresesImg}
+            titles={course.titles}
+            reviewss={course.reviewss}
+            title={course.title}
+            lessonsNum={course.lessonsNum}
+            studentsNum={course.studentsNum}
+            Percentage={course.Percentage}
+            reviews={course.reviews}
+          />
+        ))}
+      </div>
     </div>
   );
 }
