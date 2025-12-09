@@ -20,7 +20,6 @@ import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
 
-
 import img from "../../../public/handsome-guy.jpg";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -89,14 +88,12 @@ function Home() {
           <p className="flex">
             تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
             <a href="/team" className="flex">
-            تعرّف على الفريق
-            <FaArrowLeft className="team-arrow" />
-            
+              تعرّف على الفريق
+              <FaArrowLeft className="team-arrow" />
             </a>
           </p>
         </div>
       </div>
-
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
@@ -104,12 +101,12 @@ function Home() {
         <div className="main_text">
           <p>معًا لبناء مستقبلٍ رقميٍّ مشرق</p>
           <h3>
-            دعونا نتعلم <span> البرمجة </span> بسرعة وبطريقة إبداعية
+            دعونا نتعلم <span> مهارات جديدة </span> بسرعة وبطريقة إبداعية
           </h3>
           <p>
             نقدّم لك مجموعة متكاملة من الدورات التعليمية المصممة خصيصًا لمساعدتك
-            على تطوير مهاراتك في البرمجة، تطوير الويب، قواعد البيانات، الذكاء
-            جميع المستويات—من المبتدئ الذي يبدأ من الصفر، إلى المتقدم الذي يريد
+            على تطوير مهاراتك في مختلف المجالات، مع محتوى مناسب لجميع
+            المستويات—من المبتدئ الذي يبدأ من الصفر، إلى المتقدم الذي يريد
             الاحتراف.
           </p>
           <div className="startd_box">

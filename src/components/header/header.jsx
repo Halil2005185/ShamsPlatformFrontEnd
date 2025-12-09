@@ -65,7 +65,7 @@ function Header() {
           {/* LongIn Button */}
           <div className="LongIn-box">
             <Link to={"/LongIn"} className="inner">
-              <p>تسجيل الدخول</p>
+              تسجيل الدخول
             </Link>
           </div>
         </div>
