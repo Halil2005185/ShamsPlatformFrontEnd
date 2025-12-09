@@ -4,23 +4,25 @@
   display: flex;
   border: solid 1px #1dcffc;
   justify-content: space-between;
-  background: linear-gradient(to left, #005d747e, #5a0186); /* تدرج للنص */
+  background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(102, 34, 75, 0.475) 0%,
+      transparent 100%
+    ),
+    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010;
 
-  mask-image: linear-gradient(to right, transparent, black);
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent,
-    black
-  ); /* للمتصفحات */
-  border-radius: 50px;
+  border-radius: 15px;
 }
 .profil {
+  margin-top: 50px;
   gap: 30px;
   flex-direction: column;
 }
 .profil .profil_header .profilimg {
-  width: 300px;
+  width: 250px;
   border-radius: 50%;
+  margin: 10px;
 }
 .user-card {
   display: flex;
@@ -75,23 +77,19 @@
 }
 
 .dashboard-sidebae .menu-item {
-  background: linear-gradient(to left, #005d747e, #5a0186);
+  background: radial-gradient(circle at 20% 30%, #283a6b33 0%, transparent 40%),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(102, 34, 75, 0.475) 0%,
+      transparent 100%
+    ),
+    radial-gradient(circle at 50% 60%, #6f2b963a 0%, transparent 50%), #050010;
   padding: 18px;
   position: relative; /* مهم للماسك */
 
   border-radius: 11px;
 }
-.menu-item::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.473); /* الشفافية – يمكنك تغييرها */
-  z-index: 1;
-}
-.menu-item * {
-  position: relative;
-  z-index: 2;
-}
+
 .dashboard-sidebae .menu-item h4 {
   font-size: 13px;
   font-weight: 400;

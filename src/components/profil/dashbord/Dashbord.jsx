@@ -1,13 +1,14 @@
 import "../dashbord/Dashbord.css";
 import DashbordBox from "../dashbordbox/DashbordBox";
+import Enrolled_Courses from "../Enrolled_Courses/Enrolled_Courses";
 
-function Dashbord({ dashbordData }) {
+function Dashbord({ dashbordDat }) {
   return (
     <div className="dashobrd-contaniner">
       <div className="dashbord-header">
-        <h4>مركز التحكم</h4>
+        <h4>لوحه التحكم</h4>
       </div>
-      <div className="dashbord-boxs">
+      {/* <div className="dashbord-boxs">
         {dashbordData.map((item, index) => (
           <DashbordBox
             key={index}
@@ -17,6 +18,9 @@ function Dashbord({ dashbordData }) {
             color={item.color}
           />
         ))}
+      </div> */}
+      <div className="Enrolled_Courses">
+        <Enrolled_Courses id="1" />
       </div>
     </div>
   );
