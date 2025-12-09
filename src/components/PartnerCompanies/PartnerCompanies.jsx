@@ -1,5 +1,5 @@
 import "./PartnerCompanies.css"
-
+import "../../pages/FAQ/Faq"
 import companies1 from "/public/companies1.png"
 import companies2 from "/public/companies2.png"
 import companies3 from "/public/companies3.png"
@@ -20,10 +20,7 @@ export default function PartnerCompanies(){
                 </div>
                 <div className="elementorDivider"></div>
                 <div className="contact">
-                    <p>إذا كان لديك أي أسئلة في ذهنك، فقط <Link>انقر هنا</Link> للكتابة أو يمكنك</p>
-                    <p>أو اتصل على 
-                        <Link>(+62 234-567-890)</Link>
-                    </p>
+                    <p>إذا كان لديك أي أسئلة في ذهنك، فقط <Link to={"../../pages/FAQ"}>انقر هنا</Link> للكتابة</p>
                 </div>
             </div>
         </>

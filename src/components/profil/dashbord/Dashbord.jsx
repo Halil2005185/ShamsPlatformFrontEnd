@@ -19,8 +19,8 @@ function Dashbord({ dashbordDat }) {
           />
         ))}
       </div> */}
-      <div className="Enrolled_Courses">
-        <Enrolled_Courses id="1" />
+      <div className="enrolled_Courses">
+        <Enrolled_Courses />
       </div>
     </div>
   );

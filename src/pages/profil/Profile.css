@@ -1,5 +1,6 @@
 .profil .profil_header {
   padding: 10px;
+  box-shadow: var(--box-shadow);
   width: 100%;
   display: flex;
   border: solid 1px #1dcffc;
@@ -53,15 +54,21 @@
   border-radius: 50%;
 }
 .profil .mainn {
-  width: 80%;
+  width: 75%;
   border-radius: 15px;
-
-  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
 .profil .sidebae {
-  gap: 20px;
+  background: radial-gradient(circle at 20% 30%, #283a6b33 0%, transparent 40%),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(102, 34, 75, 0.475) 0%,
+      transparent 100%
+    ),
+    radial-gradient(circle at 50% 60%, #6f2b963a 0%, transparent 50%), #050010;
+  border-radius: 20px;
   width: 100%;
   align-items: flex-start;
+  flex-direction: row;
 }
 .banner {
   display: flex;
@@ -70,40 +77,39 @@
 }
 
 .dashboard-sidebae {
-  width: 20%;
-  padding: 2px;
+  width: 25%;
+
+  padding: 10px;
   border-radius: 15px;
-  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
 
 .dashboard-sidebae .menu-item {
-  background: radial-gradient(circle at 20% 30%, #283a6b33 0%, transparent 40%),
-    radial-gradient(
-      circle at 80% 20%,
-      rgba(102, 34, 75, 0.475) 0%,
-      transparent 100%
-    ),
-    radial-gradient(circle at 50% 60%, #6f2b963a 0%, transparent 50%), #050010;
   padding: 18px;
   position: relative; /* مهم للماسك */
-
+  display: flex;
+  flex-direction: column;
   border-radius: 11px;
+  justify-content: space-between;
+
+  height: 100%;
 }
 
 .dashboard-sidebae .menu-item h4 {
-  font-size: 13px;
-  font-weight: 400;
-  color: var(--color-text-muted);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
+  padding: 13px 0;
+  font-size: 19px;
+  font-weight: 500;
+  color: white;
 }
 .dashboard-sidebae .menu-item ul li {
   margin-bottom: 15px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.637);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
 }
 .dashboard-sidebae .menu-item ul li:last-child {
   margin-bottom: 0px;
 }
 .dashboard-sidebae .menu-item h4 {
-  margin: 0px 0px 10px 0px;
+  margin: 0px 0px 108px 0px;
 }
 .dashboard-sidebae .menu-item ul {
   padding: 0;
@@ -121,5 +127,12 @@
   border-bottom: none !important;
 }
 .menu-item a span {
-  font-size: 14px;
+  font-size: 16px;
+}
+
+.bacsidebae {
+  box-shadow: var(--box-shadow);
+  border-radius: 15px;
+  padding: 2px;
+  background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
