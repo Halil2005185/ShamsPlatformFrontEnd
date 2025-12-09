@@ -61,7 +61,6 @@ function Header() {
               الدورات
             </Link>
           </div>
-<<<<<<< HEAD
 
           {/* LongIn Button */}
           <div className="LongIn-box">
@@ -70,14 +69,6 @@ function Header() {
             </Link>
           </div>
         </div>
-
-=======
-        </div>
-        <Link to={"/LongIn"}>
-          <p>LongIn</p>
-        </Link>
->>>>>>> 1e8c8673b6708ce798cd27f6889a51c843318a5e
-
         {/* Mobile Menu Button */}
         <div className="mobile-menu" onClick={toggleMenu}>
           <FaBars className="fabars" />
