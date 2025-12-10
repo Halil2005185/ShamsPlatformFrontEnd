@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import "./header.css";
 import "../../styles/global.css";
@@ -12,20 +12,50 @@ function Header() {
   const [openMenu, setOpenMenu] = useState(false);
   const location = useLocation();
 
-  // دالة تحديد الـ Active
+  const menuRef = useRef(null);
+  const buttonRef = useRef(null);
+
   const isActive = (path) => {
     if (path === "/") return location.pathname === "/";
     return location.pathname === path || location.pathname.startsWith(path);
   };
 
-  // إغلاق وفتح القائمة بالجوال
   const toggleMenu = () => {
     setOpenMenu(!openMenu);
   };
 
+  // إغلاق القائمة عند الضغط خارجها
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (
+        menuRef.current &&
+        !menuRef.current.contains(event.target) &&
+        !buttonRef.current.contains(event.target)
+      ) {
+        setOpenMenu(false);
+      }
+    };
+
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  // إغلاق القائمة عند تكبير الشاشة (أكبر من 768px)
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth > 768) {
+        setOpenMenu(false);
+      }
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   return (
     <header>
       <div className="container flex">
+
         {/* Logo */}
         <div className="logo">
           <Link to="/">
@@ -62,20 +92,20 @@ function Header() {
             </Link>
           </div>
 
-          {/* LongIn Button */}
           <div className="LongIn-box">
             <Link to={"/LongIn"} className="inner">
-              <p>تسجيل الدخول</p>
+              تسجيل الدخول
             </Link>
           </div>
         </div>
+
         {/* Mobile Menu Button */}
-        <div className="mobile-menu" onClick={toggleMenu}>
+        <div className="mobile-menu" onClick={toggleMenu} ref={buttonRef}>
           <FaBars className="fabars" />
         </div>
 
         {/* Mobile Side Menu */}
-        <div className={`side-menu ${openMenu ? "show" : ""}`}>
+        <div className={`side-menu ${openMenu ? "show" : ""}`} ref={menuRef}>
           <div className="side-header">
             <div className="logo">
               <img src="/public/headerlogo.png" alt="logo" />
@@ -101,8 +131,14 @@ function Header() {
                 الدورات
               </Link>
             </div>
+            <div className="LongIn-box">
+              <Link to={"/LongIn"} className="inner">
+                تسجيل الدخول
+              </Link>
+            </div>
           </div>
         </div>
+
       </div>
     </header>
   );

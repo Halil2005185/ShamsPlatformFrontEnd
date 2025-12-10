@@ -16,7 +16,7 @@ header {
 }
 
 .links {
-  width: 40%; /* عرض روابط الهيدر */
+  width: 33%; /* عرض روابط الهيدر */
   margin-right: 30px; /* مسافة من اليمين */
   margin-left: 30px; /* مسافة من اليسار */
 }
@@ -66,7 +66,7 @@ header {
   display: inline-block;
   background: var(--color-bg-dark); /* لون خلفية داخلي */
   border-radius: 16px; /* نفس حواف الغلاف */
-  padding: 16px 19px; /* مساحة داخلية للكتابة */
+  padding: 10px 19px; /* مساحة داخلية للكتابة */
   color: white; /* لون النص */
   text-decoration: none; /* بدون خط تحت النص */
   font-weight: bold; /* خط سميك */
@@ -97,6 +97,7 @@ header {
   text-align: center; /* النص في النص */
   min-width: 120px;
   font-size: 16px;
+  padding: 10px;
 }
 
 .LongIn-box:hover {
@@ -209,6 +210,18 @@ header {
     margin-top: 15px;
     border-radius: 16px;
     padding: 2px;
+  }
+  .LongIn-box {
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 16px;
+    padding: 2px;
+  }
+  .LongIn-box .inner {
+    width: 100%;
+    padding: 12px 25px;
+    color: white;
+    text-align: center;
   }
 }
 

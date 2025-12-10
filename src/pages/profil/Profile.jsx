@@ -1,32 +1,36 @@
+// استيراد useState لإدارة الحالة
+import { useState } from "react";
+// استيراد CSS
 import "./Profile.css";
 import "../../styles/global.css";
+// استيراد بطاقة معلومات المستخدم
 import UserInfoCard from "../../components/profil/UserInfoCard";
+// استيراد أيقونات عامة
 import { FaUser, FaBook, FaCertificate } from "react-icons/fa";
 import {
-  LuLayoutDashboard, // Dashboard
-  LuUser, // My Profile
-  LuBookOpen, // Enrolled Courses
-  LuBookmark, // Wishlist
-  LuStar, // Reviews
-  LuSmile, // My Quiz Attempts
-  LuFileText, // Order History
-  LuSettings, // Settings
-  LuLogOut, // Logout
+  LuLayoutDashboard, // أيقونة لوحة التحكم
+  LuUser, // أيقونة الملف الشخصي
+  LuBookOpen, // أيقونة الدورات المسجّلة
+  LuBookmark, // أيقونة المحفوظات
+  LuStar, // أيقونة المميز
+  LuSmile, // أيقونة الاختبارات
+  LuFileText, // أيقونة الطلبات
+  LuSettings, // أيقونة الإعدادات
+  LuLogOut, // أيقونة تسجيل الخروج
 } from "react-icons/lu";
 
-import { Link } from "react-router-dom";
+// استيراد مكون لوحة التحكم
 import Dashbord from "../../components/profil/dashbord/Dashbord";
 
 function Profil() {
-  const FullName = "Sami Simeism";
+  const FullName = "Sami Simeism"; // اسم المستخدم
 
+  // state لتحديد القسم المعروض حاليًا
+  const [activeSection, setActiveSection] = useState("dashboard");
+
+  // بيانات الصناديق في لوحة التحكم
   const dashbordData = [
-    {
-      iconkreis: <FaBook />,
-      number: 10,
-      name: "الدورات",
-      color: "#ac01ff",
-    },
+    { iconkreis: <FaBook />, number: 10, name: "الدورات", color: "#ac01ff" },
     {
       iconkreis: <FaCertificate />,
       number: 4,
@@ -54,71 +58,90 @@ function Profil() {
     { iconkreis: <FaUser />, number: 1, name: "المستخدمين", color: "#ac01ff" },
   ];
 
+  // روابط القائمة الرئيسية
   const menuLinks = [
-    { label: "مركز التحكم", icon: <LuLayoutDashboard />, path: "/" },
-    { label: "الدورات", icon: <LuBookOpen />, path: "/" },
-    { label: "ملفي الشخصي", icon: <LuUser />, path: "/" },
-    { label: "المحفوظات", icon: <LuBookmark />, path: "/" },
-    { label: "المميز", icon: <LuStar />, path: "/" },
-    { label: "محاولاتي في الاختبار", icon: <LuSmile />, path: "/" },
-    { label: "الطلبات", icon: <LuFileText />, path: "/" },
+    { label: "مركز التحكم", icon: <LuLayoutDashboard />, section: "dashboard" },
+    { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
+    { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
+    { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
+    { label: "المميز", icon: <LuStar />, section: "featured" },
+    { label: "محاولاتي في الاختبار", icon: <LuSmile />, section: "quiz" },
+    { label: "الطلبات", icon: <LuFileText />, section: "orders" },
   ];
 
+  // روابط المستخدم (الإعدادات وتسجيل الخروج)
   const userLinks = [
-    { label: "الاعدادات", icon: <LuSettings />, path: "/" },
-    { label: "تسجيل خروج", icon: <LuLogOut />, path: "/" },
+    { label: "الاعدادات", icon: <LuSettings />, section: "settings" },
+    { label: "تسجيل خروج", icon: <LuLogOut />, section: "logout" },
   ];
 
   return (
     <div className="profil flex container">
+      {" "}
+      {/* الحاوية الرئيسية */}
+      {/* رأس الملف الشخصي */}
       <div className="profil_header">
         <UserInfoCard
-          profileImg="/public/prifil.img.png"
-          fullName={FullName}
-          coursesNum={5}
-          certNum={4}
+          profileImg="/public/prifil.img.png" // صورة المستخدم
+          fullName={FullName} // الاسم الكامل
+          coursesNum={5} // عدد الدورات
+          certNum={4} // عدد الشهادات
           courseIcon={<FaBook />}
           certIcon={<FaCertificate />}
         />
+        {/* صورة جانبية للملف الشخصي */}
         <img className="profilimg" src="/public/prifil.img.png" alt="" />
       </div>
+      {/* القسم الجانبي واللوحة */}
       <div className="bacsidebae">
         <div className="sidebae flex">
+          {/* القائمة الجانبية */}
           <div className="dashboard-sidebae">
             <div className="menu-item">
-              <h4>
-                مرحبا:
-                {FullName}
-              </h4>
+              <h4>مرحبا: {FullName}</h4> {/* تحية المستخدم */}
               <ul>
+                {/* روابط القائمة الرئيسية */}
                 {menuLinks.map((item, index) => (
                   <li key={index}>
-                    <Link className=" linksboxMenu " to={item.path}>
-                      {item.icon}
-                      <span>{item.label}</span>
-                    </Link>
+                    <button
+                      className={`linksboxMenu ${
+                        activeSection === item.section ? "activees" : ""
+                      }`}
+                      onClick={() => setActiveSection(item.section)} // تغيير القسم عند الضغط
+                    >
+                      {item.icon} {/* أيقونة القسم */}
+                      <span>{item.label}</span> {/* اسم القسم */}
+                    </button>
                   </li>
                 ))}
-
-                <h5 className="userspan">تعديل</h5>
-
+                <h5 className="userspan">تعديل</h5> {/* عنوان روابط المستخدم */}
+                {/* روابط المستخدم */}
                 {userLinks.map((item, index) => (
                   <li key={index}>
-                    <Link to={item.path}>
+                    <button
+                      className={`linksboxMenu ${
+                        activeSection === item.section ? "activees" : ""
+                      }`}
+                      onClick={() => setActiveSection(item.section)}
+                    >
                       {item.icon}
                       <span>{item.label}</span>
-                    </Link>
+                    </button>
                   </li>
                 ))}
               </ul>
             </div>
           </div>
+
+          {/* اللوحة الرئيسية */}
           <div className="mainn">
-            <Dashbord dashbordData={dashbordData} />
+            <Dashbord dashbordData={dashbordData} section={activeSection} />
           </div>
         </div>
       </div>
     </div>
   );
 }
+
+// تصدير مكون الملف الشخصي
 export default Profil;

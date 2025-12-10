@@ -62,21 +62,18 @@
   width: 100%;
   height: 225px;
   border-radius: 15px;
+  border: 2px solid var(--e-global-color-text);
 }
-.Halil-BlogCard .BlogDiv1 {
-  position: relative;
-}
+
 .Halil-BlogCard .BlogDiv1 p {
-  position: absolute;
-  bottom: 1px;
-  left: 12px;
   color: white;
-  font-weight: bold;
+  /* font-weight: bold; */
   font-family: var(--font-primary);
   background-image: radial-gradient(at top left, #1dcffc 0%, #ac01ff 100%);
-  padding: 2px 8px;
+  padding: 4px 19px;
   border-radius: 8px;
   user-select: none;
+  font-size: 1rem;
 }
 .BlogCard-p2 {
   color: white;
@@ -94,6 +91,12 @@
   display: flex;
   align-items: center;
   gap: 5px;
+  justify-content: space-between;
+}
+.Halil-BlogCard .BlogDiv2-div-1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
 }
 .Halil-BlogCard .BlogCard-p4 {
   margin: 5px 0;
@@ -138,6 +141,6 @@
     padding-right: 10px;
   }
   .cnt .up-part .up-part-p3 {
-   text-align: justify;
+    text-align: justify;
   }
 }
