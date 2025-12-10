@@ -1,31 +1,56 @@
 import { Link } from "react-router-dom";
-import "..//../components/header/header.jsx";
+import { Swiper, SwiperSlide } from "swiper/react";
+
 import "../Team/Team.css";
 import "../Home/home.css";
 import "..//../styles/global.css";
-import { FaPlay } from "react-icons/fa";
+
+import "..//../components/header/header.jsx";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
+
+import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
 import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
-import { Swiper, SwiperSlide } from "swiper/react";
+import { FaArrowLeft } from "react-icons/fa";
+
 import img from "../../../public/handsome-guy.jpg";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
 import Blogcard from "../../components/Blogs/BlogCard";
+import Our_lis from "../../components/home/Our_lis.jsx";
+import Elementor from "../../components/home/Elementor.jsx";
+
 import "swiper/css";
 
 const Blog_cardd = [
-  { id: 1, img: img1, title: "عنوان المقال 1", text: "هذا نص تعريفي قصير..." },
-  { id: 2, img: img2, title: "عنوان المقال 2", text: "هذا نص تعريفي قصير..." },
-  { id: 3, img: img3, title: "عنوان المقال 3", text: "هذا نص تعريفي قصير..." },
+  {
+    id: 1,
+    img: img1,
+    title: "أساسيات التعلّم الذاتي",
+    text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
+  },
+
+  {
+    id: 2,
+    img: img2,
+    title: "طرق فعّالة لتنظيم وقت الدراسة",
+    text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك في التعلم.",
+  },
+
+  {
+    id: 3,
+    img: img3,
+    title: "كيف تختار الدورة المناسبة لك؟",
+    text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة حسب مستواك واهتماماتك.",
+  },
 ];
 const TotalPersonRate = [
   {
@@ -72,53 +97,35 @@ const TotalPersonRate = [
   },
 ];
 
-function Our_lis({ imgs, our_titel, our_p, classNamess }) {
-  return (
-    <div className="our_list">
-      <ul>
-        <li>
-          <div className={`our_creis ${classNamess}`}>{imgs}</div>
-          <div className="text_our">
-            <h2> {our_titel} </h2>
-            <p>{our_p}</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  );
-}
-
-function Elementor({ namber, el_icon, eltext, color }) {
-  return (
-    <div className="num_box">
-      <div className="num">
-        <span className="num_number">{namber}</span>
-        <span className="num_icon" style={{ color }}>
-          {el_icon}
-        </span>
-      </div>
-
-      <div className="el_text">{eltext}</div>
-    </div>
-  );
-}
-
 function Home() {
   return (
     <div className="g-home">
+      <div class="team-banner flex">
+        <div class="team-glass flex">
+          <span class="team-dot"></span>
+          <p className="flex">
+            تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
+            <a href="/team" className="flex">
+              تعرّف على الفريق
+              <FaArrowLeft className="team-arrow" />
+            </a>
+          </p>
+        </div>
+      </div>
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
         </div>
         <div className="main_text">
-          <p>معنا ل بناء مستقبل مشرق</p>
+          <p>معًا لبناء مستقبلٍ رقميٍّ مشرق</p>
           <h3>
-            دعونا نتعلم <span> التصميم 3D </span> بسرعة وبطريقة إبداعية
+            دعونا نتعلم <span> مهارات جديدة </span> بسرعة وبطريقة إبداعية
           </h3>
           <p>
-            نقدّم لك مجموعة متنوعة من الدورات التعليمية المصممة لمساعدتك على
-            تطوير مهاراتك في البرمجة، التصميم، اللغات، والمزيد. هدفنا هو توفير
-            محتوى بسيط، واضح، ومناسب لجميع المستويات—من المبتدئ إلى المتقدم.
+            نقدّم لك مجموعة متكاملة من الدورات التعليمية المصممة خصيصًا لمساعدتك
+            على تطوير مهاراتك في مختلف المجالات، مع محتوى مناسب لجميع
+            المستويات—من المبتدئ الذي يبدأ من الصفر، إلى المتقدم الذي يريد
+            الاحتراف.
           </p>
           <div className="startd_box">
             <div className="learn_more flex">
@@ -131,7 +138,7 @@ function Home() {
                 </span>
               </div>
             </div>
-            <Link className="buttun" to="/">
+            <Link className="buttun" to="/Courses">
               <span>البدا</span>
             </Link>
           </div>
@@ -140,13 +147,15 @@ function Home() {
       <div className="container d3-curses ">
         <div className="boxs_tob flex">
           <div className="box_text">
-            <h5>ماذا نقدمه</h5>
+            <h5>ماذا نقدّم؟</h5>
+
             <h3>
-              نحن نقدم لك دورة <span> تصميم 3D</span>
+              نحن نقدّم لك دورة
+              <span> شاملة ومتكاملة</span>
             </h3>
             <p>
               {" "}
-              هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
+              هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
               المتخصصين في المجال.
             </p>
             <button>اقرا المزيد</button>
@@ -247,8 +256,8 @@ function Home() {
 
           <Our_lis
             imgs={<FaRegFileAlt />}
-            our_titel="احجز موعدك"
-            our_p="بعد اختيار الدورة، يمكنك حجز موعد بدء التعلم بسهولة..."
+            our_titel=" ارسل معلوماتك "
+            our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
           />
 
           <Our_lis
@@ -270,35 +279,35 @@ function Home() {
       <div className="elementor-section container flex ">
         <Elementor
           color={"#00b4ff"}
-          namber="80"
-          el_icon="k"
+          namber="8"
+          el_icon=""
           eltext="سنوات الخبرة
   "
         />
         <Elementor
           color={"#7c4dff"}
-          namber="710"
-          el_icon="$"
+          namber="35"
+          el_icon=""
           eltext="تم انهاء المشروع"
         />
         <Elementor
           color={"#00b4ff"}
-          namber="20"
+          namber="80"
           el_icon="%"
           eltext="استعادة الأموال
   "
         />
         <Elementor
           color={"#00b4ff"}
-          namber="45"
-          el_icon="k"
+          namber="30"
+          el_icon=""
           eltext="  فريق الخبراء
 "
         />
         <Elementor
           color={"#7c4dff"}
-          namber="45"
-          el_icon="k"
+          namber="150"
+          el_icon="h"
           eltext="الممارسة الإبداعية
 "
         />

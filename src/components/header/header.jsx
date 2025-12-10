@@ -61,11 +61,14 @@ function Header() {
               الدورات
             </Link>
           </div>
-        </div>
-        <Link to={"/LongIn"}>
 
-          <p>LongIn</p>
-        </Link>
+          {/* LongIn Button */}
+          <div className="LongIn-box">
+            <Link to={"/LongIn"} className="inner">
+              تسجيل الدخول
+            </Link>
+          </div>
+        </div>
 
         {/* Mobile Menu Button */}
         <div className="mobile-menu" onClick={toggleMenu}>
@@ -94,6 +97,16 @@ function Header() {
                 {link.label}
               </Link>
             ))}
+            <div className="try-free-box">
+              <Link to="/courses" className="inner">
+                الدورات
+              </Link>
+            </div>
+            <div className="LongIn-box">
+              <Link to={"/LongIn"} className="inner">
+                تسجيل الدخول
+              </Link>
+            </div>
           </div>
         </div>
       </div>

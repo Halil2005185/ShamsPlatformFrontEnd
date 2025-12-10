@@ -17,6 +17,7 @@ import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 import Profil from "./pages/profil/Profile.jsx";
 import LongIn from "./pages/LongIn/LongIn.jsx";
+import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
 function App() {
   return (
     <>
@@ -41,6 +42,7 @@ function App() {
         />
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />} />
+        <Route path="/CardsOfCoursess/:id" element={<CardsOfCoursess/>}/>
       </Routes>
 
       <ScrollToTop />
