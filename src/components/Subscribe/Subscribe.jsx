@@ -10,20 +10,21 @@ export default function Subscribe(){
               </div>
                 <div className="subsucriptionCardContent">
                   <div className="smallTitle">
-                      <span>اشترِك الآن</span>
+                      <span>انضم إلينا</span>
                   </div>
                   <div className="sectionMainTitle">
-                    <h2>اشترك في النشرة الإخبارية لدينا</h2>
+                    <h2>اشترك في تحديثات منصّة التعلم</h2>
                   </div>
                   <div className="sectionDescription">
                     <p>
-                      لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيانكومودو ليجولا  لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing إيليت. إينيانكومودو ليجولا 
+                      انضم إلى منصتنا التعليمية واحصل على أحدث الدروس والمقالات والنصائح التي تساعدك على تطوير مهاراتك في مختلف المجالات.
+                      من خلال اشتراكك ستصلك تحديثات منتظمة حول الدورات الجديدة، العروض الخاصة، والمحتوى المميز المصمم خصيصًا لدعم رحلتك التعليمية خطوة بخطوة.
                     </p>
                   </div>
       
                   <div className="emailContainer flex">
-                      <input type="email" placeholder="بريدك الإلكتروني" required/>
-                      <button type="submit">اشترِك</button>
+                      <input type="email" placeholder="أدخل بريدك الإلكتروني" required/>
+                      <button type="submit">اشترك الآن</button>
                   </div>
                 </div>
                 <div className="sectionImg">

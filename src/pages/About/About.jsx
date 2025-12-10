@@ -5,11 +5,11 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import Subscribe from "../../components/Subscribe/Subscribe";
-import About3dDesignCard from "../../components/About3dDesignCard/About3dDesignCard"
+import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard.jsx"
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
-
-import learnAndCreate from "../../../public/learnAndCreate.png";
+/*pricingSection */
+import learnAndCreate from "../../../public/learnAndCreate2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
@@ -89,7 +89,7 @@ function About() {
 
 
   return (
-    <>
+    <div className="aboutPage">
       <PageMainTitle
         title=" معلومات عنا"
         description=" الصفحة الرئيسية. نبذه عنه"
@@ -201,45 +201,45 @@ function About() {
         <div className="priceCards container flex">
           <PricingCard
             btnClass="odd"
-            title="فضي"
-            price="$29.99/شهر"
+            title="اشتراك الدورات التعليمية"
+            price="$29.99/شهريًا"
             features={[
-              "أسئلة تدريبية",
-              "ملخص المعلومات الرسومية",
+              "أسئلة تدريبية أساسية",
+              "ملخصات رسومية للمحتوى",
               "الوصول مدى الحياة",
-              "فيديوهات تعليمية متحركة",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "فيديوهات تعليمية مشروحة",
+              "دعم عبر الإنترنت 24/7"
             ]}
           />
 
           <PricingCard
             btnClass="even"
-            title="ذهبي"
-            price="$59.99/شهر"
+            title="باقة تطوير المهارات"
+            price="$59.99/شهريًا"
             features={[
               "أسئلة تدريبية متقدمة",
-              "ملخص المعلومات الرسومية",
+              "مشاريع عملية قصيرة",
               "الوصول مدى الحياة",
-              "فيديوهات تعليمية متحركة",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "مكتبة موارد إضافية (مقالات/ملفات)",
+              "دعم عبر الإنترنت 24/7"
             ]}
           />
           <PricingCard
             btnClass="odd"
-            title="فضة"
-            price="$79.99/شهر"
+            title="خطة التعليم الاحترافية"
+            price="$79.99/شهريًا"
             features={[
-              "كل الميزات السابقة",
+              "كل ميزات الباقات السابقة",
               "جلسات تعليمية مباشرة",
               "شهادات بعد الانتهاء",
-              "وصول غير محدود للمحتوى",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "وصول غير محدود لجميع المحتويات",
+              "مجتمع تفاعلي للجميع "
             ]}
           />
         </div>
       </section>
 
-      <About3dDesignCard />
+      <ShareOpinionCard />
 
 
       <div className="ourTeam container">
@@ -270,7 +270,7 @@ function About() {
       </div>
 
       <Subscribe />
-    </>
+    </div>
   );
 }
 export default About;

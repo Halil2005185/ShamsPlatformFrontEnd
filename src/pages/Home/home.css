@@ -159,7 +159,7 @@ main {
 } /* المسافة بين الفقرات ولون خفيف للنص */
 
 .main_text h3 {
-  font-size: 60px;
+  font-size: 66px;
   margin: 10px 0;
 } /* العنوان الكبير */
 
@@ -385,7 +385,6 @@ main .buttun:hover {
 /* our  */
 .cardss {
   display: flex;
-  margin-top: 100px;
   flex-wrap: wrap;
   margin-bottom: 100px;
   justify-content: center;

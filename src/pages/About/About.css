@@ -8,29 +8,29 @@ button {
   font-family: var(--font-primary);
 }
 
-.learnAndCreateSection {
+.aboutPage .learnAndCreateSection {
   gap: 30px;
   flex-wrap: wrap;
 }
 
-.learnAndCreateSectionImg {
+.aboutPage .learnAndCreateSectionImg {
   /* width: 100%; */
   max-width: 40%;
 }
 
-.learnAndCreateSectionImg img {
+.aboutPage .learnAndCreateSectionImg img {
   max-height: 80%;
   object-fit: contain;
 }
 
-.sectionContent {
+.aboutPage .sectionContent {
   width: 100%;
   box-sizing: border-box;
   padding: 0 40px;
 }
 
-section .smallTitle span {
-  font-size: 1.1em;
+.aboutPage section .smallTitle span {
+  font-size: 1.5em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
 
@@ -38,11 +38,11 @@ section .smallTitle span {
   -webkit-text-fill-color: transparent;
 }
 
-.sectionMainTitle h2 {
+.aboutPage .sectionMainTitle h2 {
   font-size: 2em;
 }
 
-.sectionDescription {
+.aboutPage .sectionDescription {
   width: 85%;
   color: var(--color-text-muted);
   line-height: 1.6;
@@ -51,19 +51,19 @@ section .smallTitle span {
 }
 
 /* Progress Bars */
-.progressItem {
+.aboutPage .progressItem {
   height: 50px;
   margin: 15px auto;
 }
 
-.label {
+.aboutPage .label {
   display: flex;
   justify-content: space-between;
   font-size: 14px;
   margin-bottom: 5px;
 }
 
-.progressBar {
+.aboutPage .progressBar {
   width: 100%;
   height: 10px;
   background: #3f3f46;
@@ -71,12 +71,12 @@ section .smallTitle span {
   overflow: hidden;
 }
 
-.progress {
+.aboutPage .progress {
   height: 100%;
   border-radius: 10px;
 }
 
-.progress1 {
+.aboutPage .progress1 {
   width: 80%;
   background: linear-gradient(
     to left,
@@ -85,7 +85,7 @@ section .smallTitle span {
   );
 }
 
-.progress2 {
+.aboutPage .progress2 {
   width: 92%;
   background: linear-gradient(
     to left,
@@ -94,7 +94,7 @@ section .smallTitle span {
   );
 }
 
-.progress3 {
+.aboutPage .progress3 {
   width: 74%;
   background: linear-gradient(
     to left,
@@ -103,7 +103,7 @@ section .smallTitle span {
   );
 }
 
-.readMore {
+.aboutPage .readMore {
   margin-top: 30px;
   padding: 12px 35px;
   font-size: 18px;
@@ -119,43 +119,43 @@ section .smallTitle span {
   transition: 0.3s;
 }
 
-.readMoreBtn:hover {
+.aboutPage .readMoreBtn:hover {
   transform: translateY(-3px);
   opacity: 0.9;
 }
 
-.learnAndCreateSectionImg {
+.aboutPage .learnAndCreateSectionImg {
   min-width: 100%;
-  height: 45vh;
+  height: fit-content;
   justify-content: center;
 }
 
-.learnAndCreateSection .learnAndCreateSectionImg img {
+.aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
   min-height: 100%;
-  min-width: 50%;
-  max-width: 70%;
+  min-width: 100%;
+  object-fit: cover;
 }
 
-.whyChooseUs {
+.aboutPage .whyChooseUs {
   text-align: center;
   flex-direction: column;
   justify-content: center;
 }
 
-.whyChooseUs .smallTitle,
-.whyChooseUs .sectionMainTitle,
-.whyChooseUs .sectionDescription {
+.aboutPage .whyChooseUs .smallTitle,
+.aboutPage .whyChooseUs .sectionMainTitle,
+.aboutPage .whyChooseUs .sectionDescription {
   margin: 5px auto;
 }
 
-.whyChooseUs div {
+.aboutPage .whyChooseUs div {
   height: fit-content;
   padding: 0;
   text-align: center;
   margin: 0 auto;
 }
 
-.whyChooseUs .sectionCards {
+.aboutPage .whyChooseUs .sectionCards {
   flex-wrap: wrap;
   width: 100%;
   min-height: 300px;
@@ -163,7 +163,7 @@ section .smallTitle span {
   gap: 15px;
 }
 
-.sectionCards .cardContainer {
+.aboutPage .sectionCards .cardContainer {
   position: relative; /* needed for pseudo-elements */
   min-width: 90%;
   height: auto;
@@ -183,7 +183,7 @@ section .smallTitle span {
 }
 
 /* pseudo-element: gradient ring (hidden by default) */
-.sectionCards .cardContainer::before {
+.aboutPage .sectionCards .cardContainer::before {
   content: '';
   position: absolute;
   inset: 0; /* full size of the card */
@@ -200,7 +200,7 @@ section .smallTitle span {
 }
 
 /* pseudo-element: inner cover that forms the "content area" */
-.sectionCards .cardContainer::after {
+.aboutPage .sectionCards .cardContainer::after {
   content: '';
   position: absolute;
   inset: 2px; /* thickness of the gradient "border" */
@@ -213,39 +213,39 @@ section .smallTitle span {
 }
 
 /* make content appear above the layers */
-.sectionCards .cardContainer > * {
+.aboutPage .sectionCards .cardContainer > * {
   position: relative;
   z-index: 2;
 }
 
 /* on hover: show the gradient ring and (optionally) hide the original border */
-.sectionCards .cardContainer:hover {
+.aboutPage .sectionCards .cardContainer:hover {
   border-color: transparent; /* optional: hide the solid border when gradient appears */
 }
 
-.sectionCards .cardContainer:hover::before {
+.aboutPage .sectionCards .cardContainer:hover::before {
   opacity: 1;
 }
 
-.sectionCards .cardContainer * {
+.aboutPage .sectionCards .cardContainer * {
   text-align: right;
   margin: 0;
 }
 
-.cardImg {
+.aboutPage .cardImg {
   transition: transform 0.5s ease;
 }
 
-.cardImg img {
+.aboutPage .cardImg img {
   height: 75px;
   width: 75px;
 }
 
-.cardContainer:hover .cardImg {
+.aboutPage .cardContainer:hover .cardImg {
   transform: translateY(-5px) scale(1.1);
 }
 
-.cardSub {
+.aboutPage .cardSub {
   color: var(--color-text-muted);
 }
 
@@ -260,35 +260,40 @@ section .smallTitle span {
   width: 45%;
 } */
 
-.sectionHeader {
+.aboutPage .sectionHeader {
   align-items: flex-end;
   flex-wrap: wrap;
   height: fit-content;
 }
 
-.sectionHeader .headerText {
+.aboutPage .sectionHeader .headerText {
   flex-direction: column;
   align-items: flex-start;
   max-height: 100px;
   width: 100%;
 }
 
-.sectionHeader .headerText .sectionMainTitle h2 {
+.aboutPage .sectionHeader .headerText .sectionMainTitle h2 {
   font-size: 1.7rem;
   margin: 0 !important;
 }
 
-.pricingSection {
+.aboutPage .pricingSection {
   min-height: 280vh;
 }
 
-.priceCards .pricingCard,
-.priceCards .cardContainer {
+.aboutPage .pricingSection .sectionHeader {
+  width: 90%;
+  padding: 0;
+}
+
+.aboutPage .priceCards .pricingCard,
+.aboutPage .priceCards .cardContainer {
   min-height: 100vh !important;
 }
 
-.pricingSection button,
-.sectionHeader button {
+.aboutPage .pricingSection button,
+.aboutPage .sectionHeader button {
   font-family: var(--font-primary);
   margin-top: 30px;
   padding: 15px 35px;
@@ -302,12 +307,12 @@ section .smallTitle span {
   background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
 }
 
-.pricingCard:nth-child(odd) button {
+.aboutPage .pricingCard:nth-child(odd) button {
   background: linear-gradient(#121212, #121212) padding-box,
     linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
   border: 2px solid transparent;
 }
-.pricingCard:nth-child(odd) button:hover {
+.aboutPage .pricingCard:nth-child(odd) button:hover {
   background: linear-gradient(
     45deg,
     var(--color-primary-purple) 25%,
@@ -317,7 +322,7 @@ section .smallTitle span {
 }
 
 /* Even button: full gradient fill */
-.pricingCard:nth-child(even) button {
+.aboutPage .pricingCard:nth-child(even) button {
   background: linear-gradient(
     45deg,
     var(--color-primary-purple) 25%,
@@ -325,12 +330,12 @@ section .smallTitle span {
   );
 }
 
-.pricingSection button:hover {
+.aboutPage .pricingSection button:hover {
   transform: translateY(-3px);
   opacity: 0.9;
 }
 
-.priceCards {
+.aboutPage .priceCards {
   flex-wrap: wrap;
   min-height: 79vh;
   max-height: 300vh;
@@ -338,7 +343,7 @@ section .smallTitle span {
   justify-content: space-around;
 }
 
-.priceCards .pricingCard {
+.aboutPage .priceCards .pricingCard {
   width: 90%;
   border-radius: 30px;
   flex-direction: column;
@@ -355,7 +360,7 @@ section .smallTitle span {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
 }
 
-.pricingCard:nth-child(even) {
+.aboutPage .pricingCard:nth-child(even) {
   background: linear-gradient(#240031, #000a2f) padding-box,
     linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
 
@@ -363,51 +368,52 @@ section .smallTitle span {
   transition: 0.3s;
 }
 
-.priceCards .pricingCard:nth-child(odd) {
+.aboutPage .priceCards .pricingCard:nth-child(odd) {
   border: 1px solid var(--color-text-muted);
   transition: 0.3s;
 }
 
-.priceCards .pricingCard:nth-child(odd):hover {
+.aboutPage .priceCards .pricingCard:nth-child(odd):hover {
   background: linear-gradient(#240031, #000a2f) padding-box,
     linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
 
   border: 2px solid transparent;
 }
 
-.priceCards .pricingCard:nth-child(even):hover {
+.aboutPage .priceCards .pricingCard:nth-child(even):hover {
   border: 1px solid var(--color-text-muted);
 }
 
-.priceCards * {
+.aboutPage .priceCards * {
   width: 90%;
   text-align: right;
   margin: 0;
 }
 
-.pricingPrice {
+.aboutPage .pricingPrice {
   font-weight: 500;
   gap: 4px;
   margin-bottom: 10px;
 }
 
-.priceAmount {
+.aboutPage .priceAmount {
   font-size: 2.5rem;
   font-weight: bold;
   color: white;
   margin-left: 5px;
 }
 
-.pricePeriod {
-  font-size: 18px; /* smaller text */
-  color: var(--color-text-muted); /* different color for month text */
+.aboutPage .pricePeriod {
+  font-size: 18px;
+  color: var(--color-text-muted);
 }
 
-hr {
+.aboutPage .pricingCard hr {
   border: 1px solid var(--e-global-color-text);
+  height: 0;
 }
 
-.priceCards ul {
+.aboutPage .priceCards ul {
   flex-direction: column;
   align-items: flex-start;
   list-style: disc;
@@ -416,29 +422,30 @@ hr {
   margin-top: 10px;
 }
 
-.priceCards ul li {
+.aboutPage .priceCards ul li {
   width: 100%;
   margin-right: -40px;
   gap: 5px;
   justify-content: right !important;
   font-size: 1.1rem;
 }
-.angleIcon {
+
+.aboutPage .angleIcon {
   width: fit-content;
   border: none;
 }
 
-.ourTeam {
+.aboutPage .ourTeam {
   margin: 50px auto;
   flex-wrap: wrap !important;
   margin: 100px auto;
 }
 
-.ourTeam .sectionMainTitle h2 {
+.aboutPage .ourTeam .sectionMainTitle h2 {
   font-size: 2.3em !important;
 }
 
-.ourTeam .aboutGroupMembers {
+.aboutPage .ourTeam .aboutGroupMembers {
   margin: 50px auto !important;
   display: flex;
   flex-wrap: wrap !important;
@@ -446,20 +453,19 @@ hr {
   justify-content: center; /* space between cards */
   align-items: stretch;
   flex-wrap: nowrap; /* keep all in one row */
-  gap: 25px; /* spacing between cards */
+  gap: 20px; /* spacing between cards */
 }
 
-.aboutGroupMembers .GroupMember1 {
-  max-width: 45%;
-  text-align: center;
-}
-
-.aboutGroupMembers .GroupMember1 {
+.aboutPage .aboutGroupMembers .GroupMember1 {
   min-width: 45%;
   max-width: none;
+  text-align: center;
+  background-color: #4348596c;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
 }
 
-.ourTeam .GroupMember1 img {
+.aboutPage .ourTeam .aboutGroupMembers .GroupMember1 img {
   max-width: 100%;
   height: 70%;
   object-fit: contain;
@@ -470,170 +476,171 @@ hr {
     width: 540px;
   }
 
-  .learnAndCreateSectionImg {
+  .aboutPage .learnAndCreateSectionImg {
     min-width: 100%;
     height: 45vh;
     justify-content: center;
   }
 
-  .learnAndCreateSection .learnAndCreateSectionImg img {
+  .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     min-width: 50%;
     max-width: 70%;
   }
 
-  .whyChooseUs .sectionCards .cardContainer {
+  .aboutPage .whyChooseUs .sectionCards .cardContainer {
     max-width: 90%;
   }
 
-  .pricingSection {
+  .aboutPage .pricingSection {
     min-height: 250vh;
   }
 
-  .pricingSection .headerText {
+  .aboutPage .pricingSection .headerText {
     width: fit-content;
   }
 
-  .pricingSection .priceCards {
+  .aboutPage .pricingSection .priceCards {
     flex-wrap: wrap;
     min-height: fit-content !important;
     height: auto;
   }
 
-  .pricingSection .priceCards .pricingCard {
+  .aboutPage .pricingSection .priceCards .pricingCard {
     min-width: 90%;
     width: 90%;
     min-height: 100px !important;
   }
 
-  .aboutGroupMembers {
+  .aboutPage .aboutGroupMembers {
     flex-wrap: wrap;
   }
 
-  .aboutGroupMembers .GroupMember1 {
+  .aboutPage .aboutGroupMembers .GroupMember1 {
     min-width: 90%;
     max-width: 91%;
   }
 
-  .aboutGroupMembers .GroupMember1 .title1 {
+  .aboutPage .aboutGroupMembers .GroupMember1 .title1 {
     margin-top: 0px;
   }
 }
 
 @media (min-width: 768px) {
-  section {
-    min-width: 90%;
-  }
-
-  .learnAndCreateSectionImg {
-    min-width: 100%;
-    height: 50vh;
-    justify-content: center;
-  }
-
-  .learnAndCreateSection .learnAndCreateSectionImg img {
-    min-height: 100%;
-    min-width: 100%;
-  }
-
   .container {
     width: 750px;
   }
 
-  .whyChooseUs .sectionCards .cardContainer {
+  section {
+    min-width: 90%;
+  }
+
+  .aboutPage .learnAndCreateSectionImg {
+    min-width: 100%;
+    height: auto;
+    justify-content: center;
+  }
+
+  .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
+    min-height: auto;
+    min-width: auto;
+  }
+
+  .aboutPage .whyChooseUs .sectionCards .cardContainer {
     max-width: 90%;
   }
 
-  .pricingSection {
+  .aboutPage .pricingSection {
     min-height: 180vh !important;
   }
 
-  .pricingSection .sectionCards {
+  .aboutPage .pricingSection .sectionCards {
     gap: 0;
     height: 130vh !important;
   }
 
-  .pricingSection .priceCards {
+  .aboutPage .pricingSection .priceCards {
     flex-wrap: wrap;
     min-height: 200vh;
     height: auto;
   }
 
-  .pricingSection .priceCards .pricingCard {
+  .aboutPage .pricingSection .priceCards .pricingCard {
     min-width: 45%;
     width: 45%;
     min-height: 100px !important;
     max-height: 100vh;
   }
 
-  .pricingCard ul {
+  .aboutPage .pricingCard ul {
     gap: 10px;
   }
 
-  .pricingCard button {
+  .aboutPage .pricingCard button {
     padding: 10px 0;
   }
 
-  .ourTeam .sectionHeader .headerText {
+  .aboutPage .ourTeam .sectionHeader .headerText {
     width: fit-content;
   }
 
-  .aboutGroupMembers .GroupMember1 {
+  .aboutPage .aboutGroupMembers .GroupMember1 {
     min-width: 30%;
     max-width: 40%;
   }
 
-  .ourTeam .GroupMember1 img {
+  .aboutPage .ourTeam .GroupMember1 img {
     max-width: 100%;
     height: 70%;
     object-fit: contain;
   }
 }
 
-@media (min-width: 992px) {
-  .learnAndCreateSection {
+@media (min-width: 920px) {
+  .aboutPage .learnAndCreateSection {
     flex-wrap: nowrap !important;
+    margin: 0 auto;
   }
 
-  .learnAndCreateSectionImg {
+  .aboutPage .learnAndCreateSectionImg {
     min-width: 40%;
     max-width: 100%;
     height: 75vh;
   }
 
-  .learnAndCreateSection .learnAndCreateSectionImg img {
+  .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     max-width: 100%;
   }
 
-  .whyChooseUs .sectionCards {
+  .aboutPage .whyChooseUs .sectionCards {
     width: 100%;
     min-height: 70vh;
     flex-wrap: nowrap;
     max-height: 75vh;
   }
 
-  .whyChooseUs .cardContainer {
+  .aboutPage .whyChooseUs .cardContainer {
     width: 33%;
     max-height: 65vh !important;
     min-width: 30%;
     max-width: 31%;
   }
 
-  .whyChooseUs .cardContainer .pricingSection {
-    max-height: 110vh;
-    min-height: 200vh !important;
-    min-width: 90%;
-    max-width: 90%;
-  }
-
-  .whyChooseUs .sectionCards {
+  .aboutPage .whyChooseUs .sectionCards {
     min-height: 65vh;
     margin-top: 20px;
   }
 
-  .whyChooseUs .sectionCards .cardContainer {
+  .aboutPage .whyChooseUs .sectionCards .cardContainer {
     min-height: inherit;
+  }
+
+  .aboutPage .cardContainer .pricingSection {
+    max-height: 110vh;
+    min-height: 200vh;
+    min-width: 90%;
+    max-width: 90%;
   }
 
   .pricingSection .sectionHeader {
@@ -654,17 +661,17 @@ hr {
     min-height: 100vh !important;
   }
 
-  .ourTeam {
+  .aboutPage .ourTeam {
     min-width: 90%;
   }
 
-  .ourTeam .aboutGroupMembers {
-    justify-content: space-between !important;
+  .aboutPage .ourTeam .aboutGroupMembers {
+    justify-content: space-around;
     width: 100%;
-    flex-wrap: nowrap !important;
+    flex-wrap: nowrap;
   }
 
-  .ourTeam .GroupMember1 {
+  .aboutPage .ourTeam .GroupMember1 {
     gap: 0;
     min-width: calc(85% / 4);
     display: flex;
@@ -672,7 +679,7 @@ hr {
     justify-content: space-between;
   }
 
-  .ourTeam .GroupMember1 img {
+  .aboutPage .ourTeam .GroupMember1 img {
     max-width: 100%;
     transform: scale(1.09);
   }
@@ -680,51 +687,67 @@ hr {
 
 @media (min-width: 1300px) {
   .container {
-    width: 1310px;
+    width: 1290px;
   }
 
-  .learnAndCreateSectionImg {
-    min-width: 40%;
-    max-width: 100%;
+  .aboutPage .learnAndCreateSection {
+    margin: 0 auto;
   }
 
-  .learnAndCreateSection .learnAndCreateSectionImg img {
+  .aboutPage .learnAndCreateSectionImg {
+    min-width: 35%;
+    max-width: 60%;
+    min-height: fit-content;
+    height: auto;
+    overflow: visible;
+    padding: 0;
+    /* border: 1px solid red; */
+  }
+
+  .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
-    max-width: 100%;
-    object-fit: contain;
+    min-width: 100%;
+    margin: 0;
+    object-fit: cover;
+    /* border: 1px solid red; */
   }
 
-  .whyChooseUs .sectionCards {
+  .aboutPage .whyChooseUs .sectionCards {
     width: 90%;
     min-height: 50vh;
     height: 60vh;
   }
 
   /*button*/
-  .whyChooseUs .cardContainer {
+  .aboutPage .whyChooseUs .cardContainer {
     width: 30%;
   }
 
-  .pricingSection {
+  .aboutPage .pricingSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
     width: 90%;
+    padding: 0;
   }
 
-  .pricingSection .priceCards {
+  .aboutPage .pricingSection .priceCards {
     gap: 0;
+    margin: 0 auto;
     height: 60vh;
   }
 
-  .pricingSection .pricingCard {
+  .aboutPage .pricingSection .pricingCard {
     min-width: 25%;
     max-width: 30%;
     min-height: 55vh;
   }
 
-  .pricingSection {
+  .aboutPage .pricingSection {
     min-height: 100vh !important;
   }
 
-  .pricingSection .priceCards {
+  .aboutPage .pricingSection .priceCards {
     max-width: 85%;
     flex-wrap: nowrap;
     gap: 0;
@@ -732,23 +755,23 @@ hr {
     padding: 0;
   }
 
-  .pricingSection .priceCards .pricingCard {
+  .aboutPage .pricingSection .priceCards .pricingCard {
     min-width: 30%;
     width: 31%;
   }
 
-  .aboutGroupMembers {
+  .aboutPage .aboutGroupMembers {
     display: flex;
     flex-direction: row;
-    justify-content: center !important;
+    justify-content: center;
   }
 
-  .ourTeam .aboutGroupMembers .GroupMember1 {
+  .aboutPage .ourTeam .aboutGroupMembers .GroupMember1 {
     max-width: calc(80% / 4);
     text-align: center;
   }
 
-  .aboutGroupMembers .GroupMember1 img {
+  .aboutPage .aboutGroupMembers .GroupMember1 img {
     max-width: 100%;
   }
 }
