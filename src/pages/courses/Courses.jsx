@@ -4,6 +4,8 @@ import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
+import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
+
 import { useEffect } from "react";
 export default function Courses() {
   //ScrollToTOp
@@ -17,9 +19,13 @@ export default function Courses() {
   return (
     <main className="coursesPage">
       {/*page main title */}
-      <PageMainTitle
-        title=" الدورات"
-        description="كل الدورات المتاحة في المنصة"
+      <CoursesHeroSection
+        image="./coursesHero2.png"
+        title="الدورات"
+        description="نوفر لك دورات تعليمية متكاملة تساعدك على تطوير مهاراتك بوضوح وسلاسة، مع محتوى يناسب جميع المستويات."
+        buttonText="اكتشف برامجنا التعليمية"
+      
+      
       />
 
       {/*section title  component*/}

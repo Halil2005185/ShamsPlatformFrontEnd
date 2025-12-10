@@ -1,29 +1,32 @@
-.About3dDesignCard {
-  min-height: 65vh;
-  max-height: 70vh;
+.ShareOpinionCard {
+  min-height: fit-content;
   height: auto;
   box-sizing: border-box;
   justify-content: center !important;
   text-align: center;
   padding: 30px 20px;
   border-radius: 25px;
-  gap: 0;
   background-color: var(--color-bg-dark);
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
 }
 
-.cardContent {
+.ShareOpinionCard .cardContent {
+  flex-direction: column;
+  justify-content: center;
+  min-height: fit-content;
   max-height: 45vh;
-  position: absolute;
+  min-width: 90%;
+  position: relative;
   z-index: 2;
+  gap: 15px;
 }
 
-.cardContent * {
+.ShareOpinionCard .cardContent * {
   margin: 0;
 }
 
-.smallTitle span {
+.ShareOpinionCard .smallTitle span {
   font-size: 1.1em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
@@ -32,7 +35,7 @@
   -webkit-text-fill-color: transparent;
 }
 
-.contactUs button {
+.ShareOpinionCard .contactUs button {
   margin-top: 15px;
   padding: 15px 35px;
   font-size: 18px;
@@ -49,7 +52,7 @@
   );
 }
 
-.About3dDesignCard .sectionImg {
+.ShareOpinionCard .sectionImg {
   max-width: 30%;
   min-width: 20%;
   max-height: 100%;
@@ -58,7 +61,7 @@
   flex-direction: column;
 }
 
-.About3dDesignCard .sectionImg img {
+.ShareOpinionCard .sectionImg img {
   min-height: auto;
   max-width: 100%;
   min-width: 50%;
@@ -68,82 +71,96 @@
 }
 
 @media (min-width: 578px) {
-  .About3dDesignCard {
-    min-height: 55vh;
+  .ShareOpinionCard {
+    min-height: fit-content;
   }
 
-  .cardContent {
-    padding: 0px 20px !important;
-  }
-
-  .cardContent * {
-    margin: 5px auto;
-  }
-}
-
-@media (min-width: 768px) {
-  .About3dDesignCard .cardContent {
-    position: absolute;
-    bottom: 10%;
-  }
-}
-
-@media (min-width: 920px) {
-  .About3dDesignCard {
+  .ShareOpinionCard .cardContent {
+    min-height: fit-content;
     min-width: 90%;
-    max-height: 45vh;
-  }
-
-  .About3dDesignCard .cardContent {
+    padding: 0px 20px !important;
     position: relative;
   }
-
-  .About3dDesignCard .sectionImg {
-    opacity: 0.6;
-  }
-
-  .About3dDesignCard .sectionImg img {
-    max-width: 40%;
-    min-width: 30%;
-    position: absolute;
-  }
-
-  .About3dDesignCard .sectionImg .subsucribeFirstImg {
-    top: 0%;
-    right: -5%;
-    display: block;
-  }
-  .About3dDesignCard .sectionImg .subsucribeLastImg {
-    top: 0%;
-    left: -5%;
-    display: block;
-  }
 }
 
 @media (min-width: 768px) {
-  .About3dDesignCard .sectionImg img {
+  .ShareOpinionCard {
+    min-height: 70vh;
+    max-height: fit-content;
+  }
+
+  .ShareOpinionCard .cardContent {
+    min-height: inherit;
+    padding: 0;
+    position: auto;
+  }
+
+  .ShareOpinionCard .sectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 35%;
   }
 
-  .About3dDesignCard .sectionImg .subsucribeFirstImg {
+  .ShareOpinionCard .sectionImg .subsucribeFirstImg {
     top: -5%;
     right: 0%;
     display: block;
   }
 
-  .About3dDesignCard .sectionImg .subsucribeLastImg {
+  .ShareOpinionCard .sectionImg .subsucribeLastImg {
     top: -5%;
     left: 0%;
     display: block;
   }
 }
 
+@media (min-width: 920px) {
+  .ShareOpinionCard {
+    min-width: 90%;
+    max-height: 45vh;
+    min-height: fit-content;
+  }
+
+  .ShareOpinionCard * {
+    margin: 0;
+  }
+
+  .ShareOpinionCard .cardContent {
+    min-height: fit-content;
+    min-width: 90%;
+    position: relative;
+  }
+
+  .ShareOpinionCard .sectionImg {
+    opacity: 0.6;
+  }
+
+  .ShareOpinionCard .sectionImg img {
+    max-width: 40%;
+    min-width: 30%;
+    position: absolute;
+  }
+
+  .ShareOpinionCard .sectionImg .subsucribeFirstImg {
+    top: 0%;
+    right: -5%;
+    display: block;
+  }
+  .ShareOpinionCard .sectionImg .subsucribeLastImg {
+    top: 0%;
+    left: -5%;
+    display: block;
+  }
+}
+
 @media (min-width: 1200px) {
-  .About3dDesignCard {
+  .ShareOpinionCard {
     min-width: 90%;
     min-height: 50vh;
     max-height: 51vh !important;
+  }
+
+  .ShareOpinionCard .cardContent {
+    min-width: 90%;
   }
 }

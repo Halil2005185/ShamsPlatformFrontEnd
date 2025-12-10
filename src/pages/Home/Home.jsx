@@ -29,6 +29,7 @@ import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
 
 import "swiper/css";
+
 const Blog_cardd = [
   {
     id: 1,
@@ -104,10 +105,10 @@ function Home() {
           <span class="team-dot"></span>
           <p className="flex">
             تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
-            <a href="/team" className="flex">
+            <Link to="/pages/team" className="flex">
               تعرّف على الفريق
               <FaArrowLeft className="team-arrow" />
-            </a>
+            </Link>
           </p>
         </div>
       </div>
@@ -200,8 +201,11 @@ function Home() {
           />
         </div>
       </div>
+      {/*  */}
       <PartnerCompanies />
+      {/*  */}
       <MethodologyS />
+      {/*  */}
       <SectionTitle
         subTitle="ميزات الدورات"
         mainTitle="أفضل الدورات المتاحة لك"

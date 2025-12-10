@@ -10,7 +10,7 @@ import { AiOutlineUsergroupAdd } from "react-icons/ai";
 import courseImg from "../../../public/courseImg.png"
 
 export default function CourseDetails() {
-  let {id} = useParams();
+  const {id} = useParams();
 
   let courses = {
     html: {
@@ -223,7 +223,7 @@ let course = courses[id]
 
 return(
     <div className="course-details container flex">
-       <div class="opacity-background"></div>
+       {/* <div class="opacity-background"></div> */}
       <div className="right-col">
        <div className="left-side-header">
         <div className="courseDetails-title">
