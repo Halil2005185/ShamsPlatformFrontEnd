@@ -1,7 +1,6 @@
 import "./Blog.css"
 import BlogCard from "../../components/Blogs/BlogCard"
 import img1 from "../../../public/tablet-and-computers.jpg"
-import img2 from "../../../public/printer-in-modern.jpg"
 import img3 from "../../../public/house-interior.jpg"
 import img4 from "../../../public/printers-text-white-color.jpg"
 import img5 from "../../../public/empty-office.jpg"
@@ -9,7 +8,7 @@ import img6 from "../../../public/architectural-technical.jpg"
 import { Link } from "react-router-dom"
 const BlogsCard = [
     { id: 1, img: img1, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 2, img: img2, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 2, img: img5, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
     { id: 3, img: img3, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
     { id: 4, img: img4, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
     { id: 5, img: img5, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },

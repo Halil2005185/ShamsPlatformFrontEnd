@@ -19,8 +19,8 @@ function Team() {
         { id: 5, img, title: "Lujain", text: "software Eng" },
         { id: 6, img, title: "sheyma", text: "software Eng" },
         { id: 7, img, title: "maha", text: "software Eng" },
+        { id: 8, img, title: "AbdulRahman", text: "software Eng" },
     ]
-
     const TotalPersonRate = [
         { id: 1, img, title: "Client", name: "Halil", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod." },
         { id: 2, img, title: "Client", name: "Arwa", text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod." },
@@ -145,6 +145,49 @@ function Team() {
                 <p className="sta-p">ممارسة إبداعية</p>
             </div>
         </div>
+        <div className="Statistics-Mobile">
+            <div className="Statistics-Mobile-div-1">
+                <div className="statis">
+                    <div className="numbers">
+                        <span className="operation">k</span>
+                        <span className="nmb">{Project}</span>
+                    </div>
+                    <p className="sta-p">اكتمال المشروع</p>
+                </div >
+                <div className="statis">
+                    <div className="numbers">
+                        <span className="operation">+</span>
+                        <span className="nmb">{YearExperience}</span>
+                    </div>
+                    <p className="sta-p">سنوات خبرة</p>
+                </div>
+            </div>
+            <div className="Statistics-Mobile-div-2">
+                <div className="statis">
+                    <div className="numbers">
+                        <span className="operation">%</span>
+                        <span className="nmb">{Money}</span>
+                    </div >
+                    <p className="sta-p">استرجاع المال</p>
+                </div>
+                <div className="statis">
+                    <div className="numbers">
+                        <span className="operation">+</span>
+                        <span className="nmb">{ExpertTeam}</span>
+                    </div>
+                    <p className="sta-p">فريق خبير</p>
+                </div>
+            </div>
+            <div className="statis last-div">
+                <div className="numbers">
+                    <span className="operation">k</span>
+                    <span className="nmb">{CreativePractice}</span>
+                </div>
+                <p className="sta-p">ممارسة إبداعية</p>
+            </div>
+        </div>
+
+
         <div className="Testimonial">
             <div className="Testimonial-left">
                 <p className="Testimonial-p1">شهادة العملاء</p>
@@ -160,9 +203,7 @@ function Team() {
                     slidesPerView="auto"
                     spaceBetween={25}
                     loop={true}
-                    modules={[FreeMode, Pagination]}
                     freeMode={true}
-                    pagination={{ clickable: true }}
                 >
                     {TotalPersonRate.map(person => (
                         <SwiperSlide key={person.id}>
