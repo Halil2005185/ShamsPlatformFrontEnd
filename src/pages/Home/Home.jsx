@@ -91,7 +91,6 @@ function Home() {
             <a href="/team" className="flex">
             تعرّف على الفريق
             <FaArrowLeft className="team-arrow" />
-            
             </a>
           </p>
         </div>

@@ -8,17 +8,17 @@ button {
   font-family: var(--font-primary);
 }
 
-.madisignSection {
+.learnAndCreateSection {
   gap: 30px;
   flex-wrap: wrap;
 }
 
-.madisignSectionImg {
+.learnAndCreateSectionImg {
   /* width: 100%; */
   max-width: 40%;
 }
 
-.madisignSectionImg img {
+.learnAndCreateSectionImg img {
   max-height: 80%;
   object-fit: contain;
 }
@@ -124,13 +124,13 @@ section .smallTitle span {
   opacity: 0.9;
 }
 
-.madisignSectionImg {
+.learnAndCreateSectionImg {
   min-width: 100%;
   height: 45vh;
   justify-content: center;
 }
 
-.madisignSection .madisignSectionImg img {
+.learnAndCreateSection .learnAndCreateSectionImg img {
   min-height: 100%;
   min-width: 50%;
   max-width: 70%;
@@ -155,7 +155,7 @@ section .smallTitle span {
   margin: 0 auto;
 }
 
-.sectionCards {
+.whyChooseUs .sectionCards {
   flex-wrap: wrap;
   width: 100%;
   min-height: 300px;
@@ -241,7 +241,7 @@ section .smallTitle span {
   width: 75px;
 }
 
-.cardContainer:hover .cardContainerImg {
+.cardContainer:hover .cardImg {
   transform: translateY(-5px) scale(1.1);
 }
 
@@ -249,7 +249,7 @@ section .smallTitle span {
   color: var(--color-text-muted);
 }
 
-.sectionCards .cardContainer .readMoreLink {
+/*.sectionCards .cardContainer .readMoreLink {
   width: 100%;
   margin: 0 auto;
   justify-content: right;
@@ -258,7 +258,7 @@ section .smallTitle span {
 
 .sectionCards .cardContainer .readMoreLink a {
   width: 45%;
-}
+} */
 
 .sectionHeader {
   align-items: flex-end;
@@ -470,13 +470,13 @@ hr {
     width: 540px;
   }
 
-  .madisignSectionImg {
+  .learnAndCreateSectionImg {
     min-width: 100%;
     height: 45vh;
     justify-content: center;
   }
 
-  .madisignSection .madisignSectionImg img {
+  .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     min-width: 50%;
     max-width: 70%;
@@ -525,13 +525,13 @@ hr {
     min-width: 90%;
   }
 
-  .madisignSectionImg {
+  .learnAndCreateSectionImg {
     min-width: 100%;
     height: 50vh;
     justify-content: center;
   }
 
-  .madisignSection .madisignSectionImg img {
+  .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     min-width: 100%;
   }
@@ -591,17 +591,17 @@ hr {
 }
 
 @media (min-width: 992px) {
-  .madisignSection {
+  .learnAndCreateSection {
     flex-wrap: nowrap !important;
   }
 
-  .madisignSectionImg {
+  .learnAndCreateSectionImg {
     min-width: 40%;
     max-width: 100%;
     height: 75vh;
   }
 
-  .madisignSection .madisignSectionImg img {
+  .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     max-width: 100%;
   }
@@ -625,6 +625,15 @@ hr {
     min-height: 200vh !important;
     min-width: 90%;
     max-width: 90%;
+  }
+
+  .whyChooseUs .sectionCards {
+    min-height: 65vh;
+    margin-top: 20px;
+  }
+
+  .whyChooseUs .sectionCards .cardContainer {
+    min-height: inherit;
   }
 
   .pricingSection .sectionHeader {
@@ -674,12 +683,12 @@ hr {
     width: 1310px;
   }
 
-  .madisignSectionImg {
+  .learnAndCreateSectionImg {
     min-width: 40%;
     max-width: 100%;
   }
 
-  .madisignSection .madisignSectionImg img {
+  .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     max-width: 100%;
     object-fit: contain;
