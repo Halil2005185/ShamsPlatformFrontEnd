@@ -8,8 +8,8 @@ import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
 import Courses from "./pages/courses/Courses";
 import Sadaqah from "./pages/Sadaqah/Sadaqah.jsx";
-import PrivacyPolicy from "./pages/PrivacyPolicy/PrivacyPolicy.jsx"
-import TermsConditions from "./pages/TermsConditions/TermsConditions.jsx"
+import PrivacyPolicy from "./pages/PrivacyPolicy/PrivacyPolicy.jsx";
+import TermsConditions from "./pages/TermsConditions/TermsConditions.jsx";
 import CourseDetails from "./pages/CourseDetails/CourseDetails.jsx";
 import Footer from "./components/footer/footer";
 import InformationAboutTheWeb from "./pages/InformationAboutTheWeb/SingleBlogInfo.jsx";
@@ -22,6 +22,7 @@ function App() {
   return (
     <>
       <Header />
+
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
@@ -40,9 +41,10 @@ function App() {
           path="/pages/Blog/BlogCard/:id"
           element={<InformationAboutTheWeb />}
         />
+        
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />} />
-        <Route path="/CardsOfCoursess/:id" element={<CardsOfCoursess/>}/>
+        <Route path="/CardsOfCoursess/:id" element={<CardsOfCoursess />} />
       </Routes>
 
       <ScrollToTop />
