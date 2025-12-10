@@ -10,7 +10,7 @@ import { AiOutlineUsergroupAdd } from "react-icons/ai";
 import courseImg from "../../../public/courseImg.png"
 
 export default function CourseDetails() {
-  let {id} = useParams();
+  const {id} = useParams();
 
   let courses = {
     html: {

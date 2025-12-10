@@ -29,6 +29,7 @@ import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
 
 import "swiper/css";
+
 const Blog_cardd = [
   {
     id: 1,
@@ -200,8 +201,11 @@ function Home() {
           />
         </div>
       </div>
+      {/*  */}
       <PartnerCompanies />
+      {/*  */}
       <MethodologyS />
+      {/*  */}
       <SectionTitle
         subTitle="ميزات الدورات"
         mainTitle="أفضل الدورات المتاحة لك"

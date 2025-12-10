@@ -19,7 +19,6 @@ import Dashbord from "../../components/profil/dashbord/Dashbord";
 
 function Profil() {
   const FullName = "Sami Simeism";
-
   const dashbordData = [
     {
       iconkreis: <FaBook />,
