@@ -14,7 +14,6 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 70px;
-  margin: -30px;
 }
 
 .text-box {
@@ -22,7 +21,7 @@ body {
   padding-top: 70px;
 }
 .Text-of-contact img {
-  width: 30%;
+  min-width: 40%;
 }
 .text-box h1{
   color: var(--color-text-light);

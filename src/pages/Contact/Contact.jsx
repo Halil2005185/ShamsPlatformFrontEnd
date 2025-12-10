@@ -21,11 +21,9 @@ export default function Contact() {
     
         <div className="text-box">
       <h1>تواصل معنا</h1>
-     <br></br>
       <span>يسعدنا أن نرى منك رسالة  لكي نبني مستقبل مشرق</span>
     </div>
-  
-      <img src="/faq-AUCVSV9-800x962.png" alt="contact" />
+     <img src="/imageforContact.png" alt="contact" />
     
   </div>
 
