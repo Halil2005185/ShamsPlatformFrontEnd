@@ -97,7 +97,7 @@ header {
   text-align: center; /* النص في النص */
   min-width: 120px;
   font-size: 16px;
-  padding: 10px ;
+  padding: 10px;
 }
 
 .LongIn-box:hover {
@@ -210,6 +210,18 @@ header {
     margin-top: 15px;
     border-radius: 16px;
     padding: 2px;
+  }
+  .LongIn-box {
+    margin-top: 15px;
+    width: 100%;
+    border-radius: 16px;
+    padding: 2px;
+  }
+  .LongIn-box .inner {
+    width: 100%;
+    padding: 12px 25px;
+    color: white;
+    text-align: center;
   }
 }
 
