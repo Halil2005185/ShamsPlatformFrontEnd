@@ -2,12 +2,12 @@
   width: 100%;
   padding: 12px 0;
   justify-content: center;
-  margin-top: 20px;
+  margin-top: 10px;
 }
 
 .team-dot {
-  width: 8px;
-  height: 8px;
+  width: 12px;
+  height: 10px;
   background: #ac01ff;
   border-radius: 50%;
   box-shadow: 0 0 10px #ac01ff;
@@ -23,7 +23,7 @@
   border: 1px solid #aa01ff42;
 
   justify-content: center;
-  gap: 14px;
+  gap: 10px;
 
   box-shadow: 0 0 7px rgba(154, 90, 255, 0.15);
   animation: floatIn 0.6s ease;
@@ -34,9 +34,9 @@
   justify-content: center;
   margin: 0;
   color: #d9c7ff;
-  font-size: 13px;
+  font-size: 10px;
   align-items: center;
-  gap: 15px;
+  gap: 10px;
 }
 
 .team-glass a {
@@ -91,7 +91,7 @@
 
 @media (min-width: 576px) {
   .team-glass {
-    width: 90%;
+    width: fit-content;
     flex-direction: row;
     padding: 12px 20px;
     gap: 12px;
@@ -108,7 +108,7 @@
 
 @media (min-width: 768px) {
   .team-glass {
-    width: 65%;
+    width: 80%;
     max-width: 820px;
     padding: 14px 28px;
     border-radius: 18px;

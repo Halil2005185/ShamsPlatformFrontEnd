@@ -5,11 +5,11 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import Subscribe from "../../components/Subscribe/Subscribe";
-import About3dDesignCard from "../../components/About3dDesignCard/About3dDesignCard"
+import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard.jsx"
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
-
-import aboutMadesign from "../../../public/aboutMadesign2.png";
+/*pricingSection */
+import learnAndCreate from "../../../public/learnAndCreate2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
@@ -58,7 +58,7 @@ function About() {
       img: whatWedo1,
       alt: "who are we card img",
       title: "من نحن",
-      description: ["نحن فريق يعمل على تقديم تجربة تعليمية حديثة ومتنوعة، تجمع بين الإبداع والمعرفة العملية، لنمنح المتعلمين فرصة لتطوير مهاراتهم في أكثر من مجال."],
+      description: ["نحن فريق يسعى لتقديم تجربة تعليمية حديثة ومتنوعة، تجمع بين الإبداع والمعرفة العملية، وتمنح المتعلمين فرصة لتطوير مهاراتهم في أكثر من مجال. نؤمن أن التعليم هو أساس النمو الشخصي والمهني، لذلك نعمل على توفير بيئة واضحة وفعّالة تساعد على تحقيق التقدم بثقة."],
       link: ""
     },
     {
@@ -66,9 +66,7 @@ function About() {
       img: whatWedo2,
       alt: "our vision card img",
       title: "رؤيتنا",
-      description: [
-        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-      ],
+      description: ["رؤيتنا هي بناء بيئة تعليمية مرنة وملهمة، تتيح للمتعلمين الوصول إلى المعرفة بسهولة وتدعم تطورهم المستمر. نطمح أن يكون التعليم وسيلة للتغيير الإيجابي، وأن يسهم في تعزيز الإبداع، توسيع الآفاق، وصناعة مستقبل أفضل للأفراد والمجتمعات."],
       link: ""
     },
     {
@@ -76,9 +74,7 @@ function About() {
       img: whatWedo3,
       alt: "our mission card img",
       title: "مهمتنا",
-      description: [
-        "لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor. لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor لوريم إيبسوم دولور سيت أميت، consectetuer adipiscing  eget dolor."
-      ],
+      description: ["مهمتنا هي تمكين المتعلمين من اكتساب مهارات جديدة عبر محتوى واضح وفعّال يساعدهم على تحقيق أهدافهم بثقة. ونؤمن بأن التعليم حق للجميع، لذا نتيح الفرصة لدعم الآخرين من خلال إهداء الدورات أو توفيرها للطلاب المحتاجين، ليصبح التعلم وسيلة للتطور الفردي والمجتمعي."],
       link: ""
     }
   ];
@@ -93,14 +89,14 @@ function About() {
 
 
   return (
-    <>
+    <div className="aboutPage">
       <PageMainTitle
         title=" معلومات عنا"
         description=" الصفحة الرئيسية. نبذه عنه"
       />
-      <section className="container madisignSection flex">
-        <div className="madisignSectionImg flex">
-          <img src={aboutMadesign} alt="about Madesign img" />
+      <section className="container learnAndCreateSection flex">
+        <div className="learnAndCreateSectionImg flex">
+          <img src={learnAndCreate} alt="about Madesign img" />
         </div>
         <div className="sectionContent">
           <div className="smallTitle">
@@ -174,12 +170,12 @@ function About() {
                 ))}
               </div>
 
-              <div className="readMoreLink flex">
+              {/* <div className="readMoreLink flex">
                 <Link to={card.link} className="flex">
                   <p>اقرأ المزيد</p>
                   <FaArrowLeft />
                 </Link>
-              </div>
+              </div> */}
             </div>
           ))}
         </div>
@@ -205,45 +201,45 @@ function About() {
         <div className="priceCards container flex">
           <PricingCard
             btnClass="odd"
-            title="فضي"
-            price="$29.99/شهر"
+            title="اشتراك الدورات التعليمية"
+            price="$29.99/شهريًا"
             features={[
-              "أسئلة تدريبية",
-              "ملخص المعلومات الرسومية",
+              "أسئلة تدريبية أساسية",
+              "ملخصات رسومية للمحتوى",
               "الوصول مدى الحياة",
-              "فيديوهات تعليمية متحركة",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "فيديوهات تعليمية مشروحة",
+              "دعم عبر الإنترنت 24/7"
             ]}
           />
 
           <PricingCard
             btnClass="even"
-            title="ذهبي"
-            price="$59.99/شهر"
+            title="باقة تطوير المهارات"
+            price="$59.99/شهريًا"
             features={[
               "أسئلة تدريبية متقدمة",
-              "ملخص المعلومات الرسومية",
+              "مشاريع عملية قصيرة",
               "الوصول مدى الحياة",
-              "فيديوهات تعليمية متحركة",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "مكتبة موارد إضافية (مقالات/ملفات)",
+              "دعم عبر الإنترنت 24/7"
             ]}
           />
           <PricingCard
             btnClass="odd"
-            title="فضة"
-            price="$79.99/شهر"
+            title="خطة التعليم الاحترافية"
+            price="$79.99/شهريًا"
             features={[
-              "كل الميزات السابقة",
+              "كل ميزات الباقات السابقة",
               "جلسات تعليمية مباشرة",
               "شهادات بعد الانتهاء",
-              "وصول غير محدود للمحتوى",
-              "دعم عبر الإنترنت على مدار الساعة طوال أيام الأسبوع"
+              "وصول غير محدود لجميع المحتويات",
+              "مجتمع تفاعلي للجميع "
             ]}
           />
         </div>
       </section>
 
-      <About3dDesignCard />
+      <ShareOpinionCard />
 
 
       <div className="ourTeam container">
@@ -274,7 +270,7 @@ function About() {
       </div>
 
       <Subscribe />
-    </>
+    </div>
   );
 }
 export default About;

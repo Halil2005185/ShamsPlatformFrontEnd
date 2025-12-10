@@ -10,7 +10,7 @@ import Blogcard from "../../components/Blogs/BlogCard";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
-import About3dDesignCard from "../../components/About3dDesignCard/About3dDesignCard.jsx";
+import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
 const Blog_cardd = [
   {
     id: 1,
@@ -101,14 +101,16 @@ export default function FAQ() {
           <img src="/public/faq-AUCVSV9-800x962.png" alt="" />
         </div>
       </div>
-      <About3dDesignCard />
+
+      <ShareOpinionCard />
+      
       <div className="bolg_header_text">
         <SectionTitle
           subTitle="مدونتنا "
           mainTitle="آخر المقالات والأخبار"
           description=".نقدّم لك مجموعة من المقالات والأفكار التي نسلّط فيها الضوء على أحدث مشاريعنا،
-تجارب عملائنا، وأهم المعلومات في مجالات التصميم، التكنولوجيا، ريادة الأعمال، وغيرها.
-تصفّح آخر التحديثات وتعرّف على المزيد."
+تجارب عملائنا، وأهم المعلومات في مجالات التصميم، التكنولوجيا، ريادة الأعمال، وغيرها.            
+            تصفّح آخر التحديثات وتعرّف على المزيد."
         />
       </div>
       <div className="blog-section container">

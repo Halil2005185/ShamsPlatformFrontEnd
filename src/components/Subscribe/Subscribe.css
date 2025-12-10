@@ -1,9 +1,7 @@
 .subscribeSection {
-  min-height: 50vh;
-  max-height: 60vh;
+  min-height: fit-content;
   height: auto;
   box-sizing: border-box;
-  justify-content: center;
   padding: 50px 10px;
   text-align: center;
   border-radius: 25px;
@@ -21,18 +19,17 @@
 
 .subscribeSection .emailContainer {
   height: 50px;
-  gap: 0px;
   min-width: 90%;
   justify-content: space-around;
 }
 
-.emailContainer * {
+.subscribeSection .emailContainer * {
   height: inherit;
   border-radius: 15px;
   border: none;
 }
 
-.emailContainer input {
+.subscribeSection .emailContainer input {
   width: 75%;
   padding-right: 20px;
   color: white;
@@ -41,15 +38,15 @@
   border: 1px solid var(--color-bg-box-border);
 }
 
-input::placeholder {
+.subscribeSection input::placeholder {
   font-size: 1rem;
   font-family: var(--font-primary);
   color: var(--color-text-muted);
 }
 
-.emailContainer button {
+.subscribeSection .subsucriptionCardContent .emailContainer button {
   min-width: 20%;
-  font-size: 1.1rem;
+  font-size: 0.8rem;
   color: white;
   font-weight: bold;
   font-family: var(--font-primary);
@@ -59,9 +56,10 @@ input::placeholder {
     var(--color-primary-blue)
   );
   transition: 0.5s;
+  cursor: pointer;
 }
 
-.emailContainer button:hover {
+.subscribeSection .subsucriptionCardContent .emailContainer button:hover {
   background: linear-gradient(
     45deg,
     var(--color-primary-blue) 35%,
@@ -86,17 +84,21 @@ input::placeholder {
   display: none;
 }
 
-@media (max-width: 570px) {
+@media (min-width: 570px) {
   .subscribeSection {
-    min-height: auto;
-    max-height: none;
+    min-height: fit-content;
     height: auto;
+  }
+
+  .subscribeSection .emailContainer button {
+    font-size: 1.1rem !important;
   }
 }
 
 @media (min-width: 768px) {
-  .emailContainer {
-    max-width: 70%;
+  .subscribeSection .emailContainer {
+    max-width: 60%;
+    min-width: 50%;
   }
 
   .subscribeSection .sectionImg img {
@@ -120,33 +122,31 @@ input::placeholder {
 
 @media (min-width: 920px) {
   .subscribeSection {
-    max-height: 55vh;
-    min-height: 45vh;
+    min-height: fit-content;
   }
 
-  .subsucriptionCardContent {
-    width: 50%;
-  }
-
-  .sectionDescription {
-    min-width: 100%;
+  .subscribeSection .subsucriptionCardContent {
+    width: 90%;
   }
 
   .subscribeSection div {
     height: fit-content !important;
   }
-  .emailContainer {
-    max-width: 100%;
+
+  .subscribeSection .emailContainer {
     min-height: 50px;
+    gap: 15px;
   }
 
-  .emailContainer input {
+  .subscribeSection .emailContainer input {
     min-height: 50px;
+    flex: 1;
   }
 
-  .emailContainer button {
+  .subscribeSection .subsucriptionCardContent .emailContainer button {
     min-height: 100%;
     height: 50px;
+    width: 15%;
   }
 
   .subscribeSection .sectionImg {

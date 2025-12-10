@@ -31,10 +31,30 @@ function Profil() {
   // بيانات الصناديق في لوحة التحكم
   const dashbordData = [
     { iconkreis: <FaBook />, number: 10, name: "الدورات", color: "#ac01ff" },
-    { iconkreis: <FaCertificate />, number: 4, name: "الشهادات", color: "#1dcffd" },
-    { iconkreis: <FaCertificate />, number: 4, name: "الشهادات", color: "#1dcfbc" },
-    { iconkreis: <FaCertificate />, number: 4, name: "الشهادات", color: "#1d4ffc" },
-    { iconkreis: <FaCertificate />, number: 4, name: "الشهادات", color: "#1dccfc" },
+    {
+      iconkreis: <FaCertificate />,
+      number: 4,
+      name: "الشهادات",
+      color: "#1dcffd",
+    },
+    {
+      iconkreis: <FaCertificate />,
+      number: 4,
+      name: "الشهادات",
+      color: "#1dcfbc",
+    },
+    {
+      iconkreis: <FaCertificate />,
+      number: 4,
+      name: "الشهادات",
+      color: "#1d4ffc",
+    },
+    {
+      iconkreis: <FaCertificate />,
+      number: 4,
+      name: "الشهادات",
+      color: "#1dccfc",
+    },
     { iconkreis: <FaUser />, number: 1, name: "المستخدمين", color: "#ac01ff" },
   ];
 
@@ -56,8 +76,9 @@ function Profil() {
   ];
 
   return (
-    <div className="profil flex container"> {/* الحاوية الرئيسية */}
-      
+    <div className="profil flex container">
+      {" "}
+      {/* الحاوية الرئيسية */}
       {/* رأس الملف الشخصي */}
       <div className="profil_header">
         <UserInfoCard
@@ -71,11 +92,9 @@ function Profil() {
         {/* صورة جانبية للملف الشخصي */}
         <img className="profilimg" src="/public/prifil.img.png" alt="" />
       </div>
-
       {/* القسم الجانبي واللوحة */}
       <div className="bacsidebae">
         <div className="sidebae flex">
-
           {/* القائمة الجانبية */}
           <div className="dashboard-sidebae">
             <div className="menu-item">
@@ -95,7 +114,6 @@ function Profil() {
                     </button>
                   </li>
                 ))}
-
                 <h5 className="userspan">تعديل</h5> {/* عنوان روابط المستخدم */}
                 {/* روابط المستخدم */}
                 {userLinks.map((item, index) => (
@@ -119,7 +137,6 @@ function Profil() {
           <div className="mainn">
             <Dashbord dashbordData={dashbordData} section={activeSection} />
           </div>
-
         </div>
       </div>
     </div>

@@ -62,7 +62,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   padding: 0 25px;
-  align-items: center;  
+  align-items: center;
   justify-content: center;
 }
 .Halil .Statistics {
