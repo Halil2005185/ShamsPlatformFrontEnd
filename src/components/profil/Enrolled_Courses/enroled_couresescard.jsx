@@ -6,6 +6,7 @@ import { FaUsers } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 function Enroled_couresescard({
+  id,
   couresesImg,
   title,
   titles,
@@ -17,7 +18,7 @@ function Enroled_couresescard({
   reviews,
 }) {
   return (
-    <div className="enroled_couresescard">
+    <Link to= {`/CardsOfCoursess/${id}`} className="enroled_couresescard">
       <img src={couresesImg} alt={title} />
       <div className="reviews">
         <Stars rating={reviewss} />
@@ -55,7 +56,7 @@ function Enroled_couresescard({
           <p> تنزيل الشهادة</p>
         </Link>
       </div>
-    </div>
+    </Link>
   );
 }
 

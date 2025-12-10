@@ -20,7 +20,7 @@ function Enrolled_Courses() {
     },
     {
       couresesImg: "/public/course-online-02.jpg",
-      id: 1,
+      id: 2,
       reviewss: 5,
       lessonsNum: 10,
       titles: "  دورت جافا CSS and HTML",
@@ -30,7 +30,7 @@ function Enrolled_Courses() {
     },
     {
       couresesImg: "/public/course-online-02.jpg",
-      id: 1,
+      id: 3,
       reviewss: 4,
       lessonsNum: 110,
       titles: "دورات تمريض  و اسعافات اوليه ",
@@ -71,6 +71,7 @@ function Enrolled_Courses() {
         {coursesData.map((course) => (
           <Enroled_couresescard
             key={course.id}
+            id={course.id}  
             couresesImg={course.couresesImg}
             titles={course.titles}
             reviewss={course.reviewss}
