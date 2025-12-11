@@ -1,3 +1,6 @@
+body{
+    overflow-x: hidden;
+}
 /* تنسيق العنوان */
 .Course-definition {
   display: flex;

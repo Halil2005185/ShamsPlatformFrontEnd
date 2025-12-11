@@ -162,6 +162,7 @@
   .course-details {
     min-width: 90%;
     align-items: center;
+    justify-content: center;
   }
   .course-details .left-col {
     width: 90%;
