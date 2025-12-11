@@ -1,5 +1,5 @@
-body{
-    overflow-x: hidden;
+body {
+  overflow-x: hidden;
 }
 /* تنسيق العنوان */
 .Course-definition {
@@ -17,10 +17,21 @@ body{
   margin: 0;
 }
 
+.abstruct-design {
+  max-width: 45%;
+  margin: 0 auto;
+  max-height: 60px;
+}
+
+.abstruct-design img {
+  max-height: inherit;
+  width: 100%;
+}
+
 /* الحاوية العامة */
 .timeline-container {
   /* display: flex; */
-  width: 80%;
+  width: 65%;
   gap: 40px;
   position: relative;
   margin: 80px auto 0;
@@ -63,6 +74,7 @@ body{
 .timeline::after {
   bottom: 0;
 }*/
+
 .timeline::after {
   content: '';
   width: 16px;

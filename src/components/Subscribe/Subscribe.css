@@ -9,12 +9,17 @@
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
 }
-
+/**/
 .subscribeSection * {
   justify-content: center;
   align-items: center;
   margin-left: auto;
   margin-right: auto;
+}
+
+.sectionDescription {
+  max-width: 85%;
+  padding: 0 10px 15px;
 }
 
 .subscribeSection .emailContainer {
