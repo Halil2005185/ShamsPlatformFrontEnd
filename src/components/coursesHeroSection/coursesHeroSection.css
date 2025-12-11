@@ -1,22 +1,20 @@
-.coursesHero{
- margin-bottom: 50px ;
- margin-top: 50px;
+.coursesHero {
+  margin-bottom: 50px;
+  margin-top: 50px;
 }
 
 /*محتوى القسم*/
-.courses-image-content{
-    display: flex;
-    justify-content: center;
-    
+.courses-image-content {
+  display: flex;
+  justify-content: center;
 }
 /*النصوص*/
-.courses-hero-content{
-    margin-top: 50px;
-    margin-right: 50px;
-
+.courses-hero-content {
+  margin-top: 50px;
+  margin-right: 50px;
 }
 /* العنوان ( الدورات)*/
-.courses-hero-content .courses-hero-title{
+.courses-hero-content .courses-hero-title {
   margin-bottom: 0 !important;
   font-weight: 600;
   background: linear-gradient(90deg, #ac01ff, #1dcffc);
@@ -26,38 +24,38 @@
   font-size: 40px;
 }
 /*الدسكربشن تحت العنوان*/
-.courses-hero-content .courses-hero-description{
-    max-width: 500px; 
-    line-height: 1.8;
-    font-size: 20px;
+.courses-hero-content .courses-hero-description {
+  max-width: 500px;
+  line-height: 1.8;
+  font-size: 20px;
 }
 /*الزر*/
-.courses-hero-content .courses-hero-btn{
-    padding: 10px ;
-    border-radius: 10px;
-    border: none;
-    min-width: 20%;
-    color: white;
-    font-weight: bold;
-    font-family: var(--font-primary);
-    background: linear-gradient(
-        45deg,
-        var(--color-primary-purple) 30%,
-        var(--color-primary-blue)
-    );
+.courses-hero-content .courses-hero-btn {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  min-width: 20%;
+  color: white;
+  font-weight: bold;
+  font-family: var(--font-primary);
+  background: linear-gradient(
+    45deg,
+    var(--color-primary-purple) 30%,
+    var(--color-primary-blue)
+  );
 
-    transition: 0.5s;
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  transition: 0.5s;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 /*عند تمرير الماوس على الزر*/
-.courses-hero-content .courses-hero-btn:hover{
-    background: linear-gradient(
+.courses-hero-content .courses-hero-btn:hover {
+  background: linear-gradient(
     45deg,
     var(--color-primary-blue) 35%,
     var(--color-primary-purple)
   );
-   
- /*الصورة*/
+
+  /*الصورة*/
 }
 .courses-hero-image {
   width: 100%;
@@ -79,61 +77,32 @@
   opacity: 0.9;
 }
 /* موبايل صغير*/
-@media(max-width: 480px){
-    
-   .courses-image-content{
+@media (max-width: 480px) {
+  .courses-image-content {
     flex-direction: column;
     text-align: center !important;
-    margin:0 auto !important;
-   }
-     .courses-hero-content{
-     text-align: center !important;
-     margin-right: 0 !important;
-   }
-   .courses-hero-content .courses-hero-btn{
+    margin: 0 auto !important;
+  }
+  .courses-hero-content {
+    text-align: center !important;
+    margin-right: 0 !important;
+  }
+  .courses-hero-content .courses-hero-btn {
     margin-top: 20px;
   }
-  
-  
 }
 /* موبايل كبير*/
-@media(max-width:768px){
-   .courses-image-content{
+@media (max-width: 768px) {
+  .courses-image-content {
     flex-direction: column;
-    margin:0 auto 20px!important;
-   }
-   .courses-hero-content {
+    margin: 0 auto 20px !important;
+  }
+  .courses-hero-content {
     width: 100%;
     text-align: center !important;
     display: flex;
     flex-direction: column;
-    align-items: center; 
-     margin-right: 0 !important;
-  }
-
-  .courses-hero-description {
-    text-align: center !important;
-    margin: 0 auto;
-  }
-  .courses-hero-content .courses-hero-btn{
-    margin-top: 20px;
-  }
-  
-}
-/*تابليت*/
-@media(max-width:992px){
-    .courses-image-content{
-    flex-direction: column;
-    margin:0 auto 20px!important;
-    
-
-   }
-   .courses-hero-content {
-    width: 100%;
-    text-align: center !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center; 
+    align-items: center;
     margin-right: 0 !important;
   }
 
@@ -141,18 +110,40 @@
     text-align: center !important;
     margin: 0 auto;
   }
-  .courses-hero-content .courses-hero-btn{
+  .courses-hero-content .courses-hero-btn {
     margin-top: 20px;
   }
-  
+}
+/*تابليت*/
+@media (max-width: 992px) {
+  .courses-image-content {
+    flex-direction: column;
+    margin: 0 auto 20px !important;
+  }
+
+  .courses-hero-content {
+    width: 100%;
+    text-align: center !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 0 !important;
+  }
+
+  .courses-hero-description {
+    text-align: center !important;
+    margin: 0 auto;
+  }
+  .courses-hero-content .courses-hero-btn {
+    margin-top: 20px;
+  }
 }
 /*شاشة كبيرة*/
 @media (min-width: 1200px) {
-
   .courses-hero-content .hero-title {
     font-size: 42px;
   }
-  .courses-hero-content  .courses-hero-description{
+  .courses-hero-content .courses-hero-description {
     font-size: 20px;
   }
 }
