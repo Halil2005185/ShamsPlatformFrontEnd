@@ -7,6 +7,22 @@ section {
 button {
   font-family: var(--font-primary);
 }
+.about-image-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-image-style {
+  max-width: 100% !important;
+}
+
+.about-image-style img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
 
 .aboutPage .learnAndCreateSection {
   gap: 30px;
@@ -472,8 +488,24 @@ button {
 }
 
 @media (min-width: 576px) {
-  .container {
+  /* .container {
     width: 540px;
+  } */
+  .about-image-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-image-style {
+    max-width: 70% !important;
+  }
+
+  .about-image-style img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
   }
 
   .aboutPage .learnAndCreateSectionImg {
@@ -527,12 +559,29 @@ button {
 }
 
 @media (min-width: 768px) {
-  .container {
+  /* .container {
     width: 750px;
-  }
+  } */
 
   section {
     min-width: 90%;
+  }
+
+  .about-image-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-image-style {
+    max-width: 70% !important;
+  }
+
+  .about-image-style img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
   }
 
   .aboutPage .learnAndCreateSectionImg {
@@ -597,6 +646,22 @@ button {
 }
 
 @media (min-width: 920px) {
+  .about-image-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-image-style {
+    max-width: 40% !important;
+  }
+
+  .about-image-style img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+  }
   .aboutPage .learnAndCreateSection {
     flex-wrap: nowrap !important;
     margin: 0 auto;
@@ -693,9 +758,26 @@ button {
   }
 } */
 
-@media (min-width: 1300px) {
-  .container {
+@media (min-width: 1200px) {
+  /* .container {
     width: 1290px;
+  } */
+
+  .about-image-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-image-style {
+    max-width: 40% !important;
+  }
+
+  .about-image-style img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
   }
 
   .aboutPage .learnAndCreateSection {
