@@ -1,13 +1,14 @@
 .coursesHero{
- margin-bottom: 50px ;
- margin-top: 50px;
+  margin-bottom: 50px ;
+  margin-top: 50px;
+
 }
 
 /*محتوى القسم*/
 .courses-image-content{
     display: flex;
     justify-content: center;
-    
+ 
 }
 /*النصوص*/
 .courses-hero-content{
@@ -28,7 +29,6 @@
 /*الدسكربشن تحت العنوان*/
 .courses-hero-content .courses-hero-description{
     max-width: 500px; 
-    line-height: 1.8;
     font-size: 20px;
 }
 /*الزر*/
@@ -56,9 +56,8 @@
     var(--color-primary-blue) 35%,
     var(--color-primary-purple)
   );
-   
- /*الصورة*/
 }
+ /*الصورة*/
 .courses-hero-image {
   width: 100%;
   max-width: 800px;

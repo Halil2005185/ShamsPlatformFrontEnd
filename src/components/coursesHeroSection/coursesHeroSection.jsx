@@ -6,7 +6,8 @@ import { Link } from "react-router-dom";
 export default function CoursesHeroSection({
   image,
   title,
-  description,
+  description,  
+    
   }) {
   return (
     <div className="coursesHero">
@@ -18,11 +19,10 @@ export default function CoursesHeroSection({
           <h1 className="courses-hero-title">{title}</h1>
           <p className="courses-hero-description">{description}</p>
             <Link to="/" className="courses-hero-btn">
-            اكتشف برامجنا التعليمية
+       
             </Link>
             <div className="courses-hero-line"></div>
             <p className="courses-hero-subtext">
-              طوّر مهاراتك بخطوات بسيطة وواضحة
             </p>
           </div>
             
