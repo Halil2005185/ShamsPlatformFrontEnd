@@ -1,7 +1,7 @@
 import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
 
-import Stars from "./stars"; // مكون عرض التقييم بالنجوم
-import Fibookmark from "./fibookmarkbtn"; // زر الحفظ أو الإضافة للمفضلة
+import Stars from "../Enrolled_Courses/stars"; // مكون عرض التقييم بالنجوم
+import Fibookmark from "../Enrolled_Courses/fibookmarkbtn"; // زر الحفظ أو الإضافة للمفضلة
 import { FaBook } from "react-icons/fa"; // أيقونة الدروس
 import { FaUsers } from "react-icons/fa"; // أيقونة الطلاب
 import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
