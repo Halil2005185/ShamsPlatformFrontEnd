@@ -3,7 +3,6 @@ section {
   width: 100%;
   overflow: visible;
 }
-/*container*/
 
 button {
   font-family: var(--font-primary);
@@ -489,9 +488,9 @@ button {
 }
 
 @media (min-width: 576px) {
-  .container {
+  /* .container {
     width: 540px;
-  }
+  } */
   .about-image-content {
     display: flex;
     justify-content: center;
@@ -560,9 +559,9 @@ button {
 }
 
 @media (min-width: 768px) {
-  .container {
+  /* .container {
     width: 750px;
-  }
+  } */
 
   section {
     min-width: 90%;
@@ -759,7 +758,11 @@ button {
   }
 } */
 
-@media (min-width: 1300px) {
+@media (min-width: 1200px) {
+  /* .container {
+    width: 1290px;
+  } */
+
   .about-image-content {
     display: flex;
     justify-content: center;
