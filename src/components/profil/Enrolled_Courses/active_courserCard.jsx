@@ -1,78 +1,55 @@
-// استيراد المكونات والأيقونات اللازمة
-import Stars from "./stars"; // مكون عرض التقييم بالنجوم
-import Fibookmark from "./fibookmarkbtn"; // زر الحفظ أو الإضافة للمفضلة
-import { FaBook } from "react-icons/fa"; // أيقونة الدروس
-import { FaUsers } from "react-icons/fa"; // أيقونة الطلاب
-import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
+import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
+function Ativcardcard() {
+  const coursesDatasA = [
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 1,
+      reviewss: 3,
+      lessonsNum: 15,
+      titles: "PHP للمبتدئين والمتقدمين",
+      studentsNum: 54,
+      Percentage: 70,
+      reviews: 10,
+    },
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 2,
+      reviewss: 5,
+      lessonsNum: 10,
+      titles: "دورت جافا CSS and HTML",
+      studentsNum: 44,
+      Percentage: 50,
+      reviews: 150,
+    },
+    {
+      couresesImg: "/public/course-online-02.jpg",
+      id: 3,
+      reviewss: 4,
+      lessonsNum: 110,
+      titles: "دورات تمريض  و اسعافات اوليه",
+      studentsNum: 120,
+      Percentage: 21,
+      reviews: 11,
+    },
 
-// مكون بطاقة الدورة المسجلة
-function Ativcardcard({
-  id, // معرف الدورة لربطه بالرابط
-  couresesImg, // صورة الدورة
-  title, // عنوان الدورة (لـ alt الصورة)
-  titles, // العنوان المعروض في البطاقة
-  reviewss, // تقييم النجوم
-  lessonsNum, // عدد الدروس
-  studentsNum, // عدد الطلاب المسجلين
-  Percentage, // نسبة الإنجاز
-  link, // رابط تحميل الشهادة
-  reviews, // عدد التقييمات
-}) {
+  ];
+
   return (
-    // الرابط الكامل للبطاقة يؤدي إلى صفحة تفاصيل الدورة
-    <Link to={`/CardsOfCoursess/${id}`} className="enroled_couresescard">
-      {/* صورة الدورة */}
-      <img src={couresesImg} alt={title} />
-
-      {/* قسم التقييمات والحفظ */}
-      <div className="reviews">
-        <Stars rating={reviewss} /> {/* مكون النجوم */}
-        <span>(التقيمات {reviews})</span> {/* عدد التقييمات */}
-        {/* زر الحفظ/المفضلة */}
-        <span className="Fibookmark">
-          <Fibookmark />
-        </span>
-      </div>
-
-      {/* عنوان الدورة */}
-      <h2>{titles}</h2>
-
-      {/* عدد الدروس وعدد الطلاب */}
-      <div className="numberOfStudents">
-        <div className="lessons">
-          <span>الدورس</span>
-          {lessonsNum} {/* عدد الدروس */}
-          <FaBook /> {/* أيقونة الكتاب */}
-        </div>
-        <div className="stundents">
-          <span>الطلاب</span>
-          {studentsNum} {/* عدد الطلاب */}
-          <FaUsers /> {/* أيقونة الطلاب */}
-        </div>
-      </div>
-
-      {/* قسم الإنجاز والنسبة المئوية */}
-      <div className="comolete">
-        <div className="completenamber flex">
-          <span>مكتمل</span>
-          <span>{Percentage}%</span> {/* النسبة المئوية للإنجاز */}
-        </div>
-        {/* الخط الذي يمثل نسبة الإنجاز */}
-        <span
-          className="copleteline"
-          style={{ "--lineWidth": `${Percentage}%` }}
-        ></span>
-      </div>
-
-      {/* رابط تنزيل الشهادة */}
-      <div className="dawnlaad">
-        <Link to={link}>
-          <p> تنزيل الشهادة</p>
-        </Link>
-      </div>
-    </Link>
+    <div className="courses-content">
+      {coursesDatasA.map((course) => (
+        <Enroled_couresescard
+          key={course.id}
+          id={course.id}
+          couresesImg={course.couresesImg}
+          titles={course.titles}
+          reviewss={course.reviewss}
+          lessonsNum={course.lessonsNum}
+          studentsNum={course.studentsNum}
+          Percentage={course.Percentage}
+          reviews={course.reviews}
+        />
+      ))}
+    </div>
   );
 }
-
-// تصدير المكون لاستخدامه في أجزاء أخرى من التطبيق
 export default Ativcardcard;

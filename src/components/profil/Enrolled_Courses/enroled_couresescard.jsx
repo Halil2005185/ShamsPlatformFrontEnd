@@ -1,10 +1,10 @@
 // استيراد المكونات والأيقونات اللازمة
 import Stars from "./stars"; // مكون عرض التقييم بالنجوم
-import Fibookmark from "./fibookmarkbtn"; // زر الحفظ أو الإضافة للمفضلة
+import BookmarkBtn from "./fibookmarkbtn"; // زر الحفظ أو الإضافة للمفضلة
 import { FaBook } from "react-icons/fa"; // أيقونة الدروس
 import { FaUsers } from "react-icons/fa"; // أيقونة الطلاب
 import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
-
+import "./cursesMain.css";
 // مكون بطاقة الدورة المسجلة
 function Enroled_couresescard({
   id, // معرف الدورة لربطه بالرابط
@@ -17,6 +17,7 @@ function Enroled_couresescard({
   Percentage, // نسبة الإنجاز
   link, // رابط تحميل الشهادة
   reviews, // عدد التقييمات
+  iconColor,
 }) {
   return (
     // الرابط الكامل للبطاقة يؤدي إلى صفحة تفاصيل الدورة
@@ -33,7 +34,7 @@ function Enroled_couresescard({
         <span>(التقيمات {reviews})</span> {/* عدد التقييمات */}
         {/* زر الحفظ/المفضلة */}
         <span className="Fibookmark">
-          <Fibookmark />
+          {iconColor ? <BookmarkBtn fixedColor={iconColor} /> : <BookmarkBtn />}
         </span>
       </div>
       {/* عنوان الدورة */}

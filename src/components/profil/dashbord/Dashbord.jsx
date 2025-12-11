@@ -5,7 +5,7 @@ import "../dashbord/Dashbord.css";
 import DashbordBox from "../dashbordbox/DashbordBox";
 import Myprofil from "../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
-import Enrolled_Courses from "../Enrolled_Courses/allcureses";
+import CursersMain from "../Enrolled_Courses/cursersMain";
 import Wishlist from "../Wishlist/wishlist";
 
 // مكون Dashbord الرئيسي
@@ -94,7 +94,7 @@ function Dashbord({ dashbordData, section }) {
       {/* عرض الدورات المسجلة إذا كان القسم "courses" */}
       {section === "courses" && (
         <div className="enrolled_Courses">
-          <Enrolled_Courses /> {/* مكون الدورات */}
+          <CursersMain /> {/* مكون الدورات */}
         </div>
       )}
       {/* عرض الشهادات إذا كان القسم "certificates" */}
@@ -117,20 +117,8 @@ function Dashbord({ dashbordData, section }) {
       )}
       {/* عرض العناصر المحفوظة إذا كان القسم "wishlist" */}
       {section === "wishlist" && (
-        <div className="courses-content">
-          {WishlistData.map((course) => (
-            <Wishlist
-              key={course.id}
-              id={course.id}
-              couresesImg={course.couresesImg}
-              titles={course.titles}
-              reviewss={course.reviewss}
-              lessonsNum={course.lessonsNum}
-              studentsNum={course.studentsNum}
-              Percentage={course.Percentage}
-              reviews={course.reviews}
-            />
-          ))}
+        <div className="wishlist_c">
+          <Wishlist /> {/* مكون الدورات */}
         </div>
       )}
       {/* عرض العناصر المميزة إذا كان القسم "featured" */}
