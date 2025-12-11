@@ -2,6 +2,7 @@ import { useState } from "react";
 import "../../styles/global.css";
 import "./CardsOfCoursess.css";
 import { useParams } from "react-router-dom";
+import { FaPlus } from "react-icons/fa";
 
 export default function CardsOfCoursess() {
   const { id } = useParams();
@@ -15,35 +16,36 @@ export default function CardsOfCoursess() {
       title: "لوحة تعلم JavaScript",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم JavaScript",
       lessons: [
-        { name: "درس المتغيرات", time: "20 دقيقة", type: "تحليل", teacher: "الأستاذ علي" },
-        { name: "حلقة التكرار", time: "40 دقيقة", type: "تدريب", teacher: "الأستاذ علي" },
-        { name: "دوال JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي" }
+        { name: "مقدمة شاملة عن المتغيرات", time: "20 دقيقة", type: "تحليل", teacher: "الأستاذ علي حساني" },
+        { name: "استخدام حلقات التكرار عمليًا", time: "40 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" },
+        { name: "بناء دوال احترافية في JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" }
       ],
       url: "https://yourserver.com/videos/lesson2.mp4",
+      homework : "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur recusandae dignissimos rem accusantium. Minus quod aut nulla officiis fugiat hic excepturi consequuntur, veniam veritatis exercitationem!" 
     },
 
     2: {
       title: "لوحة تعلم CSS",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم CSS",
       lessons: [
-        { name: "تنسيق النصوص", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي" },
-        { name: "تصميم الأزرار", time: "15 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي" },
-        { name: "Flexbox & Grid", time: "35 دقيقة", type: "تدريب", teacher: "الأستاذ علي" }
+        { name: "شرح شامل لطرق تنسيق النصوص", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
+        { name: "كيفية تصميم الأزرار باحترافية", time: "15 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
+        { name: "تطبيقات عملية على Flexbox و Grid", time: "35 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" }
       ],
       url: "https://yourserver.com/videos/lesson1.mp4",
-      
+      homework : "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur recusandae dignissimos rem accusantium. Minus quod aut nulla officiis fugiat hic excepturi consequuntur, veniam veritatis exercitationem!" 
     },
 
     3: {
       title: "لوحة تعلم HTML",
       description:"هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم HTML",
       lessons: [
-        { name: "الفقرات والعناوين", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي" },
-        { name: "النماذج Forms", time: "25 دقيقة", type: "تطبيق عملي", teacher: "الأستاذ علي" },
-        { name: "الجداول Tables", time: "20 دقيقة", type: "شرح", teacher: "الأستاذ علي" }
+        { name: "كيفية تنسيق الفقرات والعناوين", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
+        { name: "إنشاء ومعالجة النماذج Forms", time: "25 دقيقة", type: "تطبيق عملي", teacher: "الأستاذ علي حساني" },
+        { name: "بناء وتنسيق الجداول Tables", time: "20 دقيقة", type: "شرح", teacher: "الأستاذ علي حساني" }
       ],
       url: "https://yourserver.com/lesson1.mp4",
-
+      homework : "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur recusandae dignissimos rem accusantium. Minus quod aut nulla officiis fugiat hic excepturi consequuntur, veniam veritatis exercitationem!" 
     }
   };
 
@@ -60,6 +62,7 @@ export default function CardsOfCoursess() {
 
 
   return (
+    
     <section className="course-content">
       <div className="Course-definition">
         <h1>{course.title}</h1>
@@ -68,9 +71,9 @@ export default function CardsOfCoursess() {
 
       {/* الحاوية الأساسية للكروت والخط + الصورة */}
       <div className="timeline-container">
-        <img className="side-image"
+        {/* <img className="side-image"
          src="/CardsCoursessImg.png"
-         alt="course preview" />
+         alt="course preview" /> */}
 
         <div className="timeline"></div>
 
@@ -95,17 +98,23 @@ export default function CardsOfCoursess() {
                   </div>
                 </div>
 
-                <div className="video-timeline">
+
+                <div className="compelted flex">
+                  <div className="video-timeline">
                   <div 
                     className="video-timeline-progress" 
                     style={{ width: `${progresses[index]}%` }}
                   ></div>
                 </div>
+                <div className="persentage">{progresses[index]}%</div>
+
+                </div>
               </div>
 
               {/* يظهر الفيديو فقط للكارد المفتوح */}
               {activeCard === index && (
-                <div className={`video-container ${activeCard === index ? "open" : ""}`}>
+                <>
+                  <div className={`video-container ${activeCard === index ? "open" : ""}`}>
                   <video 
                     controls 
                     src={course.url}
@@ -122,7 +131,17 @@ export default function CardsOfCoursess() {
                     }}
                   ></video>
                 </div>
+
+                <div className="homework-container">
+                <h3 className="homework-title flex">
+                  <FaPlus />
+                  واجب منزلي
+                </h3>
+                <p className="homework-explanation">{course.homework}</p>
+              </div>
+                </>
               )}
+              
             </div>
           ))}
 
