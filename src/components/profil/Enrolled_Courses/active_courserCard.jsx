@@ -4,7 +4,7 @@ import Fibookmark from "./fibookmarkbtn"; // زر الحفظ أو الإضافة
 import { FaBook } from "react-icons/fa"; // أيقونة الدروس
 import { FaUsers } from "react-icons/fa"; // أيقونة الطلاب
 import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
-import { FaArrowLeft } from "react-icons/fa";
+
 // مكون بطاقة الدورة المسجلة
 function Ativcardcard({
   id, // معرف الدورة لربطه بالرابط
@@ -14,10 +14,9 @@ function Ativcardcard({
   reviewss, // تقييم النجوم
   lessonsNum, // عدد الدروس
   studentsNum, // عدد الطلاب المسجلين
+  Percentage, // نسبة الإنجاز
+  link, // رابط تحميل الشهادة
   reviews, // عدد التقييمات
-  newpreis,
-  vetuspreis,
-  moneta,
 }) {
   return (
     // الرابط الكامل للبطاقة يؤدي إلى صفحة تفاصيل الدورة
@@ -51,21 +50,25 @@ function Ativcardcard({
           <FaUsers /> {/* أيقونة الطلاب */}
         </div>
       </div>
-      <div className="courespreis">
-        <div className="preis">
-          <div className="newpreis">
-            {newpreis}
-            {moneta}
-          </div>
-          <div className="vetuspreis">
-            {vetuspreis}
-            {moneta}
-          </div>
+
+      {/* قسم الإنجاز والنسبة المئوية */}
+      <div className="comolete">
+        <div className="completenamber flex">
+          <span>مكتمل</span>
+          <span>{Percentage}%</span> {/* النسبة المئوية للإنجاز */}
         </div>
-        <div className="learnmore">
-          <span>المزيد</span>
-            <FaArrowLeft />
-        </div>
+        {/* الخط الذي يمثل نسبة الإنجاز */}
+        <span
+          className="copleteline"
+          style={{ "--lineWidth": `${Percentage}%` }}
+        ></span>
+      </div>
+
+      {/* رابط تنزيل الشهادة */}
+      <div className="dawnlaad">
+        <Link to={link}>
+          <p> تنزيل الشهادة</p>
+        </Link>
       </div>
     </Link>
   );

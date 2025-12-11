@@ -6,6 +6,7 @@ import DashbordBox from "../dashbordbox/DashbordBox";
 import Myprofil from "../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
 import Enrolled_Courses from "../Enrolled_Courses/allcureses";
+import Wishlist from "../Wishlist/wishlist";
 
 // مكون Dashbord الرئيسي
 function Dashbord({ dashbordData, section }) {
@@ -37,6 +38,33 @@ function Dashbord({ dashbordData, section }) {
     {
       info_label: " رقم الجوال ",
       info_value: "+49 15210379018 ",
+    },
+    {
+      info_label: " نبده عني ",
+      info_value:
+        " مرحبًا! اسمي سامي وأنا مبرمج شغوف وطموح. أتمتع بمهارات قوية في تطوير الويب والبرمجيات، وأسعى دائمًا لتحويل الأفكار إلى مشاريع واقعية ومبتكرة. أؤمن بالعمل الجاد والتعلم المستمر لتحقيق النجاح وإحداث فرق حقيقي في المجال التقني.  ",
+    },
+  ];
+  const WishlistData = [
+    {
+      couresesImg: "/public/course-online-02.jpg", // صورة الدورة
+      id: 1, // معرف الدورة
+      reviewss: 3, // تقييم النجوم
+      lessonsNum: 15, // عدد الدروس
+      titles: "PHP للمبتدئين والمتقدمين", // عنوان الدورة المعروض
+      studentsNum: 54, // عدد الطلاب
+      Percentage: 2, // نسبة الإنجاز
+      reviews: 10, //
+    },
+    {
+      couresesImg: "/public/course-online-02.jpg", // صورة الدورة
+      id: 1, // معرف الدورة
+      reviewss: 3, // تقييم النجوم
+      lessonsNum: 15, // عدد الدروس
+      titles: "PHP للمبتدئين والمتقدمين", // عنوان الدورة المعروض
+      studentsNum: 54, // عدد الطلاب
+      Percentage: 2, // نسبة الإنجاز
+      reviews: 10, //
     },
   ];
   return (
@@ -89,9 +117,20 @@ function Dashbord({ dashbordData, section }) {
       )}
       {/* عرض العناصر المحفوظة إذا كان القسم "wishlist" */}
       {section === "wishlist" && (
-        <div>
-          <h3>المحفوظات</h3>
-          <p>هنا تعرض العناصر المحفوظة</p>
+        <div className="courses-content">
+          {WishlistData.map((course) => (
+            <Wishlist
+              key={course.id}
+              id={course.id}
+              couresesImg={course.couresesImg}
+              titles={course.titles}
+              reviewss={course.reviewss}
+              lessonsNum={course.lessonsNum}
+              studentsNum={course.studentsNum}
+              Percentage={course.Percentage}
+              reviews={course.reviews}
+            />
+          ))}
         </div>
       )}
       {/* عرض العناصر المميزة إذا كان القسم "featured" */}

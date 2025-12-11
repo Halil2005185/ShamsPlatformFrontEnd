@@ -7,24 +7,26 @@ import { Link } from "react-router-dom"; // لربط الصفحات داخل ا�
 
 // مكون بطاقة الدورة المسجلة
 function Enroled_couresescard({
-  id,            // معرف الدورة لربطه بالرابط
-  couresesImg,   // صورة الدورة
-  title,         // عنوان الدورة (لـ alt الصورة)
-  titles,        // العنوان المعروض في البطاقة
-  reviewss,      // تقييم النجوم
-  lessonsNum,    // عدد الدروس
-  studentsNum,   // عدد الطلاب المسجلين
-  Percentage,    // نسبة الإنجاز
-  link,          // رابط تحميل الشهادة
-  reviews,       // عدد التقييمات
+  id, // معرف الدورة لربطه بالرابط
+  couresesImg, // صورة الدورة
+  title, // عنوان الدورة (لـ alt الصورة)
+  titles, // العنوان المعروض في البطاقة
+  reviewss, // تقييم النجوم
+  lessonsNum, // عدد الدروس
+  studentsNum, // عدد الطلاب المسجلين
+  Percentage, // نسبة الإنجاز
+  link, // رابط تحميل الشهادة
+  reviews, // عدد التقييمات
 }) {
   return (
     // الرابط الكامل للبطاقة يؤدي إلى صفحة تفاصيل الدورة
-    <Link to={`/CardsOfCoursess/${id}`} className="enroled_couresescard">
-      
+    <div className="enroled_couresescard">
+      {" "}
+      {/* البطاقة الآن غير قابلة للنقر بالكامل */}
       {/* صورة الدورة */}
-      <img src={couresesImg} alt={title} />
-
+      <Link to={`/CardsOfCoursess/${id}`}>
+        <img src={couresesImg} alt={title} />
+      </Link>
       {/* قسم التقييمات والحفظ */}
       <div className="reviews">
         <Stars rating={reviewss} /> {/* مكون النجوم */}
@@ -34,10 +36,10 @@ function Enroled_couresescard({
           <Fibookmark />
         </span>
       </div>
-
       {/* عنوان الدورة */}
-      <h2>{titles}</h2>
-
+      <Link to={`/CardsOfCoursess/${id}`}>
+        <h2>{titles}</h2>
+      </Link>
       {/* عدد الدروس وعدد الطلاب */}
       <div className="numberOfStudents">
         <div className="lessons">
@@ -51,7 +53,6 @@ function Enroled_couresescard({
           <FaUsers /> {/* أيقونة الطلاب */}
         </div>
       </div>
-
       {/* قسم الإنجاز والنسبة المئوية */}
       <div className="comolete">
         <div className="completenamber flex">
@@ -64,14 +65,13 @@ function Enroled_couresescard({
           style={{ "--lineWidth": `${Percentage}%` }}
         ></span>
       </div>
-
       {/* رابط تنزيل الشهادة */}
       <div className="dawnlaad">
         <Link to={link}>
           <p> تنزيل الشهادة</p>
         </Link>
       </div>
-    </Link>
+    </div>
   );
 }
 

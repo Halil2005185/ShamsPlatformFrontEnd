@@ -100,7 +100,7 @@ a {
 }
 
 /* Extra Large Screens */
-@media (min-width: 1200px) {
+@media (min-width: 1300px) {
   .container {
     width: 1370px;
   }
