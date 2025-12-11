@@ -41,6 +41,7 @@
   top: 0;
   bottom: 0;
 }
+
 /* الدوائر على الخط */
 /* .timeline::before,
 .timeline::after {
@@ -58,6 +59,18 @@
 .timeline::after {
   bottom: 0;
 }*/
+.timeline::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background: #1dcffc;
+  border-radius: 50%;
+  position: absolute;
+  left: -8px;
+}
+.timeline::after {
+  bottom: 0;
+}
 /* تنسيق الكروت */
 .course-content .cards-column {
   display: flex;

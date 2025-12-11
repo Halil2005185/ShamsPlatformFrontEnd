@@ -9,7 +9,7 @@ import Subscribe from "../../components/Subscribe/Subscribe";
 import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard.jsx"
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
-/*import imgs */
+/*import imgs container*/
 import aboutMainImg from "../../../public/aboutMainImg.png"
 import learnAndCreate from "../../../public/learnAndCreate2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
@@ -94,15 +94,8 @@ function About() {
 
   return (
     <div className="aboutPage">
-      {/* <CoursesHeroSection
-        image={aboutMainImg}
-        title="معلومات عنا"
-        description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
-        buttonText="تعرّف علينا أكثر"
-        subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
-      /> */}
-
       <CoursesHeroSection
+        containerClass="about-image-content flex"
         image={aboutMainImg}
         title="معلومات عنا"
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
