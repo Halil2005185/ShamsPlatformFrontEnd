@@ -11,7 +11,8 @@ import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
 /*import imgs container*/
 import aboutMainImg from "../../../public/aboutMainImg.png"
-import learnAndCreate from "../../../public/learnAndCreate2.png";
+import learnAndCreate from "../../../public/Copilot_20251211_204113.png";
+// import learnAndCreate2 from "../../../public/learnAndCreate4.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";

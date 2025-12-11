@@ -491,6 +491,7 @@ button {
   /* .container {
     width: 540px;
   } */
+
   .about-image-content {
     display: flex;
     justify-content: center;
@@ -787,19 +788,17 @@ button {
   .aboutPage .learnAndCreateSectionImg {
     min-width: 35%;
     max-width: 60%;
-    min-height: fit-content;
-    height: auto;
+    max-height: none;
     overflow: visible;
     padding: 0;
-    /* border: 1px solid red; */
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
-    min-height: 100%;
+    min-height: 90%;
+    max-height: 100%;
     min-width: 100%;
     margin: 0;
     object-fit: cover;
-    /* border: 1px solid red; */
   }
 
   .aboutPage .whyChooseUs .sectionCards {

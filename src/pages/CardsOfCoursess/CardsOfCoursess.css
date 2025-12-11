@@ -1,3 +1,6 @@
+body{
+    overflow-x: hidden;
+}
 /* تنسيق العنوان */
 .Course-definition {
   display: flex;
@@ -16,10 +19,11 @@
 
 /* الحاوية العامة */
 .timeline-container {
-  display: flex;
+  /* display: flex; */
+  width: 80%;
   gap: 40px;
   position: relative;
-  margin-top: 80px;
+  margin: 80px auto 0;
 }
 
 /* صورة يسار الكروت */
@@ -37,7 +41,7 @@
   background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
-  right: 50px;
+  right: -31px;
   top: 0;
   bottom: 0;
 }
@@ -71,13 +75,14 @@
 .timeline::after {
   bottom: 0;
 }
+
 /* تنسيق الكروت */
 .course-content .cards-column {
   display: flex;
   flex-direction: column;
   gap: 25px;
-  width: 42%;
-  margin-right: 80px;
+  width: 100%;
+  /* margin-right: 80px; */
   border: none !important;
 }
 
@@ -123,6 +128,7 @@
   align-items: flex-start;
   position: relative;
   gap: 15px;
+  width: 100%;
   padding: 15px;
   background: linear-gradient(var(--color-bg-dark), var(--color-bg-dark))
       padding-box,
@@ -155,15 +161,20 @@
   gap: 10px;
 }
 
-.video-timeline {
-  width: 35%;
-  height: 15px;
+.compelted {
+  width: 25%;
+  gap: 10px;
+}
+
+.compelted .video-timeline {
+  width: 100%;
+  height: 10px;
   border-radius: 30px;
   background-color: #9aa0a71f;
   overflow: hidden;
 }
 
-.video-timeline-progress {
+.compelted .video-timeline-progress {
   background-color: #1dcffc;
   height: 90%;
   border-radius: 30px;
@@ -177,12 +188,22 @@
 }
 
 .video-container.open {
-  max-height: 500px; /* enough to show your video */
+  min-height: 75vh;
   opacity: 1;
 }
 
 .video-container video {
-  min-height: 100%;
+  min-height: inherit;
   min-width: 100%;
   border-radius: 20px;
+}
+
+.homework-title {
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.homework-explanation {
+  width: 100%;
+  color: white;
 }
