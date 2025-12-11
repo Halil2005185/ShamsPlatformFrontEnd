@@ -1,22 +1,26 @@
 import "./About.css";
 import "../../styles/global.css";
 
+/*import components */
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
-import PageMainTitle from "../../components/PagemainTitle/PageMainTitle";
+import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import Subscribe from "../../components/Subscribe/Subscribe";
 import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard.jsx"
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
-/*pricingSection */
+/*import imgs */
+import aboutMainImg from "../../../public/aboutMainImg.png"
 import learnAndCreate from "../../../public/learnAndCreate2.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
 import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
 import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
+
+/*import icons */
 import { Link } from "react-router-dom";
-import { FaArrowLeft } from "react-icons/fa";
+// import { FaArrowLeft } from "react-icons/fa";
 import { FaAngleLeft } from "react-icons/fa";
 
 
@@ -90,10 +94,23 @@ function About() {
 
   return (
     <div className="aboutPage">
-      <PageMainTitle
-        title=" معلومات عنا"
-        description=" الصفحة الرئيسية. نبذه عنه"
+      {/* <CoursesHeroSection
+        image={aboutMainImg}
+        title="معلومات عنا"
+        description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
+        buttonText="تعرّف علينا أكثر"
+        subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
+      /> */}
+
+      <CoursesHeroSection
+        image={aboutMainImg}
+        title="معلومات عنا"
+        description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
+        buttonText="تعرّف علينا أكثر"
+        subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
+        imageClass="about-image-style"
       />
+
       <section className="container learnAndCreateSection flex">
         <div className="learnAndCreateSectionImg flex">
           <img src={learnAndCreate} alt="about Madesign img" />

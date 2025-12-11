@@ -3,12 +3,42 @@ import "../dashbord/Dashbord.css";
 
 // استيراد مكون صندوق لوحة التحكم
 import DashbordBox from "../dashbordbox/DashbordBox";
-
+import Myprofil from "../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
-import Enrolled_Courses from "../Enrolled_Courses/Enrolled_Courses";
+import Enrolled_Courses from "../Enrolled_Courses/allcureses";
 
 // مكون Dashbord الرئيسي
 function Dashbord({ dashbordData, section }) {
+  const ativcarddata = [
+    {
+      info_label: " تاريخ البدا",
+      info_value: "February 25, 2025 6:01 am",
+    },
+    {
+      info_label: " الاسم ",
+      info_value: "سامي ",
+    },
+    {
+      info_label: " الكنيه ",
+      info_value: "سميسمم ",
+    },
+    {
+      info_label: " اسم المستخدم ",
+      info_value: "سامي ",
+    },
+    {
+      info_label: " الاسم ",
+      info_value: "sami-963 ",
+    },
+    {
+      info_label: " الايميل ",
+      info_value: "simesmsami@gmail.com ",
+    },
+    {
+      info_label: " رقم الجوال ",
+      info_value: "+49 15210379018 ",
+    },
+  ];
   return (
     <div className="dashobrd-contaniner">
       {" "}
@@ -48,9 +78,13 @@ function Dashbord({ dashbordData, section }) {
       )}
       {/* عرض معلومات الملف الشخصي إذا كان القسم "profile" */}
       {section === "profile" && (
-        <div>
-          <h3>ملفي الشخصي</h3>
-          <p>هنا تعرض معلومات الملف الشخصي للمستخدم</p>
+        <div className="personal-info-section">
+          {ativcarddata.map((coursea) => (
+            <Myprofil
+              info_label={coursea.info_label}
+              info_value={coursea.info_value}
+            />
+          ))}
         </div>
       )}
       {/* عرض العناصر المحفوظة إذا كان القسم "wishlist" */}

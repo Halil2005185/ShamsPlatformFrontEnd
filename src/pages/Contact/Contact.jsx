@@ -1,5 +1,5 @@
 import "./Contact.css";
-import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaHeadset } from "react-icons/fa";
+import { FaPhone, FaEnvelope, FaMapMarkerAlt} from "react-icons/fa";
 import { useState } from "react"; 
 import Subscribe from "../../components/Subscribe/Subscribe";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
@@ -25,6 +25,7 @@ export default function Contact() {
         description="يسعدنا أن نرى منك رسالة لكي نبني مستقبل مشرق. "
         buttonText="ارسل رسالة الان"
         subtext="نحن جاهزون لنتواصل معك دائماً"
+         imageClass="image-for-contact"
       />
 
       <div className="Contact-layout">
@@ -94,6 +95,17 @@ export default function Contact() {
                 <p>98 74 912 539 (+90)</p>
               </div>
             </div>
+
+            <div className="icon-box">
+              <div className="icon-circle">
+                <FaMapMarkerAlt size={24} />
+              </div>
+              <div className="icon-text">
+                <h4>نحن معك </h4>
+                <p>في كل مكان</p>
+              </div>
+            </div>
+
 
           </div>
 

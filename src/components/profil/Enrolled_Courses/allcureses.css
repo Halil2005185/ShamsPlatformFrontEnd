@@ -46,7 +46,7 @@
 /* قسم التقييمات */
 .reviews {
   display: flex;
-  gap: 6px; /* المسافة بين النجوم والنص */
+  gap: 3px; /* المسافة بين النجوم والنص */
   align-items: center; /* محاذاة عمودية */
 }
 
@@ -146,4 +146,59 @@
   color: #efcfff;
   font-weight: 400;
   font-size: 13px;
+}
+/*  */
+.personal-info-section {
+  width: 70%;
+}
+.info-row {
+  display: flex;
+  justify-content: space-between;
+}
+.info-row .infosActiv {
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+/*  */
+.courespreis {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.courespreis .preis {
+  display: flex;
+  gap: 10px;
+}
+.courespreis .preis .newpreis {
+  font-weight: 500;
+  transform: scale(1.5);
+}
+.courespreis .preis .vetuspreis {
+  color: var(--color-text-muted);
+  position: relative;
+}
+.courespreis .preis .vetuspreis::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  bottom: 10px;
+  height: 2px;
+  left: 0px;
+  background-color: var(--color-text-muted);
+}
+
+.learnmore{
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.learnmore svg{
+font-size: 12px;
+transition: all 0.5s;
+
+}
+.learnmore:hover svg{
+  transform: translateX(-10px);
 }

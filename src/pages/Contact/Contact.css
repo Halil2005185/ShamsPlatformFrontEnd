@@ -1,14 +1,10 @@
 body {
   overflow-x: hidden;
 }
-
 .Text-Contact-us{
   padding: 0;
   margin: 0;
 }
-
-
-
 /* تخطيط الفورم */
 .Contact-layout {
   display: flex;
@@ -19,8 +15,8 @@ body {
 /* خلفية الفورم */
 .form-login {
   position: relative;
-  width: 73%;
-  min-height: 590px;
+  width: 66%;
+  min-height: 460px;
   border-radius: 26px;
    background:
     linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
@@ -31,7 +27,7 @@ body {
   flex-direction: row;
   justify-content: space-between;
    padding: 35px;
-  gap: 20px;
+  gap: 25px;
   overflow: hidden;
 }
 /* مدخلات */
@@ -162,6 +158,11 @@ body {
 .form-login {
   flex-direction: row;
 }
+.image-for-contact{
+  justify-content: center;
+  align-items: center;
+}
+
 .Contact-us-img{
   display: block;
 }}

@@ -9,7 +9,7 @@ body{
   flex-direction: column;
   margin-bottom: 40px;
 }
-
+/*red*/
 .Course-definition h1 {
   background: linear-gradient(45deg, #ac01ff, #1dcffc);
   -webkit-background-clip: text;
@@ -22,7 +22,7 @@ body{
   display: flex;
   gap: 40px;
   position: relative;
-  margin-top: 80px;  
+  margin-top: 80px;
 }
 
 /* صورة يسار الكروت */
@@ -30,64 +30,52 @@ body{
   width: 35%;
   position: absolute;
   top: -140px;
-  left: 12%;            
-  transform: translateX(-50px); 
+  left: 12%;
+  transform: translateX(-50px);
 }
 
 /* الخط الأزرق */
 .timeline {
   width: 1px;
-  background-color: #1dcffc ;
+  background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
   right: 50px;
   top: 0;
-  bottom: 0; 
+  bottom: 0;
 }
 /* الدوائر على الخط */
-.timeline::before,
+/* .timeline::before,
 .timeline::after {
-  content: "";
+  content: '';
   width: 16px;
   height: 16px;
-  background:  #1dcffc;
+  background: #1dcffc;
   border-radius: 50%;
   position: absolute;
   left: -8px;
 }
 .timeline::before {
   top: 0;
-}
+} 
 .timeline::after {
   bottom: 0;
-}
+}*/
 /* تنسيق الكروت */
-.cards-column {
+.course-content .cards-column {
   display: flex;
   flex-direction: column;
   gap: 25px;
   width: 42%;
   margin-right: 80px;
-}
-
-/* الكروت */
-.course-card {
-  display: flex;
-  align-items: center;
-  padding: 15px;
-  background:
-    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
-  border: 1px solid transparent;
-  border-radius: 14px;
-  cursor: pointer;
+  border: none !important;
 }
 
 /*الباك راوند مكان الفيديو*/
 .card-img {
   width: 80px;
   height: 60px;
-  background-color :rgb(24, 27, 37);
+  background-color: rgb(24, 27, 37);
   border-radius: 10px;
   margin-left: 15px;
 }
@@ -97,13 +85,94 @@ body{
   font-size: 18px;
   color: var(--color-text-light #ffffff);
 }
+
 .card-text p {
   margin: 5px 0 0;
   font-size: 14px;
-  color:var( --color-text-muted #9aa0a7);
+  color: var(--color-text-muted #9aa0a7);
 }
 .card-text span {
   margin: 5px 0 0;
   font-size: 12px;
   color: var(--color-text-light #ffffff);
+}
+
+.video-container {
+  width: 100%;
+  min-height: 50vh;
+}
+
+.videoNumber {
+  font-size: 1.2rem;
+  color: #1dcffc;
+}
+
+/* الكروت */
+.video-card {
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(var(--color-bg-dark), var(--color-bg-dark))
+      padding-box,
+    linear-gradient(135deg, #ac01ff, #1dcffc, #ac01ff) border-box;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* overflow: hidden; */
+}
+
+.video-card::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background: #1dcffc;
+  border-radius: 50%;
+  position: absolute;
+  right: -40px;
+  top: -2px;
+}
+
+.video-informations {
+  justify-content: space-between;
+  width: 95%;
+  margin: 0 auto;
+}
+
+.video-card .video-informations .text {
+  gap: 10px;
+}
+
+.video-timeline {
+  width: 35%;
+  height: 15px;
+  border-radius: 30px;
+  background-color: #9aa0a71f;
+  overflow: hidden;
+}
+
+.video-timeline-progress {
+  background-color: #1dcffc;
+  height: 90%;
+  border-radius: 30px;
+}
+
+.video-container {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.5s ease, opacity 0.5s ease;
+}
+
+.video-container.open {
+  max-height: 500px; /* enough to show your video */
+  opacity: 1;
+}
+
+.video-container video {
+  min-height: 100%;
+  min-width: 100%;
+  border-radius: 20px;
 }
