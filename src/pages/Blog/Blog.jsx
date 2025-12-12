@@ -1,18 +1,19 @@
 import "./Blog.css"
 import BlogCard from "../../components/Blogs/BlogCard"
-import img1 from "../../../public/tablet-and-computers.jpg"
-import img3 from "../../../public/house-interior.jpg"
-import img4 from "../../../public/printers-text-white-color.jpg"
-import img5 from "../../../public/empty-office.jpg"
-import img6 from "../../../public/architectural-technical.jpg"
+import img1 from "../../../public/BlogImg1.jpg";
+import img2 from "../../../public/BlogImg2.jpg";
+import img3 from "../../../public/BlogImg3.jpg"
+import img4 from "../../../public/BlogImg4.jpg"
+import img5 from "../../../public/BlogImg5.jpg"
+import img6 from "../../../public/BlogImg6.jpg"
 import { Link } from "react-router-dom"
 const BlogsCard = [
-    { id: 1, img: img1, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 2, img: img5, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 3, img: img3, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 4, img: img4, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 5, img: img5, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
-    { id: 6, img: img6, title: " عنوان المقال يظهر هنا ", text: "هذا نص تعريفي قصير يوضّح فكرة المقال أو المشروع، ويمكنك تعديله ليعبّر عن المحتوى الحقيقي بشكل واضح وسريع. " },
+    { id: 1, img: img1, title: " كيف تبدأ رحلتك في البرمجة من الصفر ", text: "دليل عملي للطلاب المبتدئين لاختيار أول لغة برمجة وبناء أول مشروع" },
+    { id: 2, img: img2, title: " مهارات رقمية تحتاجها قبل دخول سوق العمل ", text: " أهم المهارات التقنية التي ترفع فرص التوظيف للطلاب والخريجين" },
+    { id: 3, img: img3, title: " تنجح في تخصص الهندسة من السنة الأولى ", text: "نصائح دراسية وأدوات عملية تساعدك على التفوق في الهندسة " },
+    { id: 4, img: img4, title: " بناء ملف أعمال قوي في التصميم ", text: "خطوات عملية لبناء الملف الشخصي يجذب الشركات والعملاء" },
+    { id: 5, img: img5, title: " الدراسة والعمل الحر في نفس الوقت ", text: "كيف تجمع بين الدراسة الجامعية والعمل عبر الإنترنت دون ضغط " },
+    { id: 6, img: img6, title: " كيف تختار تخصصك الجامعي بثقة", text: " دليل لاتخاذ قرار التخصص بناء على ميولك وسوق العمل " },
 ]
 
 function Blog() {
