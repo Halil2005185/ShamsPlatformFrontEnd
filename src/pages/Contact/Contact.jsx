@@ -20,12 +20,13 @@ export default function Contact() {
       <section className="Text-Contact-us">
         
      <CoursesHeroSection
-        image="./imgforContact.png"
+        containerClass="contact-page-image"
+        image="./imageforContact.png"
         title="تواصل معنا"
         description="يسعدنا أن نرى منك رسالة لكي نبني مستقبل مشرق. "
         buttonText="ارسل رسالة الان"
         subtext="نحن جاهزون لنتواصل معك دائماً"
-         imageClass="image-for-contact"
+        imageClass="image-for-contact"
       />
 
       <div className="Contact-layout">
@@ -92,7 +93,7 @@ export default function Contact() {
               </div>
               <div className="icon-text">
                 <h4>الهاتف</h4>
-                <p>98 74 912 539 (+90)</p>
+                <p>98 74 912 539 (90+)</p>
               </div>
             </div>
 
