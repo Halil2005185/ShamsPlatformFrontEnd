@@ -78,7 +78,7 @@
   opacity: 0.9;
 }
 /* موبايل صغير*/
-@media (max-width: 480px) {
+@media (max-width: 576px) {
   .courses-image-content {
     flex-direction: column;
     text-align: center !important;
