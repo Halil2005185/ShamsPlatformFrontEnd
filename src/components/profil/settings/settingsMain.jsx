@@ -35,8 +35,8 @@ function SettingsMain() {
       </div>
       {/* محتوى الدورات */}
       <div className="courses-content">
-        {activeTab === 1 && <Settingprofil />}
-        {activeTab === 0 && <ChangePassword />}
+        {activeTab === 1 && <ChangePassword/>}
+        {activeTab === 0 && <Settingprofil  />}
       </div>
     </div>
   );

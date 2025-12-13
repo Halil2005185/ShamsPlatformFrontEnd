@@ -245,6 +245,9 @@
   .enroled_couresescard {
     width: 100%;
   }
+  .personal-info-section .info-row:last-child {
+    flex-direction: column;
+  }
 }
 
 @media (max-width: 800px) {
@@ -285,4 +288,8 @@
   .courses-container .courses-tabs li {
     font-size: 15px;
   }
+  .info-row .infosActiv {
+    font-size: 16px;
+    margin: 15px 0;
+}
 }

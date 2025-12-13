@@ -128,3 +128,13 @@
     transform: translateY(-5px);
   }
 }
+@media (max-width: 1000px) {
+  .profile-form {
+    flex-direction: column;
+  }
+  .profile-container .form-group {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+  }
+}
