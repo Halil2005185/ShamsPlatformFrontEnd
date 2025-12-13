@@ -12,8 +12,6 @@ import {
   LuUser, // أيقونة الملف الشخصي
   LuBookOpen, // أيقونة الدورات المسجّلة
   LuBookmark, // أيقونة المحفوظات
-  LuStar, // أيقونة المميز
-  LuSmile, // أيقونة الاختبارات
   LuFileText, // أيقونة الطلبات
   LuSettings, // أيقونة الإعدادات
   LuLogOut, // أيقونة تسجيل الخروج
@@ -64,8 +62,6 @@ function Profil() {
     { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
     { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
     { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
-    { label: "المميز", icon: <LuStar />, section: "featured" },
-    { label: "محاولاتي في الاختبار", icon: <LuSmile />, section: "quiz" },
     { label: "الطلبات", icon: <LuFileText />, section: "orders" },
   ];
 
@@ -88,6 +84,8 @@ function Profil() {
           certNum={4} // عدد الشهادات
           courseIcon={<FaBook />}
           certIcon={<FaCertificate />}
+          Courses={"الدورات"}
+          Certificates={"الشهادات"}
         />
         {/* صورة جانبية للملف الشخصي */}
         <img className="profilimg" src="/public/prifil.img.png" alt="" />
