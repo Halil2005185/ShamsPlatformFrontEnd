@@ -7,12 +7,17 @@ function UserInfoCard({
   certIcon, // أيقونة الشهادات
   Certificates,
   Courses,
+  profileImgST,
+  fullNameST,
 }) {
   return (
     <div className="user-card">
       <div className="user-box">
         <div className="banner">
           <img className="avatar" src={profileImg} alt={fullName} />
+        </div>
+        <div className="bannerST">
+          <img className="avatarST" src={profileImgST} alt={fullNameST} />
         </div>
         <div className="user-info">
           <h2 className="username">{fullName}</h2>

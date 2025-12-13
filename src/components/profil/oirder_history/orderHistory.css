@@ -6,13 +6,12 @@
 .order-H-header span {
   font-weight: 500;
   width: 15%;
-  text-align: center    ;
+  text-align: center;
 }
 
 .order_box div {
   width: 15%;
-  text-align: center    ;
-
+  text-align: center;
 }
 .order_box {
   padding: 10px 20px;
@@ -43,6 +42,16 @@
   background-color: #f8d7da;
   color: #721c24;
 }
-.order-H-orders{
-    margin-top: 15px;
+.order-H-orders {
+  margin-top: 15px;
+}
+@media (max-width: 1008px) {
+  .order-H-cotnainer {
+    overflow-x: auto;
+  }
+
+  .order-H-header,
+  .order-H-orders {
+    min-width: 700px; /* عرض أكبر من الشاشة */
+  }
 }

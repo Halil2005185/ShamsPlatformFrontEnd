@@ -46,7 +46,7 @@
 
 /* جوال صغير */
 
-@media (max-width: 480px) {
+@media (max-width: 576px) {
   .cards {
     gap: 15px;
   }

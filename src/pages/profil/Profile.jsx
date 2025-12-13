@@ -77,6 +77,8 @@ function Profil() {
       {/* الحاوية الرئيسية */}
       {/* رأس الملف الشخصي */}
       <div className="profil_header">
+        <img className="profilimgs" src="/public/profilheader.png" alt="" />
+
         <UserInfoCard
           profileImg="/public/prifil.img.png" // صورة المستخدم
           fullName={FullName} // الاسم الكامل
@@ -88,7 +90,6 @@ function Profil() {
           Certificates={"الشهادات"}
         />
         {/* صورة جانبية للملف الشخصي */}
-        <img className="profilimg" src="/public/prifil.img.png" alt="" />
       </div>
       {/* القسم الجانبي واللوحة */}
       <div className="bacsidebae">
