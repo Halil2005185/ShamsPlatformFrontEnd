@@ -20,9 +20,8 @@ function SingleBlogInfo() {
   const { id } = useParams();
   const PageId = Number(id);
   const date = new Date();
-  const CurrentDate = `${date.getDate()}-${
-    date.getMonth() + 1
-  }-${date.getFullYear()}`;
+  const CurrentDate = `${date.getDate()}-${date.getMonth() + 1
+    }-${date.getFullYear()}`;
 
   return (
     <>
@@ -125,53 +124,45 @@ function SingleBlogInfo() {
                 <img src={Planet} className="planet-img" alt="img" />
                 <div className="Left-plan-div-1">
                   <p className="Left-plan-p-1">
-                    We Offer Everything About 3D Design
-                  </p>
+                    نوفّر لك أدوات تدعم تعلّمك وتطوّرك                  </p>
                   <div className="Left-plan-div-2">
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>Trusted Platform</p>
+                      <p>موارد تعليمية متنوعة</p>
                     </div>
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>Multi Purpose</p>
+                      <p>دعم لكل التخصصات</p>
                     </div>
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>Document Manage</p>
+                      <p>تنظيم سهل للمحتوى</p>
                     </div>
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>Security Ensured</p>
+                      <p>خصوصية وأمان كامل</p>
                     </div>
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>Real Interactions</p>
+                      <p>تفاعل فعلي مع المحتوى</p>
                     </div>
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
-                      <p>User Experience</p>
+                      <p>راحة في التصفح والاستخدام</p>
                     </div>
                   </div>
                 </div>
               </div>
               <div className="Left-down-div1">
                 <p className="Left-down-p-1">
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum
-                  dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-                  cupidatat non proident, sunt in culpa qui officia deserunt
-                  mollit anim id est laborum. Ut enim ad minim veniam, quis
-                  nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat.
+                  منصة شمس مصممة لتمنحك تجربة تعليمية مريحة وواضحة. نحرص على تقديم أدوات، مقالات، ودروس تساعدك تتقدّم بثقة وتكتسب مهارات حقيقية. نطوّر خدماتنا باستمرار لنوفر لك بيئة تعليمية تلائم احتياجاتك وتسهّل عليك الوصول للمعلومة الصحيحة.
                 </p>
                 <div className="Left-down-div2">
                   <p className="Left-down-p-2">
-                    Tags : <span className="Left-down-span">Project </span>
+                    وسوم المقال : <span className="Left-down-span">مشروع </span>
                   </p>
                   <div className="Left-down-div3">
-                    <p className="Left-down-p-3"> : Share This </p>
+                    <p className="Left-down-p-3">مشاركة : </p>
                     <div className="Left-down-div4">
                       <a href="">
                         {" "}
@@ -193,17 +184,15 @@ function SingleBlogInfo() {
                 </div>
               </div>
             </div>
-            <hr />
             <div className="Left-Connect">
-              <p className="Left-Connect-p1">Leave a Reply</p>
+              <p className="Left-Connect-p1">اترك تعليقك</p>
               <p className="Left-Connect-p2">
-                Your email address will not be published. Required fields are
-                marked *
+                **بريدك الإلكتروني لن يتم نشره. الحقول المطلوبة مميزة بعلامة **
               </p>
-              <form>
+              <form className="form">
                 <div className="form-div">
                   <label className="form-div-label" htmlFor="comment">
-                    Comment *
+                    **التعليق **
                   </label>
                   <textarea
                     className="textArea"
@@ -212,20 +201,18 @@ function SingleBlogInfo() {
                   ></textarea>
                 </div>
                 <div className="form-div">
-                  <label className="form-div-label" htmlFor="Name">
-                    Name *
-                  </label>
+                  <label className="form-div-label" htmlFor="Name">**الاسم **</label>
                   <input className="Name" type="text" id="Name" />
                 </div>
                 <div className="form-div">
                   <label className="form-div-label" htmlFor="email">
-                    Email *
+                    **البريد الإلكتروني **
                   </label>
                   <input className="Email" type="email" id="email" />
                 </div>
                 <div className="form-div">
                   <label className="form-div-label" htmlFor="Website">
-                    Website{" "}
+                    الموقع الإلكتروني
                   </label>
                   <input className="Website" type="Website" id="Website" />
                 </div>
@@ -233,13 +220,12 @@ function SingleBlogInfo() {
               <div>
                 <div className="CheckBox">
                   <p className="CheckBox-p">
-                    Save my name, email, and website in this browser for the
-                    next time I comment.
+                    احفظ اسمي وبريدي الإلكتروني وموقعي في هذا المتصفح لاستخدامهم عند التعليق مرة أخرى.
                   </p>
                   <input type="checkbox" />
                 </div>
                 <button className="CheckBox-Link">
-                  <p className="CheckBox-Link-p">Post Comment</p>
+                  <p className="CheckBox-Link-p">انشر التعليق</p>
                 </button>
               </div>
             </div>

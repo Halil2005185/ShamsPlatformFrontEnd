@@ -1,55 +1,38 @@
 body {
   overflow-x: hidden;
 }
-/* قسم النص */
-.Text-Contact-us {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  text-align: center;
-}
-.Text-of-contact {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 70px;
-  margin: -30px;
-}
-
-.text-box {
-  text-align: right;
-  padding-top: 70px;
-}
-.Text-of-contact img {
-  width: 30%;
-}
-.text-box h1{
-  color: var(--color-text-light);
-  letter-spacing: 2px;
-  font-size: 50px;
+.Text-Contact-us{
+  padding: 0;
   margin: 0;
 }
-.text-box span {
-  color: var(--e-global-color-text);
-  letter-spacing: 2px;
-  font-size: 20px;
+.contact-page-image{
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-
+.image-for-contact{
+  max-width: 100%;
+}
+.image-for-contact img{
+  max-height:100%;
+  max-width: 66%;
+  object-fit: cover;
+}
 
 /* تخطيط الفورم */
 .Contact-layout {
+  margin-top: 7%;
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 140px;
   width: 100%;
+
 }
 /* خلفية الفورم */
 .form-login {
   position: relative;
-  width: 73%;
-  min-height: 590px;
+  width: 66%;
+  min-height: 460px;
   border-radius: 26px;
    background:
     linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
@@ -59,8 +42,8 @@ body {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  padding: 35px;
-  gap: 20px;
+   padding: 35px;
+  gap: 25px;
   overflow: hidden;
 }
 /* مدخلات */
@@ -115,16 +98,18 @@ body {
   flex-direction: column;
   align-items: flex-start;
   text-align: right;
-  gap: 25px;
+  gap: 10px;
 }
 
 .Icon-container-merged h1,
-.Icon-container-merged span {
-  margin: 0;
-  padding: 0;
+.Icon-container-merged span,
+.Icon-container-merged p {
   color: var(--color-text-light);
+    margin: 0;
+  padding: 0;
 }
-.Icon-container-merged span {
+.Icon-container-merged span,
+ .Icon-container-merged p {
   font-size: 15px;
   color: var(--e-global-color-text);
 }
@@ -133,6 +118,7 @@ body {
   display: flex;
   align-items: center;
   gap: 20px;
+  padding-top: 20px;
 }
 .icon-circle {
   display: flex;
@@ -161,7 +147,7 @@ body {
 .Contact-us-img {
   position: absolute;
   bottom: -30px;
-  right: 30%;
+  right: 55%;
   transform: translateX(2%);
   width: 100%;
 }
@@ -169,21 +155,7 @@ body {
   width:50%;
 }
 
-/* Mobile First*/
-.Text-of-contact h1{
-  font-size: 30px;
-}
-.Text-of-contact span{
-  font-size: 14px;
-}
-.Cards-of-contact{
-  flex-direction: column;
-  gap: 20px;
-}
-.Card-info{
-  width: 100%;
-  height: auto;
-}
+/*first mopile*/
 .form-login{
   flex-direction: column;
   width: 95%;
@@ -197,22 +169,18 @@ body {
   width: 100%;
 }
 
-@media (min-width: 576px){
-.Card-info {
-  width: 80%;
+@media (min-width: 576px) {
+.image-for-contact {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
 }
-.Text-of-contact h1{
-  font-size: 40px;
-}
-.Text-of-contact span{
-  font-size: 17px;
+.image-for-contact img {
+  margin: 0 auto !important;
+  display: block !important;
 }}
 
 @media (min-width: 768px){
-.Cards-of-contact{
-  flex-direction: row;
-  gap: 30px;
-}
 .form-login {
   flex-direction: row;
 }
@@ -229,7 +197,10 @@ body {
 @media (min-width: 1200px){
 .form-login{
   width: 60%;
-}
-.Card-info{
-  width: 350px;
 }}
+
+
+
+
+
+

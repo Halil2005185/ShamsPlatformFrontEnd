@@ -41,9 +41,7 @@
 }
 
 @media (min-width: 576px) {
-  .container {
-    width: 540px;
-  }
+
 
   .companiesLogoImgs {
     flex-wrap: wrap;
@@ -58,17 +56,10 @@
 }
 
 /* Medium Screens */
-@media (min-width: 768px) {
-  .container {
-    width: 750px;
-  }
-}
 
 /* Large Screens */
 @media (min-width: 992px) {
-  .container {
-    width: 970px;
-  }
+
 
   .outerContainer {
     min-width: 90%;
@@ -112,7 +103,5 @@
   .companiesLogoImgs {
     width: 60%;
   }
-  .container {
-    width: 1170px;
-  }
+
 }

@@ -46,7 +46,7 @@
 /* قسم التقييمات */
 .reviews {
   display: flex;
-  gap: 6px; /* المسافة بين النجوم والنص */
+  gap: 3px; /* المسافة بين النجوم والنص */
   align-items: center; /* محاذاة عمودية */
 }
 
@@ -58,6 +58,7 @@
 .reviews .Fibookmark {
   margin-right: 12px;
 }
+
 
 /* خط الإنجاز في بطاقة الدورة */
 .enroled_couresescard .copleteline {
@@ -83,6 +84,16 @@
 /* حجم بطاقة الدورة */
 .enroled_couresescard {
   width: 30%;
+  transition: all 0.4s;
+}
+.enroled_couresescard:hover {
+  transform: scale(1.03);
+}
+.enroled_couresescard h2:hover {
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* صورة الدورة */
@@ -94,6 +105,8 @@
 /* عنوان الدورة */
 .enroled_couresescard h2 {
   margin: 5px 0;
+  transition: all 0.4s;
+
 }
 
 /* عدد الدروس والطلاب */
@@ -146,4 +159,60 @@
   color: #efcfff;
   font-weight: 400;
   font-size: 13px;
+}
+/*  */
+.personal-info-section {
+  width: 100%;
+}
+.info-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.info-row .infosActiv {
+  width: 100%;
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+/*  */
+.courespreis {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.courespreis .preis {
+  display: flex;
+  gap: 10px;
+}
+.courespreis .preis .newpreis {
+  font-weight: 500;
+  transform: scale(1.5);
+}
+.courespreis .preis .vetuspreis {
+  color: var(--color-text-muted);
+  position: relative;
+}
+.courespreis .preis .vetuspreis::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  bottom: 10px;
+  height: 2px;
+  left: 0px;
+  background-color: var(--color-text-muted);
+}
+
+.learnmore {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.learnmore svg {
+  font-size: 12px;
+  transition: all 0.5s;
+}
+.learnmore:hover svg {
+  transform: translateX(-10px);
 }

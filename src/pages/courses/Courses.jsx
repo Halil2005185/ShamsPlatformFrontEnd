@@ -24,8 +24,7 @@ export default function Courses() {
         title="الدورات"
         description="نوفر لك دورات تعليمية متكاملة تساعدك على تطوير مهاراتك بوضوح وسلاسة، مع محتوى يناسب جميع المستويات."
         buttonText="اكتشف برامجنا التعليمية"
-      
-      
+        subtext=" طوّر مهاراتك بخطوات بسيطة وواضحة"
       />
 
       {/*section title  component*/}

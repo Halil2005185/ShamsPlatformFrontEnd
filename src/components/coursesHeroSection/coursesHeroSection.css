@@ -5,15 +5,15 @@
 
 /*محتوى القسم*/
 .courses-image-content{
-    display: flex;
-    justify-content: center;
-
-    
+  display: flex;
+  justify-content: center;
+  
+  
 }
 /*النصوص*/
 .courses-hero-content{
-    margin-top: 50px;
-    margin-right: 100px;
+  margin-top: 50px;
+  margin-right:100px ;
 
 }
 /* العنوان ( الدورات)*/
@@ -57,14 +57,21 @@
     var(--color-primary-blue) 35%,
     var(--color-primary-purple)
   );
-   
- /*الصورة*/
 }
+/*الصورة*/
 .courses-hero-image {
-  width: 100%;
-  max-width: 90%;
-  height: auto;
+  width: 100%; 
+  max-width: 60%; 
+  height: auto; 
+  margin: 0 auto;
 }
+
+.courses-hero-image img {
+  width: 100%; 
+  height: auto; 
+  object-fit: cover; 
+}
+
 /*الخط */
 .courses-hero-line {
   width: 100%;
@@ -81,13 +88,10 @@
 }
 /* موبايل صغير*/
 @media(max-width: 576px){
-    .coursesHero{
-      margin: 0 auto !important;
-    }
+
    .courses-image-content{
     flex-direction: column;
     text-align: center !important;
-    margin:0 auto !important;
     
    }
      .courses-hero-content{
@@ -98,20 +102,21 @@
     margin-top: 20px;
   }
   .courses-hero-line{
-    width: 90%;
+    width: 80%;
   }
   .courses-hero-image{
-    margin: 0 auto !important;
-
-    
+    margin: 0 auto;
+    max-width: 100%;
   }
   
 }
+  
+
 /* موبايل كبير*/
 @media(max-width:768px){
    .courses-image-content{
     flex-direction: column;
-    margin:0 auto 20px!important;
+    margin:0 auto !important;
    }
    .courses-hero-content {
     width: 100%;
@@ -133,9 +138,8 @@
     width: 80%;
   }
   .courses-hero-image{
-    margin: 0 auto !important;
+    margin: 0 auto;
     max-width: 100%;
-
   }
   
 }
@@ -143,7 +147,7 @@
 @media(max-width:992px){
     .courses-image-content{
     flex-direction: column;
-    margin:0 auto 100px!important;
+    margin:0 auto !important;
     
 
    }
@@ -168,6 +172,7 @@
   }
   .courses-hero-image{
     margin: 0 auto;
+    max-width: 100%;
   }
 }
 /*شاشة كبيرة*/
@@ -179,7 +184,19 @@
   .courses-hero-content  .courses-hero-description{
     font-size: 20px;
   }
-  .courses-hero-image{
-    width: 100%;
-  }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
