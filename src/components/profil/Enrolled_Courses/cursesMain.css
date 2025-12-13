@@ -8,7 +8,7 @@
 }
 
 /* كل تبويب */
-.courses-container .courses-tabs li {
+.courses-tabs li {
   position: relative; /* ضروري لتحديد خط التفعيل ::after */
   padding-bottom: 5px;
   cursor: pointer; /* عند المرور يصبح مؤشر الماوس يد */
@@ -59,7 +59,6 @@
   margin-right: 12px;
 }
 
-
 /* خط الإنجاز في بطاقة الدورة */
 .enroled_couresescard .copleteline {
   display: flex;
@@ -106,7 +105,6 @@
 .enroled_couresescard h2 {
   margin: 5px 0;
   transition: all 0.4s;
-
 }
 
 /* عدد الدروس والطلاب */
@@ -145,7 +143,7 @@
   flex-wrap: wrap; /* السماح بتقسيم البطاقات على عدة صفوف */
   justify-content: center;
   gap: 30px; /* المسافة بين البطاقات */
-  margin-top: 30px;
+  margin-top: 10px;
 }
 
 /* زر تنزيل الشهادة */
@@ -215,4 +213,76 @@
 }
 .learnmore:hover svg {
   transform: translateX(-10px);
+}
+@media (max-width: 1300px) {
+  .enroled_couresescard {
+    width: 40%;
+  }
+}
+@media (max-width: 1000px) {
+  .profilimgs {
+    width: 125%;
+    right: 5px;
+  }
+  .user-card .user-box {
+    gap: 8px;
+  }
+  .user-info h2 {
+    font-size: 18px;
+  }
+  .stat-item {
+    font-size: 13px;
+  }
+  .dashbord-boxs .D-box {
+    width: 100%;
+  }
+  .profil .mainn {
+    width: 50%;
+  }
+  .dashboard-sidebae {
+    width: 50%;
+  }
+  .enroled_couresescard {
+    width: 100%;
+  }
+}
+
+@media (max-width: 800px) {
+  .user-card {
+    display: flex;
+    padding: 10px;
+  }
+  .profilimgs {
+    width: 130%;
+    right: -20px;
+    top: -20px;
+  }
+  .avatar {
+    width: 70px;
+  }
+
+  .sidebae {
+    flex-direction: column;
+  }
+  .profil .mainn {
+    width: 100%;
+  }
+  .dashboard-sidebae {
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  .user-card {
+    display: flex;
+    padding: 0px;
+  }
+  .profilimgs {
+    width: 140%;
+    opacity: 0.2;
+
+    right: -29px;
+  }
+  .courses-container .courses-tabs li {
+    font-size: 15px;
+  }
 }

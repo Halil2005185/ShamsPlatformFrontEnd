@@ -1,21 +1,35 @@
 /* رأس الملف الشخصي */
 .profil .profil_header {
-  padding: 10px;
+  overflow: hidden;
+  padding: 20px;
   box-shadow: var(--box-shadow); /* تأثير الظل */
   width: 100%;
   display: flex;
   border: solid 1px #1dcffc;
   justify-content: space-between; /* توزيع العناصر على الجانبين */
-  background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
+  /* background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
     radial-gradient(
       circle at 80% 20%,
       rgba(102, 34, 75, 0.475) 0%,
       transparent 100%
     ),
-    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010; /* خلفية متدرجة متعددة */
+    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010; خلفية متدرجة متعددة */
+  /* background-image: url(/public/rpifil.imgheader.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+ */
   border-radius: 15px;
+  position: relative;
 }
-
+.profilimgs {
+  position: absolute;
+  width: 100%;
+  left: -5px;
+  top: -49px;
+  z-index: -55;
+  opacity: 0.3;
+  overflow: hidden;
+}
 /* الحاوية الرئيسية للملف الشخصي */
 .profil {
   margin-top: 50px;
@@ -26,8 +40,10 @@
 /* صورة الملف الشخصي داخل الرأس */
 .profil .profil_header .profilimg {
   width: 250px;
+  transition: all 1s;
   border-radius: 50%; /* تجعل الصورة دائرية */
   margin: 10px;
+  opacity: 0.6;
 }
 
 /* بطاقة المستخدم */
@@ -73,7 +89,7 @@
 }
 
 /* الحاوية الجانبية */
-.profil .sidebae {
+.sidebae {
   background: radial-gradient(circle at 20% 30%, #283a6b33 0%, transparent 40%),
     radial-gradient(
       circle at 80% 20%,
@@ -181,4 +197,65 @@
   border-radius: 15px;
   padding: 2px;
   background: linear-gradient(to right, #1dcffc, #ac01ff);
+}
+@media (max-width: 1300px) {
+  .profilimgs {
+    top: 3px;
+  }
+}
+@media (max-width: 1000px) {
+  .profilimgs {
+    width: 125%;
+    right: 5px;
+  }
+  .user-card .user-box {
+    gap: 8px;
+  }
+  .user-info h2 {
+    font-size: 18px;
+  }
+  .stat-item {
+    font-size: 13px;
+  }
+  .dashbord-boxs .D-box {
+    width: 100%;
+  }
+  .profil .mainn {
+    width: 50%;
+  }
+  .dashboard-sidebae {
+    width: 50%;
+  }
+}
+
+@media (max-width: 800px) {
+  .user-card {
+    display: flex;
+    padding: 10px;
+  }
+  .profilimgs {
+    width: 130%;
+    right: -20px;
+    top: -20px;
+  }
+  .avatar {
+    width: 70px;
+  }
+
+  .sidebae {
+    flex-direction: column;
+  }
+  .profil .mainn {
+    width: 100%;
+  }
+  .dashboard-sidebae {
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  .courses-container .courses-tabs {
+    justify-content: center !important;
+    gap: 20px;
+  }
+
 }
