@@ -159,7 +159,7 @@
 
 /* القسم النشط */
 .menu-item .linksboxMenu.activees {
-  background-color: #aa01ff6e;
+  background: linear-gradient(to right, #1dcffc41, #aa01ff44);
   color: white;
 }
 

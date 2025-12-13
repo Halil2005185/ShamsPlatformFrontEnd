@@ -1,5 +1,6 @@
 // استيراد ملف CSS الخاص بلوحة التحكم
 import "../dashbord/Dashbord.css";
+import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
 
 // استيراد مكون صندوق لوحة التحكم
 import DashbordBox from "../dashbordbox/DashbordBox";
@@ -7,6 +8,9 @@ import Myprofil from "../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
 import CursersMain from "../Enrolled_Courses/cursersMain";
 import Wishlist from "../Wishlist/wishlist";
+import OderHistory from "../oirder_history/orderHistory";
+import SettingsMain from "../settings/settingsMain";
+import { Navigate } from "react-router-dom";
 
 // مكون Dashbord الرئيسي
 function Dashbord({ dashbordData, section }) {
@@ -45,28 +49,7 @@ function Dashbord({ dashbordData, section }) {
         " مرحبًا! اسمي سامي وأنا مبرمج شغوف وطموح. أتمتع بمهارات قوية في تطوير الويب والبرمجيات، وأسعى دائمًا لتحويل الأفكار إلى مشاريع واقعية ومبتكرة. أؤمن بالعمل الجاد والتعلم المستمر لتحقيق النجاح وإحداث فرق حقيقي في المجال التقني.  ",
     },
   ];
-  const WishlistData = [
-    {
-      couresesImg: "/public/course-online-02.jpg", // صورة الدورة
-      id: 1, // معرف الدورة
-      reviewss: 3, // تقييم النجوم
-      lessonsNum: 15, // عدد الدروس
-      titles: "PHP للمبتدئين والمتقدمين", // عنوان الدورة المعروض
-      studentsNum: 54, // عدد الطلاب
-      Percentage: 2, // نسبة الإنجاز
-      reviews: 10, //
-    },
-    {
-      couresesImg: "/public/course-online-02.jpg", // صورة الدورة
-      id: 1, // معرف الدورة
-      reviewss: 3, // تقييم النجوم
-      lessonsNum: 15, // عدد الدروس
-      titles: "PHP للمبتدئين والمتقدمين", // عنوان الدورة المعروض
-      studentsNum: 54, // عدد الطلاب
-      Percentage: 2, // نسبة الإنجاز
-      reviews: 10, //
-    },
-  ];
+
   return (
     <div className="dashobrd-contaniner">
       {" "}
@@ -97,13 +80,7 @@ function Dashbord({ dashbordData, section }) {
           <CursersMain /> {/* مكون الدورات */}
         </div>
       )}
-      {/* عرض الشهادات إذا كان القسم "certificates" */}
-      {section === "certificates" && (
-        <div>
-          <h3>الشهادات</h3>
-          <p>هنا تعرض الشهادات الخاصة بالمستخدم</p>
-        </div>
-      )}
+ 
       {/* عرض معلومات الملف الشخصي إذا كان القسم "profile" */}
       {section === "profile" && (
         <div className="personal-info-section">
@@ -121,41 +98,20 @@ function Dashbord({ dashbordData, section }) {
           <Wishlist /> {/* مكون الدورات */}
         </div>
       )}
-      {/* عرض العناصر المميزة إذا كان القسم "featured" */}
-      {section === "featured" && (
-        <div>
-          <h3>المميز</h3>
-          <p>هنا تعرض العناصر المميزة</p>
-        </div>
-      )}
-      {/* عرض نتائج الاختبارات إذا كان القسم "quiz" */}
-      {section === "quiz" && (
-        <div>
-          <h3>محاولاتي في الاختبار</h3>
-          <p>هنا تعرض نتائج الاختبارات</p>
-        </div>
-      )}
       {/* عرض الطلبات إذا كان القسم "orders" */}
       {section === "orders" && (
-        <div>
-          <h3>الطلبات</h3>
-          <p>هنا تعرض الطلبات</p>
+        <div className="OderHistory">
+          <OderHistory /> {/* مكون الدورات */}
         </div>
       )}
       {/* عرض الاعدادات إذا كان القسم "settings" */}
       {section === "settings" && (
-        <div>
-          <h3>الاعدادات</h3>
-          <p>هنا يمكن تعديل الاعدادات</p>
+        <div className="SettingsMain">
+          <SettingsMain /> {/* مكون الدورات */}
         </div>
       )}
       {/* عرض تسجيل الخروج إذا كان القسم "logout" */}
-      {section === "logout" && (
-        <div>
-          <h3>تسجيل الخروج</h3>
-          <p>تم تسجيل الخروج</p>
-        </div>
-      )}
+      {section === "logout" && <Navigate to="/LongIn" />}
     </div>
   );
 }

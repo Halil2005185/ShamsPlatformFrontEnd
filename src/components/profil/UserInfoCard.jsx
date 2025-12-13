@@ -5,6 +5,8 @@ function UserInfoCard({
   certNum, // عدد الشهادات
   courseIcon, // أيقونة الكورسات
   certIcon, // أيقونة الشهادات
+  Certificates,
+  Courses,
 }) {
   return (
     <div className="user-card">
@@ -17,11 +19,11 @@ function UserInfoCard({
 
           <div className="stats">
             <span className="stat-item">
-              الدورات {coursesNum} {courseIcon}
+              {Courses} {coursesNum} {courseIcon}
             </span>
 
             <span className="stat-item">
-              الشهادات {certNum} {certIcon}
+              {Certificates} {certNum} {certIcon}
             </span>
           </div>
         </div>
