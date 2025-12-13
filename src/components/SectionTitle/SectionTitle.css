@@ -44,15 +44,14 @@
 
 @media (max-width: 768px) {
 .sectionTitleWrapper{
-    margin-top: 20px !important;
-    
+    margin-top: 0 !important;
 
   }
 }
 
 @media (max-width: 576px) {
   .sectionTitleWrapper {
-    margin-top: 20px !important;  
+    margin-top: 20px !important; 
   }
   
 }
