@@ -1,9 +1,15 @@
-import React from "react";
+import React, { useState } from "react";
 import "./card.css";
-import { FaArrowLeft } from "react-icons/fa";
+import {
+  FaArrowLeft,
+  FaBookmark,
+  FaRegBookmark,
+} from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 function Card({ imageSrc, price, rating, title, description, link }) {
+  const [saved, setSaved] = useState(false);
+
   const filledStars = "★".repeat(rating);
   const emptyStars = "★".repeat(5 - rating);
 
@@ -21,38 +27,23 @@ function Card({ imageSrc, price, rating, title, description, link }) {
           </p>
         </div>
 
-        <div className="starts">
-          <p>
-           <p>
-              <span className="empty-stars">{emptyStars}</span>
-              <span>{filledStars}</span>
-           </p>
-
-          </p>
+        <div className="stars">
+          <span className="empty-stars">{emptyStars}</span>
+          <span>{filledStars}</span>
         </div>
       </div>
 
       <div className="card-content">
         <h3 className="card-title">{title}</h3>
-
         <p className="card-description">{description}</p>
 
-<<<<<<< HEAD
         <div className="readMoreLink">
-=======
-        {/*  زر الحفظ + اقرأ المزيد */}
-        <div className="readMoreRow">
-        
-
->>>>>>> 8091c3e27efbf53d46bdde199b3385e5469fce46
           <Link to={link} className="readMoreLink-inner">
             <p>اقرأ المزيد</p>
             <FaArrowLeft />
           </Link>
-<<<<<<< HEAD
-=======
 
-            <button
+          <button
             type="button"
             className={`save-btn-inline ${saved ? "active" : ""}`}
             onClick={() => setSaved(!saved)}
@@ -60,11 +51,9 @@ function Card({ imageSrc, price, rating, title, description, link }) {
           >
             {saved ? <FaBookmark /> : <FaRegBookmark />}
           </button>
->>>>>>> 8091c3e27efbf53d46bdde199b3385e5469fce46
         </div>
       </div>
     </div>
-
   );
 }
 
