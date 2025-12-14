@@ -96,13 +96,13 @@ function About() {
   return (
     <div className="aboutPage">
       <CoursesHeroSection
-        containerClass="about-image-content flex"
+        // containerClass="about-image-content flex"
         image={aboutMainImg}
         title="معلومات عنا"
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
         buttonText="تعرّف علينا أكثر"
         subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
-        imageClass="about-image-style"
+        // imageClass="about-image-style"
       />
 
       <section className="container learnAndCreateSection flex">
