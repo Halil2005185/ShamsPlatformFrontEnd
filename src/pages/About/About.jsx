@@ -10,7 +10,7 @@ import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard
 import GroupMemberCard from "../../components/Team/GroupMemberCard"
 
 /*import imgs container*/
-import aboutMainImg from "../../../public/aboutMainImg.png"
+import aboutMainImg2 from "../../../public/aboutMainImg2.png"
 import learnAndCreate from "../../../public/Copilot_20251211_204113.png";
 // import learnAndCreate2 from "../../../public/learnAndCreate4.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
@@ -97,7 +97,7 @@ function About() {
     <div className="aboutPage">
       <CoursesHeroSection
         containerClass="about-image-content flex"
-        image={aboutMainImg}
+        image={aboutMainImg2}
         title="معلومات عنا"
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
         buttonText="تعرّف علينا أكثر"
