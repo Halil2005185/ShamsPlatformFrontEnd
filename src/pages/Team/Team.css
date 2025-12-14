@@ -37,8 +37,10 @@
   gap: 20px;
 }
 .Halil .GroupMember1 {
+  width: 280px;
   display: flex;
-  justify-content: space-evenly;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
   backdrop-filter: blur(900px);
   border: 1px solid #313648;
@@ -46,11 +48,11 @@
   border-radius: 15px;
   gap: 15px;
 }
+
 .Halil .GroupMemberImg {
-  width: 150px;
-  height: 150px;
-  border-radius: 10px;
-  align-self: flex-start;
+  width: 100px;
+  height: 110px;
+  border-radius: 500%;
 }
 .Halil .BlogDiv2-div-1 {
   display: flex;
@@ -62,18 +64,30 @@
 .BlogDiv2-div-1:hover .ArrowIcon {
   transform: translateX(-5px);
 }
+.icon-div {
+  width:100% ;
+  display: flex;
+  justify-content: space-evenly;
+}
+.icon-div .icons{
+  font-size: 1.3rem;
+  cursor: pointer;
+}
 .ArrowIcon {
   transition: transform 150ms ease;
 }
 .Halil .Members {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   padding: 0 25px;
   align-items: center;
-  justify-content: center;
+  justify-items: center;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 70%;
+  margin: 0 auto;
 }
 .GroubMember1-div {
+  width: 50%;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -83,6 +97,7 @@
   font-family: var(--font-primary);
   font-size: 1.2rem;
   margin: 0;
+  text-align: center;
 }
 .GroubMember1-div .text {
   font-family: var(--font-primary);
@@ -281,9 +296,7 @@
   color: var(--color-text-muted);
   line-height: 1px;
 }
-.Halil .Members {
-  grid-template-columns: 1fr;
-}
+
 .swipe-hint {
   font-size: 2rem;
   font-weight: bold;
@@ -291,12 +304,7 @@
   margin: 0 auto;
   display: block;
 }
-@media (min-width: 250px) {
-  .Halil .Members {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
-    width: 100%;
-  }
-}
+
 @media (min-width: 450px) {
   .Statistics-Mobile-div-1,
   .Statistics-Mobile-div-2 {
@@ -357,10 +365,6 @@
   } */
 }
 @media (min-width: 1028px) {
-  .Halil .Members {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-  }
   .Halil .Statistics {
     width: 65vw;
     grid-template-columns: repeat(3, 1fr);
@@ -369,9 +373,5 @@
 @media (min-width: 1228px) {
   .Halil .Statistics {
     width: 70vw;
-  }
-  .Halil .Members {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 85%;
   }
 }

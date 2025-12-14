@@ -48,7 +48,7 @@
 }
 
 .team-glass a::after {
-  content: '';
+  content: "";
   position: absolute;
   right: 0;
   bottom: -4px;
@@ -103,6 +103,9 @@
 
   .team-arrow {
     font-size: 17px;
+  }
+  .d3-curses .box_text h3 {
+    font-size: 31px;
   }
 }
 
@@ -350,6 +353,7 @@ main .buttun:hover {
 
 .d3-curses .box_text p {
   margin-bottom: 30px;
+  font-size: 12px;
   width: 70%;
   color: var(--color-text-muted);
 } /* تحت النص مسافة */
@@ -380,8 +384,29 @@ main .buttun:hover {
     align-items: center;
     justify-content: center;
   }
+  .d3-curses .box_text h3 {
+    font-size: 35px;
+    margin: 0;
+  }
+  .d3-curses .box_text button {
+    padding: 8px 24px;
+    font-size: 16px;
+  }
+  .d3-curses .box_text p {
+    margin-bottom: 24px;
+    width: 100%;
+  }
+  main {
+    margin: 79px 0 56px;
+  }
+  .main_text p {
+    font-size: 12px;
+    margin: 30px 0;
+  }
+  .main_text p:first-child {
+    font-size: 17px;
+  }
 }
-
 /* our  */
 .cardss {
   display: flex;
@@ -507,18 +532,23 @@ main .buttun:hover {
     right: 50px;
     position: absolute;
   }
+  .elementor-section .num_box {
+    width: 50%;
+    text-align: center;
+  }
 }
 /* elementor-section */
 
 .elementor-section {
+  margin: 40px 29px;
   flex-wrap: wrap;
-  margin-top: 100px;
-  margin-bottom: 100px;
+
   box-shadow: var(--box-shadow);
   border-radius: 26px;
   background-color: var(--color-bg-dark);
-  padding: 50px;
+  padding: 21px;
   border: solid 0.5px rgba(173, 170, 170, 0.342);
+  justify-content: space-between;
 }
 .elementor-section .num_number {
   font-size: 42px;
@@ -526,7 +556,7 @@ main .buttun:hover {
 }
 .elementor-section .num_icon {
   font-size: 33px;
-  margin-left: 11px;
+  margin-right: 11px;
   font-weight: 500;
 }
 .elementor-section .num_box {
