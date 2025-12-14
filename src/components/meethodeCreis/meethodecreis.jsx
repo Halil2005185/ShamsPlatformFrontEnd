@@ -81,7 +81,7 @@ export default function MethodologySectionn() {
             <div className="featurimg">
               <img
                 width="300px"
-                src="/public/Woman-Pose-98BS3LD-e1658281232137.png"
+                src="/public/homeimgsss-removebg-preview.png"
                 alt=""
               />{" "}
               {/* الصورة على اليمين */}
