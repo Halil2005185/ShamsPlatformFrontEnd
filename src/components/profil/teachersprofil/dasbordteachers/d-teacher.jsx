@@ -1,16 +1,16 @@
 // استيراد ملف CSS الخاص بلوحة التحكم
-import "../dashbord/Dashbord.css";
+import "./d-teacher.css";
 import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
 
 // استيراد مكون صندوق لوحة التحكم
-import DashbordBox from "../dashbordbox/DashbordBox";
-import Myprofil from "../Myprofil/Myprofil";
+import DashbordBox from "../../dashbordbox/DashbordBox";
+import Myprofil from "../../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
-import CursersMain from "../Enrolled_Courses/cursersMain";
-import Wishlist from "../Wishlist/wishlist";
-import OderHistory from "../oirder_history/orderHistory";
-import MycoursesMain from "../.../dashboardbox/mycourses";
-import SettingsMain from "../settings/settingsMain";
+import CursersMain from "../../Enrolled_Courses/cursersMain";
+import Wishlist from "../.././Wishlist/wishlist";
+import OderHistory from "../.././oirder_history/orderHistory";
+import MycoursesMain from "../../dashbordbox/mycourses";
+import SettingsMain from "../../settings/settingsMain";
 import { Navigate } from "react-router-dom";
 
 // مكون Dashbord الرئيسي
@@ -64,7 +64,7 @@ function D_teacher({ dashbordData, section }) {
         <div className="dashbord-boxs">
           {" "}
           {/* حاوية الصناديق */}
-          <div className="sahadat">
+   
             {dashbordData.map((item, index) => (
               <DashbordBox
                 key={index} // المفتاح الفريد لكل عنصر في الماب
@@ -74,7 +74,6 @@ function D_teacher({ dashbordData, section }) {
                 color={item.color} // لون الصندوق
               />
             ))}
-          </div>
           <MycoursesMain />
         </div>
       )}

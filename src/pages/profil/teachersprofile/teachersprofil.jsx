@@ -18,7 +18,7 @@ import {
 } from "react-icons/lu";
 
 // استيراد مكون لوحة التحكم
-import Dashbord from "./../../../components/profil/dashbord/Dashbord";
+import D_teacher from "./../../../components/profil/teachersprofil/dasbordteachers/D-teacher";
 
 function Teachersprofil() {
   const FullName = "Sami Simeism"; // اسم المستخدم
@@ -134,7 +134,7 @@ function Teachersprofil() {
 
           {/* اللوحة الرئيسية */}
           <div className="mainn">
-            <Dashbord dashbordData={dashbordData} section={activeSection} />
+            <D_teacher dashbordData={dashbordData} section={activeSection} />
           </div>
         </div>
       </div>
