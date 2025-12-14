@@ -1,5 +1,9 @@
 .sectionTitleWrapper {
   text-align: center;
+<<<<<<< HEAD
+=======
+
+>>>>>>> 60440c197f1680a2ce00d995acd211427d9f1c02
   padding: 0;
   color: #fff;
   margin-bottom: 0;
@@ -37,6 +41,7 @@
   line-height: 1.7;
   color: #9aa0a7;
 }
+<<<<<<< HEAD
 
 /* ريسبونسف*/
 
@@ -66,4 +71,35 @@
   .sectionTitleWrapper {
     margin-top: 70px;
   }
+=======
+.sectionTitleWrapper {
+  margin-top: 70px;
+}
+/* تابليت*/
+@media (max-width: 992px) {
+  .sectionTitleWrapper {
+    margin-top: 100px !important;
+  }
+}
+
+/*جوال كبير  */
+
+@media (max-width: 768px) {
+  .sectionTitleWrapper {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .sectionTitleWrapper {
+    margin-top: 20px !important;
+  }
+  .mainTitle {
+    font-size: 30px;
+  }
+  .description {
+    max-width: 331px;
+    font-size: 12px;
+}
+>>>>>>> 60440c197f1680a2ce00d995acd211427d9f1c02
 }

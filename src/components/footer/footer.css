@@ -69,7 +69,7 @@ footer .Flinks:hover {
     width: 30%;
   }
   .footer_links ul {
-    justify-content: flex-start;
+    justify-content: center;
     padding: 0;
   }
   .footer_tob {

@@ -3,6 +3,7 @@ import "swiper/css/free-mode";
 import "swiper/css/pagination";
 import { Link } from "react-router-dom";
 import img from "../../../public/handsome-guy.jpg";
+import GirlImg from "../../../public/teamGirlProfile-removebg-preview.png";
 import GroupMembers from "../../components/Team/GroupMemberCard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -16,43 +17,51 @@ function Team() {
             id: 1,
             img,
             title: "خليل",
-            text: "يعمل على تطوير منصّة شمس ويهتم ببناء الواجهات البرمجية وتحسين تجربة المستخدم. يركز على كتابة كود نظيف وسهل التطوير."
+            text: "يعمل على تطوير منصّة شمس ويهتم ببناء الواجهات البرمجية وتحسين تجربة المستخدم. يركز على كتابة كود نظيف وسهل التطوير.",
+            gender : "male",
         },
         {
             id: 2,
-            img,
-            title: "اروا",
-            text: "تشرف على تنظيم المحتوى وتنسيقه داخل المنصة، وتعمل على ضمان سهولة وصول الطلاب للمعلومة بطريقة واضحة ومباشرة."
+            GirlImg,
+            title: "أروى ",
+            text: "تشرف على تنظيم المحتوى وتنسيقه داخل المنصة، وتعمل على ضمان سهولة وصول الطلاب للمعلومة بطريقة واضحة ومباشرة.",
+            gender : "female",
         },
         {
             id: 4,
             img,
             title: "سامي",
-            text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة."
+            text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
+            gender : "male",
         },
         {
             id: 5,
-            img,
-            title: "لوجاين",
-            text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم."
+            GirlImg,
+            title: "لجين",
+            text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
+            gender : "female",
         },
         {
             id: 6,
-            img,
+            GirlImg,
             title: "شيماء",
-            text: "متخصّصة بكتابة المحتوى التعليمي ومراجعة الدروس والمقالات. تركّز على تقديم معلومات دقيقة ومناسبة لجميع المستويات."
+            text: "متخصّصة بكتابة المحتوى التعليمي ومراجعة الدروس والمقالات. تركّز على تقديم معلومات دقيقة ومناسبة لجميع المستويات.",
+            gender : "female",
+
         },
         {
             id: 7,
-            img,
-            title: "ماها",
-            text: "تساهم في إدارة المشروعات والتأكد من سير العمل بشكل منظم. تعمل على متابعة المهام وتنسيق التواصل بين أعضاء الفريق."
+            GirlImg,
+            title: "مها",
+            text: "تساهم في إدارة المشروعات والتأكد من سير العمل بشكل منظم. تعمل على متابعة المهام وتنسيق التواصل بين أعضاء الفريق.",
+            gender : "female",
         },
         {
             id: 8,
             img,
             title: "عبدالرحمن",
-            text: "مسؤول عن تطوير الميزات الخلفية للمنصّة وتحسين قواعد البيانات. يهتم بالأمان والأداء ليضمن تجربة ثابتة وسريعة."
+            text: "مسؤول عن تطوير الميزات الخلفية للمنصّة وتحسين قواعد البيانات. يهتم بالأمان والأداء ليضمن تجربة ثابتة وسريعة.",
+            gender : "male",
         },
     ];
     const TotalPersonRate = [
@@ -99,7 +108,6 @@ function Team() {
             text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
         },
     ];
-
     const [Project, SetProject] = useState(80);
     const [YearExperience, SetYearExperience] = useState(90);
     const [Money, SetMoney] = useState(100);
@@ -173,7 +181,7 @@ function Team() {
                 {GroubMb.map((person) => (
                     <GroupMembers
                         key={person.id}
-                        img={person.img}
+                        img={person.gender === "male" ? person.img : person.GirlImg}
                         text={person.text}
                         title={person.title}
                     />
