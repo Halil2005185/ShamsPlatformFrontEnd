@@ -56,11 +56,6 @@ function Footer() {
                 الملف الشخصي
                 </Link>
               </li>
-              <li>
-                <Link className="Flinks" to="/Teacjers_profile">
-                ملف الاستاده
-                </Link>
-              </li>
             </ul>
           </div>
           <div className="social_media">

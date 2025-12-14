@@ -1,6 +1,5 @@
 import "./courses.css";
 import "../../styles/global.css";
-import PageMainTitle from "../../components/PageMainTitle/PageMainTitle"
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Subscribe from "../../components/Subscribe/Subscribe.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
@@ -20,7 +19,7 @@ export default function Courses() {
     <main className="coursesPage">
       {/*page main title */}
       <CoursesHeroSection
-        image="./coursesHero2.png"
+        image="./heroForCourses.png"
         title="الدورات"
         description="نوفر لك دورات تعليمية متكاملة تساعدك على تطوير مهاراتك بوضوح وسلاسة، مع محتوى يناسب جميع المستويات."
         buttonText="اكتشف برامجنا التعليمية"
