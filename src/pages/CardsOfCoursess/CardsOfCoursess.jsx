@@ -4,7 +4,7 @@ import "./CardsOfCoursess.css";
 import { useParams } from "react-router-dom";
 import { FaPlus } from "react-icons/fa";
 // import sep1 from "../../../public/sep1.webp"
-import sep1 from "../../../public/sep1.png"
+import imageOfCoursesss from "../../../public/imageOfCoursesss.png"
 export default function CardsOfCoursess() {
   const { id } = useParams();
 
@@ -72,7 +72,7 @@ export default function CardsOfCoursess() {
 
       {/* الحاوية الأساسية للكروت والخط + الصورة */}
       <div className="abstruct-design">
-        <img src={sep1} alt="" />
+        <img src={imageOfCoursesss} alt="" />
       </div>
       <div className="timeline-container">
         {/* <img className="side-image"

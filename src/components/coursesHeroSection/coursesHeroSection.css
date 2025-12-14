@@ -89,41 +89,6 @@
 /* موبايل صغير*/
 @media(max-width: 576px){
 
-<<<<<<< HEAD
-/* ريسبونسف */
-
-/*موبايل صغير*/
-.courses-image-content {
-  flex-direction: column;
-  text-align: center !important;
-}
-
-.courses-hero-content {
-  width: 100%;
-  text-align: center !important;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-right: 0 !important;
-}
-
-.courses-hero-content .courses-hero-btn {
-  margin-top: 20px;
-}
-
-.courses-hero-line {
-  width: 80%;
-}
-
-.courses-hero-image {
-  margin: 0 auto;
-  max-width: 100%;
-}
-
-@media (min-width: 576px) {
-  .courses-hero-image {
-    max-width: 70%;
-=======
    .courses-image-content{
     flex-direction: column;
     text-align: center !important;
@@ -135,7 +100,6 @@
    }
    .courses-hero-content .courses-hero-btn{
     margin-top: 20px;
->>>>>>> 9ef69d16bc2da135cc32b9315715e00ea54cd114
   }
   .courses-hero-line{
     width: 80%;
@@ -148,31 +112,6 @@
 }
   
 
-<<<<<<< HEAD
-/* (تابلت) */
-@media (min-width: 768px) {
-  .courses-hero-image {
-    max-width: 50%;
-  }
-}
-
-/*لابتوب*/
-@media (min-width: 992px) {
-  .courses-image-content {
-    flex-direction: row;
-    text-align: initial !important;
-  }
-
-  .courses-hero-content {
-    width: auto;
-    display: block;
-    text-align: initial !important;
-    align-items: initial;
-    margin-right: 100px !important;
-  }
-
-  .courses-hero-line {
-=======
 /* موبايل كبير*/
 @media(max-width:768px){
    .courses-image-content{
@@ -180,7 +119,6 @@
     margin:0 auto !important;
    }
    .courses-hero-content {
->>>>>>> 9ef69d16bc2da135cc32b9315715e00ea54cd114
     width: 100%;
     text-align: center !important;
     display: flex;
