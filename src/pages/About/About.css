@@ -3,7 +3,7 @@ section {
   width: 100%;
   overflow: visible;
 }
-
+/*Members*/
 button {
   font-family: var(--font-primary);
 }
@@ -12,6 +12,7 @@ button {
   justify-content: center;
   align-items: center;
   gap: 60px;
+  border: 1px solid red !important;
 }
 
 .about-image-style {
@@ -460,16 +461,16 @@ button {
 .aboutPage .ourTeam .sectionMainTitle h2 {
   font-size: 2.3em !important;
 }
-
+/* 
 .aboutPage .ourTeam .aboutGroupMembers {
   margin: 50px auto !important;
   display: flex;
   flex-wrap: wrap !important;
   margin: 0;
-  justify-content: center; /* space between cards */
+  justify-content: center; /* space between cards 
   align-items: stretch;
-  flex-wrap: nowrap; /* keep all in one row */
-  gap: 20px; /* spacing between cards */
+  flex-wrap: nowrap; /* keep all in one row 
+  gap: 20px; /* spacing between cards 
 }
 
 .aboutPage .aboutGroupMembers .GroupMember1 {
@@ -479,13 +480,13 @@ button {
   background-color: #43485936;
   border-radius: 20px;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
-}
+} */
 
-.aboutPage .ourTeam .aboutGroupMembers .GroupMember1 img {
+/* .aboutPage .ourTeam .aboutGroupMembers .GroupMember1 img {
   max-width: 100%;
   height: 70%;
   object-fit: contain;
-}
+} */
 
 @media (min-width: 576px) {
   /* .container {
@@ -544,7 +545,7 @@ button {
     width: 90%;
     min-height: 100px !important;
   }
-
+  /* 
   .aboutPage .aboutGroupMembers {
     flex-wrap: wrap;
   }
@@ -556,7 +557,7 @@ button {
 
   .aboutPage .aboutGroupMembers .GroupMember1 .title1 {
     margin-top: 0px;
-  }
+  } */
 }
 
 @media (min-width: 768px) {
@@ -633,7 +634,7 @@ button {
   .aboutPage .ourTeam .sectionHeader .headerText {
     width: fit-content;
   }
-
+  /* 
   .aboutPage .aboutGroupMembers .GroupMember1 {
     min-width: 30%;
     max-width: 40%;
@@ -643,7 +644,7 @@ button {
     max-width: 100%;
     height: 70%;
     object-fit: contain;
-  }
+  } */
 }
 
 @media (min-width: 920px) {
@@ -728,7 +729,7 @@ button {
   .aboutPage .ourTeam {
     min-width: 90%;
   }
-
+  /* 
   .aboutPage .ourTeam .aboutGroupMembers {
     justify-content: space-around;
     width: 100%;
@@ -746,7 +747,7 @@ button {
   .aboutPage .ourTeam .GroupMember1 img {
     max-width: 100%;
     transform: scale(1.09);
-  }
+  } */
 }
 /* 
 @media (min-width: 992px) {
@@ -844,7 +845,7 @@ button {
     width: 31%;
   }
 
-  .aboutPage .aboutGroupMembers {
+  /* .aboutPage .aboutGroupMembers {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -857,5 +858,5 @@ button {
 
   .aboutPage .aboutGroupMembers .GroupMember1 img {
     max-width: 100%;
-  }
+  } */
 }

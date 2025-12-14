@@ -1,12 +1,16 @@
 .sectionTitleWrapper {
   text-align: center;
+<<<<<<< HEAD
+=======
 
+>>>>>>> 60440c197f1680a2ce00d995acd211427d9f1c02
   padding: 0;
   color: #fff;
   margin-bottom: 0;
-  margin-top: 30px !important;
+  margin-top: 20px;
 }
 
+/* العنوان الفرعي */
 .subTitle {
   font-size: 22px;
   font-weight: 600;
@@ -17,6 +21,7 @@
   display: inline-block;
 }
 
+/* العنوان الرئيسي */
 .mainTitle {
   font-size: 42px;
   font-weight: 600;
@@ -26,16 +31,47 @@
   color: #fff;
 }
 
+/* الوصف */
 .description {
   max-width: 600px;
-  margin: 0 auto;
-  margin-bottom: 22px;
+  margin: 0 auto 22px;
   text-align: center;
   font-size: 17px;
   font-weight: 300;
   line-height: 1.7;
   color: #9aa0a7;
 }
+<<<<<<< HEAD
+
+/* ريسبونسف*/
+
+/* موبايل كبير  */
+@media (min-width: 576px) {
+  .sectionTitleWrapper {
+    margin-top: 50px;
+  }
+}
+
+/* تابلت */
+@media (min-width: 768px) {
+  .sectionTitleWrapper {
+    margin-top: 150px;
+  }
+}
+
+/* لابتوب */
+@media (min-width: 992px) {
+  .sectionTitleWrapper {
+    margin-top: 150px;
+  }
+}
+
+/* شاشة كبيرة */
+@media (min-width: 1200px) {
+  .sectionTitleWrapper {
+    margin-top: 70px;
+  }
+=======
 .sectionTitleWrapper {
   margin-top: 70px;
 }
@@ -65,4 +101,5 @@
     max-width: 331px;
     font-size: 12px;
 }
+>>>>>>> 60440c197f1680a2ce00d995acd211427d9f1c02
 }

@@ -5,18 +5,16 @@ import { Link } from "react-router-dom";
 
 
 export default function CoursesHeroSection({
-  containerClass,
   image,
   title,
   description,
   buttonText,
   subtext,
-  imageClass
   }) {
   return (
     <div className="coursesHero">
      
-        <div className={`courses-image-content ${containerClass || ""}`}>
+        <div className="courses-image-content">
         {/* النصوص */}
          <div className="courses-hero-content">
           <h1 className="courses-hero-title">{title}</h1>
@@ -30,7 +28,7 @@ export default function CoursesHeroSection({
             </p>
           </div>
           {/* الصورة */}
-           <div className={`courses-hero-image ${imageClass || ""}`}>
+           <div className="courses-hero-image flex">
             <img 
               src={image} 
               alt="hero visual" 

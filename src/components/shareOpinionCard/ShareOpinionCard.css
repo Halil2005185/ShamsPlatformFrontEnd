@@ -1,17 +1,18 @@
 .ShareOpinionCard {
-  min-height: fit-content;
+  max-height: fit-content;
   height: auto;
   box-sizing: border-box;
   justify-content: center !important;
   text-align: center;
-  padding: 40px 20px;
+  padding: 30px 20px;
   border-radius: 25px;
   background-color: var(--color-bg-dark);
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
+  /* border: 1px solid red; */
 }
 
-.ShareOpinionCard .cardContent {
+.ShareOpinionCard .ShareOpinionCardContent {
   flex-direction: column;
   justify-content: center;
   min-height: fit-content;
@@ -19,14 +20,14 @@
   min-width: 90%;
   position: relative;
   z-index: 2;
-  gap: 15px;
+  gap: 25px;
+  /* border: 1px solid red; */
 }
-
-.ShareOpinionCard .cardContent * {
+.ShareOpinionCard * {
   margin: 0;
 }
 
-.ShareOpinionCard .smallTitle span {
+.ShareOpinionCard .ShareOpinionSmallTitle span {
   font-size: 1.1em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
@@ -36,7 +37,7 @@
 }
 
 .ShareOpinionCard .contactUs button {
-  margin-top: 15px;
+  /* margin-top: 15px; */
   padding: 15px 35px;
   font-size: 18px;
   border: none;
@@ -52,7 +53,7 @@
   );
 }
 
-.ShareOpinionCard .sectionImg {
+.ShareOpinionCard .ShareOpinionSectionImg {
   max-width: 30%;
   min-width: 20%;
   max-height: 100%;
@@ -61,7 +62,7 @@
   flex-direction: column;
 }
 
-.ShareOpinionCard .sectionImg img {
+.ShareOpinionCard .ShareOpinionSectionImg img {
   min-height: auto;
   max-width: 100%;
   min-width: 50%;
@@ -75,11 +76,10 @@
     min-height: fit-content;
   }
 
-  .ShareOpinionCard .cardContent {
+  .ShareOpinionCard .ShareOpinionCardContent {
     min-height: fit-content;
     min-width: 90%;
-    padding: 0px 20px !important;
-    position: relative;
+    padding: 10px 0;
   }
 }
 
@@ -89,25 +89,23 @@
     max-height: fit-content;
   }
 
-  .ShareOpinionCard .cardContent {
-    min-height: inherit;
+  .ShareOpinionCard .ShareOpinionCardContent {
     padding: 0;
-    position: auto;
   }
 
-  .ShareOpinionCard .sectionImg img {
+  .ShareOpinionCard .ShareOpinionSectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 35%;
   }
 
-  .ShareOpinionCard .sectionImg .subsucribeFirstImg {
+  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
     top: -5%;
     right: 0%;
     display: block;
   }
 
-  .ShareOpinionCard .sectionImg .subsucribeLastImg {
+  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
     top: -5%;
     left: 0%;
     display: block;
@@ -121,32 +119,29 @@
     min-height: fit-content;
   }
 
-  .ShareOpinionCard * {
-    margin: 0;
-  }
-
-  .ShareOpinionCard .cardContent {
+  .ShareOpinionCard .ShareOpinionCardContent {
     min-height: fit-content;
     min-width: 90%;
     position: relative;
+    padding: 0;
   }
 
-  .ShareOpinionCard .sectionImg {
+  .ShareOpinionCard .ShareOpinionSectionImg {
     opacity: 0.6;
   }
 
-  .ShareOpinionCard .sectionImg img {
+  .ShareOpinionCard .ShareOpinionSectionImg img {
     max-width: 40%;
     min-width: 30%;
     position: absolute;
   }
 
-  .ShareOpinionCard .sectionImg .subsucribeFirstImg {
+  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
     top: 0%;
     right: -5%;
     display: block;
   }
-  .ShareOpinionCard .sectionImg .subsucribeLastImg {
+  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
     top: 0%;
     left: -5%;
     display: block;
@@ -155,12 +150,10 @@
 
 @media (min-width: 1200px) {
   .ShareOpinionCard {
-    min-width: 90%;
-    min-height: 50vh;
-    max-height: 51vh !important;
+    min-height: fit-content;
   }
 
-  .ShareOpinionCard .cardContent {
-    min-width: 90%;
+  .ShareOpinionCard .ShareOpinionCardContent {
+    min-width: 60%;
   }
 }
