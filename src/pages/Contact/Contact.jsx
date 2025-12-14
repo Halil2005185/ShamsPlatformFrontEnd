@@ -26,6 +26,7 @@ export default function Contact() {
         title="تواصل معنا"
         description="يسعدنا أن نرى منك رسالة لكي نبني مستقبل مشرق. "
         buttonText="ارسل رسالة الان"
+        buttonLink="https://wa.me/905399127498"
         subtext="نحن جاهزون لنتواصل معك دائماً"
         imageClass="image-for-contact"
       />
