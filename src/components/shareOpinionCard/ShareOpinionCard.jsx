@@ -6,17 +6,17 @@ export default function ShareOpinionCard(){
     return(
         <>
             <div className="ShareOpinionCard container flex">
-              <div className="sectionImg">
-                <img src={generalCardImg} alt="generalImg"  className="subsucribeFirstImg"/>
+              <div className="ShareOpinionSectionImg">
+                <img src={generalCardImg} alt="generalImg"  className="ShareOpinionSubsucribeFirstImg"/>
               </div>
-              <div className="cardContent flex">
-                  <div className="smallTitle">
+              <div className="ShareOpinionCardContent flex">
+                  <div className="ShareOpinionSmallTitle">
                     <span>شارك رأيك</span>
                   </div>
-                  <div className="sectionMainTitle">
+                  <div className="ShareOpinionSectionMainTitle">
                     <h2>دعونا نتحدث عن التعليم والتطوير</h2>
                   </div>
-                  <div className="sectionDescription">
+                  <div className="ShareOpinionSectionDescription">
                     <p> نحن نؤمن بأن التعلم المستمر هو الطريق للنمو الشخصي والمهني، 
                       وأن مشاركة الأفكار والتجارب تصنع مجتمعًا أكثر وعيًا وإبداعًا. 
                       من خلال منصتنا نسعى لتقديم محتوى واضح وفعّال يساعدك على تطوير مهاراتك، 
@@ -28,8 +28,8 @@ export default function ShareOpinionCard(){
                     <button>تواصل معنا</button>
                   </Link>
               </div>
-              <div className="sectionImg">
-                <img src={generalCardImg} alt="generalImg"  className="subsucribeLastImg" />
+              <div className="ShareOpinionSectionImg">
+                <img src={generalCardImg} alt="generalImg"  className="ShareOpinionSubsucribeLastImg" />
               </div>
             </div>
         </>

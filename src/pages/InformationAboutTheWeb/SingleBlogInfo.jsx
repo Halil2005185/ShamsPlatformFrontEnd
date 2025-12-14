@@ -14,7 +14,7 @@ import {
 import { FaLocationDot, FaXTwitter } from "react-icons/fa6";
 import Planet from "../../../public/download.jpg";
 import { useParams } from "react-router-dom";
-import Subscribe from "../../components/Subscribe/Subscribe";
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 
 function SingleBlogInfo() {
   const { id } = useParams();
@@ -232,7 +232,7 @@ function SingleBlogInfo() {
           </div>
         </div>
       </div>
-      <Subscribe />
+      <JoinUs />
     </>
   );
 }

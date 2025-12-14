@@ -1,12 +1,14 @@
 import "./Faq.css";
 import "../../styles/global.css";
-import Subscribe from "../../components/Subscribe/Subscribe.jsx";
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 import { FaPlus, FaMinus } from "react-icons/fa";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Blogcard from "../../components/Blogs/BlogCard";
-import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
+// import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
+import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
+
 
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -152,8 +154,8 @@ export default function FAQ() {
         </div>
       </div>
 
-      {/* ===== Subscribe ===== */}
-      <Subscribe />
+      {/* ===== JoinUs ===== */}
+      <JoinUs />
     </div>
   );
 }

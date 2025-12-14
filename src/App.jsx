@@ -18,6 +18,7 @@ import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 import Profil from "./pages/profil/Profile.jsx";
 import LongIn from "./pages/LongIn/LongIn.jsx";
 import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
+import Teacjers_profile from "./pages/profil/teachersprofile/teachersprofil.jsx";
 function App() {
   return (
     <>
@@ -30,6 +31,7 @@ function App() {
         <Route path="/pages/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
         <Route path="/profile" element={<Profil />} />
+        <Route path="/teachersprofil" element={<Teacjers_profile />} />
         <Route path="/LongIn" element={<LongIn />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />
@@ -41,7 +43,7 @@ function App() {
           path="/pages/Blog/BlogCard/:id"
           element={<InformationAboutTheWeb />}
         />
-        
+
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />} />
         <Route path="/CardsOfCoursess/:id" element={<CardsOfCoursess />} />

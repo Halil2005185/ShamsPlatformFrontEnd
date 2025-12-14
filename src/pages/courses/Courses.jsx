@@ -1,7 +1,7 @@
 import "./courses.css";
 import "../../styles/global.css";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
-import Subscribe from "../../components/Subscribe/Subscribe.jsx";
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 
@@ -36,8 +36,8 @@ export default function Courses() {
       {/*cards component */}
       <AllCourseCards />
       
-      {/*Subscribe component */}
-      <Subscribe />
+      {/*JoinUs component */}
+      <JoinUs />
     </main>
   );
 }

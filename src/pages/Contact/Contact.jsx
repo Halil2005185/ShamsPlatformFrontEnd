@@ -1,7 +1,8 @@
 import "./Contact.css";
 import { FaPhone, FaEnvelope, FaMapMarkerAlt} from "react-icons/fa";
 import { useState } from "react"; 
-import Subscribe from "../../components/Subscribe/Subscribe";
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import "../../styles/global.css";
 
@@ -115,7 +116,7 @@ export default function Contact() {
           </div>
         </form>
       </div>
-      <Subscribe />
+      <JoinUs />
     </section>
   );
 }
