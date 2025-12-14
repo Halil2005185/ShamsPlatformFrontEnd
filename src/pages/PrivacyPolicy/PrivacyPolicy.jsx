@@ -53,5 +53,4 @@ function Terms() {
   );
 }
 
-
 export default PrivacyPolicy;
