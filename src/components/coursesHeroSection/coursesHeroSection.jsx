@@ -11,7 +11,6 @@ export default function CoursesHeroSection({
   description,
   buttonText,
   subtext,
-  imageClass
   }) {
   return (
     <div className="coursesHero">
@@ -30,7 +29,7 @@ export default function CoursesHeroSection({
             </p>
           </div>
           {/* الصورة */}
-           <div className={`courses-hero-image ${imageClass || ""}`}>
+           <div className="courses-hero-image flex">
             <img 
               src={image} 
               alt="hero visual" 
