@@ -1,0 +1,20 @@
+.dashobrd-contaniner {
+  padding: 20px 25px;
+  position: relative; /* مهم للماسك */
+  margin: 2px;
+  border-radius: 15px;
+
+}
+.dashbord-header h4 {
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
+}
+.dashbord-boxs {
+  padding-bottom: 50px;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+

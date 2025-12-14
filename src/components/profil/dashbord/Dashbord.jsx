@@ -3,7 +3,7 @@ import "../dashbord/Dashbord.css";
 import { Link } from "react-router-dom"; // لربط الصفحات داخل التطبيق
 
 // استيراد مكون صندوق لوحة التحكم
-import DashbordBox from "../dashbordbox/DashbordBox";
+import DashbordBox from "../Certificates/Certificates";
 import Myprofil from "../Myprofil/Myprofil";
 // استيراد مكون الدورات المسجلة
 import CursersMain from "../Enrolled_Courses/cursersMain";
@@ -80,7 +80,6 @@ function Dashbord({ dashbordData, section }) {
           <CursersMain /> {/* مكون الدورات */}
         </div>
       )}
- 
       {/* عرض معلومات الملف الشخصي إذا كان القسم "profile" */}
       {section === "profile" && (
         <div className="personal-info-section">

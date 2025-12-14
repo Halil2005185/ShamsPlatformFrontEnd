@@ -1,5 +1,5 @@
 // استيراد ملف CSS الخاص بصندوق لوحة التحكم
-import "./dashbordbox.css";
+import "./Certificates.css";
 
 // مكون صندوق لوحة التحكم
 function DashbordBox({ iconkreis, number, name, color }) {
