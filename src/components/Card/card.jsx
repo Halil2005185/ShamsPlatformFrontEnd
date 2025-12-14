@@ -39,7 +39,14 @@ function Card({ imageSrc, price, rating, title, description, link }) {
 
         {/*  زر الحفظ + اقرأ المزيد */}
         <div className="readMoreRow">
-          <button
+        
+
+          <Link to={link} className="readMoreLink-inner">
+            <p>اقرأ المزيد</p>
+            <FaArrowLeft />
+          </Link>
+
+            <button
             type="button"
             className={`save-btn-inline ${saved ? "active" : ""}`}
             onClick={() => setSaved(!saved)}
@@ -47,11 +54,6 @@ function Card({ imageSrc, price, rating, title, description, link }) {
           >
             {saved ? <FaBookmark /> : <FaRegBookmark />}
           </button>
-
-          <Link to={link} className="readMoreLink-inner">
-            <p>اقرأ المزيد</p>
-            <FaArrowLeft />
-          </Link>
         </div>
       </div>
     </div>
