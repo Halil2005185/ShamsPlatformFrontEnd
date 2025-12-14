@@ -1,6 +1,7 @@
 body {
   overflow-x: hidden;
 }
+
 /* تنسيق العنوان */
 .Course-definition {
   display: flex;
@@ -8,7 +9,6 @@ body {
   align-items: center;
   flex-direction: column;
   margin-bottom: 30px;
-
 }
 /*red*/
 .Course-definition h1 {
@@ -29,9 +29,9 @@ body {
 /* الحاوية العامة */
 .timeline-container {
   /* display: flex; */
-  width: 45%;
+  width: 90%;
+  flex-wrap: wrap;
   gap: 40px;
-  position: relative;
   margin: 50px auto 0;
 }
 
@@ -43,6 +43,14 @@ body {
   left: 12%;
   transform: translateX(-50px);
 }
+.rightCol,
+.leftCol {
+  flex-direction: column;
+  min-height: fit-content;
+  gap: 15px;
+  width: 45%;
+  position: relative;
+}
 
 /* الخط الأزرق */
 .timeline {
@@ -50,9 +58,9 @@ body {
   background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
-  right: -31px;
   top: 0;
   bottom: 0;
+  right: -32px;
 }
 
 /* الدوائر على الخط */
@@ -89,11 +97,12 @@ body {
 /* تنسيق الكروت */
 .course-content .cards-column {
   display: flex;
-  flex-direction: column;
+  /* flex-direction: column; */
   gap: 25px;
   width: 100%;
+  /* border: 1px solid red; */
   /* margin-right: 80px; */
-  border: none !important;
+  /* border: none !important; */
 }
 
 /*الباك راوند مكان الفيديو*/
