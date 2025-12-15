@@ -38,6 +38,7 @@
 }
 .Halil .GroupMember1 {
   width: 280px;
+  height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -86,7 +87,7 @@
   padding: 0 25px;
   align-items: center;
   justify-items: center;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   width: 70%;
   margin: 0 auto;
 }
@@ -313,6 +314,15 @@
   display: block;
 }
 
+@media (min-width: 310px) {
+  .Halil .Members {
+    width: 100%;
+    margin: 0;
+  }
+  .Halil .GroupMember1 {
+    width: 100%;
+  }
+}
 @media (min-width: 450px) {
   .Statistics-Mobile-div-1,
   .Statistics-Mobile-div-2 {
@@ -332,21 +342,10 @@
     width: 90vw;
   }
 }
-/* @media (min-width: 450px) {
-.Halil .GroupMember1 {
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-} */
 @media (min-width: 700px) {
   .Halil .Statistics {
     width: 70vw;
   }
-
-  /* .Halil .GroupMemberImg {
-    max-width: 500px;
-  } */
   .Halil .Statistics-Mobile {
     display: none;
   }
@@ -373,43 +372,10 @@
     width: 90vw;
     margin: 0 auto;
   }
-
-  /* .Halil .GroupMemberImg {
-    width: 225px;
-  } */
 }
-@media (min-width: 310px) {
+@media (min-width: 820px) {
   .Halil .Members {
-    grid-template-columns: repeat(1, 1fr);
-    width: 100%;
-  }
-  .Halil .GroupMember1 {
-    width: 110%;
-  }
-}
-
-@media (min-width: 510px) {
-  .Halil .Members {
-    grid-template-columns: repeat(1, 1fr);
-    width: 100%;
-  }
-  .Halil .GroupMember1 {
-    width: 340px;
-  }
-}
-@media (min-width: 728px) {
-  .Halil .Members {
-    grid-template-columns: repeat(2, 1fr);
-    width: 100%;
-  }
-  .Halil .GroupMember1 {
-    width: 320px;
-  }
-}
-@media (min-width: 800px) {
-  .Halil .Members {
-    grid-template-columns: repeat(2, 1fr);
-    width: 90%;
+    width: 86%;
   }
   .Halil .GroupMember1 {
     width: 320px;
@@ -418,37 +384,33 @@
 @media (min-width: 1028px) {
   .Halil .Statistics {
     width: 68vw;
-    grid-template-columns: repeat(3, 1fr);
   }
   .Halil .Members {
-    width: 100%;
-    grid-template-columns: repeat(3, 1fr);
+    width: 95%;
   }
   .Halil .GroupMember1 {
     width: 300px;
   }
 }
-
 @media (min-width: 1228px) {
   .Halil .Statistics {
-    width: 70vw;
+    width: 68vw;
   }
   .Halil .Members {
-    gap: 50px;
-    grid-template-columns: repeat(3, 1fr);
+    width: 80%;
   }
   .Halil .GroupMember1 {
-    width: 320px;
+    width: 300px;
   }
 }
-@media (min-width: 1460px) {
-  .Halil .Members {
-    width: 85%;
-    gap: 50px;
+@media (min-width: 1428px) {
+  .Halil .Statistics {
+    width: 68vw;
   }
-}
-@media (min-width: 1628px) {
   .Halil .Members {
-    width: 60%;
+    width: 70%;
+  }
+  .Halil .GroupMember1 {
+    width: 300px;
   }
 }
