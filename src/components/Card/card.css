@@ -141,6 +141,7 @@
   .card {
     max-width: 90%;
     margin: 10px 0;
+    min-height: 540px;
   }
 
   .card-image img {

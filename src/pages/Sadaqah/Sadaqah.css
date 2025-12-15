@@ -134,7 +134,7 @@
 /* موبايل كبير*/
 @media (max-width: 768px) {
   .SadaqahPage{
-     margin: 0 auto 40px;  
+     margin: 30px auto 40px;  
   }
   .sadaqah-hero-section {
     margin-bottom: 40px;
@@ -181,7 +181,7 @@
 }/*تابليت*/
 @media (max-width:992) {
   .sadaqah-hero-section{
-    margin: 0 auto !important;
+    margin: 20px auto !important;
     max-width: 900px;
   }
 }
