@@ -1,6 +1,13 @@
 * {
   box-sizing: border-box;
 }
+
+.Halil-LongIn-main-div {
+  height: 88dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 .Halil-LongIn {
   display: flex;
   justify-content: center;
@@ -139,6 +146,10 @@ div hr {
 .Right-p1 {
   font-weight: 600;
 }
+.Div-Btn {
+margin:  10px 0 20px 0;
+}
+
 @media (max-width: 1377px) {
   .Halil-LongIn .Right-Dev-1 {
     flex-direction: column;
@@ -153,7 +164,7 @@ div hr {
     width: 100%;
   }
   .Div-Btn {
-    margin-top: 20px;
+    margin: 5px 0 10px 0;
   }
   .form label {
     font-weight: bold;
@@ -161,17 +172,20 @@ div hr {
   .Halil-LongIn .Right-Dev-2 {
     margin: 0 auto;
   }
-  .Halil-LongIn .p-2, .Halil-LongIn .p-1 {
+  .Halil-LongIn .p-2,
+  .Halil-LongIn .p-1 {
     margin: 5px 0;
   }
-  .Halil-LongIn .Right-p2{
-    margin:  5px 0 20px 0;
+  .Halil-LongIn .Right-p2 {
+    margin: 5px 0 20px 0;
   }
-  .Right-p1{
-    margin:  10px 0;
+  .Right-p1 {
+    margin: 10px 0;
+  }
+  .Div-Btn .Btn {
+    width: 100%;
   }
 }
-
 @media (max-width: 1024px) {
   .Halil-LongIn .Right-Dev-1,
   .Halil-LongIn .Right-Dev-2 {
@@ -208,10 +222,9 @@ div hr {
     width: 100%;
   }
   .Div-Btn {
-    margin: 20px auto;
+    margin: 0 auto 20px auto;
   }
 }
-
 @media (max-width: 780px) {
   .Halil-LongIn {
     width: 95vw;
@@ -267,5 +280,8 @@ div hr {
     align-items: center;
     justify-content: center;
     margin: 20px auto;
+  }
+  .Div-Btn {
+    margin-top: 30px;
   }
 }

@@ -1,4 +1,4 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/header/header";
 import Team from "./pages/Team/Team.jsx";
 import Blog from "./pages/Blog/Blog.jsx";
@@ -20,6 +20,11 @@ import LongIn from "./pages/LongIn/LongIn.jsx";
 import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
 import Teacjers_profile from "./pages/profil/teachersprofile/teachersprofil.jsx";
 function App() {
+
+  const location = useLocation()
+  const IsFooter = location.pathname !== "/LongIn"
+
+
   return (
     <>
       <Header />
@@ -27,8 +32,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path="/pages/Team" element={<Team />} />
-        <Route path="/pages/Blog" element={<Blog />} />
+        <Route path="/Team" element={<Team />} />
+        <Route path="/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
         <Route path="/profile" element={<Profil />} />
         <Route path="/teachersprofil" element={<Teacjers_profile />} />
@@ -40,7 +45,7 @@ function App() {
         <Route path="/TermsConditions" element={<TermsConditions />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
         <Route
-          path="/pages/Blog/BlogCard/:id"
+          path="/Blog/BlogCard/:id"
           element={<InformationAboutTheWeb />}
         />
 
@@ -50,7 +55,8 @@ function App() {
       </Routes>
 
       <ScrollToTop />
-      <Footer />
+      {IsFooter && <Footer />}
+
     </>
   );
 }

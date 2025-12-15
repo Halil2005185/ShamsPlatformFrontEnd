@@ -187,7 +187,7 @@
   font-size: 18px;
 }
 .Main-Left .Left-img {
-  width: 100%;
+  width: 90%;
   border-radius: 15px;
 }
 .Left-plan-div {
@@ -281,7 +281,7 @@
   color: white;
   line-height: 20px;
 }
-.form{
+.form {
   display: flex;
   flex-direction: column;
   gap: 15px;
@@ -399,6 +399,12 @@
     height: 250px;
     background-position: center;
     background-size: contain;
+  }
+  .Left-down-p-2 {
+    display: none;
+  }
+  .Left-down-div2{
+    flex-direction: row;
   }
 }
 @media (min-width: 1200px) {

@@ -105,7 +105,7 @@ function Home() {
           <span class="team-dot"></span>
           <p className="flex">
             تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
-            <Link to="/pages/team" className="flex">
+            <Link to="/Team" className="flex">
               تعرّف على الفريق
               <FaArrowLeft className="team-arrow" />
             </Link>
@@ -354,7 +354,7 @@ function Home() {
       <div className="blog-section container">
         <div className="down-card">
           {Blog_cardd.map((card) => (
-            <Link to={`/pages/Blog/BlogCard/${card.id}`}>
+            <Link to={`/Blog/BlogCard/${card.id}`}>
               <Blogcard
                 key={card.id}
                 img={card.img}

@@ -287,7 +287,7 @@ function About() {
             </div>
           </div>
 
-          <Link to="/pages/team" className="loadMoreBtn">
+          <Link to="/Team" className="loadMoreBtn">
             <button>تحميل المزيد</button>
           </Link>
         </div>

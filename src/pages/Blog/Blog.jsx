@@ -27,8 +27,8 @@ function Blog() {
         </div>
         <div className="down-card">
             {BlogsCard.map((card) =>
-                <Link to={`/pages/Blog/BlogCard/${card.id}`}>
-                    <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} />
+                <Link to={`/Blog/BlogCard/${card.id}`}>
+                    <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} icon={card.icon} />
                 </Link>
             )}
         </div>
