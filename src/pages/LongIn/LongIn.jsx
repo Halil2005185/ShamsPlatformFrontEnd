@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import "./LongIn.css";
 function LongIn() {
-    return (
+    return (<div className="Halil-LongIn-main-div">
         <div className="Halil-LongIn">
             <div className="Right-Dev">
                 <div className="Right-Dev-1">
@@ -25,7 +25,6 @@ function LongIn() {
                     </div>
                 </form>
                 <div className="Div-Btn">
-                    <div></div>
                     <button className="Btn" type="submit">
                         <p>تسجيل الدخول</p>
                     </button>
@@ -42,6 +41,7 @@ function LongIn() {
                 <p className="p-5">سجّل الدخول إلى حسابك</p>
             </div>
         </div>
+    </div>
     );
 }
 export default LongIn;

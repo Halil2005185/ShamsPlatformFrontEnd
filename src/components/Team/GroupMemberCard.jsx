@@ -3,20 +3,23 @@ import { GroubMb } from "../../pages/Team/TeamMemberInformation/TeamMemberInform
 import { iconMap } from "../../pages/Team/TeamMemberInformation/TeamMemberInformation"
 import "../../pages/Team/Team.css"
 
-function GroupMemberCard({ img, title, icons }) {
+function GroupMemberCard({ img, title, icons, id }) {
+  const member = GroubMb.find(m => m.id === id)
+
+
   return (
     <div className="GroupMember1">
       <div className="GroupMemberImg-div">
         <img className="GroupMemberImg" src={img} alt={title} />
       </div>
-
       <div className="GroubMember1-div">
         <p className="title1">{title}</p>
-
+        <p className="text-title">
+          {member?.text}
+        </p>
         <div className="icon-div">
           {icons.map((item, index) => {
             const Icon = iconMap[item.type]
-
             return (
               <a
                 key={index}
@@ -30,7 +33,7 @@ function GroupMemberCard({ img, title, icons }) {
           })}
         </div>
       </div>
-    </div>
+    </div >
   )
 }
 export default GroupMemberCard

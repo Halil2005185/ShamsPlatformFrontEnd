@@ -91,7 +91,7 @@
   margin: 0 auto;
 }
 .GroubMember1-div {
-  width: 50%;
+  width: 90%;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -102,6 +102,10 @@
   font-size: 1.2rem;
   margin: 0;
   text-align: center;
+}
+.GroupMember1 .text-title {
+  text-align: center;
+  width: 100%;
 }
 .GroubMember1-div .text {
   font-family: var(--font-primary);
@@ -380,25 +384,35 @@
     width: 100%;
   }
   .Halil .GroupMember1 {
-    width: 80%;
+    width: 110%;
   }
 }
+
 @media (min-width: 510px) {
+  .Halil .Members {
+    grid-template-columns: repeat(1, 1fr);
+    width: 100%;
+  }
+  .Halil .GroupMember1 {
+    width: 340px;
+  }
+}
+@media (min-width: 728px) {
   .Halil .Members {
     grid-template-columns: repeat(2, 1fr);
     width: 100%;
   }
   .Halil .GroupMember1 {
-    width: 200px;
+    width: 320px;
   }
 }
-@media (min-width: 728px) {
+@media (min-width: 800px) {
   .Halil .Members {
-    grid-template-columns: repeat(3, 1fr);
-    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    width: 90%;
   }
   .Halil .GroupMember1 {
-    width: 200px;
+    width: 320px;
   }
 }
 @media (min-width: 1028px) {
@@ -407,11 +421,11 @@
     grid-template-columns: repeat(3, 1fr);
   }
   .Halil .Members {
-    width: 90%;
+    width: 100%;
     grid-template-columns: repeat(3, 1fr);
   }
   .Halil .GroupMember1 {
-    width: 240px;
+    width: 300px;
   }
 }
 
@@ -420,17 +434,16 @@
     width: 70vw;
   }
   .Halil .Members {
-    width: 80%;
     gap: 50px;
     grid-template-columns: repeat(3, 1fr);
   }
   .Halil .GroupMember1 {
-    width: 280px;
+    width: 320px;
   }
 }
 @media (min-width: 1460px) {
   .Halil .Members {
-    width: 80%;
+    width: 85%;
     gap: 50px;
   }
 }

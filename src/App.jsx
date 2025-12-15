@@ -1,4 +1,4 @@
-import { Route, Routes } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/header/header";
 import Team from "./pages/Team/Team.jsx";
 import Blog from "./pages/Blog/Blog.jsx";
@@ -20,8 +20,11 @@ import LongIn from "./pages/LongIn/LongIn.jsx";
 import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
 import Teacjers_profile from "./pages/profil/teachersprofile/teachersprofil.jsx";
 function App() {
-  // const location = useLocation();
-  // const hideFooterPaths = "/LongIn"
+
+  const location = useLocation()
+  const IsFooter = location.pathname !== "/LongIn"
+
+
   return (
     <>
       <Header />
@@ -52,7 +55,8 @@ function App() {
       </Routes>
 
       <ScrollToTop />
-      <Footer />
+      {IsFooter && <Footer />}
+
     </>
   );
 }

@@ -124,7 +124,8 @@ function SingleBlogInfo() {
                 <img src={Planet} className="planet-img" alt="img" />
                 <div className="Left-plan-div-1">
                   <p className="Left-plan-p-1">
-                    نوفّر لك أدوات تدعم تعلّمك وتطوّرك                  </p>
+                    نوفّر لك أدوات تدعم تعلّمك وتطوّرك{" "}
+                  </p>
                   <div className="Left-plan-div-2">
                     <div className="Left-plan-div-3">
                       <FaCheck className="icon" />
@@ -155,14 +156,17 @@ function SingleBlogInfo() {
               </div>
               <div className="Left-down-div1">
                 <p className="Left-down-p-1">
-                  منصة شمس مصممة لتمنحك تجربة تعليمية مريحة وواضحة. نحرص على تقديم أدوات، مقالات، ودروس تساعدك تتقدّم بثقة وتكتسب مهارات حقيقية. نطوّر خدماتنا باستمرار لنوفر لك بيئة تعليمية تلائم احتياجاتك وتسهّل عليك الوصول للمعلومة الصحيحة.
+                  منصة شمس مصممة لتمنحك تجربة تعليمية مريحة وواضحة. نحرص على
+                  تقديم أدوات، مقالات، ودروس تساعدك تتقدّم بثقة وتكتسب مهارات
+                  حقيقية. نطوّر خدماتنا باستمرار لنوفر لك بيئة تعليمية تلائم
+                  احتياجاتك وتسهّل عليك الوصول للمعلومة الصحيحة.
                 </p>
                 <div className="Left-down-div2">
                   <p className="Left-down-p-2">
                     وسوم المقال : <span className="Left-down-span">مشروع </span>
                   </p>
                   <div className="Left-down-div3">
-                    <p className="Left-down-p-3">مشاركة : </p>
+                    <p className="Left-down-p-3">مشاركة  </p>
                     <div className="Left-down-div4">
                       <a href="">
                         {" "}
@@ -201,7 +205,9 @@ function SingleBlogInfo() {
                   ></textarea>
                 </div>
                 <div className="form-div">
-                  <label className="form-div-label" htmlFor="Name">**الاسم **</label>
+                  <label className="form-div-label" htmlFor="Name">
+                    **الاسم **
+                  </label>
                   <input className="Name" type="text" id="Name" />
                 </div>
                 <div className="form-div">
@@ -220,7 +226,8 @@ function SingleBlogInfo() {
               <div>
                 <div className="CheckBox">
                   <p className="CheckBox-p">
-                    احفظ اسمي وبريدي الإلكتروني وموقعي في هذا المتصفح لاستخدامهم عند التعليق مرة أخرى.
+                    احفظ اسمي وبريدي الإلكتروني وموقعي في هذا المتصفح لاستخدامهم
+                    عند التعليق مرة أخرى.
                   </p>
                   <input type="checkbox" />
                 </div>
