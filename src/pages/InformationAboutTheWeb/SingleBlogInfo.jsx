@@ -32,7 +32,7 @@ function SingleBlogInfo() {
               <p className="p p-1">Recent News</p>
               {CardPage.slice(0, 3).map((card) => (
                 <div key={card.id}>
-                  <Link to={`/pages/Blog/BlogCard/${card.id}`}>
+                  <Link to={`/Blog/BlogCard/${card.id}`}>
                     <div className="Card-div-1">
                       <img className="CardImg" src={card.img} alt="Photo" />
                       <div className="Card-div-2">

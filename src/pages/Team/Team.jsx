@@ -11,59 +11,14 @@ import "../Team/Team.css";
 import PersonRate from "../../components/Team/PersonRate";
 import Subscribe from "../../components/Subscribe/Subscribe";
 import { FreeMode, Pagination } from "swiper/modules";
-function Team() {
-    const GroubMb = [
-        {
-            id: 1,
-            img,
-            title: "خليل",
-            text: "يعمل على تطوير منصّة شمس ويهتم ببناء الواجهات البرمجية وتحسين تجربة المستخدم. يركز على كتابة كود نظيف وسهل التطوير.",
-            gender : "male",
-        },
-        {
-            id: 2,
-            GirlImg,
-            title: "أروى ",
-            text: "تشرف على تنظيم المحتوى وتنسيقه داخل المنصة، وتعمل على ضمان سهولة وصول الطلاب للمعلومة بطريقة واضحة ومباشرة.",
-            gender : "female",
-        },
-        {
-            id: 4,
-            img,
-            title: "سامي",
-            text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
-            gender : "male",
-        },
-        {
-            id: 5,
-            GirlImg,
-            title: "لجين",
-            text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
-            gender : "female",
-        },
-        {
-            id: 6,
-            GirlImg,
-            title: "شيماء",
-            text: "متخصّصة بكتابة المحتوى التعليمي ومراجعة الدروس والمقالات. تركّز على تقديم معلومات دقيقة ومناسبة لجميع المستويات.",
-            gender : "female",
+import { FaRegEnvelope, FaMobileAlt } from "react-icons/fa";
+import { FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
+import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
 
-        },
-        {
-            id: 7,
-            GirlImg,
-            title: "مها",
-            text: "تساهم في إدارة المشروعات والتأكد من سير العمل بشكل منظم. تعمل على متابعة المهام وتنسيق التواصل بين أعضاء الفريق.",
-            gender : "female",
-        },
-        {
-            id: 8,
-            img,
-            title: "عبدالرحمن",
-            text: "مسؤول عن تطوير الميزات الخلفية للمنصّة وتحسين قواعد البيانات. يهتم بالأمان والأداء ليضمن تجربة ثابتة وسريعة.",
-            gender : "male",
-        },
-    ];
+
+
+function Team() {
+
     const TotalPersonRate = [
         {
             id: 1,
@@ -182,8 +137,9 @@ function Team() {
                     <GroupMembers
                         key={person.id}
                         img={person.gender === "male" ? person.img : person.GirlImg}
-                        text={person.text}
                         title={person.title}
+                        id={person.id}
+                        icons={person.icons}
                     />
                 ))}
             </div>

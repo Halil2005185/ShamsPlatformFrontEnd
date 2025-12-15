@@ -65,11 +65,15 @@
   transform: translateX(-5px);
 }
 .icon-div {
-  width:100% ;
+  width: 100%;
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  font-size: 1.5rem;
+  margin-top: 10px;
 }
-.icon-div .icons{
+.icon-div .icons {
   font-size: 1.3rem;
   cursor: pointer;
 }
@@ -251,7 +255,7 @@
 
 /* PersonRate */
 .Halil .Person {
-  width: 350px;
+  width: 295px;
   height: 280px;
   border-radius: 10px;
   background-color: var(--color-bg-dark);
@@ -265,7 +269,7 @@
   margin-right: 10px;
 }
 .Halil .my-swiper {
-  width: 90vw;
+  width: 97vw;
   overflow: hidden;
 }
 .Halil .my-swiper .swiper-slide {
@@ -315,7 +319,13 @@
     gap: 60px;
   }
   .Halil .Statistics-Mobile {
-    width: 55vw;
+    width: 60vw;
+  }
+  .Halil .Person {
+    width: 350px;
+  }
+  .Halil .my-swiper {
+    width: 90vw;
   }
 }
 /* @media (min-width: 450px) {
@@ -364,14 +374,68 @@
     width: 225px;
   } */
 }
-@media (min-width: 1028px) {
-  .Halil .Statistics {
-    width: 65vw;
-    grid-template-columns: repeat(3, 1fr);
+@media (min-width: 310px) {
+  .Halil .Members {
+    grid-template-columns: repeat(1, 1fr);
+    width: 100%;
+  }
+  .Halil .GroupMember1 {
+    width: 80%;
   }
 }
+@media (min-width: 510px) {
+  .Halil .Members {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+  .Halil .GroupMember1 {
+    width: 200px;
+  }
+}
+@media (min-width: 728px) {
+  .Halil .Members {
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+  .Halil .GroupMember1 {
+    width: 200px;
+  }
+}
+@media (min-width: 1028px) {
+  .Halil .Statistics {
+    width: 68vw;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .Halil .Members {
+    width: 90%;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .Halil .GroupMember1 {
+    width: 240px;
+  }
+}
+
 @media (min-width: 1228px) {
   .Halil .Statistics {
     width: 70vw;
+  }
+  .Halil .Members {
+    width: 80%;
+    gap: 50px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .Halil .GroupMember1 {
+    width: 280px;
+  }
+}
+@media (min-width: 1460px) {
+  .Halil .Members {
+    width: 80%;
+    gap: 50px;
+  }
+}
+@media (min-width: 1628px) {
+  .Halil .Members {
+    width: 60%;
   }
 }

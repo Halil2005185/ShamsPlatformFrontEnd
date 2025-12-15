@@ -18,7 +18,10 @@ import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 import Profil from "./pages/profil/Profile.jsx";
 import LongIn from "./pages/LongIn/LongIn.jsx";
 import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
+// import { useLocation } from "react-router-dom";
 function App() {
+  // const location = useLocation();
+  // const hideFooterPaths = "/LongIn"
   return (
     <>
       <Header />
@@ -26,8 +29,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        <Route path="/pages/Team" element={<Team />} />
-        <Route path="/pages/Blog" element={<Blog />} />
+        <Route path="/Team" element={<Team />} />
+        <Route path="/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
         <Route path="/profile" element={<Profil />} />
         <Route path="/LongIn" element={<LongIn />} />
@@ -38,10 +41,10 @@ function App() {
         <Route path="/TermsConditions" element={<TermsConditions />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
         <Route
-          path="/pages/Blog/BlogCard/:id"
+          path="/Blog/BlogCard/:id"
           element={<InformationAboutTheWeb />}
         />
-        
+
         <Route path="/NotFoundPage" element={<NotFoundPage />} />
         <Route path="*" element={<NotFoundPage />} />
         <Route path="/CardsOfCoursess/:id" element={<CardsOfCoursess />} />

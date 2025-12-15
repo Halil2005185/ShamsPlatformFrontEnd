@@ -116,7 +116,7 @@ export default function FAQ() {
       <div className="blog-section container">
         <div className="down-card">
           {Blog_cardd.map((card) => (
-            <Link to={`/pages/Blog/BlogCard/${card.id}`}>
+            <Link to={`/Blog/BlogCard/${card.id}`}>
               <Blogcard
                 key={card.id}
                 img={card.img}

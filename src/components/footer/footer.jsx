@@ -37,7 +37,7 @@ function Footer() {
               </li>
 
               <li>
-                <Link className="Flinks" to="/pages/Blog">
+                <Link className="Flinks" to="/Blog">
                   الأخبار
                 </Link>
               </li>
