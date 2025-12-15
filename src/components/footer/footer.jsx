@@ -56,6 +56,11 @@ function Footer() {
                 الملف الشخصي
                 </Link>
               </li>
+              <li>
+                <Link className="Flinks" to="/Teachersprofil">
+               الشخصي معلم
+                </Link>
+              </li>
             </ul>
           </div>
           <div className="social_media">

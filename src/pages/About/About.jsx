@@ -5,19 +5,20 @@ import "../../styles/global.css";
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies"
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
-import Subscribe from "../../components/Subscribe/Subscribe";
-import ShareOpinionCard from "../../components/ShareOpinionCard/ShareOpinionCard.jsx"
-import GroupMemberCard from "../../components/Team/GroupMemberCard"
+import JoinUs from "../../components/JoinUs/JoinUs";
+import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
+import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
+import "../../pages/Team/Team.css"
 
-/*import imgs container*/
-import aboutMainImg from "../../../public/aboutMainImg.png"
+/*import imgs*/
+import aboutMainImg2 from "../../../public/aboutMainImg2.png"
 import learnAndCreate from "../../../public/Copilot_20251211_204113.png";
-// import learnAndCreate2 from "../../../public/learnAndCreate4.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
 import whatWedo3 from "../../../public/whatWedo3.png";
-import teamGirlProfile3 from "../../../public/manProfileImg-removebg-preview.png"
-import teamGirlProfile2 from "../../../public/teamGirlProfile-removebg-preview.png"
+import GirlImg from "../../../public/teamGirlProfile-removebg-preview.png";
+import img from "../../../public/handsome-guy.jpg";
+
 
 /*import icons */
 import { Link } from "react-router-dom";
@@ -84,25 +85,48 @@ function About() {
     }
   ];
 
-
   const GroubMb = [
-    { id: 2, img: teamGirlProfile3, title: "Halil", text: "Software Eng" },
-    { id: 5, img: teamGirlProfile2, title: "Lujain", text: "Software Eng" },
-    { id: 6, img: teamGirlProfile2, title: "Sheyma", text: "Software Eng" },
-    { id: 7, img: teamGirlProfile3, title: "Sami", text: "Software Eng" },
+    {
+        id: 1,
+        img,
+        title: "خليل",
+        text: "يعمل على تطوير منصّة شمس ويهتم ببناء الواجهات البرمجية وتحسين تجربة المستخدم. يركز على كتابة كود نظيف وسهل التطوير.",
+        gender : "male",
+    },
+    {
+        id: 5,
+        GirlImg,
+        title: "لجين",
+        text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
+        gender : "female",
+    },  
+    {
+        id: 6,
+        GirlImg,
+        title: "شيماء",
+        text: "متخصّصة بكتابة المحتوى التعليمي ومراجعة الدروس والمقالات. تركّز على تقديم معلومات دقيقة ومناسبة لجميع المستويات.",
+        gender : "female",
+    },
+    {
+        id: 4,
+        img,
+        title: "سامي",
+        text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
+        gender : "male",
+    }
   ];
 
 
   return (
     <div className="aboutPage">
       <CoursesHeroSection
-        containerClass="about-image-content flex"
-        image={aboutMainImg}
+        // containerClass="about-image-content flex"
+        image={aboutMainImg2}
         title="معلومات عنا"
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
         buttonText="تعرّف علينا أكثر"
         subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
-        imageClass="about-image-style"
+        // imageClass="about-image-style"
       />
 
       <section className="container learnAndCreateSection flex">
@@ -149,7 +173,7 @@ function About() {
             </div>
           </div>
 
-          <button className="readMore">اقرأ المزيد</button>
+          <Link to="/courses" className="readMore">اقرأ المزيد</Link>
         </div>
       </section>
 
@@ -268,19 +292,19 @@ function About() {
           </Link>
         </div>
 
-        <div className="aboutGroupMembers">
-          {GroubMb.map((person) => (
-            <GroupMemberCard
-              key={person.id}
-              img={person.img}
-              title={person.title}
-              text={person.text}
-            />
-          ))}
-        </div>
+        {/* <div className="Members">
+            {GroubMb.map((person) => (
+                <GroupMembers
+                    key={person.id}
+                    img={person.gender === "male" ? person.img : person.GirlImg}
+                    text={person.text}
+                    title={person.title}
+                />
+            ))}
+        </div> */}
       </div>
 
-      <Subscribe />
+      <JoinUs />
     </div>
   );
 }

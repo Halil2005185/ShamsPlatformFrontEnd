@@ -9,7 +9,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "../Team/Team.css";
 import PersonRate from "../../components/Team/PersonRate";
-import Subscribe from "../../components/Subscribe/Subscribe";
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+
 import { FreeMode, Pagination } from "swiper/modules";
 import { FaRegEnvelope, FaMobileAlt } from "react-icons/fa";
 import { FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
@@ -52,7 +53,7 @@ function Team() {
             id: 5,
             img,
             title: "Client",
-            name: "sheyma",
+            name: "Sheyma",
             text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
         },
         {
@@ -255,7 +256,7 @@ function Team() {
                 </div>
             </div>
             <div className="swipe-hint">→ اسحب ←</div>
-            <Subscribe></Subscribe>
+            <JoinUs></JoinUs>
         </div>
     );
 }

@@ -18,7 +18,7 @@ import NotFoundPage from "./components/NotFoundPage404/NotFoundPage.jsx";
 import Profil from "./pages/profil/Profile.jsx";
 import LongIn from "./pages/LongIn/LongIn.jsx";
 import CardsOfCoursess from "./pages/CardsOfCoursess/CardsOfCoursess.jsx";
-// import { useLocation } from "react-router-dom";
+import Teacjers_profile from "./pages/profil/teachersprofile/teachersprofil.jsx";
 function App() {
   // const location = useLocation();
   // const hideFooterPaths = "/LongIn"
@@ -33,6 +33,7 @@ function App() {
         <Route path="/Blog" element={<Blog />} />
         <Route path="/pages/FAQ" element={<FAQ />} />
         <Route path="/profile" element={<Profil />} />
+        <Route path="/teachersprofil" element={<Teacjers_profile />} />
         <Route path="/LongIn" element={<LongIn />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/courses" element={<Courses />} />

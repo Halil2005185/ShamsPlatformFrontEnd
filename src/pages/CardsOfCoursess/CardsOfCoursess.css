@@ -1,13 +1,14 @@
 body {
   overflow-x: hidden;
 }
+
 /* تنسيق العنوان */
 .Course-definition {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
 }
 /*red*/
 .Course-definition h1 {
@@ -18,23 +19,20 @@ body {
 }
 
 .abstruct-design {
-  max-width: 45%;
+  max-width: 35%;
   margin: 0 auto;
-  max-height: 60px;
 }
 
 .abstruct-design img {
-  max-height: inherit;
   width: 100%;
 }
-
 /* الحاوية العامة */
 .timeline-container {
   /* display: flex; */
-  width: 65%;
+  width: 90%;
+  flex-wrap: wrap;
   gap: 40px;
-  position: relative;
-  margin: 80px auto 0;
+  margin: 50px auto 0;
 }
 
 /* صورة يسار الكروت */
@@ -45,6 +43,14 @@ body {
   left: 12%;
   transform: translateX(-50px);
 }
+.rightCol,
+.leftCol {
+  flex-direction: column;
+  min-height: fit-content;
+  gap: 15px;
+  width: 45%;
+  position: relative;
+}
 
 /* الخط الأزرق */
 .timeline {
@@ -52,9 +58,9 @@ body {
   background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
-  right: -31px;
   top: 0;
   bottom: 0;
+  right: -32px;
 }
 
 /* الدوائر على الخط */
@@ -91,11 +97,12 @@ body {
 /* تنسيق الكروت */
 .course-content .cards-column {
   display: flex;
-  flex-direction: column;
+  /* flex-direction: column; */
   gap: 25px;
   width: 100%;
+  /* border: 1px solid red; */
   /* margin-right: 80px; */
-  border: none !important;
+  /* border: none !important; */
 }
 
 /*الباك راوند مكان الفيديو*/
@@ -148,8 +155,6 @@ body {
   border: 1px solid transparent;
   border-radius: 14px;
   cursor: pointer;
-  transition: all 0.3s ease;
-  /* overflow: hidden; */
 }
 
 .video-card::before {
@@ -180,7 +185,7 @@ body {
 
 .compelted .video-timeline {
   width: 100%;
-  height: 10px;
+  height: 6px;
   border-radius: 30px;
   background-color: #9aa0a71f;
   overflow: hidden;
@@ -200,10 +205,9 @@ body {
 }
 
 .video-container.open {
-  min-height: 75vh;
+  min-width: 75vh;
   opacity: 1;
 }
-
 .video-container video {
   min-height: inherit;
   min-width: 100%;
@@ -214,7 +218,6 @@ body {
   justify-content: flex-start;
   gap: 10px;
 }
-
 .homework-explanation {
   width: 100%;
   color: white;
