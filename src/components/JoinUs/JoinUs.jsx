@@ -24,7 +24,7 @@ export default function JoinUs(){
       
                   <div className="joinUsEmailContainer flex">
                       <input type="email" placeholder="أدخل بريدك الإلكتروني" required/>
-                      <Link to="/LongIn" className="joinNow">اشترك الآن</Link>
+                      <Link to="/LongIn" className="joinNow flex">اشترك الآن</Link>
                   </div>
                 </div>
                 <div className="joinUsSectionImg">

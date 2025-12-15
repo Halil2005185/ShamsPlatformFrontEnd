@@ -10,8 +10,8 @@ body {
   gap: 40px;
   margin: 5% auto 0;
 }
-.cards-images{
-  max-width:44%;
+.cards-images {
+  max-width: 44%;
 }
 /* صورة يسار الكروت */
 .side-image {
@@ -74,8 +74,9 @@ body {
 
 /* تنسيق الكروت */
 .course-content .cards-column {
-  display: flex;
+  /* display: flex; */
   /* flex-direction: column; */
+  align-items: flex-start;
   gap: 25px;
   width: 100%;
   /* border: 1px solid red; */
@@ -153,12 +154,16 @@ body {
 .video-card .video-informations .text {
   gap: 10px;
 }
-.compelted {
-  width: 25%;
+.video-informations .compelted {
+  max-width: 100%;
+  min-width: 25%;
   gap: 10px;
+  display: flex;
+  flex-direction: row;
+  /* border: 1px solid red; cards-column*/
 }
 .compelted .video-timeline {
-  width: 100%;
+  width: 90%;
   height: 6px;
   border-radius: 30px;
   background-color: #9aa0a71f;
@@ -171,6 +176,11 @@ body {
   border-radius: 30px;
 }
 
+.persentage {
+  width: fit-content;
+  display: inline;
+}
+
 /* الحاوية */
 .video-container {
   width: 100%;
@@ -179,7 +189,7 @@ body {
 }
 /* لما الكرت ينفتح */
 .video-container.open {
-  max-height: 1000px; 
+  max-height: 1000px;
   opacity: 1;
 }
 /* الفيديو نفسه */
@@ -189,109 +199,137 @@ body {
   border-radius: 20px;
   display: block;
 }
+
 .homework-title {
   justify-content: flex-start;
   gap: 10px;
 }
+
 .homework-explanation {
   width: 100%;
   color: white;
 }
+
 /* Small Screens */
-@media (max-width: 576px){
-.cards-images{
-  max-width: 100%;
+@media (max-width: 576px) {
+  .cards-images {
+    max-width: 100%;
+  }
+
+  .cards-column {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .rightCol,
+  .leftCol {
+    width: 100%;
+  }
+
+  .card-img {
+    width: 80px;
+    height: 50px;
+  }
+
+  .card-text h3 {
+    font-size: 16px;
+  }
+
+  .card-text p {
+    font-size: 13px;
+  }
+
+  .card-text span {
+    font-size: 11px;
+  }
+
+  .compelted {
+    width: 100%;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .video-informations {
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+  }
+
+  .video-container video {
+    width: 100%;
+    height: 40vh;
+    border-radius: 10px;
+  }
 }
-.cards-column {
-  flex-direction: column;
-  gap: 15px;
-}
-.rightCol,
-.leftCol {
-  width: 100%;
-}
-.card-img {
-  width: 80px;
-  height: 50px;
-}
-.card-text h3 {
-  font-size: 16px;
-}
-.card-text p {
-  font-size: 13px;
-}
-.card-text span {
-  font-size: 11px;
-}
-.compelted {
-  width: 100%;
-  flex-direction: column;
-  gap: 5px;
-}
-.video-informations {
-  flex-direction: column;
-  gap: 10px;
-  width: 80%;
-}
-.video-container video {
-  width: 100%;
-  height: 40vh;
-  border-radius: 10px;
-}}
 
 /* Medium Screens */
-@media(max-width: 768px){
-  .cards-images{
-  max-width: 100%;
+@media (max-width: 768px) {
+  .cards-images {
+    max-width: 100%;
+  }
+
+  .cards-column {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rightCol,
+  .leftCol {
+    width: 100%;
+  }
+
+  .timeline {
+    display: none;
+  }
+
+  .video-card::before {
+    display: none;
+  }
 }
-.cards-column{
-  flex-direction: column;
-  gap: 20px;
-}
-.rightCol,
-.leftCol{
-  width: 100%;
-}
-.timeline{
-  display: none;
-}
-.video-card::before{
-  display: none;
-}}
 
 /* Large Screens */
-@media(max-width: 992px){
-  .cards-images{
-  max-width: 70%;
+@media (max-width: 992px) {
+  .cards-images {
+    max-width: 70%;
+  }
+
+  .cards-column {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rightCol,
+  .leftCol {
+    width: 100%;
+  }
+
+  .timeline {
+    display: none;
+  }
+
+  .video-card::before {
+    display: none;
+  }
 }
-.cards-column{
-  flex-direction: column;
-  gap: 20px;
-}
-.rightCol,
-.leftCol{
-  width: 100%;
-}
-.timeline{
-  display: none;
-}
-.video-card::before{
-  display: none;
-}}
 
 /* Extra Large Screens */
-@media (min-width: 1200px){
-  .cards-column{
-  flex-direction: row;
-  gap: 25px;
+@media (min-width: 1200px) {
+  .cards-column {
+    flex-direction: row;
+
+    gap: 25px;
+  }
+
+  .rightCol,
+  .leftCol {
+    width: 45%;
+  }
+
+  .timeline {
+    display: block;
+  }
+
+  .video-card::before {
+    display: block;
+  }
 }
-.rightCol,
-.leftCol {
-  width: 45%;
-}
-.timeline{
-  display: block;
-}
-.video-card::before {
-  display: block;
-}}

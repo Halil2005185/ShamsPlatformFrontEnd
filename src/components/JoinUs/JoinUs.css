@@ -80,6 +80,8 @@
 .joinUsCard .joinUsContent .joinUsEmailContainer .joinNow {
   min-width: fit-content;
   min-height: inherit;
+  position: relative;
+  z-index: 10;
   padding: 0 10px;
   font-size: 1rem;
   color: white;
@@ -98,7 +100,6 @@
     var(--color-primary-blue) 35%,
     var(--color-primary-purple)
   );
-  cursor: pointer !important;
 }
 
 .joinUsCard .joinUsSectionImg {

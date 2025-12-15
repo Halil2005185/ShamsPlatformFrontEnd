@@ -563,7 +563,7 @@ button {
 @media (min-width: 768px) {
   /* .container {
     width: 750px;
-  } */
+  }Members */
 
   section {
     min-width: 90%;
@@ -845,18 +845,8 @@ button {
     width: 31%;
   }
 
-  /* .aboutPage .aboutGroupMembers {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
+  .aboutPage .Members {
+    width: 100%;
+    margin: 50px auto;
   }
-
-  .aboutPage .ourTeam .aboutGroupMembers .GroupMember1 {
-    max-width: calc(80% / 4);
-    text-align: center;
-  }
-
-  .aboutPage .aboutGroupMembers .GroupMember1 img {
-    max-width: 100%;
-  } */
 }

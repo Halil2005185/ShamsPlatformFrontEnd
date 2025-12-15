@@ -8,7 +8,6 @@ import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import JoinUs from "../../components/JoinUs/JoinUs";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
-import "../../pages/Team/Team.css"
 
 /*import imgs*/
 import aboutMainImg2 from "../../../public/aboutMainImg2.png"
@@ -86,34 +85,64 @@ function About() {
   ];
 
   const GroubMb = [
+   
     {
-        id: 1,
-        img,
-        title: "خليل",
-        text: "يعمل على تطوير منصّة شمس ويهتم ببناء الواجهات البرمجية وتحسين تجربة المستخدم. يركز على كتابة كود نظيف وسهل التطوير.",
-        gender : "male",
-    },
+    id: 4,
+    GirlImg,
+    title: "لجين",
+    text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
+    gender: "female",
+    icons: [
+      {
+        type: "email",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
+      },
+    ],
+  },  
     {
-        id: 5,
-        GirlImg,
-        title: "لجين",
-        text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
-        gender : "female",
-    },  
-    {
-        id: 6,
-        GirlImg,
-        title: "شيماء",
-        text: "متخصّصة بكتابة المحتوى التعليمي ومراجعة الدروس والمقالات. تركّز على تقديم معلومات دقيقة ومناسبة لجميع المستويات.",
-        gender : "female",
-    },
-    {
-        id: 4,
-        img,
-        title: "سامي",
-        text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
-        gender : "male",
-    }
+    id: 5,
+    GirlImg,
+    title: "شيماء",
+    text: "مبرمِجة تهتم بتطوير حلول رقمية واضحة وعملية، تركّز على كتابة كود منظّم وتجربة مستخدم متوازنة. لديها اهتمام بصناعة ومشاركة محتوى تقني يبسّط الأفكار البرمجية ويجعلها أقرب للتطبيق.",
+    gender: "female",
+    icons: [
+      { type: "instagram", url: "https://www.instagram.com/seymaelali06" },
+      {
+        type: "linkedin",
+        url: "https://www.linkedin.com/in/seyma-elali-876ba6334",
+      },
+      { type: "whatsapp", url: "https://wa.me/905363368731" },
+    ],
+  },
+   {
+    id: 3,
+    img,
+    title: "سامي",
+    text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
+    gender: "male",
+    icons: [
+      {
+        type: "email",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=simesimsami@gmail.com",
+      },
+      { type: "phone", url: "tel:+4915210379018" },
+    ],
+  },
+  {
+    id: 1,
+    img,
+    title: "خليل",
+    text: " تطوير الواجهة. تنظيم المحتوى.إدارة المشروع.المشروع قابل للتوسّع.يمكن إضافة دورات جديدة.يمكن دعم لغات متعددة.",
+    gender: "male",
+    icons: [
+      { type: "instagram", url: "https://www.instagram.com/halilproskin" },
+      {
+        type: "email",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=ismailhalil073@gmail.com",
+      },
+      { type: "whatsapp", url: "https://wa.me/905399879801" },
+    ],
+  }
   ];
 
 
@@ -292,16 +321,17 @@ function About() {
           </Link>
         </div>
 
-        {/* <div className="Members">
+        <div className="Members">
             {GroubMb.map((person) => (
                 <GroupMembers
                     key={person.id}
                     img={person.gender === "male" ? person.img : person.GirlImg}
-                    text={person.text}
                     title={person.title}
+                    id={person.id}
+                    icons={person.icons}
                 />
             ))}
-        </div> */}
+        </div>
       </div>
 
       <JoinUs />
