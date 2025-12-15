@@ -2,39 +2,17 @@ body {
   overflow-x: hidden;
 }
 
-/* تنسيق العنوان */
-.Course-definition {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  margin-bottom: 30px;
-}
-/*red*/
-.Course-definition h1 {
-  background: linear-gradient(45deg, #ac01ff, #1dcffc);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin: 0;
-}
-
-.abstruct-design {
-  max-width: 35%;
-  margin: 0 auto;
-}
-
-.abstruct-design img {
-  width: 100%;
-}
 /* الحاوية العامة */
 .timeline-container {
   /* display: flex; */
   width: 90%;
   flex-wrap: wrap;
   gap: 40px;
-  margin: 50px auto 0;
+  margin: 5% auto 0;
 }
-
+.cards-images{
+  max-width:44%;
+}
 /* صورة يسار الكروت */
 .side-image {
   width: 35%;
@@ -167,22 +145,18 @@ body {
   right: -40px;
   top: -2px;
 }
-
 .video-informations {
   justify-content: space-between;
   width: 95%;
   margin: 0 auto;
 }
-
 .video-card .video-informations .text {
   gap: 10px;
 }
-
 .compelted {
   width: 25%;
   gap: 10px;
 }
-
 .compelted .video-timeline {
   width: 100%;
   height: 6px;
@@ -197,23 +171,24 @@ body {
   border-radius: 30px;
 }
 
+/* الحاوية */
 .video-container {
+  width: 100%;
   max-height: 0;
   overflow: hidden;
-  opacity: 0;
-  transition: max-height 0.5s ease, opacity 0.5s ease;
 }
-
+/* لما الكرت ينفتح */
 .video-container.open {
-  min-width: 75vh;
+  max-height: 1000px; 
   opacity: 1;
 }
+/* الفيديو نفسه */
 .video-container video {
-  min-height: inherit;
-  min-width: 100%;
+  width: 100%;
+  height: 50vh;
   border-radius: 20px;
+  display: block;
 }
-
 .homework-title {
   justify-content: flex-start;
   gap: 10px;
@@ -222,3 +197,101 @@ body {
   width: 100%;
   color: white;
 }
+/* Small Screens */
+@media (max-width: 576px){
+.cards-images{
+  max-width: 100%;
+}
+.cards-column {
+  flex-direction: column;
+  gap: 15px;
+}
+.rightCol,
+.leftCol {
+  width: 100%;
+}
+.card-img {
+  width: 80px;
+  height: 50px;
+}
+.card-text h3 {
+  font-size: 16px;
+}
+.card-text p {
+  font-size: 13px;
+}
+.card-text span {
+  font-size: 11px;
+}
+.compelted {
+  width: 100%;
+  flex-direction: column;
+  gap: 5px;
+}
+.video-informations {
+  flex-direction: column;
+  gap: 10px;
+  width: 80%;
+}
+.video-container video {
+  width: 100%;
+  height: 40vh;
+  border-radius: 10px;
+}}
+
+/* Medium Screens */
+@media(max-width: 768px){
+  .cards-images{
+  max-width: 100%;
+}
+.cards-column{
+  flex-direction: column;
+  gap: 20px;
+}
+.rightCol,
+.leftCol{
+  width: 100%;
+}
+.timeline{
+  display: none;
+}
+.video-card::before{
+  display: none;
+}}
+
+/* Large Screens */
+@media(max-width: 992px){
+  .cards-images{
+  max-width: 70%;
+}
+.cards-column{
+  flex-direction: column;
+  gap: 20px;
+}
+.rightCol,
+.leftCol{
+  width: 100%;
+}
+.timeline{
+  display: none;
+}
+.video-card::before{
+  display: none;
+}}
+
+/* Extra Large Screens */
+@media (min-width: 1200px){
+  .cards-column{
+  flex-direction: row;
+  gap: 25px;
+}
+.rightCol,
+.leftCol {
+  width: 45%;
+}
+.timeline{
+  display: block;
+}
+.video-card::before {
+  display: block;
+}}

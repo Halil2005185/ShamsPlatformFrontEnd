@@ -3,8 +3,9 @@ import "../../styles/global.css";
 import "./CardsOfCoursess.css";
 import { useParams } from "react-router-dom";
 import { FaPlus } from "react-icons/fa";
+import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 // import sep1 from "../../../public/sep1.webp"
-import imageOfCoursesss from "../../../public/imageOfCoursesss.png"
+
 export default function CardsOfCoursess() {
   const { id } = useParams();
 
@@ -14,24 +15,29 @@ export default function CardsOfCoursess() {
   //  بيانات الدورات
   const CoursesLessons = {
     1: {
+      image:"/11.png",
       title: "لوحة تعلم JavaScript",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم JavaScript",
       lessons: [
         { name: "مقدمة شاملة عن المتغيرات", time: "20 دقيقة", type: "تحليل", teacher: "الأستاذ علي حساني" },
         { name: "استخدام حلقات التكرار عمليًا", time: "40 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" },
         { name: "بناء دوال احترافية في JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
+        { name: "مقدمة شاملة عن المتغيرات", time: "20 دقيقة", type: "تحليل", teacher: "الأستاذ علي حساني" },
+        { name: "استخدام حلقات التكرار عمليًا", time: "40 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" },
         { name: "بناء دوال احترافية في JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
-        { name: "بناء دوال احترافية في JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
-        { name: "بناء دوال احترافية في JavaScript", time: "30 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" }
       ],
       url: "https://yourserver.com/videos/lesson2.mp4",
       homework : "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur recusandae dignissimos rem accusantium. Minus quod aut nulla officiis fugiat hic excepturi consequuntur, veniam veritatis exercitationem!" 
     },
 
     2: {
+      image:"/11.png",
       title: "لوحة تعلم CSS",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم CSS",
       lessons: [
+        { name: "شرح شامل لطرق تنسيق النصوص", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
+        { name: "كيفية تصميم الأزرار باحترافية", time: "15 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
+        { name: "تطبيقات عملية على Flexbox و Grid", time: "35 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" },
         { name: "شرح شامل لطرق تنسيق النصوص", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
         { name: "كيفية تصميم الأزرار باحترافية", time: "15 دقيقة", type: "مشروع صغير", teacher: "الأستاذ علي حساني" },
         { name: "تطبيقات عملية على Flexbox و Grid", time: "35 دقيقة", type: "تدريب", teacher: "الأستاذ علي حساني" }
@@ -41,12 +47,16 @@ export default function CardsOfCoursess() {
     },
 
     3: {
+      image:"/11.png",
       title: "لوحة تعلم HTML",
       description:"هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم HTML",
       lessons: [
         { name: "كيفية تنسيق الفقرات والعناوين", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
         { name: "إنشاء ومعالجة النماذج Forms", time: "25 دقيقة", type: "تطبيق عملي", teacher: "الأستاذ علي حساني" },
-        { name: "بناء وتنسيق الجداول Tables", time: "20 دقيقة", type: "شرح", teacher: "الأستاذ علي حساني" }
+        { name: "بناء وتنسيق الجداول Tables", time: "20 دقيقة", type: "شرح", teacher: "الأستاذ علي حساني" },
+        { name: "كيفية تنسيق الفقرات والعناوين", time: "10 دقائق", type: "شرح", teacher: "الأستاذ علي حساني" },
+        { name: "إنشاء ومعالجة النماذج Forms", time: "25 دقيقة", type: "تطبيق عملي", teacher: "الأستاذ علي حساني" },
+        { name: "بناء وتنسيق الجداول Tables", time: "20 دقيقة", type: "شرح", teacher: "الأستاذ علي حساني" },
       ],
       url: "https://yourserver.com/lesson1.mp4",
       homework : "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Consequuntur recusandae dignissimos rem accusantium. Minus quod aut nulla officiis fugiat hic excepturi consequuntur, veniam veritatis exercitationem!" 
@@ -63,24 +73,26 @@ export default function CardsOfCoursess() {
 
   const [progresses, setProgresses] = useState(initialProgress);
 
-  const half = Math.ceil(course.lessons.length / 2);
+ const half = Math.ceil(course.lessons.length / 2);
 
   const rightCol = course.lessons.slice(0, half).map((lesson, i) => ({lesson, index : i}));
 
-  const leftCol = course.lessons.slice(half).map((lesson, i) => ({lesson, index : i + half}));
+  const leftCol = course.lessons.slice( half).map((lesson, i) => ({lesson, index : i + half}));
 
   return (
     
     <section className="course-content">
-      <div className="Course-definition">
-        <h1>{course.title}</h1>
-        <p>{course.description}</p>
-      </div>
-
-      {/* الحاوية الأساسية للكروت والخط + الصورة */}
-      <div className="abstruct-design">
-        <img src={imageOfCoursesss} alt="" />
-      </div>
+     <div className="abstruct-design">
+         <CoursesHeroSection
+            image={course.image}
+            title={course.title}
+            description={course.description}
+            buttonText="ارسل رسالة الان"
+            buttonLink="https://wa.me/905399127498"
+            subtext="نحن جاهزون لنتواصل معك دائماً"
+            imageClass="cards-images"
+          />
+          </div>
       <div className="timeline-container flex">
         {/* <img className="side-image"
          src="/CardsCoursessImg.png"

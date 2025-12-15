@@ -9,6 +9,7 @@ export default function CoursesHeroSection({
   buttonText,
   buttonLink,
   subtext,
+imageClass
 }) {
   return (
     <div className="coursesHero">
@@ -29,7 +30,7 @@ export default function CoursesHeroSection({
                 {buttonText}
               </a>
             ) : (
-              <button className="courses-hero-btn">
+              <button className= "courses-hero-btn">
                 {buttonText}
               </button>
             )
@@ -42,7 +43,7 @@ export default function CoursesHeroSection({
           </p>
         </div>
 
-        <div className="courses-hero-image flex">
+        <div className={`courses-hero-image flex ${imageClass|| ""}`}>
           <img src={image} alt="hero visual" />
         </div>
 
