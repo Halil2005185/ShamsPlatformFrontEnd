@@ -45,13 +45,20 @@
 .order-H-orders {
   margin-top: 15px;
 }
-@media (max-width: 1008px) {
-  .order-H-cotnainer {
-    overflow-x: auto;
-  }
 
-  .order-H-header,
-  .order-H-orders {
-    min-width: 700px; /* عرض أكبر من الشاشة */
-  }
+.order-H-cotnainer {
+  overflow-x: auto;
+}
+
+.order-H-header,
+.order-H-orders {
+  min-width: 700px; /* عرض أكبر من الشاشة */
+}
+.order-H-cotnainer::-webkit-scrollbar {
+  height: 4px;
+}
+
+.order-H-cotnainer::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #aa01ff5d, #1dcffc56); /* التدرج */
+  border-radius: 10px;
 }

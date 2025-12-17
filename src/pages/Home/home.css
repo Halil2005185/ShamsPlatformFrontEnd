@@ -4,7 +4,11 @@
   justify-content: center;
   margin-top: 10px;
 }
-
+.g-home{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 .team-dot {
   width: 12px;
   height: 10px;

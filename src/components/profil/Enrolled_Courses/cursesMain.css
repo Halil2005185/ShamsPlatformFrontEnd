@@ -140,11 +140,22 @@
 /* محتوى الدورات */
 .courses-content {
   display: flex;
-  flex-wrap: wrap; /* السماح بتقسيم البطاقات على عدة صفوف */
-  justify-content: center;
-  gap: 30px; /* المسافة بين البطاقات */
+  overflow-x: auto;
+  gap: 30px;
   margin-top: 10px;
+  padding-bottom: 10px;
+
+  justify-content: flex-start; /* مهم للسكرول */
 }
+.courses-content::-webkit-scrollbar {
+  height:  4px;
+}
+
+.courses-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #aa01ff5d, #1dcffc56); /* التدرج */
+  border-radius: 10px;
+}
+
 
 /* زر تنزيل الشهادة */
 .dawnlaad {
@@ -233,9 +244,7 @@
   .stat-item {
     font-size: 13px;
   }
-  .dashbord-boxs .D-box {
-    width: 100%;
-  }
+
   .profil .mainn {
     width: 50%;
   }
