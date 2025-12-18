@@ -25,7 +25,8 @@ function SingleBlogInfo() {
 
   return (
     <>
-      <div className="Halil-InformationDiv">
+    {/*
+          <div className="Halil-InformationDiv">
         <div className="Halil-InformationDiv-main">
           <div className="Right-div">
             <div className="Rt-1">
@@ -97,7 +98,10 @@ function SingleBlogInfo() {
               </div>
             </div>
           </div>
-          <div className="Left-div">
+          */}
+          <div className="Halil-InformationDiv">
+
+       <div className="Left-div">
             <div>
               {" "}
               {CardPage.map((card) =>
@@ -105,12 +109,15 @@ function SingleBlogInfo() {
                   <div className="Main-Left">
                     <p className="Left-p1">{card.title}</p>
                     <p className="Left-p2">{card.text}</p>
-                    <img
+                    <div className="Left-img-wrapper">
+                      <img
                       className="Left-img"
                       src={card.img}
                       width={"250px"}
                       alt=""
                     />
+                    </div>
+                   
                     <p className="Left-p3">{card.text2}</p>
                     <p className="Left-p4">{card.text3}</p>
                   </div>
@@ -237,8 +244,7 @@ function SingleBlogInfo() {
               </div>
             </div>
           </div>
-        </div>
-      </div>
+          </div>
       <JoinUs />
     </>
   );
