@@ -20,14 +20,12 @@ export default function Contact() {
       <section className="Text-Contact-us">
         
      <CoursesHeroSection
-        containerClass="contact-page-image"
-        image="./imageforContact.png"
+        image="./imgForContact.png"
         title="تواصل معنا"
         description="يسعدنا أن نرى منك رسالة لكي نبني مستقبل مشرق. "
         buttonText="ارسل رسالة الان"
         buttonLink="https://wa.me/905399127498"
         subtext="نحن جاهزون لنتواصل معك دائماً"
-        imageClass="image-for-contact"
       />
 
       <div className="Contact-layout">

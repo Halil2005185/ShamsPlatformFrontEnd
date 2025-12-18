@@ -5,19 +5,16 @@
   justify-content: center;
   gap: 40px;
 }
-
-.GroupMemberImg .Halil .All-p {
+.Halil .All-p {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-}
-.Halil .All-p .our-team-p {
-  font-family: var(--font-primary);
   text-align: center;
+}
+.Halil .All-p .our-team-p  {
+  font-family: var(--font-primary);
   font-size: 2.4rem;
-  font-weight: bold;
-
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -25,17 +22,12 @@
   -webkit-text-fill-color: transparent;
 }
 .Halil .All-p .our-team-p1 {
-  font-size: 2rem;
+  font-size: 21px;
   font-family: var(--font-primary);
-  font-weight: bold;
-
   text-align: center;
   margin: 0 auto;
 }
-.Halil .All-p .div-p {
-  display: flex;
-  gap: 20px;
-}
+
 .GroupMember1 {
   width: 280px;
   height: 400px;
@@ -191,12 +183,10 @@
 }
 .Halil .Statistics-Mobile .statis .numbers .operation {
   font-size: 1.999rem;
-  font-weight: bold;
   color: var(--color-primary-purple);
 }
 .Halil .Statistics-Mobile .statis .sta-p {
   color: var(--color-text-muted);
-  font-weight: bold;
 }
 .Statistics-Mobile-div-1,
 .Statistics-Mobile-div-2 {
@@ -228,6 +218,7 @@
   font-size: 1.2rem;
   font-weight: bold;
   line-height: 1px;
+  margin-top: 60px;
 }
 .Halil .Testimonial .Testimonial-left .Testimonial-p2 {
   color: white;
@@ -243,35 +234,26 @@
 .Halil .Testimonial .Testimonial-left .ReadMore {
   background-color: transparent;
   background-image: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
-  width: fit-content;
-  padding: 20px 30px;
+  padding: 10px;
+ width: 8%;
   font-size: var(--font-primary);
   border-radius: 10px;
-  font-size: 1.4rem;
-  font-weight: bold;
+  font-size: 15px;
   margin: 0 auto;
   margin-top: 5px;
-  transition: all;
-  transition-duration: 100ms;
 }
-.Halil .Testimonial .Testimonial-left .ReadMore:hover {
-  scale: 1.1;
-}
-
 /* PersonRate */
 .Halil .Person {
-  width: 295px;
-  height: 280px;
+  width: 220px;
+  height: 190px;
   border-radius: 10px;
-  background-color: var(--color-bg-dark);
-  padding: 10px 30px 0 30px;
+  padding: 10px 20px 0 20px;
   margin: 0;
   flex-shrink: 0;
-  box-shadow: 5px 5px 10px 0px #1b1e27c2;
-  border: 2px solid #313648;
-  box-shadow: 5px 5px 10px 0px #0e1015;
   cursor: grab;
   margin-right: 10px;
+  background-color: #4348591c;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 .Halil .my-swiper {
   width: 97vw;
@@ -281,7 +263,7 @@
   width: auto;
 }
 .Halil .Person .person-p1 {
-  color: var(--color-text-muted);
+   color: var(--color-text-light);
 }
 .Halil .Person .person-2 {
   display: flex;

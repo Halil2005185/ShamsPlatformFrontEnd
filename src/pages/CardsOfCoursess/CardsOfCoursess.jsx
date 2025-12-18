@@ -16,7 +16,7 @@ export default function CardsOfCoursess() {
   //  بيانات الدورات
   const CoursesLessons = {
     1: {
-      image:"/11.png",
+      image:"/12.png",
       title: "لوحة تعلم JavaScript",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم JavaScript",
       lessons: [
