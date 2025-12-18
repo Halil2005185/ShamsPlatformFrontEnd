@@ -10,20 +10,6 @@ import {
 
 export const GroubMb = [
   {
-    id: 3,
-    img,
-    title: " المبرمح سامي",
-    text: "المسؤال عن الفريق  المدرب. ",
-    gender: "male",
-    icons: [
-      {
-        type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=simesimsami@gmail.com",
-      },
-      { type: "phone", url: "tel:+4915210379018" },
-    ],
-  },
-  {
     id: 1,
     img,
     title: "خليل",
@@ -51,7 +37,20 @@ export const GroubMb = [
       },
     ],
   },
-
+  {
+    id: 3,
+    img,
+    title: "سامي",
+    text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة . ",
+    gender: "male",
+    icons: [
+      {
+        type: "email",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=simesimsami@gmail.com",
+      },
+      { type: "phone", url: "tel:+4915210379018" },
+    ],
+  },
   {
     id: 4,
     GirlImg,
@@ -106,11 +105,12 @@ export const GroubMb = [
       },
       {
         type: "whatsapp",
-        url: "https://wa.me/905362329475",
-      },
+        url: "https://wa.me/905362329475"
+      }
     ],
   },
-];
+]
+
 
 export const iconMap = {
   email: FaRegEnvelope,
