@@ -217,6 +217,7 @@
   font-weight: 500;
 }
 
+<<<<<<< HEAD
 .form-group input,
 .form-group textarea {
   width: 100%;
@@ -224,6 +225,104 @@
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 12px;
+=======
+}
+.Left-plan-div {
+  display: flex;  
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-height: 350px;
+
+}
+.Left-plan-div-1 {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.Left-plan-p-1 {
+  font-weight: bold;
+  font-size: 1.2rem;
+  font-family: var(--font-primary);
+}
+.Left-plan-div-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-around;
+}
+.Left-plan-div-3 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+}
+.Left-plan-div-3 p {
+  margin: 2px 0;
+  font-weight: bold;
+  font-family: var(--font-primary);
+}
+.icon {
+  color: #1dcffc;
+}
+.Left-down-div1 {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.Left-down-p-1 {
+  color: var(--e-global-color-text);
+  margin-top: 15px;
+  font-size: 1.05rem;
+  text-align: justify;
+  width: 90%;
+  margin-right: 10px;
+  line-height: 30px;
+}
+.Left-down-div2 {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+.Left-down-div3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.Left-down-div4 {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 15px;
+  margin-left: 10px;
+}
+.Left-down-p-2 {
+  font-weight: bold;
+}
+.Left-down-span {
+  color: var(--e-global-color-text);
+}
+.Left-down-p-3 {
+  font-weight: bold;
+}
+/*Left-Connect*/
+.Left-Connect {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+  border: 1px solid transparent;
+  box-shadow: var(--box-shadow);
+  border-radius: 26px;
+}
+.Left-Connect-p1 {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 2px 0;
+}
+.Left-Connect-p2 {
+  font-family: var(--font-primary);
+>>>>>>> 4bcfe0798eacd934a2f5c384c4eeb371d6dcf926
   color: white;
   font-size: 1rem;
   transition: all 0.3s ease;
