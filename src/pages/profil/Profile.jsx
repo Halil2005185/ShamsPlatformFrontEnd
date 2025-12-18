@@ -62,7 +62,7 @@ function Profil() {
     { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
     { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
     { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
-    { label: "الطلبات", icon: <LuFileText />, section: "orders" },
+    // { label: "الطلبات", icon: <LuFileText />, section: "orders" },
   ];
 
   // روابط المستخدم (الإعدادات وتسجيل الخروج)

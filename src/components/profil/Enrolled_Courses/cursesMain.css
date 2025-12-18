@@ -148,14 +148,13 @@
   justify-content: flex-start; /* مهم للسكرول */
 }
 .courses-content::-webkit-scrollbar {
-  height:  4px;
+  height: 4px;
 }
 
 .courses-content::-webkit-scrollbar-thumb {
   background: linear-gradient(45deg, #aa01ff5d, #1dcffc56); /* التدرج */
   border-radius: 10px;
 }
-
 
 /* زر تنزيل الشهادة */
 .dawnlaad {
@@ -176,12 +175,17 @@
 .info-row {
   width: 100%;
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
 }
 .info-row .infosActiv {
-  width: 100%;
   font-size: 20px;
   margin: 15px 0;
+}
+.info-label {
+  width: 20%;
+}
+.info-value {
+  width: 100%;
 }
 
 /*  */
@@ -257,6 +261,10 @@
   .personal-info-section .info-row:last-child {
     flex-direction: column;
   }
+
+     .info-label {
+  width: 100%;
+}
 }
 
 @media (max-width: 800px) {
@@ -282,6 +290,9 @@
   .dashboard-sidebae {
     width: 100%;
   }
+    .info-label {
+  width: 30%;
+}
 }
 @media (max-width: 500px) {
   .user-card {
@@ -300,5 +311,8 @@
   .info-row .infosActiv {
     font-size: 16px;
     margin: 15px 0;
+  }
+  .info-label {
+  width: 40%;
 }
 }
