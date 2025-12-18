@@ -5,15 +5,15 @@
   margin-top: 0;
 }
 
-
 /* الكروت*/
 
 .cards {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 18px;
 }
+
 
 /*  شاشة كبيرة جداً  */
 
