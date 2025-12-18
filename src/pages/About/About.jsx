@@ -321,7 +321,7 @@ function About() {
           </Link>
         </div>
 
-        <div className="Members">
+        <div className="Members flex">
             {GroubMb.map((person) => (
                 <GroupMembers
                     key={person.id}

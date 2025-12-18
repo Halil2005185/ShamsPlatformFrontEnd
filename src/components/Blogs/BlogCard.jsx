@@ -1,6 +1,8 @@
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 function BlogCard({ img, title, text }) {
-    return <div className="Halil-BlogCard">
+
+    return <div className="container-Halil-BlogCard">
+    <div className="Halil-BlogCard">
         <img src={img} alt="" className="imgCard" />
         <p className="BlogCard-p2">{title}</p>
         <p className="BlogCard-p3">{text}</p>
@@ -11,5 +13,7 @@ function BlogCard({ img, title, text }) {
             </div>
         </div>
     </div>
+    </div>
+
 }
 export default BlogCard

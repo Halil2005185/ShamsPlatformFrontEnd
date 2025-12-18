@@ -49,6 +49,12 @@
   align-items: center;
 }
 /* BlogCard page */
+.container-Halil-BlogCard{
+  backdrop-filter: blur(900px);
+  border: 1px solid #313648;
+  border-radius: 15px;
+  padding: 15px;
+}
 .Halil-BlogCard {
   max-width: 350px;
   max-height: 400px;
@@ -62,7 +68,6 @@
   width: 100%;
   height: 225px;
   border-radius: 15px;
-  border: 2px solid gray;
   object-fit: cover;
 }
 

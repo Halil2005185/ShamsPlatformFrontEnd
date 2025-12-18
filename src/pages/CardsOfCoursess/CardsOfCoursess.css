@@ -1,10 +1,8 @@
 body {
   overflow-x: hidden;
 }
-
 /* الحاوية العامة */
 .timeline-container {
-  /* display: flex; */
   width: 90%;
   flex-wrap: wrap;
   gap: 40px;
@@ -13,23 +11,13 @@ body {
 .cards-images {
   max-width: 44%;
 }
-/* صورة يسار الكروت */
-.side-image {
-  width: 35%;
-  position: absolute;
-  top: -140px;
-  left: 12%;
-  transform: translateX(-50px);
-}
-.rightCol,
-.leftCol {
+.rightCol {
+  display: flex;
   flex-direction: column;
-  min-height: fit-content;
-  gap: 15px;
-  width: 45%;
+  gap: 30px;
+  width: 100%;
   position: relative;
 }
-
 /* الخط الأزرق */
 .timeline {
   width: 1px;
@@ -40,25 +28,6 @@ body {
   bottom: 0;
   right: -32px;
 }
-
-/* الدوائر على الخط */
-/* .timeline::before,
-.timeline::after {
-  content: '';
-  width: 16px;
-  height: 16px;
-  background: #1dcffc;
-  border-radius: 50%;
-  position: absolute;
-  left: -8px;
-}
-.timeline::before {
-  top: 0;
-} 
-.timeline::after {
-  bottom: 0;
-}*/
-
 .timeline::after {
   content: '';
   width: 16px;
@@ -74,17 +43,11 @@ body {
 
 /* تنسيق الكروت */
 .course-content .cards-column {
-  /* display: flex; */
-  /* flex-direction: column; */
   align-items: flex-start;
   gap: 25px;
   width: 100%;
-  /* border: 1px solid red; */
-  /* margin-right: 80px; */
-  /* border: none !important; */
 }
 
-/*الباك راوند مكان الفيديو*/
 .card-img {
   width: 80px;
   height: 60px;
@@ -157,14 +120,12 @@ body {
 .video-informations .compelted {
   max-width: 100%;
   min-width: 25%;
-  gap: 10px;
   display: flex;
   flex-direction: row;
-  /* border: 1px solid red; cards-column*/
 }
 .compelted .video-timeline {
-  width: 90%;
-  height: 6px;
+  width: 65%;
+  height: 5px;
   border-radius: 30px;
   background-color: #9aa0a71f;
   overflow: hidden;
@@ -181,6 +142,25 @@ body {
   display: inline;
 }
 
+.card-marker {
+  position: absolute;
+  top: 40px;
+  left: 10%;
+  font-size: 14px;
+}
+
+.icon-down{
+  position:absolute ;
+  top: 1px;
+  left: -90px;
+  font-size: 24px;
+  color: #1dcffc;
+  transform: translateY(0px);
+  transition: transform 150ms ease;
+}
+.icon-down:hover{
+  transform: translateY(7px);
+}
 /* الحاوية */
 .video-container {
   width: 100%;
@@ -189,9 +169,10 @@ body {
 }
 /* لما الكرت ينفتح */
 .video-container.open {
-  max-height: 1000px;
   opacity: 1;
+  max-height: 1000px;  
 }
+
 /* الفيديو نفسه */
 .video-container video {
   width: 100%;
@@ -215,47 +196,49 @@ body {
   .cards-images {
     max-width: 100%;
   }
-
   .cards-column {
     flex-direction: column;
     gap: 15px;
   }
-
   .rightCol,
   .leftCol {
     width: 100%;
   }
-
   .card-img {
     width: 80px;
     height: 50px;
   }
-
   .card-text h3 {
     font-size: 16px;
   }
-
   .card-text p {
     font-size: 13px;
   }
-
   .card-text span {
     font-size: 11px;
   }
-
   .compelted {
     width: 100%;
     flex-direction: column;
     gap: 5px;
   }
 
-  .video-informations {
+.video-informations {
     flex-direction: column;
     gap: 10px;
     width: 80%;
-  }
-
-  .video-container video {
+}
+.card-marker {
+  position: absolute;
+  top: 79%;
+  left: 31%;
+  font-size: 13px;
+}
+.icon-down{
+  left: -70px;
+  top: -30%;
+}
+.video-container video {
     width: 100%;
     height: 40vh;
     border-radius: 10px;
@@ -264,72 +247,58 @@ body {
 
 /* Medium Screens */
 @media (max-width: 768px) {
-  .cards-images {
-    max-width: 100%;
-  }
-
-  .cards-column {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .rightCol,
-  .leftCol {
-    width: 100%;
-  }
-
-  .timeline {
-    display: none;
-  }
-
-  .video-card::before {
-    display: none;
-  }
+.cards-images {
+  max-width: 100%;
 }
+
+.cards-column {
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rightCol {
+  width: 100%;
+}
+
+.timeline {
+  display: none;
+}
+.video-card::before {
+  display: none;
+}}
 
 /* Large Screens */
 @media (max-width: 992px) {
-  .cards-images {
-    max-width: 70%;
-  }
-
-  .cards-column {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .rightCol,
-  .leftCol {
-    width: 100%;
-  }
-
-  .timeline {
-    display: none;
-  }
-
-  .video-card::before {
-    display: none;
-  }
+.cards-images {
+  max-width: 70%;
 }
+
+.cards-column {
+  flex-direction: column;
+  gap: 20px;
+}
+.rightCol {
+  width: 100%;
+}
+.timeline {
+  display: none;
+}
+
+.video-card::before {
+  display: none;
+}}
 
 /* Extra Large Screens */
 @media (min-width: 1200px) {
-  .cards-column {
-    flex-direction: row;
-
-    gap: 25px;
-  }
-
-  .rightCol,
-  .leftCol {
-    width: 45%;
-  }
-
-  .timeline {
-    display: block;
-  }
-
-  .video-card::before {
-    display: block;
-  }
+.cards-column {
+  flex-direction: row;
+  gap: 25px;
 }
+
+.timeline {
+  display: block;
+}
+
+.video-card::before {
+  display: block;
+}}
