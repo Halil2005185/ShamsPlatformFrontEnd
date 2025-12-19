@@ -2,7 +2,6 @@ import { useState } from "react";
 import "swiper/css/free-mode";
 import "swiper/css/pagination";
 import { Link } from "react-router-dom";
-import img from "../../../public/handsome-guy.jpg";
 import GroupMembers from "../../components/Team/GroupMemberCard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -18,52 +17,52 @@ function Team() {
     const TotalPersonRate = [
         {
             id: 1,
-            img,
-            title: "Client",
+           img:"./Man-team.png",
+            title: "عميل",
             name: "Halil",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 2,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Arwa",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 3,
-            img,
-            title: "Client",
+            img:"./Man-team.png",
+            title: "عميل",
             name: "Sami",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 4,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Lujain",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 5,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Sheyma",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 6,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Maha",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
 
         {id: 7,
-            img,
-            title: "Client",
+            img:"./Man-team.png",
+            title: "عميل",
             name: "Abdulrahman",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
     ];
     const [Project, SetProject] = useState(80);
@@ -248,8 +247,8 @@ function Team() {
                             <SwiperSlide key={person.id}>
                                 <PersonRate
                                     img={person.img}
-                                    name={person.name}
                                     text={person.text}
+                                    name={person.name}
                                     title={person.title}
                                 />
                             </SwiperSlide>
