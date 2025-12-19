@@ -144,7 +144,8 @@
 }
 .Halil .Statistics .statis .sta-p {
   color: var(--color-text-muted);
-  font-weight: bold;
+
+  margin-top: 20px;
 }
 
 /* Mobile screen */
@@ -277,25 +278,24 @@
 .stars {
   display: flex;
   gap: 2px;
-  margin-bottom: 4px;
+  margin-bottom: 20px;
 }
 
 .person-name {
   font-weight: bold;
   font-size: 1.1rem;
-  margin-bottom: 0px;
-}
+  margin-bottom: 20px;
 
+}
 .person-text {
   color: var(--color-text-light);
   font-size: 0.9rem;
-  margin-bottom: 0px;
 }
 
 .person-title {
   color: var(--color-text-muted);
   font-size: 0.8rem;
-  margin: 0;
+
 }
 
 .swipe-hint {
