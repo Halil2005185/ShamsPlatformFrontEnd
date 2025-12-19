@@ -4,12 +4,12 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  margin-top: 60px;
 }
 
 .cnt .up-part {
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 
 .cnt .up-part .up-part-p1 {

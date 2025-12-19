@@ -386,8 +386,11 @@
   border-radius: 10px;
   margin-top: 10px;
   background-color: rgba(108, 86, 112, 0.129);
-  border: 2px solid #9aa0a75f;
+  border: 1px solid #9aa0a75f;
   color: white;
+  resize: none;
+  outline: none;
+    font-family: var(--font-primary);
 }
 
 .checkbox-group {
