@@ -223,7 +223,7 @@ let course = courses[id]
   return (
     <>
       <div className="course-details container flex">
-        <div className="right-col">
+        <div className="right-col flex">
           <div className="left-side-header">
             <div className="courseDetails-title">
               <h1>{course.title}</h1>

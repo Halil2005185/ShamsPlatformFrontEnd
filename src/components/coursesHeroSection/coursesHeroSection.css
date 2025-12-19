@@ -1,23 +1,26 @@
-
 .coursesHero {
   margin-bottom: 30px;
   margin-top: 50px;
 }
 
 /* محتوى القسم */
-.courses-image-content {
+.coursesHero .courses-image-content {
   display: flex;
   justify-content: center;
 }
 
 /* النصوص */
-.courses-hero-content {
+.coursesHero .courses-hero-content {
   margin-top: 50px;
   margin-right: 100px;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 5px;
 }
 
 /* العنوان ( الدورات ) */
-.courses-hero-content .courses-hero-title {
+.coursesHero .courses-hero-content .courses-hero-title {
   margin-bottom: 0 !important;
   font-weight: 600;
   background: linear-gradient(90deg, #ac01ff, #1dcffc);
@@ -28,18 +31,19 @@
 }
 
 /* الدسكربشن تحت العنوان */
-.courses-hero-content .courses-hero-description {
+.coursesHero .courses-hero-content .courses-hero-description {
   max-width: 500px;
   line-height: 1.8;
   font-size: 20px;
 }
 
 /* الزر */
-.courses-hero-content .courses-hero-btn {
+.coursesHero .courses-hero-content .page-title-hero-btn {
   padding: 10px;
   border-radius: 10px;
   border: none;
-  min-width: 20%;
+  min-width: fit-content;
+  max-width: fit-content;
   color: white;
   font-weight: bold;
   font-family: var(--font-primary);
@@ -53,7 +57,7 @@
 }
 
 /* عند تمرير الماوس على الزر */
-.courses-hero-content .courses-hero-btn:hover {
+.coursesHero .courses-hero-content .page-title-hero-btn:hover {
   background: linear-gradient(
     45deg,
     var(--color-primary-blue) 35%,
@@ -62,21 +66,21 @@
 }
 
 /* الصورة */
-.courses-hero-image {
+.coursesHero .courses-hero-image {
   width: 100%;
   max-width: 35%;
   height: auto;
   margin: 0 auto;
 }
 
-.courses-hero-image img {
+.coursesHero .courses-hero-image img {
   width: 100%;
   height: auto;
   object-fit: cover;
 }
 
 /* الخط */
-.courses-hero-line {
+.coursesHero .courses-hero-line {
   width: 100%;
   height: 1.5px;
   background: rgba(255, 255, 255, 0.18);
@@ -84,18 +88,18 @@
 }
 
 /* المحتوى يلي تحت الخط */
-.courses-hero-subtext {
+.coursesHero .courses-hero-subtext {
   font-size: 17px;
   color: #e6e6e6;
   opacity: 0.9;
 }
 
-.courses-image-content {
+.coursesHero .courses-image-content {
   flex-direction: column;
   text-align: center !important;
 }
 
-.courses-hero-content {
+.coursesHero .courses-hero-content {
   width: 100%;
   text-align: center !important;
   display: flex;
@@ -104,18 +108,17 @@
   margin-right: 0 !important;
 }
 
-.courses-hero-content .courses-hero-btn {
+.coursesHero .courses-hero-content .page-title-hero-btn {
   margin-top: 20px;
 }
 
-.courses-hero-line {
+.coursesHero .courses-hero-line {
   width: 80%;
 }
 
-.courses-hero-image {
+.coursesHero .courses-hero-image {
   margin: 0 auto;
   max-width: 100%;
-  
 }
 
 /* ريسبونسف */
@@ -123,26 +126,26 @@
 /*موبايل*/
 
 @media (min-width: 576px) {
-  .courses-hero-image {
+  .coursesHero .courses-hero-image {
     max-width: 70%;
   }
 }
 
 /* (تابلت) */
 @media (min-width: 768px) {
-  .courses-hero-image {
+  .coursesHero .courses-hero-image {
     max-width: 50%;
   }
 }
 
 /*لابتوب*/
 @media (min-width: 992px) {
-  .courses-image-content {
+  .coursesHero .courses-image-content {
     flex-direction: row;
     text-align: initial !important;
   }
 
-  .courses-hero-content {
+  .coursesHero .courses-hero-content {
     width: auto;
     display: block;
     text-align: initial !important;
@@ -150,22 +153,22 @@
     margin-right: 100px !important;
   }
 
-  .courses-hero-line {
+  .coursesHero .courses-hero-line {
     width: 100%;
   }
 
-  .courses-hero-image {
+  .coursesHero .courses-hero-image {
     max-width: 35%;
   }
 }
 
 /* شاشة كبيرة */
 @media (min-width: 1200px) {
-  .courses-hero-content .courses-hero-title {
+  .coursesHero .courses-hero-content .courses-hero-title {
     font-size: 42px;
   }
 
-  .courses-hero-content .courses-hero-description {
+  .coursesHero .courses-hero-content .courses-hero-description {
     font-size: 20px;
   }
 }
