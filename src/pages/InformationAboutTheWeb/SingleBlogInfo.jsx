@@ -99,17 +99,21 @@ function SingleBlogInfo() {
             </div>
           </div>
           */}
-          <div className="Halil-InformationDiv">
+          <div className="Halil-InformationDiv container flex">
 
-       <div className="Left-div">
+       <div className="Left-div flex">
             <div>
               {" "}
               {CardPage.map((card) =>
                 card.id == id ? (
                   <div className="Main-Left">
-                    <p className="Left-p1">{card.title}</p>
-                    <p className="Left-p2">{card.text}</p>
-                    <div className="Left-img-wrapper">
+                    <div className="article-opening">
+                      <p className="Left-p1">{card.title}</p>
+                      <p className="Left-p2">{card.text}</p>
+                    </div>
+
+                    <div className="articleFirstPart flex">
+                      <div className="Left-img-wrapper">
                       <img
                       className="Left-img"
                       src={card.img}
@@ -117,9 +121,12 @@ function SingleBlogInfo() {
                       alt=""
                     />
                     </div>
-                   
-                    <p className="Left-p3">{card.text2}</p>
-                    <p className="Left-p4">{card.text3}</p>
+
+                      <div className="partContent">
+                        <p className="Left-p3">{card.text2}</p>
+                        <p className="Left-p4">{card.text3}</p>
+                      </div>
+                    </div>
                   </div>
                 ) : (
                   ""
@@ -127,47 +134,50 @@ function SingleBlogInfo() {
               )}
             </div>
             <div>
-              <div className="Left-plan-div">
-                <img src={Planet} className="planet-img" alt="img" />
-                <div className="Left-plan-div-1">
-                  <p className="Left-plan-p-1">
-                    نوفّر لك أدوات تدعم تعلّمك وتطوّرك{" "}
-                  </p>
-                  <div className="Left-plan-div-2">
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>موارد تعليمية متنوعة</p>
-                    </div>
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>دعم لكل التخصصات</p>
-                    </div>
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>تنظيم سهل للمحتوى</p>
-                    </div>
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>خصوصية وأمان كامل</p>
-                    </div>
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>تفاعل فعلي مع المحتوى</p>
-                    </div>
-                    <div className="Left-plan-div-3">
-                      <FaCheck className="icon" />
-                      <p>راحة في التصفح والاستخدام</p>
+              <div className="Left-plan-div flex">
+                <img src={Planet} className="plan-img" alt="img" />
+                <div className="left-plan-div-content">
+                  <div className="Left-plan-div-1">
+                    <p className="Left-plan-p-1">
+                      نوفّر لك أدوات تدعم تعلّمك وتطوّرك{" "}
+                    </p>
+                    <div className="Left-plan-div-2">
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>موارد تعليمية متنوعة</p>
+                      </div>
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>دعم لكل التخصصات</p>
+                      </div>
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>تنظيم سهل للمحتوى</p>
+                      </div>
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>خصوصية وأمان كامل</p>
+                      </div>
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>تفاعل فعلي مع المحتوى</p>
+                      </div>
+                      <div className="Left-plan-div-3">
+                        <FaCheck className="icon" />
+                        <p>راحة في التصفح والاستخدام</p>
+                      </div>
                     </div>
                   </div>
+                   <p className="Left-down-p-1">
+                    منصة شمس توفّر تجربة تعليمية واضحة ومريحة، بمحتوى وأدوات ودروس عملية تساعدك تطوّر مهاراتك بثقة وسهولة وتدعم تقدّمك خطوة بخطوة.
+                   {/* منصة شمس مصممة لتمنحك تجربة تعليمية مريحة وواضحة. نحرص على
+                    تقديم أدوات، مقالات، ودروس تساعدك تتقدّم بثقة وتكتسب مهارات
+                    حقيقية. نطوّر خدماتنا باستمرار لنوفر لك بيئة تعليمية تلائم
+                    احتياجاتك وتسهّل عليك الوصول للمعلومة الصحيحة. */}
+                  </p>
                 </div>
               </div>
               <div className="Left-down-div1">
-                <p className="Left-down-p-1">
-                  منصة شمس مصممة لتمنحك تجربة تعليمية مريحة وواضحة. نحرص على
-                  تقديم أدوات، مقالات، ودروس تساعدك تتقدّم بثقة وتكتسب مهارات
-                  حقيقية. نطوّر خدماتنا باستمرار لنوفر لك بيئة تعليمية تلائم
-                  احتياجاتك وتسهّل عليك الوصول للمعلومة الصحيحة.
-                </p>
                 <div className="Left-down-div2">
                   <p className="Left-down-p-2">
                     وسوم المقال : <span className="Left-down-span">مشروع </span>
@@ -195,7 +205,7 @@ function SingleBlogInfo() {
                 </div>
               </div>
             </div>
-            <div className="Left-Connect">
+            {/* <div className="Left-Connect">
               <p className="Left-Connect-p1">اترك تعليقك</p>
               <p className="Left-Connect-p2">
                 **بريدك الإلكتروني لن يتم نشره. الحقول المطلوبة مميزة بعلامة **
@@ -242,7 +252,47 @@ function SingleBlogInfo() {
                   <p className="CheckBox-Link-p">انشر التعليق</p>
                 </button>
               </div>
-            </div>
+            </div> */}
+
+            <section className="comment-section flex">
+                <div className="comment-header">
+                    <h3>اترك تعليقك</h3>
+                    <p>بريدك الإلكتروني لن يتم نشره. الحقول المطلوبة مميزة بعلامة *</p>
+                </div>
+
+                <form className="comment-form flex">
+                    <div className="form-group flex full-width">
+                        <label htmlFor="comment">التعليق *</label>
+                        <textarea id="comment" name="comment" rows="7"></textarea>
+                    </div>
+
+                    <div className="form-row flex">
+                        <div className="form-group name-group flex">
+                            <label htmlFor="name">الاسم *</label>
+                            <input type="text" id="name" />
+                        </div>
+                        <div className="form-group email-group flex">
+                            <label htmlFor="email">البريد الإلكتروني *</label>
+                            <input type="email" id="email" />
+                        </div>
+                    </div>
+
+                    <div className="form-group flex">
+                         <label htmlFor="website">الموقع الإلكتروني</label>
+                         <input type="url" id="website" />
+                    </div>
+
+                    <div className="checkbox-group flex">
+                        <input type="checkbox" id="save-info" />
+                        <label htmlFor="save-info">
+                            احفظ اسمي وبريدي الإلكتروني وموقعي في هذا المتصفح لاستخدامهم عند التعليق مرة أخرى.
+                        </label>
+                    </div>
+
+                    <button type="submit" className="btn-submit">انشر التعليق</button>
+                </form>
+            </section>
+
           </div>
           </div>
       <JoinUs />
