@@ -3,7 +3,6 @@ import "swiper/css/free-mode";
 import "swiper/css/pagination";
 import { Link } from "react-router-dom";
 import img from "../../../public/handsome-guy.jpg";
-import GirlImg from "../../../public/teamGirlProfile-removebg-preview.png";
 import GroupMembers from "../../components/Team/GroupMemberCard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -12,11 +11,7 @@ import PersonRate from "../../components/Team/PersonRate";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 
 import { FreeMode, Pagination } from "swiper/modules";
-import { FaRegEnvelope, FaMobileAlt } from "react-icons/fa";
-import { FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
-
-
 
 function Team() {
 
@@ -26,42 +21,49 @@ function Team() {
             img,
             title: "Client",
             name: "Halil",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
         {
             id: 2,
             img,
             title: "Client",
             name: "Arwa",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
         {
             id: 3,
             img,
             title: "Client",
             name: "Sami",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
         {
             id: 4,
             img,
             title: "Client",
             name: "Lujain",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
         {
             id: 5,
             img,
             title: "Client",
             name: "Sheyma",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
         {
             id: 6,
             img,
             title: "Client",
-            name: "maha",
-            text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
+            name: "Maha",
+            text: "Lorem ipsum dolor sit amet, consectetur",
+        },
+
+        {id: 7,
+            img,
+            title: "Client",
+            name: "Abdulrahman",
+            text: "Lorem ipsum dolor sit amet, consectetur",
         },
     ];
     const [Project, SetProject] = useState(80);
@@ -128,7 +130,7 @@ function Team() {
     return (
         <div className="Halil">
             <div className="All-p">
-                <p className="our-team-p">فريقنا</p>
+                <h1 className="our-team-p">فريقنا</h1>
                 <div className="div-p">
                     <p className="our-team-p1">التقِ مع فريق الخبراء أعضاء مشروعنا</p>
                 </div>
@@ -256,7 +258,7 @@ function Team() {
                 </div>
             </div>
             <div className="swipe-hint">→ اسحب ←</div>
-            <JoinUs></JoinUs>
+            <JoinUs/>
         </div>
     );
 }

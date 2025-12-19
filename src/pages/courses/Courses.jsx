@@ -19,7 +19,7 @@ export default function Courses() {
     <main className="coursesPage">
       {/*page main title */}
       <CoursesHeroSection
-        image="./heroForCourses.png"
+        image="./heroForCourses2.png"
         title="الدورات"
         description="نوفر لك دورات تعليمية متكاملة تساعدك على تطوير مهاراتك بوضوح وسلاسة، مع محتوى يناسب جميع المستويات."
         buttonText="اكتشف برامجنا التعليمية"
@@ -34,8 +34,9 @@ export default function Courses() {
       />
 
       {/*cards component */}
+      <div className="arwacourses">
       <AllCourseCards />
-      
+      </div>
       {/*JoinUs component */}
       <JoinUs />
     </main>
