@@ -17,7 +17,7 @@ export default function CardsOfCoursess() {
   //  بيانات الدورات
   const CoursesLessons = {
     1: {
-      image:"/12.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم JavaScript",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم JavaScript",
       lessons: [
@@ -33,7 +33,7 @@ export default function CardsOfCoursess() {
     },
 
     2: {
-      image:"/11.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم CSS",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم CSS",
       lessons: [
@@ -49,7 +49,7 @@ export default function CardsOfCoursess() {
     },
 
     3: {
-      image:"/11.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم HTML",
       description:"هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم HTML",
       lessons: [
