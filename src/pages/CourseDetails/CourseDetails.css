@@ -5,8 +5,14 @@
   min-height: 120vh;
   margin-top: 30px;
 }
+.course-details .right-col > div {
+  /* border: 1px solid red; */
+  /* width: 100%; */
+}
 
-/*left-col*/
+/* .course-details .right-col > div > div > div {
+  border: 1px solid red;
+} */
 
 .courseDetails-title h1 {
   background: linear-gradient(45deg, #ac01ff, #1dcffc);
@@ -17,6 +23,8 @@
 .course-details .right-col {
   flex: 1;
   order: 1;
+  flex-direction: column;
+  /* gap: 50px; */
 }
 
 .right-col .courseDetails-description {
@@ -63,7 +71,7 @@
 .course-details .left-col {
   width: fit-content;
   height: fit-content;
- top: 60px;
+  top: 60px;
   right: 70px;
   box-sizing: border-box;
   padding: 0 50px 20px;
