@@ -9,7 +9,8 @@ body {
   margin: 5% auto 0;
 }
 .cards-images {
-  max-width: 51%;
+  min-width: 50%;
+  margin-top: -100px !important;
 }
 .rightCol {
   display: flex;
@@ -293,7 +294,7 @@ body {
   }
 }
 
-/* Large Screens */
+/* Large Screens cards-images*/
 @media (max-width: 992px) {
   .cards-images {
     max-width: 70%;
