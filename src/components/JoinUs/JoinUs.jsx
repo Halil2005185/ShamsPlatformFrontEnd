@@ -1,13 +1,12 @@
 import "./JoinUs.css"
-import threeDCardImg from "../../../public/3dCard-removebg-preview.png"
+import leftCorner from "../../../public/leftCorner.png"
+import rightCorner from "../../../public/rightCorner.png"
 import { Link } from "react-router-dom"
 export default function JoinUs(){
     return (
         <>
-            <section className="joinUsCard container flex">
-              <div className="joinUsSectionImg">
-                <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeFirstImg"/>
-              </div>
+            <section className="contactCard joinUsCard container flex">
+              
                 <div className="joinUsContent flex">
                   <div className="JoinUsSmallTitle">
                       <span>انضم إلينا</span>
@@ -27,8 +26,15 @@ export default function JoinUs(){
                       <Link to="/LongIn" className="joinNow flex">اشترك الآن</Link>
                   </div>
                 </div>
-                <div className="joinUsSectionImg">
-                  <img src={threeDCardImg} alt="threeDDesignImg"  className="subsucribeLastImg" />
+                
+
+                <div className="cardImgs flex">
+                  <div className="joinUsSectionImg rightCorner flex">
+                    <img src={rightCorner} alt="threeDDesignImg"  className="JoinUsFirstImg"/>
+                  </div>
+                  <div className="joinUsSectionImg leftCorner flex">
+                    <img src={leftCorner} alt="threeDDesignImg"  className="JoinUsLastImg" />
+                  </div>
                 </div>
             </section>
         </>
