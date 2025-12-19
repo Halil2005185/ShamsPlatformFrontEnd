@@ -4,13 +4,14 @@ import "./CardsOfCoursess.css";
 import { useParams } from "react-router-dom";
 import { FaPlus } from "react-icons/fa";
 import {FaAngleDown} from "react-icons/fa";
+import {FaAngleUp} from "react-icons/fa";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 // import sep1 from "../../../public/sep1.webp"
 
 export default function CardsOfCoursess() {
   const { id } = useParams();
 
-  //for playing video
+  //for playing video  icon-down
  const [activeCard, setActiveCard] = useState(0);
 
   //  بيانات الدورات
@@ -97,10 +98,9 @@ return (
               onClick={() => setActiveCard(activeCard === index ? null : index)}
             >
             
-              <div className="card-marker">
-              <FaAngleDown className="icon-down"/>
-                <span className="card-progress">{progresses[index]}%</span>
-              </div>
+              {/* <div className="card-marker">
+              {activeCard === index ? <FaAngleDown className="icon-down"/> : <FaAngleUp className="icon-down"/>}
+              </div> */}
 
               <div className="video-informations flex">
                 <div className="text flex">
@@ -115,14 +115,22 @@ return (
                   </div>
                 </div>
 
-                <div className="compelted flex">
+                <div className="progress-container flex">
+                  <div className="compelted flex">
                   <div className="video-timeline">
                     <div
                       className="video-timeline-progress"
                       style={{ width: `${progresses[index]}%` }}
                     ></div>
                   </div>
+                  <span className="card-progress">{progresses[index]}%</span>
                 </div>
+
+                <div className="card-marker flex">
+                  {activeCard === index ? <FaAngleDown className="icon-down"/> : <FaAngleUp className="icon-down"/>}
+                </div>
+                </div>
+
               </div>
 
               {activeCard === index && (
