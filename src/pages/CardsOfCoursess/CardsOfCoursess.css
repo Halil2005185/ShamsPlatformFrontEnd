@@ -20,7 +20,7 @@ body {
 }
 /* الخط الأزرق */
 .timeline {
-  width: 1px;
+  width: 0.5px;
   background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
@@ -254,13 +254,13 @@ body {
   .card-marker {
     min-width: fit-content;
     position: absolute;
-    font-size: 13px;
-  }
+    }
 
   .icon-down {
-    left: -30px;
+    left: -20px;
     top: 20px;
     position: absolute;
+    font-size: 20px;
   }
 
   .video-container video {
