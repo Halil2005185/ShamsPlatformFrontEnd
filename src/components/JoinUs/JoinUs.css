@@ -10,6 +10,7 @@
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
   overflow: hidden;
+  max-width: 90%;
 }
 /* cardImgs */
 
