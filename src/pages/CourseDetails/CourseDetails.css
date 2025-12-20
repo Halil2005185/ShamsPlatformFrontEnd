@@ -5,7 +5,7 @@
   gap: 40px;
   min-height: 120vh;
 }
-
+/* listItems */
 .courseDetails-title h1 {
   background: linear-gradient(45deg, #ac01ff, #1dcffc);
   -webkit-background-clip: text;
@@ -126,6 +126,8 @@
   margin-top: 20px;
   flex-direction: column;
   gap: 10px;
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
 .course-details .listItems p {
