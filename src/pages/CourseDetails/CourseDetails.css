@@ -2,16 +2,9 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 40px;
   min-height: 120vh;
 }
-.course-details .right-col > div {
-  /* border: 1px solid red; */
-  /* width: 100%; */
-}
-
-/* .course-details .right-col > div > div > div {
-  border: 1px solid red;
-} */
 
 .courseDetails-title h1 {
   background: linear-gradient(45deg, #ac01ff, #1dcffc);
@@ -23,7 +16,11 @@
   flex: 1;
   order: 1;
   flex-direction: column;
-  /* gap: 50px; */
+  gap: 50px;
+}
+
+.right-col > div {
+  min-width: 100%;
 }
 
 .right-col .courseDetails-description {
@@ -68,8 +65,8 @@
 }
 
 .course-details .left-col {
-  width: fit-content;
-  height: fit-content;
+  min-width: fit-content;
+  min-height: fit-content;
   top: 60px;
   right: 70px;
   box-sizing: border-box;
@@ -90,13 +87,15 @@
   max-width: 100%;
   max-height: 100%;
 }
+
 .left-col .courseDetails-price {
-  font-size: 3rem;
+  font-size: 2.5rem;
   font-weight: bold;
   line-height: 10px;
   height: 70px;
   color: var(--color-text-light);
 }
+
 .left-col .get-course span {
   color: var(--e-global-color-text);
 }
@@ -105,9 +104,6 @@
   gap: 10px;
   max-width: 50%;
   padding-top: 20px;
-}
-
-.enroll-now {
 }
 
 .enroll-now button {
@@ -126,6 +122,12 @@
   background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
 }
 
+.listItems {
+  margin-top: 20px;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .course-details .listItems p {
   justify-content: flex-start;
   align-items: center;
@@ -134,17 +136,28 @@
 }
 
 .use-coupon {
-  height: 120px;
+  min-height: 120px !important;
+  width: 100%;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
 }
+
 .use-coupon .coupon-input {
   gap: 10px;
   height: 35px;
   padding: 2px;
   width: 100%;
+  flex-direction: column;
 }
+
+.use-coupon .coupon-input * {
+  min-width: 100%;
+  padding: 10px;
+}
+
 .use-coupon .coupon-input button {
   width: 30%;
   height: inherit;
@@ -153,6 +166,7 @@
   border: none;
   background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
 }
+
 .use-coupon .coupon-input input {
   flex: 1;
   height: 37px;
@@ -171,8 +185,28 @@
     align-items: center;
     justify-content: center;
   }
+
   .course-details .left-col {
     width: 90%;
+  }
+
+  .listItems {
+    justify-content: flex-start !important;
+    max-width: fit-content;
+  }
+
+  .coupon-input {
+    flex-direction: row !important;
+  }
+
+  .coupon-input button {
+    min-width: 20% !important;
+    max-width: 30% !important;
+  }
+
+  .coupon-input input {
+    flex: 1;
+    min-width: 20% !important;
   }
 }
 
@@ -190,5 +224,15 @@
 
   .course-details .right-col {
     order: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .courseDetails-title h1 {
+    background: linear-gradient(45deg, #ac01ff, #1dcffc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: -50px 0 20px;
+    font-size: 3rem;
   }
 }
