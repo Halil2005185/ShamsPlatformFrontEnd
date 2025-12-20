@@ -6,6 +6,7 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import JoinUs from "../../components/JoinUs/JoinUs";
+import Card from "../../components/Card/card.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
 
@@ -25,36 +26,35 @@ import { Link } from "react-router-dom";
 import { FaAngleLeft } from "react-icons/fa";
 
 
-function PricingCard({ title, price, features }) {
-  // Split price and period for styling
-  const [amount, period] = price.split("/");
+// function PricingCard({ title, price, features }) {
+//   // Split price and period for styling
+//   const [amount, period] = price.split("/");
 
+//   return (
+//     <div className="pricingCard flex">
+//       <h3 className="pricingtitle">{title}</h3>
 
-  return (
-    <div className="pricingCard flex">
-      <h3 className="pricingtitle">{title}</h3>
+//       <p className="pricingPrice">
+//         <span className="priceAmount">{amount}</span>
+//         <span className="pricePeriod">/{period}</span>
+//       </p>
 
-      <p className="pricingPrice">
-        <span className="priceAmount">{amount}</span>
-        <span className="pricePeriod">/{period}</span>
-      </p>
+//       <hr />
+//       <ul className="flex">
+//         {features.map((item, index) => (
+//           <li key={index} className="flex">
+//             <FaAngleLeft className="angleIcon" />
+//             {item}
+//           </li>
+//         ))}
+//       </ul>
 
-      <hr />
-      <ul className="flex">
-        {features.map((item, index) => (
-          <li key={index} className="flex">
-            <FaAngleLeft className="angleIcon" />
-            {item}
-          </li>
-        ))}
-      </ul>
-
-      <Link to="/courses">
-        <button className="pricingBtn">اشتري الآن</button>
-      </Link>
-    </div>
-  );
-}
+//       <Link to="/courses">
+//         <button className="pricingBtn">اشتري الآن</button>
+//       </Link>
+//     </div>
+//   );
+// }
 
 function About() {
   const whatWeDoCards = [
@@ -248,60 +248,32 @@ function About() {
       <PartnerCompanies />
       <MeethodsCries />
 
-      <section className="pricingSection">
-        <div className="sectionHeader container flex">
-
-          <div className="headerText flex">
-            <div className="smallTitle"><span>عرض خاص</span></div>
-            <div className="sectionMainTitle">
-              <h2>أسعارنا وخططنا</h2>
-            </div>
-          </div>
-          
-          <Link to="/courses" className="loadMoreBtn">
-            <button>تحميل المزيد</button>
-          </Link>
-        </div>
-        <div className="priceCards container flex">
-          <PricingCard
-            btnClass="odd"
-            title="اشتراك الدورات التعليمية"
-            price="$29.99/شهريًا"
-            features={[
-              "أسئلة تدريبية أساسية",
-              "ملخصات رسومية للمحتوى",
-              "الوصول مدى الحياة",
-              "فيديوهات تعليمية مشروحة",
-              "دعم عبر الإنترنت 24/7"
-            ]}
-          />
-
-          <PricingCard
-            btnClass="even"
-            title="باقة تطوير المهارات"
-            price="$59.99/شهريًا"
-            features={[
-              "أسئلة تدريبية متقدمة",
-              "مشاريع عملية قصيرة",
-              "الوصول مدى الحياة",
-              "مكتبة موارد إضافية (مقالات/ملفات)",
-              "دعم عبر الإنترنت 24/7"
-            ]}
-          />
-          <PricingCard
-            btnClass="odd"
-            title="خطة التعليم الاحترافية"
-            price="$79.99/شهريًا"
-            features={[
-              "كل ميزات الباقات السابقة",
-              "جلسات تعليمية مباشرة",
-              "شهادات بعد الانتهاء",
-              "وصول غير محدود لجميع المحتويات",
-              "مجتمع تفاعلي للجميع "
-            ]}
-          />
-        </div>
-      </section>
+      <div className="cards container">
+      <Card
+          imageSrc="/courses-image3.jpg"
+          price="49.00"
+          rating="4"
+          title="HTML"
+          description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
+          link="/courses/html"
+        />
+        <Card
+          imageSrc="/courses-image2.jpg"
+          price="59.00"
+          rating="4"
+          title="CSS"
+          description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
+          link="/courses/css"
+        />
+        <Card
+          imageSrc="/courses-image1.jpg"
+          price="69.00"
+          rating="5"
+          title="JavaScript"
+          description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
+          link="/courses/javascript"
+        />
+      </div>
 
       <ShareOpinionCard />
 
