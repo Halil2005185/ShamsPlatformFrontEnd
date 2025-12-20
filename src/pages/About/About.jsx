@@ -6,6 +6,7 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import JoinUs from "../../components/JoinUs/JoinUs";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Card from "../../components/Card/card.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
@@ -155,7 +156,7 @@ function About() {
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
         buttonText="تعرّف علينا أكثر"
         subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
-        // imageClass="about-image-style"
+        imageClass="about-image-style"
       />
 
       <section className="container learnAndCreateSection flex">
@@ -248,6 +249,13 @@ function About() {
       <PartnerCompanies />
       <MeethodsCries />
 
+      <div className="coursesSectionTitle">
+        <SectionTitle
+          subTitle="ميزات الدورات"
+          mainTitle="أفضل الدورات المتاحة لك"
+          description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+        />
+      </div>
       <div className="cards container">
       <Card
           imageSrc="/courses-image3.jpg"

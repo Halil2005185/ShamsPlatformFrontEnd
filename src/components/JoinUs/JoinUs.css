@@ -1,21 +1,17 @@
 .contactCard {
   min-height: fit-content;
-  height: auto;
   position: relative !important;
   box-sizing: border-box;
-  /* padding: 50px 10px !important; */
   text-align: center;
   border-radius: 52px;
   background-color: var(--color-bg-dark);
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
-  overflow: hidden;
   max-width: 90%;
 }
-/* cardImgs */
 
 .joinUsCard {
-  padding: 50px !important;
+  padding: 20px 10px !important;
 }
 
 .contactCard > div:first-child,
@@ -24,7 +20,9 @@
   height: 30vh !important;
   margin-top: 0 !important;
 }
-/*cardContent*/
+.joinUsContent {
+  min-height: fit-content;
+}
 .contactCard * {
   justify-content: center;
   align-items: center;
@@ -68,12 +66,15 @@
   min-width: 85%;
   max-width: 90%;
   gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
 }
 
 .contactCard .joinUsEmailContainer * {
   height: inherit;
   border-radius: 15px;
   border: none;
+  min-width: 95%;
 }
 
 .contactCard .joinUsEmailContainer input {
@@ -84,6 +85,7 @@
   background-color: transparent;
   box-shadow: var(--box-shadow);
   border: 1px solid var(--color-bg-box-border);
+  text-align: center;
 }
 
 .contactCard input::placeholder {
@@ -93,7 +95,7 @@
 }
 
 .contactCard .joinUsContent .joinUsEmailContainer .joinNow {
-  min-width: fit-content;
+  min-width: 95%;
   min-height: inherit;
   position: relative;
   z-index: 10;
@@ -154,71 +156,36 @@
     min-height: 40px;
     max-height: 45px;
     min-width: 85%;
-    max-width: 90%;
+    max-width: 90% !important;
     gap: 15px;
-    /* border: 1px solid red; */
+    flex-wrap: nowrap;
   }
 
   .contactCard .joinUsEmailContainer input {
     min-height: inherit;
+    max-width: fit-content !important;
+    min-width: 75% !important;
     flex: 1;
+    text-align: left;
   }
 
   .contactCard .joinUsContent .joinUsEmailContainer .joinNow {
     min-height: inherit;
-    /* padding: 10px; */
-    width: 15%;
+    min-width: fit-content !important;
     font-size: 1rem;
-  }
-
-  .contactCard .joinUsSectionImg {
-    max-width: none;
-    max-height: none;
-    min-height: auto;
-    height: auto;
-    /* height: 250px; */
-    width: 250px;
-    flex-direction: column;
-    /* border: 1px solid green; */
-    position: absolute;
-
-    /* top: -50px; */
+    border: 1px solid red;
   }
 
   .contactCard .joinUsSectionImg img {
-    position: absolute;
-    /* top: -20px; */
     display: none;
-    /* min-width: 130%;
-    min-height: 100%; */
-    object-fit: contain;
-    /* transform: rotate(180deg); */
-  }
-
-  .contactCard .joinUsSectionImg .JoinUsFirstImg {
-    /* transform: rotate(270deg); */
   }
 }
 
 @media (min-width: 768px) {
-  /* .contactCard .joinUsSectionImg img {
-    min-height: auto;
-    min-width: auto;
-    max-width: 35%;
+  .joinUsCard,
+  .joinUsContent {
+    width: 80%;
   }
-
-  .contactCard .joinUsSectionImg .JoinUsFirstImg {
-    top: -5%;
-    right: 0%;
-    display: block;
-  }
-
-  .contactCard .joinUsSectionImg .JoinUsLastImg {
-    top: -5%;
-    left: 0%;
-    display: block;
-  } */
-
   .contactCard .joinUsEmailContainer {
     min-height: 40px;
     max-height: 41px;
@@ -241,11 +208,11 @@
 
   .contactCard .joinUsSectionImg {
     width: 120px;
+    max-width: 140px !important;
     max-height: none;
-    min-height: auto;
+    min-height: 30vh !important;
     height: auto;
     height: fit-content !important;
-    /* width: 250px; */
     flex-direction: column;
     position: absolute;
     top: -15px !important;
@@ -253,45 +220,25 @@
   }
 
   .contactCard .joinUsSectionImg img {
+    max-width: 80%;
+    min-width: 100% !important;
+    min-height: inherit;
     position: absolute;
-    /* top: 0px; */
-    display: none;
-    /* min-width: 150% !important; */
-    /* min-height: 110% !important; */
     object-fit: contain;
     display: block;
-  }
-
-  .contactCard .joinUsSectionImg img {
-    /* max-width: 100%;
-    min-width: 50%; */
-    position: absolute;
-  }
-
-  .contactCard .joinUsSectionImg {
-    top: 0px;
-    min-height: 30vh !important;
-    max-width: 140px !important;
-  }
-
-  .contactCard .joinUsSectionImg img {
-    max-width: 80%;
-    min-width: inherit !important;
-    top: 0px !important;
-    position: absolute;
-    min-height: inherit;
-    min-width: 100% !important;
   }
 
   .contactCard .joinUsSectionImg .rightCorner {
     position: absolute;
     display: block;
+    top: 20px !important;
   }
 
   .contactCard .leftCorner {
     position: absolute;
     left: 0px !important;
     display: block;
+    top: 0 !important;
   }
 
   .leftCorner img {
@@ -299,6 +246,7 @@
   }
   .rightCorner img {
     right: 0;
+    top: 10px;
   }
 }
 
@@ -356,20 +304,19 @@
     left: 0px !important;
   }
 
-  /* .contactCard .joinUsSectionImg .JoinUsFirstImg {
-    /* top: -8%; */
-  /* right: -10%; 
-    display: block;
-    /* right: -15px !important;
+  .rightCorner img {
+    top: 0;
   }
-  .contactCard .joinUsSectionImg .JoinUsLastImg {
-    /* top: -10%; */
-  /* left: -15%; 
-    display: block;
-  } */
 }
 
 @media (min-width: 1200px) {
+  .joinUsCard {
+    padding: 20px 0 40px !important;
+  }
+  .joinUsContent {
+    gap: 25px !important;
+  }
+
   .contactCard .leftCorner {
     left: 0 !important;
   }

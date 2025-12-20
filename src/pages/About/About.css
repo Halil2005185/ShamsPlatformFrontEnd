@@ -3,7 +3,7 @@ section {
   width: 100%;
   overflow: visible;
 }
-/*ourTeam*/
+/*team*/
 button {
   font-family: var(--font-primary);
 }
@@ -13,7 +13,10 @@ button {
   justify-content: center;
   align-items: center;
   gap: 60px;
-  border: 1px solid red !important;
+}
+
+.aboutPage .about-image-style {
+  margin-top: 40px !important;
 }
 
 .about-image-style {
@@ -27,9 +30,8 @@ button {
 }
 
 .aboutPage .learnAndCreateSection {
-  gap: 30px;
   flex-wrap: wrap;
-  margin: 110px auto;
+  margin: 0px auto;
 }
 
 .aboutPage .learnAndCreateSectionImg {
@@ -43,8 +45,9 @@ button {
 
 .aboutPage .sectionContent {
   width: 100%;
+  min-height: fit-content;
   box-sizing: border-box;
-  padding: 0 40px;
+  padding: 10px 40px;
 }
 
 .aboutPage section .smallTitle span {
@@ -57,7 +60,8 @@ button {
 }
 
 .aboutPage .sectionMainTitle h2 {
-  font-size: 2em;
+  font-size: 1.7em;
+  min-width: 100% !important;
 }
 
 .aboutPage .sectionDescription {
@@ -68,7 +72,7 @@ button {
   margin-bottom: 30px;
 }
 
-/* Progress Bars  team*/
+/* Progress Bars */
 .aboutPage .progressItem {
   height: 50px;
   margin: 15px auto;
@@ -179,6 +183,7 @@ button {
   min-height: 300px;
   padding: 0;
   gap: 15px;
+  margin: 20px auto;
 }
 
 .aboutPage .sectionCards .cardContainer {
@@ -283,8 +288,13 @@ button {
   width: fit-content;
   border: none;
 }
+
+.aboutPage .coursesSectionTitle {
+  margin: 150px auto 0;
+}
+
 .aboutPage .cards {
-  margin: 150px auto 100px;
+  margin: 0 auto 100px;
 }
 
 .aboutPage .ourTeam {
@@ -293,14 +303,18 @@ button {
   margin: 100px auto;
 }
 
+.aboutPage .Members {
+  margin-top: 50px;
+}
+
 .aboutPage .ourTeam .sectionMainTitle h2 {
-  font-size: 2.3em !important;
+  font-size: 2em !important;
 }
 
 .aboutPage .sectionHeader button {
   font-family: var(--font-primary);
   margin-top: 30px;
-  padding: 15px 35px;
+  padding: 10px 35px;
   font-size: 18px;
   border: none;
   border-radius: 15px;
@@ -333,6 +347,10 @@ button {
     object-fit: cover;
   }
 
+  .aboutPage .learnAndCreateSection {
+    gap: 30px;
+  }
+
   .aboutPage .learnAndCreateSectionImg {
     min-width: 100%;
     height: 45vh;
@@ -347,6 +365,10 @@ button {
 
   .aboutPage .whyChooseUs .sectionCards .cardContainer {
     max-width: 90%;
+  }
+
+  .aboutPage .sectionHeader button {
+    padding: 15px 35px;
   }
 
   .aboutPage .Members {
