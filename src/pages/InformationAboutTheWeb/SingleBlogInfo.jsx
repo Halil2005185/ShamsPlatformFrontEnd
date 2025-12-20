@@ -177,8 +177,8 @@ function SingleBlogInfo() {
                   </p>
                 </div>
               </div>
-              <div className="Left-down-div1">
-                <div className="Left-down-div2">
+              <div className="Left-down-div1 ">
+                <div className="Left-down-div2 flex">
                   <p className="Left-down-p-2">
                     وسوم المقال : <span className="Left-down-span">مشروع </span>
                   </p>
