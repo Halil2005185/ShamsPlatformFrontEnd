@@ -349,4 +349,3 @@ let course = courses[id]
     </>
   );
 }
- 

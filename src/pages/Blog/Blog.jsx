@@ -18,8 +18,6 @@ const BlogsCard = [
 ]
 
 function Blog() {
-
-
     return (
         <div className="cnt">
             <div className="up-part">

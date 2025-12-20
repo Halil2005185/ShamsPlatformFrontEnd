@@ -1,4 +1,3 @@
-/*Blog page Halil-BlogCard*/
 .cnt {
   display: flex;
   flex-direction: column;
@@ -41,11 +40,10 @@
   width: 80%;
   margin: 15px auto;
 }
-
 .cnt .down-card {
   margin-top: 10px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, 350px);
   gap: 30px;
   justify-content: center;
   align-items: center;
@@ -56,12 +54,11 @@
   border: 1px solid #313648;
   border-radius: 15px;
   padding: 15px;
-  width: 350px;
-  max-width: 350px;
+  max-height: 500px;
+  height: 450px;
 }
 .Halil-BlogCard {
-  max-width: 350px;
-  max-height: 400px;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -87,6 +84,7 @@
   font-family: var(--font-primary);
   margin: 0;
 }
+
 .Halil-BlogCard .BlogDiv2 {
   display: flex;
   align-items: center;
@@ -111,6 +109,7 @@
 .Halil-BlogCard:hover .ArrowIcon {
   transform: translateX(-5px);
 }
+
 @media screen and (max-width: 1124px) {
   .cnt .down-card {
     grid-template-columns: repeat(2, minmax(0, 1fr));

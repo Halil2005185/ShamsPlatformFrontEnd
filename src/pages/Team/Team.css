@@ -301,8 +301,7 @@
 }
 
 .swipe-hint {
-  font-size: 2rem;
-  font-weight: bold;
+  font-size: 1.3rem;
   font-family: var(--font-primary);
   margin: 0 auto;
   display: block;
