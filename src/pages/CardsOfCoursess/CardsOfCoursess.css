@@ -9,8 +9,7 @@ body {
   margin: 5% auto 0;
 }
 .cards-images {
-  min-width: 50%;
-  margin-top: -100px !important;
+  min-width: 43%;
 }
 .rightCol {
   display: flex;

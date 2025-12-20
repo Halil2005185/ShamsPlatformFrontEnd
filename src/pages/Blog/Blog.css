@@ -51,11 +51,13 @@
   align-items: center;
 }
 /* BlogCard page */
-.container-Halil-BlogCard {
-  backdrop-filter: blur(900px);
+.container-Halil-BlogCard{
+   backdrop-filter: blur(900px);
   border: 1px solid #313648;
   border-radius: 15px;
   padding: 15px;
+  width: 350px;
+  max-width: 350px;
 }
 .Halil-BlogCard {
   max-width: 350px;
