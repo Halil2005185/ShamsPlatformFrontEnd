@@ -321,7 +321,7 @@ let course = courses[id]
 
             <div className="what-you-get">
               <h3>ما ستحصل عليه</h3>
-              <div className="listItems">
+              <div className="listItems flex">
                 {course.whatYouWillGet.map((item, index) => (
                   <p key={index} className="flex">
                     <FaArrowLeft className="icon" size={15} /> {item}
