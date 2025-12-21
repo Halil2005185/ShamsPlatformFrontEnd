@@ -4,7 +4,7 @@
   justify-content: center;
   margin-top: 10px;
 }
-
+/* elementor-section */
 .g-home .container {
   max-width: 90%;
 }
@@ -609,13 +609,12 @@ main .buttun:hover {
 /* elementor-section */
 
 .elementor-section {
-  margin: 40px 29px;
+  margin: 60px auto 50px;
   flex-wrap: wrap;
-
   box-shadow: var(--box-shadow);
   border-radius: 26px;
   background-color: var(--color-bg-dark);
-  padding: 21px;
+  padding: 10px 30px;
   border: solid 0.5px rgba(173, 170, 170, 0.342);
   justify-content: space-between;
 }
@@ -625,7 +624,7 @@ main .buttun:hover {
 }
 .elementor-section .num_icon {
   font-size: 33px;
-  margin-right: 11px;
+  margin-left: 10px;
   font-weight: 500;
 }
 .elementor-section .num_box {
@@ -637,5 +636,3 @@ main .buttun:hover {
 .elementor-section .el_text {
   color: var(--color-text-muted);
 }
-
-/* mobile screen */

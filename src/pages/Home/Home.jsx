@@ -19,6 +19,12 @@ import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
+
 
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -288,38 +294,34 @@ function Home() {
       </div>
       <div className="elementor-section container flex ">
         <Elementor
-          color={"#00b4ff"}
+          color={"#7c4dff"}
           namber="8"
-          el_icon=""
-          eltext="سنوات الخبرة
-  "
+          el_icon={<MdCalendarToday />}
+          eltext="سنوات الخبرة"
         />
         <Elementor
-          color={"#7c4dff"}
+          color={"#00b4ff"}
           namber="35"
-          el_icon=""
+          el_icon={<FaTrophy />}
           eltext="تم انهاء المشروع"
         />
         <Elementor
           color={"#00b4ff"}
           namber="80"
-          el_icon="%"
-          eltext="استعادة الأموال
-  "
+          el_icon={<LuPercent />}
+          eltext="استعادة الأموال"
         />
         <Elementor
           color={"#00b4ff"}
           namber="30"
-          el_icon=""
-          eltext="  فريق الخبراء
-"
+          el_icon={<LuUsers />}
+          eltext="  فريق الخبراء"
         />
         <Elementor
           color={"#7c4dff"}
           namber="150"
-          el_icon="h"
-          eltext="الممارسة الإبداعية
-"
+          el_icon={<MdAccessTime />}
+          eltext="الممارسة الإبداعية"
         />
       </div>
       <div className="Halil">
