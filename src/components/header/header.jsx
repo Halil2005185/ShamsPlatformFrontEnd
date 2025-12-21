@@ -59,7 +59,7 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src="/public/profilheader-removebg-preview.png" alt="logo" className="img" />
+            <img src="/public/headerLogo.png" alt="logo" className="headerImg" />
           </Link>
         </div>
 

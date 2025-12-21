@@ -4,11 +4,22 @@
   justify-content: center;
   margin-top: 10px;
 }
+/* elementor-section */
+.g-home .container {
+  max-width: 90%;
+}
+
 .g-home {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
+
+.g-home main {
+  /* border: 1px solid red; */
+  margin: 75px auto;
+}
+
 .team-dot {
   width: 12px;
   height: 10px;
@@ -250,11 +261,17 @@ main .buttun:hover {
   } /* تصغير الصورة */
 
   .main_text h3 {
-    font-size: 34px;
+    font-size: 40px;
   } /* العنوان يصغر */
 }
 
-/* 3d-curses */
+@media (max-width: 568px) {
+  .main_text h3 {
+    font-size: 30px;
+  }
+}
+
+/* 3d-curses our_working */
 .d3-curses {
   margin-bottom: 95px;
   display: flex;
@@ -313,7 +330,7 @@ main .buttun:hover {
 } /* العنوان الصغير */
 
 .d3-curses .box_text h3 {
-  font-size: 65px;
+  font-size: 55px;
   margin: 0;
 } /* عنوان الكورسات */
 
@@ -349,7 +366,7 @@ main .buttun:hover {
   border-radius: 15px;
   cursor: pointer;
   transition: all 0.5s;
-} /* زر اقرأ المزيد */
+} /* زر اقرأ المزيد   */
 
 .d3-curses .box_text button:hover {
   transform: scale(0.9);
@@ -357,7 +374,6 @@ main .buttun:hover {
 
 .d3-curses .box_text p {
   margin-bottom: 30px;
-  font-size: 12px;
   width: 70%;
   color: var(--color-text-muted);
 } /* تحت النص مسافة */
@@ -418,6 +434,11 @@ main .buttun:hover {
   margin-bottom: 100px;
   justify-content: center;
 }
+
+.our_working {
+  margin-top: 50px;
+}
+
 .our_working .our_container p:first-child {
   font-size: 20px;
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
@@ -427,20 +448,25 @@ main .buttun:hover {
   display: inline-block;
   -webkit-text-fill-color: transparent;
 }
+
 .our_list ul {
   padding: 0;
 }
+
 .our_container h3 {
   font-size: 40px;
   margin: 0;
 }
+
 .our_container .pour {
   color: var(--color-text-muted);
 }
+
 .our_list li {
   display: flex;
   align-items: center;
 }
+
 .our_list .our_creis {
   min-width: 70px;
   height: 70px;
@@ -453,25 +479,34 @@ main .buttun:hover {
   box-shadow: var(--box-shadow);
   transition: all 1s;
 }
+
 .our_list .our_creis.akivs {
   transition: all 1s;
-
   background: linear-gradient(50deg, #7c4dff 40%, #00b4ff 100%);
 }
 .our_list .our_creis:hover {
   background: linear-gradient(80deg, #7c4dff 60%, #00b4ff 100%);
 }
+
 .our_list .our_creis svg {
   font-size: 25px;
 }
 .our_list .text_our p {
   color: var(--color-text-muted);
 }
+
+.working-steps {
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+  align-items: flex-start;
+}
+
 .liner {
-  height: 60%;
+  height: 50%;
   opacity: 0.8;
   background-color: var(--color-text-muted);
-  bottom: 40px;
+  bottom: 75px;
   width: 1px;
   right: 49px;
   position: absolute;
@@ -520,7 +555,7 @@ main .buttun:hover {
     height: 35%;
     opacity: 0.8;
     background-color: var(--color-text-muted);
-    top: 280px;
+    top: 170px;
     width: 1px;
     right: 50px;
     position: absolute;
@@ -531,7 +566,7 @@ main .buttun:hover {
     height: 42.5%;
     opacity: 0.8;
     background-color: var(--color-text-muted);
-    top: 290px;
+    top: 200px;
     width: 1px;
     right: 50px;
     position: absolute;
@@ -541,16 +576,45 @@ main .buttun:hover {
     text-align: center;
   }
 }
+
+@media (max-width: 568px) {
+  .working_img {
+    display: none;
+  }
+
+  .our_container h3 {
+    font-size: 35px;
+  }
+
+  .our_working p {
+    font-size: 15px;
+  }
+
+  .liner {
+    min-height: 60%;
+    top: 200px;
+    right: 45px;
+  }
+
+  .our_list .our_creis {
+    height: fit-content;
+    min-width: fit-content;
+    padding: 15px;
+  }
+
+  .text_our h2 {
+    font-size: 22px;
+  }
+}
 /* elementor-section */
 
 .elementor-section {
-  margin: 40px 29px;
+  margin: 60px auto 50px;
   flex-wrap: wrap;
-
   box-shadow: var(--box-shadow);
   border-radius: 26px;
   background-color: var(--color-bg-dark);
-  padding: 21px;
+  padding: 10px 30px;
   border: solid 0.5px rgba(173, 170, 170, 0.342);
   justify-content: space-between;
 }
@@ -560,7 +624,7 @@ main .buttun:hover {
 }
 .elementor-section .num_icon {
   font-size: 33px;
-  margin-right: 11px;
+  margin-left: 10px;
   font-weight: 500;
 }
 .elementor-section .num_box {

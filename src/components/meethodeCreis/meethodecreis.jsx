@@ -91,7 +91,7 @@ export default function MethodologySectionn() {
         <div className="methodologyStatss">
           {" "}
           {/* القسم اليمين فيه الدوائر */}
-          <StatCircle percent={20} title=" الإسعافات الأولية" />{" "}
+          <StatCircle percent={85} title= "لغات البرمجة" />{" "}
           {/* دائرة 85% */}
           <StatCircle percent={88} title="تطوير مواقع" /> {/* دائرة 67% */}
           <StatCircle percent={35} title=" الهندسة " /> {/* دائرة 20% */}

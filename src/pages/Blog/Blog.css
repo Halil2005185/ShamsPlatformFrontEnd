@@ -49,8 +49,8 @@
   align-items: center;
 }
 /* BlogCard page */
-.container-Halil-BlogCard{
-   backdrop-filter: blur(900px);
+.container-Halil-BlogCard {
+  backdrop-filter: blur(900px);
   border: 1px solid #313648;
   border-radius: 15px;
   padding: 15px;
@@ -58,7 +58,6 @@
   height: 450px;
 }
 .Halil-BlogCard {
-
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -91,11 +90,13 @@
   gap: 5px;
   justify-content: space-between;
 }
+
 .Halil-BlogCard .BlogDiv2-div-1 {
   display: flex;
   align-items: center;
   gap: 15px;
 }
+
 .Halil-BlogCard .BlogCard-p4 {
   margin: 5px 0;
   font-family: var(--font-primary);
@@ -108,6 +109,10 @@
 }
 .Halil-BlogCard:hover .ArrowIcon {
   transform: translateX(-5px);
+}
+
+.blogJoinUs {
+  margin: 50px auto 30px;
 }
 
 @media screen and (max-width: 1124px) {

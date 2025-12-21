@@ -30,7 +30,8 @@
 .course-info-box {
   margin-top: 25px;
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
   gap: 15px;
 }
 
@@ -40,6 +41,19 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 25px;
+}
+
+.course-info-box .line-one > div,
+.course-info-box .line-two > div {
+  /* border: 1px solid red; */
+  min-width: 60%;
+}
+
+.course-info-box .line-one,
+.course-info-box .line-two {
+  display: flex;
+  max-width: fit-content;
+  flex-wrap: wrap;
 }
 
 .course-info-box .item {
@@ -181,15 +195,38 @@
   font-family: var(--font-primary);
 }
 
+.courseDetailsJoinUs {
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
 @media (min-width: 576px) {
   .course-details {
     min-width: 90%;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
+  }
+
+  .overview-container {
+    flex-direction: column;
   }
 
   .course-details .left-col {
     width: 90%;
+  }
+
+  .course-info-box .line-one,
+  .course-info-box .line-two {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .course-info-box .line-one > div,
+  .course-info-box .line-two > div {
+    min-width: fit-content;
+    max-width: fit-content;
   }
 
   .listItems {
@@ -215,13 +252,31 @@
 @media (min-width: 920px) {
   .course-details {
     width: 90%;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
+    margin-top: 50px;
+  }
+
+  .overview-container {
+    flex-direction: row;
+  }
+
+  .course-info-box {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .course-info-box .line-one,
+  .course-info-box .line-two {
+    display: flex;
+    max-width: fit-content;
+    flex-wrap: wrap;
+    gap: 50px;
   }
 
   .course-details .left-col {
     order: 1;
-    max-width: 50%;
+    max-width: 80%;
   }
 
   .course-details .right-col {
@@ -230,6 +285,30 @@
 }
 
 @media (min-width: 1200px) {
+  .course-details {
+    width: 90%;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .overview-container {
+    flex-direction: column;
+  }
+
+  .course-info-box {
+    flex-wrap: n;
+  }
+
+  .course-info-box .line-one,
+  .course-info-box .line-two {
+    gap: 25px;
+  }
+
+  .course-details .left-col {
+    order: 1;
+    max-width: 50%;
+  }
   .courseDetails-title h1 {
     background: linear-gradient(45deg, #ac01ff, #1dcffc);
     -webkit-background-clip: text;
