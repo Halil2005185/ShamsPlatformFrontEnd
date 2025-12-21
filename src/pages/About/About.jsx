@@ -303,17 +303,9 @@ function About() {
         </div>
       </div>
 
-<<<<<<< HEAD
-      <JoinUs />
-
-       <TeamBanner
-          text= "تم تطوير هذه الصفحة من قبل الطالبة شيماء"
-        />
-=======
       <div className="aboutJoinUs">
         <JoinUs />
       </div>
->>>>>>> 1d1f58d45aed28ae45ac70d0ba8ca7bce59b9575
     </div>
 
     
