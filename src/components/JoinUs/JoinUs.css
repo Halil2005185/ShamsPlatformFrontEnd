@@ -38,13 +38,14 @@
   gap: 12px;
 }
 
-.contactCard .joinUsDescription {
+.contactCard .joinUsDescription p {
   max-width: 85%;
-  font-size: 0.9rem;
+  font-size: 0.86rem;
+  margin: 0 auto;
 }
 
 .joinUsContent span {
-  font-size: 1.1em;
+  font-size: 1em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
   -webkit-background-clip: text;
@@ -52,7 +53,7 @@
 }
 
 .contactCard .sectionMainTitle {
-  font-size: 0.87rem;
+  font-size: 0.8rem;
   width: fit-content;
   margin: 0 auto !important;
 }
@@ -153,6 +154,10 @@
     height: auto;
   }
 
+  .joinUsDescription p {
+    font-size: 1rem;
+  }
+
   .contactCard .joinUsEmailContainer {
     min-height: 40px;
     max-height: 45px;
@@ -186,6 +191,11 @@
   .joinUsContent {
     width: 80%;
   }
+
+  .joinUsDescription p {
+    font-size: 1rem;
+  }
+
   .contactCard .joinUsEmailContainer {
     min-height: 40px;
     max-height: 41px;
