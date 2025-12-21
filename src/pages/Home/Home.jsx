@@ -12,6 +12,7 @@ import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
@@ -106,18 +107,10 @@ const TotalPersonRate = [
 function Home() {
   return (
     <div className="g-home">
-      <div class="team-banner flex">
-        <div class="team-glass flex">
-          <span class="team-dot"></span>
-          <p className="flex">
-            تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
-            <Link to="/Team" className="flex">
-              تعرّف على الفريق
-              <FaArrowLeft className="team-arrow" />
-            </Link>
-          </p>
-        </div>
-      </div>
+
+       <TeamBanner
+          text= "تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية."
+      />
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
@@ -371,6 +364,10 @@ function Home() {
           ))}
         </div>
       </div>{" "}
+
+       <TeamBanner
+          text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
     </div>
   );
 }
