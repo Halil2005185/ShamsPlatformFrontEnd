@@ -41,7 +41,7 @@ export const GroubMb = [
     id: 3,
     img,
     title: "سامي",
-    text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة.",
+    text: "مهتم بتجربة المستخدم واختبار المميزات الجديدة قبل نشرها. يساهم في تحسين الأداء وتقديم اقتراحات تطويرية مستمرة . ",
     gender: "male",
     icons: [
       {
@@ -74,7 +74,7 @@ export const GroubMb = [
       { type: "instagram", url: "https://www.instagram.com/seymaelali06" },
       {
         type: "linkedin",
-        url: "https://www.linkedin.com/in/seyma-elali-876ba6334",
+        url: "https://www.linkedin.com/in/%C5%9Feyma-elali-876ba6334/?skipRedirect=true",
       },
       { type: "whatsapp", url: "https://wa.me/905363368731" },
     ],

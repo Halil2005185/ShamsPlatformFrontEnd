@@ -72,16 +72,16 @@ function AllCourseCards() {
   return (
     <div className="cards">
       {courses.map((item, index) => (
-        <Card
-          key={index}
-          imageSrc={item.imageSrc}
-          price={item.price}
-          rating={item.rating}
-          title={item.title}
-          description={item.description}
-          link={item.link}
-        />
-      ))}
+          <Card
+            key={index}
+            imageSrc={item.imageSrc}
+            price={item.price}
+            rating={item.rating}
+            title={item.title}
+            description={item.description}
+            link={item.link}
+          />
+        ))}
     </div>
   );
 }

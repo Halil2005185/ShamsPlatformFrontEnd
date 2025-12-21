@@ -20,7 +20,6 @@ import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
 
-import img from "../../../public/handsome-guy.jpg";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
@@ -53,48 +52,55 @@ const Blog_cardd = [
   },
 ];
 const TotalPersonRate = [
-  {
-    id: 1,
-    img,
-    title: "Client",
-    name: "Halil",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 2,
-    img,
-    title: "Client",
-    name: "Arwa",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 3,
-    img,
-    title: "Client",
-    name: "Sami",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 4,
-    img,
-    title: "Client",
-    name: "Lujain",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 5,
-    img,
-    title: "Client",
-    name: "sheyma",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
-  {
-    id: 6,
-    img,
-    title: "Client",
-    name: "maha",
-    text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci dunt ut labore et dolore magna eiusmod.",
-  },
+        {
+            id: 1,
+           img:"./Man-team.png",
+            title: "عميل",
+            name: "Halil",
+            text: "كانت تجربة مميزة وانصح بها ",
+        },
+        {
+            id: 2,
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
+            name: "Arwa",
+             text: "كانت تجربة مميزة وانصح بها ",
+        },
+        {
+            id: 3,
+            img:"./Man-team.png",
+            title: "عميل",
+            name: "Sami",
+             text: "كانت تجربة مميزة وانصح بها ",
+        },
+        {
+            id: 4,
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
+            name: "Lujain",
+            text: "كانت تجربة مميزة وانصح بها ",
+        },
+        {
+            id: 5,
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
+            name: "Sheyma",
+            text: "كانت تجربة مميزة وانصح بها ",
+        },
+        {
+            id: 6,
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
+            name: "Maha",
+            text: "كانت تجربة مميزة وانصح بها ",
+        },
+
+        {id: 7,
+            img:"./Man-team.png",
+            title: "عميل",
+            name: "Abdulrahman",
+            text: "كانت تجربة مميزة وانصح بها ",
+        },
 ];
 
 function Home() {

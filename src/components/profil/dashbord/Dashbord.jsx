@@ -98,11 +98,14 @@ function Dashbord({ dashbordData, section }) {
         </div>
       )}
       {/* عرض الطلبات إذا كان القسم "orders" */}
-      {section === "orders" && (
+      
+      {section === "orders-stob" && (
         <div className="OderHistory">
           <OderHistory /> {/* مكون الدورات */}
         </div>
+        
       )}
+
       {/* عرض الاعدادات إذا كان القسم "settings" */}
       {section === "settings" && (
         <div className="SettingsMain">

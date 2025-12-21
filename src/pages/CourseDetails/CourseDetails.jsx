@@ -5,8 +5,7 @@ import { FaArrowLeft } from "react-icons/fa";
 import {FaStar} from "react-icons/fa";
 import{FaClock} from "react-icons/fa";
 import { AiOutlineUsergroupAdd } from "react-icons/ai";
-
-
+import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import courseImg from "../../../public/courseImg.png"
 
 export default function CourseDetails() {
@@ -221,82 +220,97 @@ let course = courses[id]
     return <p></p>
 }
 
-return(
-    <div className="course-details container flex">
-       {/* <div class="opacity-background"></div> */}
-      <div className="right-col">
-       <div className="left-side-header">
-        <div className="courseDetails-title">
-          <h1>{course.title}</h1>
-        </div>
-        <div className="courseDetails-description">
-          <span className="course-description">{course.description}</span>
-        </div>
-     
-        <div className="course-info-box">
-          <div className="line-one">
-            <div className="item">
-              <FaStar className="icon-star" />
-              <span>4.9</span>
-              <span className=" Text-color">(المراجعات)</span>
+  return (
+    <>
+      <div className="course-details container flex">
+        <div className="right-col flex">
+          <div className="left-side-header">
+            <div className="courseDetails-title">
+              <h1>{course.title}</h1>
             </div>
 
-            <div className="item">
-              < AiOutlineUsergroupAdd className="icon" />
-              <span>5200+</span>
-              <span className=" Text-color">اعضاء</span>
-            </div>
-          </div>
-
-          <div className="line-two">
-            <div className="item">
-              <FaCheck className="icon" />
-              <span className="Text-color">لا حاجة لخبرة سابقة</span>
+            <div className="courseDetails-description">
+              <span className="course-description">
+                {course.description}
+              </span>
             </div>
 
-            <div className="item">
-              <FaClock className="icon" />
-              <span className="Text-color ">4 أسابيع • بوتيرة ذاتية</span>
-            </div>
-          </div>
-        </div>
+            <div className="course-info-box">
+              <div className="line-one">
+                <div className="item">
+                  <FaStar className="icon-star" />
+                  <span>4.9</span>
+                  <span className="Text-color">(المراجعات)</span>
+                </div>
 
+                <div className="item">
+                  <AiOutlineUsergroupAdd className="icon" />
+                  <span>10+</span>
+                  <span className="Text-color">اعضاء</span>
+                </div>
+              </div>
 
-       </div>
-       <div className="right-side-overview">
-        <h2>نظرة عامة على الدورة</h2>
-        <div className="overview-container flex">
-          <div className="what-you-learn">
-            <h3>ما سوف تتعلمه :</h3>
-            <div className="listItems">
-              {course.overview.whatYouWillLearn.map((item, index) => (
-                <p key={index} className="flex"> <FaCheck className="icon" />  {item}</p>
-              ))}
+              <div className="line-two">
+                <div className="item">
+                  <FaCheck className="icon" />
+                  <span className="Text-color">
+                    لا حاجة لخبرة سابقة
+                  </span>
+                </div>
+
+                <div className="item">
+                  <FaClock className="icon" />
+                  <span className="Text-color">
+                    4 أسابيع • بوتيرة ذاتية
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
-          <div className="who-this-course-for">
-            <h3>لمن هذه الدورة؟</h3>
-            <div className="listItems">
-              {course.overview.whoIsThisFor.map((item, index) => (
-                <p key={index} className="flex"> <AiOutlineUsergroupAdd className="icon" size={20}/>  {item}</p>
-              ))}
+
+          <div className="right-side-overview">
+            <h2>نظرة عامة على الدورة</h2>
+
+            <div className="overview-container flex">
+              <div className="what-you-learn">
+                <h3>ما سوف تتعلمه :</h3>
+                <div className="listItems">
+                  {course.overview.whatYouWillLearn.map((item, index) => (
+                    <p key={index} className="flex">
+                      <FaCheck className="icon" /> {item}
+                    </p>
+                  ))}
+                </div>
+              </div>
+
+              <div className="who-this-course-for">
+                <h3>لمن هذه الدورة؟</h3>
+                <div className="listItems">
+                  {course.overview.whoIsThisFor.map((item, index) => (
+                    <p key={index} className="flex">
+                      <AiOutlineUsergroupAdd className="icon" size={20} />{" "}
+                      {item}
+                    </p>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </div>
-       </div>
-      </div>
 
-      <div className="left-col">
-        <div className="course-img">
-          <img src={courseImg} alt="course img" />
-        </div>
-
-        <div className="get-course">
-          <div className="courseDetails-price flex">
-            <p>{course.price}</p>
+        <div className="left-col">
+          <div className="course-img">
+            <img src={courseImg} alt="course img" />
           </div>
-         <span>الدفع لمرة واحدة</span>
-            <a 
+
+          <div className="get-course">
+            <div className="courseDetails-price flex">
+              <p>{course.price}</p>
+            </div>
+
+            <span>الدفع لمرة واحدة</span>
+
+            <a
               href="https://wa.me/905399127498"
               target="_blank"
               rel="noopener noreferrer"
@@ -305,24 +319,33 @@ return(
               <button>سجل الآن</button>
             </a>
 
-          <div className="what-you-get">
-            <h3>ما ستحصل عليه</h3>
-            <div className="listItems">
-              {course.whatYouWillGet.map((item, index) =>(
-                <p key={index} className="flex"> <FaArrowLeft className="icon"  size={15}/> {item} </p>
-              ))}
+            <div className="what-you-get">
+              <h3>ما ستحصل عليه</h3>
+              <div className="listItems flex">
+                {course.whatYouWillGet.map((item, index) => (
+                  <p key={index} className="flex">
+                    <FaArrowLeft className="icon" size={15} /> {item}
+                  </p>
+                ))}
+              </div>
             </div>
-          </div>
 
-          <div className="use-coupon flex">
-            <h4>استخدم القسيمة</h4>
-            <div className="coupon-input flex">
-              <input type="text" className="write-coupon" placeholder="أدخل القسيمة"/>
-              <button>استرداد</button>
+            <div className="use-coupon flex">
+              <h4>استخدم القسيمة</h4>
+              <div className="coupon-input flex">
+                <input
+                  type="text"
+                  className="write-coupon"
+                  placeholder="أدخل القسيمة"
+                />
+                <button>استرداد</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+
+      <JoinUs />
+    </>
   );
 }

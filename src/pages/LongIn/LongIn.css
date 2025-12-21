@@ -1,287 +1,195 @@
-* {
-  box-sizing: border-box;
-}
-
-.Halil-LongIn-main-div {
-  height: 88dvh;
+/* Main Wrapper */
+.login-wrapper {
+  min-height: 88dvh;
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-}
-.Halil-LongIn {
-  display: flex;
-  justify-content: center;
-  width: 50vw;
-  margin: 35px auto;
-  min-height: 50vh;
-  backdrop-filter: blur(150px);
-  border-radius: 15px;
-  border: 2px solid var(--color-bg-dark);
+  /* background-color: transparent so global body background shows */
+  font-family: var(--font-primary, "Cairo", sans-serif);
+  padding: 20px;
 }
 
-/* Left Part */
-.Halil-LongIn .Left-Dev {
-  min-height: 100%;
-  border-radius: 15px 0 0 15px;
-  width: 40%;
+/* Glassmorphism Container */
+.login-container {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 600px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  direction: rtl; /* Enforce RTL layout */
+}
+
+/* Side Layouts */
+.login-side {
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  margin: 0 auto;
-}
-.Left-Dev-1 {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.Left-Dev-1 .p-3 {
-  font-family: var(--font-primary);
-  font-size: 1.5rem;
-  font-weight: bold;
-  margin: 10px 0 0 0;
-  text-align: center;
-}
-.Left-Dev-1 .p-4 {
-  font-size: 1.3rem;
-  margin: 20px 0 15px 0;
-  text-align: center;
-}
-.Left-Dev .p-5 {
-  margin-top: 30px;
-  font-size: 1.2rem;
-  font-weight: 500;
-  text-align: center;
-}
-div hr {
-  background: var(--color-bg-dark);
-  outline: none;
-  border: none;
-  border-radius: 50px;
-  margin-top: 10px;
-  height: 10px;
-  width: 50%;
-  margin-bottom: 10px;
-}
-
-/* Rigt Part */
-.Halil-LongIn .Right-Dev {
-  min-height: 100%;
-  width: 60%;
-  border-left: 2px solid var(--color-bg-dark);
-  border-radius: 0 15px 15px 0;
-  padding: 20px 25px 10px 15px;
-}
-.Halil-LongIn .Right-Dev-1 {
-  display: flex;
-  gap: 10px;
   align-items: center;
-  width: fit-content;
+  padding: 40px;
 }
-.Halil-LongIn .p-1 {
-  font-family: var(--font-primary);
+
+/* Welcome Side (Left in code, Right in RTL) */
+.welcome-side {
+  background: linear-gradient(
+    135deg,
+    rgba(29, 207, 252, 0.1),
+    rgba(172, 1, 255, 0.1)
+  );
+  text-align: center;
+  color: white;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.welcome-content {
+  max-width: 320px;
+  z-index: 10;
+}
+
+.welcome-content h2 {
+  font-size: 2rem;
   font-weight: 700;
-  font-size: 1.5rem;
-}
-.Halil-LongIn .p-2 {
-  font-size: 1.2rem;
-}
-
-.Halil-LongIn .Right-Dev-2 {
-  display: flex;
-  gap: 10px;
-  width: fit-content;
-}
-.form {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  width: 80%;
-}
-.form .form-div-1 input:focus,
-.form .form-div-2 input:focus {
-  color: white;
-  padding-right: 15px;
-  border: 1px solid white;
-}
-.form .form-div-1 input::placeholder,
-.form .form-div-2 input::placeholder {
-  padding-right: 15px;
-}
-
-.form .form-div-1,
-.form .form-div-2 {
-  display: flex;
-  flex-direction: column;
-  max-width: 500px;
-  gap: 15px;
-}
-
-.form .form-div-1 input,
-.form .form-div-2 input {
-  background: transparent;
-  outline: none;
-  border: none;
-  border: 1px solid var(--color-bg-box-border);
-  height: 40px;
-  border-radius: 15px;
-}
-.Halil-LongIn .Btn {
-  width: 70%;
-  height: 45px;
+  margin-bottom: 1rem;
+  line-height: 1.4;
   background: linear-gradient(to left, #1dcffc, #ac01ff);
-  border: none;
-  border-radius: 25px;
-  margin-top: 20px;
-  cursor: pointer;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.welcome-content p {
+  color: #94a3b8;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Form Side */
+.form-side {
+  background: rgba(15, 23, 42, 0.6);
+}
+
+.form-content {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.form-header h1 {
+  font-size: 2rem;
   color: white;
-  font-weight: bold;
-  box-shadow: var(--box-shadow);
-  margin: 0 auto;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
 }
-.Div-Btn .Btn {
-  width: 80%;
-  height: 40px;
-  margin-top: 30px;
+
+.form-header p {
+  color: #94a3b8;
+  font-size: 0.95rem;
 }
-.Right-p1 {
+
+/* Input Groups */
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+.input-group label {
+  display: block;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #1dcffc;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 0 4px rgba(29, 207, 252, 0.1);
+}
+
+.input-group input::placeholder {
+  color: #64748b;
+}
+
+/* Buttons */
+.btn-primary {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #1dcffc, #ac01ff);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 1rem;
   font-weight: 600;
-}
-.Div-Btn {
-margin:  10px 0 20px 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-top: 1rem;
 }
 
-@media (max-width: 1377px) {
-  .Halil-LongIn .Right-Dev-1 {
-    flex-direction: column;
-  }
-  .Halil-LongIn .Right-Dev-2 {
-    flex-direction: column;
-  }
-  .Halil-LongIn .Right-Dev-1 {
-    margin: 0 auto;
-  }
-  .form {
-    width: 100%;
-  }
-  .Div-Btn {
-    margin: 5px 0 10px 0;
-  }
-  .form label {
-    font-weight: bold;
-  }
-  .Halil-LongIn .Right-Dev-2 {
-    margin: 0 auto;
-  }
-  .Halil-LongIn .p-2,
-  .Halil-LongIn .p-1 {
-    margin: 5px 0;
-  }
-  .Halil-LongIn .Right-p2 {
-    margin: 5px 0 20px 0;
-  }
-  .Right-p1 {
-    margin: 10px 0;
-  }
-  .Div-Btn .Btn {
-    width: 100%;
-  }
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(172, 1, 255, 0.3);
 }
-@media (max-width: 1024px) {
-  .Halil-LongIn .Right-Dev-1,
-  .Halil-LongIn .Right-Dev-2 {
-    flex-direction: column;
-    margin: 0 auto;
-  }
-  .Halil-LongIn .Right-Dev {
-    padding: 20px 15px 0 10px;
-  }
-  .Halil-LongIn .p-1 {
-    font-size: 1rem;
-    margin: 0;
-  }
-  .Halil-LongIn .p-2 {
-    font-size: 1rem;
-    margin: 0;
-  }
-  .Right-p1 {
-    font-size: 1rem;
-    text-align: center;
-    margin: 0;
-    margin-top: 18px;
-  }
-  .Right-p2 {
-    margin: 0;
-    margin-top: 10px;
-    margin-bottom: 15px;
-    font-weight: 300;
-  }
-  .form label {
-    font-weight: bold;
-  }
-  .form {
-    width: 100%;
-  }
-  .Div-Btn {
-    margin: 0 auto 20px auto;
-  }
-}
-@media (max-width: 780px) {
-  .Halil-LongIn {
-    width: 95vw;
-    flex-direction: column;
-  }
 
-  .Halil-LongIn .Left-Dev {
-    display: none;
-  }
-  .Halil-LongIn .Right-Dev {
-    border-left: none;
-    width: 100%;
-    padding: 20px 10px 10px 10px;
-  }
-  .Halil-LongIn .Right-Dev-1,
-  .Halil-LongIn .Right-Dev-2 {
-    flex-direction: column;
-    width: 100%;
-  }
-  .Halil-LongIn .Right-Dev-1 {
-    gap: 0;
-  }
-  .Halil-LongIn .Right-Dev-1 .p-2,
-  .Halil-LongIn .Right-Dev-1 .p-1 {
-    margin: 0;
-    margin-top: 16px;
-  }
-  .Halil-LongIn .Right-Dev-2 .Right-p2 {
-    display: none;
-  }
-  .Halil-LongIn .Right-Dev-2 .Right-p1 {
-    text-align: center;
-  }
-  .Halil-LongIn .Right-Dev-1 .p-1 {
-    text-align: center;
-    width: 100%;
-  }
-  .Halil-LongIn .form {
-    width: 100%;
-    margin-top: 20px;
-  }
-  .Halil-LongIn .form label {
-    font-weight: bold;
-  }
-  .form .form-div-1,
-  .form .form-div-2 {
-    width: 100%;
-    margin: 0 auto;
-  }
-  .Halil-LongIn .Btn {
+/* Responsive Design */
+@media (max-width: 968px) {
+  .login-container {
+    flex-direction: column-reverse; /* Put form on top on mobile stack? No, keeping standard logic */
+    min-height: auto;
     max-width: 500px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 20px auto;
   }
-  .Div-Btn {
-    margin-top: 30px;
+
+  .welcome-side {
+    background: linear-gradient(
+      135deg,
+      rgba(29, 207, 252, 0.05),
+      rgba(172, 1, 255, 0.05)
+    );
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px 20px;
+  }
+
+  .form-side {
+    padding: 40px 20px;
+  }
+
+  .welcome-side h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .login-wrapper {
+    padding: 10px;
+  }
+
+  .login-container {
+    border-radius: 16px;
+  }
+
+  .form-header h1 {
+    font-size: 1.75rem;
   }
 }

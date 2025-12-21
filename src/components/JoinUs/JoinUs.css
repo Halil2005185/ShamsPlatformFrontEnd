@@ -1,16 +1,29 @@
-.joinUsCard {
+.contactCard {
   min-height: fit-content;
-  height: auto;
+  position: relative !important;
   box-sizing: border-box;
-  padding: 35px 10px;
   text-align: center;
-  border-radius: 25px;
+  border-radius: 52px;
   background-color: var(--color-bg-dark);
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
+  max-width: 90%;
 }
-/*cardContent*/
-.joinUsCard * {
+
+.joinUsCard {
+  padding: 20px 10px !important;
+}
+
+.contactCard > div:first-child,
+.contactCard > div:last-child {
+  padding: 30px;
+  height: 30vh !important;
+  margin-top: 0 !important;
+}
+.joinUsContent {
+  min-height: fit-content;
+}
+.contactCard * {
   justify-content: center;
   align-items: center;
   margin-left: auto;
@@ -18,13 +31,13 @@
   margin-top: 0;
 }
 
-.joinUsCard .joinUsContent {
+.contactCard .joinUsContent {
   padding: 0 !important;
   flex-direction: column;
   gap: 12px;
 }
 
-.joinUsCard .joinUsDescription {
+.contactCard .joinUsDescription {
   max-width: 85%;
   font-size: 0.9rem;
 }
@@ -37,31 +50,34 @@
   -webkit-text-fill-color: transparent;
 }
 
-.joinUsCard .sectionMainTitle {
+.contactCard .sectionMainTitle {
   font-size: 0.87rem;
   width: fit-content;
   margin: 0 auto !important;
 }
 
-.joinUsCard .sectionMainTitle h2 {
+.contactCard .sectionMainTitle h2 {
   width: fit-content;
   margin: 0 auto !important;
 }
 
-.joinUsCard .joinUsEmailContainer {
+.contactCard .joinUsEmailContainer {
   min-height: 40px;
   min-width: 85%;
   max-width: 90%;
   gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
 }
 
-.joinUsCard .joinUsEmailContainer * {
+.contactCard .joinUsEmailContainer * {
   height: inherit;
   border-radius: 15px;
   border: none;
+  min-width: 95%;
 }
 
-.joinUsCard .joinUsEmailContainer input {
+.contactCard .joinUsEmailContainer input {
   width: 75%;
   min-height: inherit;
   padding-right: 20px;
@@ -69,16 +85,17 @@
   background-color: transparent;
   box-shadow: var(--box-shadow);
   border: 1px solid var(--color-bg-box-border);
+  text-align: center;
 }
 
-.joinUsCard input::placeholder {
+.contactCard input::placeholder {
   font-size: 1rem;
   font-family: var(--font-primary);
   color: var(--color-text-muted);
 }
 
-.joinUsCard .joinUsContent .joinUsEmailContainer .joinNow {
-  min-width: fit-content;
+.contactCard .joinUsContent .joinUsEmailContainer .joinNow {
+  min-width: 95%;
   min-height: inherit;
   position: relative;
   z-index: 10;
@@ -94,7 +111,7 @@
   transition: 0.5s;
 }
 
-.joinUsCard .joinUsContent .joinUsEmailContainer .joinNow:hover {
+.contactCard .joinUsContent .joinUsEmailContainer .joinNow:hover {
   background: linear-gradient(
     45deg,
     var(--color-primary-blue) 35%,
@@ -102,71 +119,73 @@
   );
 }
 
-.joinUsCard .joinUsSectionImg {
-  max-width: 30%;
-  max-height: 100%;
-  min-height: auto;
-  height: auto;
-  flex-direction: column;
+.cardImgs {
+  width: 100%;
+  min-height: fit-content;
+  position: absolute;
+  top: 0;
+  padding: 0;
 }
 
-.joinUsCard .joinUsSectionImg img {
-  min-height: auto;
-  min-width: auto;
-  min-width: 20%;
-  opacity: 0.4;
+.rightCorner {
+  right: 0px !important;
+}
+
+.leftCorner {
+  left: 0px !important;
+  top: 12px;
+}
+
+.contactCard .joinUsSectionImg img {
   position: absolute;
   display: none;
+  max-width: 70% !important;
+  min-height: 100%;
+  object-fit: contain;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
 }
 
 @media (min-width: 570px) {
-  .joinUsCard {
+  .contactCard {
     min-height: fit-content;
     height: auto;
   }
 
-  .joinUsCard .joinUsEmailContainer {
+  .contactCard .joinUsEmailContainer {
     min-height: 40px;
     max-height: 45px;
     min-width: 85%;
-    max-width: 90%;
+    max-width: 90% !important;
     gap: 15px;
-    /* border: 1px solid red; */
+    flex-wrap: nowrap;
   }
 
-  .joinUsCard .joinUsEmailContainer input {
+  .contactCard .joinUsEmailContainer input {
     min-height: inherit;
+    max-width: fit-content !important;
+    min-width: 75% !important;
     flex: 1;
+    text-align: right;
   }
 
-  .joinUsCard .joinUsContent .joinUsEmailContainer .joinNow {
+  .contactCard .joinUsContent .joinUsEmailContainer .joinNow {
     min-height: inherit;
-    /* padding: 10px; */
-    width: 15%;
+    min-width: fit-content !important;
     font-size: 1rem;
+  }
+
+  .contactCard .joinUsSectionImg img {
+    display: none;
   }
 }
 
 @media (min-width: 768px) {
-  .joinUsCard .joinUsSectionImg img {
-    min-height: auto;
-    min-width: auto;
-    max-width: 35%;
+  .joinUsCard,
+  .joinUsContent {
+    width: 80%;
   }
-
-  .joinUsCard .joinUsSectionImg .subsucribeFirstImg {
-    top: -5%;
-    right: 0%;
-    display: block;
-  }
-
-  .joinUsCard .joinUsSectionImg .subsucribeLastImg {
-    top: -5%;
-    left: 0%;
-    display: block;
-  }
-
-  .joinUsCard .joinUsEmailContainer {
+  .contactCard .joinUsEmailContainer {
     min-height: 40px;
     max-height: 41px;
     min-width: 75%;
@@ -174,73 +193,134 @@
     gap: 15px;
   }
 
-  .joinUsCard .joinUsEmailContainer input {
+  .contactCard .joinUsEmailContainer input {
     min-height: inherit;
     flex: 1;
   }
 
-  .joinUsCard .joinUsContent .joinUsEmailContainer .joinNow {
+  .contactCard .joinUsContent .joinUsEmailContainer .joinNow {
     min-height: inherit;
     padding: 0 10px;
     width: 15%;
     font-size: 1.1rem;
   }
+
+  .contactCard .joinUsSectionImg {
+    width: 120px;
+    max-width: 140px !important;
+    max-height: none;
+    min-height: 30vh !important;
+    height: auto;
+    height: fit-content !important;
+    flex-direction: column;
+    position: absolute;
+    top: -15px !important;
+    z-index: 0;
+  }
+
+  .contactCard .joinUsSectionImg img {
+    max-width: 80%;
+    min-width: 100% !important;
+    min-height: inherit;
+    position: absolute;
+    object-fit: contain;
+    display: block;
+  }
+
+  .contactCard .joinUsSectionImg .rightCorner {
+    position: absolute;
+    display: block;
+    top: 20px !important;
+  }
+
+  .contactCard .leftCorner {
+    position: absolute;
+    left: 0px !important;
+    display: block;
+    top: 0 !important;
+  }
+
+  .leftCorner img {
+    left: 0;
+  }
+  .rightCorner img {
+    right: 0;
+    top: 10px;
+  }
 }
 
 @media (min-width: 920px) {
-  .joinUsCard {
+  .contactCard {
     min-height: fit-content;
   }
 
-  .joinUsCard .joinUsContent {
+  .contactCard .joinUsContent {
     width: 80%;
     gap: 15px;
   }
 
-  .joinUsCard .sectionMainTitle {
+  .contactCard .sectionMainTitle {
     font-size: 1.1rem;
   }
 
-  .joinUsCard .joinUsDescription {
+  .contactCard .joinUsDescription {
     font-size: 1.1rem;
   }
 
-  .joinUsCard .joinUsEmailContainer {
+  .contactCard .joinUsEmailContainer {
     min-height: 50px;
     min-width: 70%;
     max-width: 85%;
     gap: 15px;
   }
 
-  .joinUsCard .joinUsEmailContainer input {
+  .contactCard .joinUsEmailContainer input {
     min-height: 50px;
     flex: 1;
   }
 
-  .joinUsCard .joinUsContent .joinUsEmailContainer .joinNow {
+  .contactCard .joinUsContent .joinUsEmailContainer .joinNow {
     min-height: 100%;
     padding: 12px 20px;
     width: 15%;
   }
 
-  .joinUsCard .joinUsSectionImg {
-    opacity: 0.6;
+  .contactCard .joinUsSectionImg {
+    top: 0px !important;
+    min-height: 30vh !important;
+    width: 160px !important;
   }
 
-  .joinUsCard .joinUsSectionImg img {
-    max-width: 40%;
-    min-width: 30%;
+  .contactCard .joinUsSectionImg img {
+    max-width: 80%;
+    min-width: inherit !important;
     position: absolute;
+    min-height: inherit;
+    min-width: 100% !important;
   }
 
-  .joinUsCard .joinUsSectionImg .subsucribeFirstImg {
-    top: 0%;
-    right: -5%;
-    display: block;
+  .leftCorner {
+    left: 0px !important;
   }
-  .joinUsCard .joinUsSectionImg .subsucribeLastImg {
-    top: 0%;
-    left: -5%;
-    display: block;
+
+  .rightCorner img {
+    top: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .joinUsCard {
+    padding: 20px 0 40px !important;
+  }
+  .joinUsContent {
+    gap: 25px !important;
+  }
+
+  .contactCard .leftCorner {
+    left: 0 !important;
+  }
+  .contactCard .joinUsSectionImg img {
+    min-width: fit-content !important;
+    max-height: 10px !important;
   }
 }

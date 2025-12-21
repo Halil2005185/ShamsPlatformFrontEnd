@@ -34,8 +34,9 @@ export default function Courses() {
       />
 
       {/*cards component */}
+      <div className="arwacourses">
       <AllCourseCards />
-      
+      </div>
       {/*JoinUs component */}
       <JoinUs />
     </main>

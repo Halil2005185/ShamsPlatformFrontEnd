@@ -49,6 +49,12 @@
   font-size: 36px;
   font-weight: 800;
   margin-bottom: 12px;
+    background: linear-gradient(45deg, #ac01ff, #1dcffc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  display: inline-block;
 }
 
 .sadaqah-Contact-text p {
@@ -103,7 +109,7 @@
   align-items: center;
   justify-content: center;
   font-size: 32px;
-  color: #ffffff;
+  color: #1dcffcd4;
   border: 3px solid #ffffff22;
   box-shadow: 0 4px 12px #00000050;
 }

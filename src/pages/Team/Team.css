@@ -5,36 +5,29 @@
   justify-content: center;
   gap: 40px;
 }
-
-.GroupMemberImg .Halil .All-p {
+.Halil .All-p {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-}
-.Halil .All-p .our-team-p {
-  font-family: var(--font-primary);
   text-align: center;
+}
+.Halil .All-p .our-team-p  {
+  font-family: var(--font-primary);
   font-size: 2.4rem;
-  font-weight: bold;
-
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
   -webkit-background-clip: text;
   background-clip: text;
   display: inline-block;
   -webkit-text-fill-color: transparent;
+  margin-top: 60px;
+
 }
 .Halil .All-p .our-team-p1 {
-  font-size: 2rem;
+  font-size: 21px;
   font-family: var(--font-primary);
-  font-weight: bold;
-
   text-align: center;
   margin: 0 auto;
-}
-.Halil .All-p .div-p {
-  display: flex;
-  gap: 20px;
 }
 .GroupMember1 {
   width: 280px;
@@ -116,6 +109,7 @@
 .Halil .Statistics {
   width: 60vw;
   margin: 0 auto;
+  margin-top: 30px;
   display: none;
   grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   align-items: center;
@@ -152,7 +146,8 @@
 }
 .Halil .Statistics .statis .sta-p {
   color: var(--color-text-muted);
-  font-weight: bold;
+
+  margin-top: 20px;
 }
 
 /* Mobile screen */
@@ -191,12 +186,10 @@
 }
 .Halil .Statistics-Mobile .statis .numbers .operation {
   font-size: 1.999rem;
-  font-weight: bold;
   color: var(--color-primary-purple);
 }
 .Halil .Statistics-Mobile .statis .sta-p {
   color: var(--color-text-muted);
-  font-weight: bold;
 }
 .Statistics-Mobile-div-1,
 .Statistics-Mobile-div-2 {
@@ -228,6 +221,7 @@
   font-size: 1.2rem;
   font-weight: bold;
   line-height: 1px;
+  margin-top: 60px;
 }
 .Halil .Testimonial .Testimonial-left .Testimonial-p2 {
   color: white;
@@ -243,35 +237,25 @@
 .Halil .Testimonial .Testimonial-left .ReadMore {
   background-color: transparent;
   background-image: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
-  width: fit-content;
-  padding: 20px 30px;
+  padding: 10px;
+ width: 8%;
   font-size: var(--font-primary);
   border-radius: 10px;
-  font-size: 1.4rem;
-  font-weight: bold;
+  font-size: 15px;
   margin: 0 auto;
   margin-top: 5px;
-  transition: all;
-  transition-duration: 100ms;
 }
-.Halil .Testimonial .Testimonial-left .ReadMore:hover {
-  scale: 1.1;
-}
-
 /* PersonRate */
-.Halil .Person {
-  width: 295px;
-  height: 280px;
+ .Person {
+  width: 290px !important;
+  height: 190px;
   border-radius: 10px;
-  background-color: var(--color-bg-dark);
-  padding: 10px 30px 0 30px;
-  margin: 0;
-  flex-shrink: 0;
-  box-shadow: 5px 5px 10px 0px #1b1e27c2;
-  border: 2px solid #313648;
-  box-shadow: 5px 5px 10px 0px #0e1015;
-  cursor: grab;
-  margin-right: 10px;
+  padding: 10px;
+  background-color: #1c1e256e;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .Halil .my-swiper {
   width: 97vw;
@@ -280,40 +264,48 @@
 .Halil .my-swiper .swiper-slide {
   width: auto;
 }
-.Halil .Person .person-p1 {
-  color: var(--color-text-muted);
-}
-.Halil .Person .person-2 {
+.person-card {
   display: flex;
-  align-items: center;
+  flex-direction: row;
   gap: 12px;
+  align-items: flex-start;
 }
-.Halil .Person .person-3 {
+.person-info {
   display: flex;
   flex-direction: column;
-  line-height: 1px;
+  align-items: flex-start;
   font-family: var(--font-primary);
 }
-.Halil .Person .person-3 .person-p2 {
-  font-family: var(--font-primary);
+
+.stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.person-name {
   font-weight: bold;
-  font-size: 1.2rem;
-  line-height: 1px;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+
 }
-.Halil .Person .person-3 .person-p3 {
-  font-family: var(--font-primary);
+.person-text {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
+.person-title {
   color: var(--color-text-muted);
-  line-height: 1px;
+  font-size: 0.8rem;
+
 }
 
 .swipe-hint {
-  font-size: 2rem;
-  font-weight: bold;
+  font-size: 1.3rem;
   font-family: var(--font-primary);
   margin: 0 auto;
   display: block;
 }
-
 @media (min-width: 310px) {
   .Members {
     width: 100%;
@@ -321,6 +313,9 @@
   }
   .GroupMember1 {
     width: 100%;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore{
+    width: 90px;
   }
 }
 @media (min-width: 450px) {
@@ -341,6 +336,9 @@
   .Halil .my-swiper {
     width: 90vw;
   }
+    .Halil .Testimonial .Testimonial-left .ReadMore{
+    width: 90px;
+  }
 }
 @media (min-width: 700px) {
   .Halil .Statistics {
@@ -352,6 +350,9 @@
   .Halil .Statistics {
     display: flex;
     width: 90vw;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore{
+    width: 90px;
   }
 }
 @media (min-width: 780px) {
@@ -380,6 +381,9 @@
   .GroupMember1 {
     width: 320px;
   }
+    .Halil .Testimonial .Testimonial-left .ReadMore{
+    width: 90px;
+  }
 }
 @media (min-width: 1028px) {
   .Halil .Statistics {
@@ -402,6 +406,7 @@
   .GroupMember1 {
     width: 300px;
   }
+
 }
 @media (min-width: 1428px) {
   .Halil .Statistics {
@@ -413,4 +418,5 @@
   .GroupMember1 {
     width: 300px;
   }
+
 }

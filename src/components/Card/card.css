@@ -2,7 +2,6 @@
   position: relative;
   width: 350px;
   min-height: 580px;
-  margin: 15px;
   border-radius: 20px;
   padding: 1px;
   background: linear-gradient(#1f232f, #1f232f) padding-box,
@@ -81,7 +80,7 @@
 
 .card-description {
   font-size: 15px;
-  color: #9aa0a7;
+  color: white;
   margin: 0;
   line-height: 1.6;
 
