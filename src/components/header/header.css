@@ -1,13 +1,17 @@
-header .img {
+header .headerImg {
   width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
 
 header {
-  padding: 20px 0; /* مسافة فوق وتحت الهيدر */
+  padding: 20px 0 !important; /* مسافة فوق وتحت الهيدر */
   width: 100%; /* الهيدر ياخد كامل عرض الصفحة */
   position: auto; /* مو ثابت ولا مطلق */
   top: 0; /* حاطه فوق الصفحة */
   border-bottom: solid 1px var(--color-bg-box-border); /* خط تحت الهيدر */
+}
+
+header .container {
+  max-width: 90%;
 }
 
 .logo {
@@ -16,9 +20,10 @@ header {
 }
 
 .links {
-  width: 33%; /* عرض روابط الهيدر */
+  min-width: 33%; /* عرض روابط الهيدر */
   margin-right: 30px; /* مسافة من اليمين */
   margin-left: 30px; /* مسافة من اليسار */
+  gap: 30px;
 }
 
 .active {
@@ -226,6 +231,9 @@ header {
 }
 
 @media (min-width: 1300px) {
+  header {
+    padding: 20px 0 !important;
+  }
   .mobile-menu {
     display: none; /* يختفي زر الموبايل لو الشاشة كبيرة */
   }
@@ -389,4 +397,16 @@ header {
   transition: all 1s;
 
   font-size: 24px; /* حجم ايقونة الإغلاق */
+}
+
+@media (min-width: 920px) {
+  header {
+    padding: 0 !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  header {
+    padding: 20px 0 !important;
+  }
 }

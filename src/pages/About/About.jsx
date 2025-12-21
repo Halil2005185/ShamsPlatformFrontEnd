@@ -87,19 +87,7 @@ function About() {
 
   const GroubMb = [
    
-    {
-    id: 4,
-    GirlImg,
-    title: "لجين",
-    text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
-    gender: "female",
-    icons: [
-      {
-        type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
-      },
-    ],
-  },  
+      
     {
     id: 5,
     GirlImg,
@@ -130,18 +118,16 @@ function About() {
     ],
   },
   {
-    id: 1,
-    img,
-    title: "خليل",
-    text: " تطوير الواجهة. تنظيم المحتوى.إدارة المشروع.المشروع قابل للتوسّع.يمكن إضافة دورات جديدة.يمكن دعم لغات متعددة.",
-    gender: "male",
+    id: 4,
+    GirlImg,
+    title: "لجين",
+    text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
+    gender: "female",
     icons: [
-      { type: "instagram", url: "https://www.instagram.com/halilproskin" },
       {
         type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=ismailhalil073@gmail.com",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
       },
-      { type: "whatsapp", url: "https://wa.me/905399879801" },
     ],
   }
   ];
@@ -256,37 +242,39 @@ function About() {
           description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
         />
       </div>
-      <div className="cards container">
-      <Card
-          imageSrc="/courses-image3.jpg"
-          price="49.00"
-          rating="4"
-          title="HTML"
-          description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
-          link="/courses/html"
-        />
+      <div className="cards flex container">
         <Card
-          imageSrc="/courses-image2.jpg"
-          price="59.00"
-          rating="4"
-          title="CSS"
-          description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
-          link="/courses/css"
-        />
-        <Card
-          imageSrc="/courses-image1.jpg"
-          price="69.00"
-          rating="5"
-          title="JavaScript"
-          description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
-          link="/courses/javascript"
-        />
+            imageSrc="/courses-image3.jpg"
+            price="49.00"
+            rating="4"
+            title="HTML"
+            description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
+            link="/courses/html"
+          />
+          <Card
+            imageSrc="/courses-image2.jpg"
+            price="59.00"
+            rating="4"
+            title="CSS"
+            description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
+            link="/courses/css"
+          />
+          <Card
+            imageSrc="/courses-image1.jpg"
+            price="69.00"
+            rating="5"
+            title="JavaScript"
+            description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
+            link="/courses/javascript"
+          />
+        </div>
+
+      <div className="aboutShareOpinoin">
+        <ShareOpinionCard />
       </div>
 
-      <ShareOpinionCard />
 
-
-      <div className="ourTeam container">
+      <div className="ourTeam">
         <div className="sectionHeader container flex">
 
           <div className="headerText flex">

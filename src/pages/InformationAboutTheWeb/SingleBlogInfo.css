@@ -4,10 +4,8 @@
   justify-content: center;
   align-items: center; */
   justify-content: center;
-  margin: 30px auto;
-  /* border: 1px solid red; */
+  margin: 30px auto 0;
   min-width: 90%;
-  /* border: 1px solid red; */
 }
 /*
 .Halil-InformationDiv-main {
@@ -167,10 +165,12 @@
 .Link:hover .arrow {
   transform: translateX(10px);
   color: var(--e-global-color-text);
-}Left-down-p-2
+}
+  
 .Link:hover .Link-p {
   color: var(--e-global-color-text);
 }
+
 /*Left Part*/
 .Left-div {
   width: 90%;
@@ -186,6 +186,8 @@
 
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  text-align: right;
+  margin-bottom: 10px;
 }
 
 .articleFirstPart {
@@ -410,6 +412,9 @@
 }
 
 @media (min-width: 568px) {
+  .Main-Left .Left-p1 {
+    text-align: center;
+  }
   .Left-down-div2 {
     flex-direction: row !important;
     padding: 0 20px;

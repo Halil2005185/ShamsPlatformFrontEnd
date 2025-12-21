@@ -32,7 +32,9 @@ function Blog() {
                     </Link>
                 )}
             </div>
-            <JoinUs />
+            <div className="blogJoinUs">
+                <JoinUs />
+            </div>
         </div>
     );
 }

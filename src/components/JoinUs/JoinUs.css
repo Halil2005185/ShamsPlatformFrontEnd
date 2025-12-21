@@ -8,6 +8,7 @@
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
   max-width: 90%;
+  margin: 0 auto;
 }
 
 .joinUsCard {

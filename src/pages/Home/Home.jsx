@@ -212,12 +212,14 @@ function Home() {
       {/*  */}
       <MethodologyS />
       {/*  */}
-      <SectionTitle
-        subTitle="ميزات الدورات"
-        mainTitle="أفضل الدورات المتاحة لك"
-        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
-      />
-      <div className="cardss container">
+      <div className="coursesSectionTitle">
+        <SectionTitle
+          subTitle="ميزات الدورات"
+          mainTitle="أفضل الدورات المتاحة لك"
+          description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+        />
+      </div>
+      <div className="cards container">
         <Card
           imageSrc="/courses-image3.jpg"
           price="49.00"
@@ -244,7 +246,6 @@ function Home() {
         />
       </div>
       <div className="our_working container flex">
-        <div className="liner"></div>
         <div className="our_container">
           <p>كيف نعمل؟</p>
           <h3>آلية سير العمل</h3>
@@ -253,30 +254,33 @@ function Home() {
             وحتى النهاية. نحرص على أن تكون كل مرحلة منظمة وسهلة لضمان تجربة سلسة
             وفعّالة للمستخدم.
           </p>
-          <Our_lis
-            classNamess="akivs"
-            imgs={<FaRunning />}
-            our_titel="اختر دورتك"
-            our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع ..."
-          />
+            <div className="liner"></div>
+          <div className="working-steps flex">
+              <Our_lis
+                classNamess="akivs"
+                imgs={<FaRunning />}
+                our_titel="اختر دورتك"
+                our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع ..."
+              />
 
-          <Our_lis
-            imgs={<FaRegFileAlt />}
-            our_titel=" ارسل معلوماتك "
-            our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
-          />
+              <Our_lis
+                imgs={<FaRegFileAlt />}
+                our_titel=" ارسل معلوماتك "
+                our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
+              />
 
-          <Our_lis
-            imgs={<FaRegCreditCard />}
-            our_titel="أكمل عملية الشراء"
-            our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
-          />
+              <Our_lis
+                imgs={<FaRegCreditCard />}
+                our_titel="أكمل عملية الشراء"
+                our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
+              />
 
-          <Our_lis
-            imgs={<FaTools />}
-            our_titel="ابدأ رحلتك وتعلم"
-            our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
-          />
+              <Our_lis
+                imgs={<FaTools />}
+                our_titel="ابدأ رحلتك وتعلم"
+                our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
+              />
+          </div>
         </div>
         <div className="working_img">
           <img src="/public/homeimgs-removebg-preview.png" width={"300px"} alt="" />
@@ -320,15 +324,19 @@ function Home() {
       </div>
       <div className="Halil">
         <div className="Testimonial">
-          <div className="Testimonial-left">
-            <p className="Testimonial-p1">شهادة العملاء</p>
-            <p className="Testimonial-p2">رأي عملائنا</p>
-            <p className="Testimonial-p3">
-              خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-            </p>
-            <Link className="ReadMore" to={"/"}>
-              اقرأ المزيد
-            </Link>
+          <div className="Testimonial-left flex">
+            <div className="text flex">
+              <p className="Testimonial-p1">شهادة العملاء</p>
+              <p className="Testimonial-p2">رأي عملائنا</p>
+              <p className="Testimonial-p3">
+                خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+              </p>
+            </div>
+            <div className="readMore flex">
+              <Link className="readMoreBtn" to={"/"}>
+                اقرأ المزيد
+              </Link>
+            </div>
           </div>
           <div className="Testimonial-right">
             <Swiper

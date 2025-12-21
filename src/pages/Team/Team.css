@@ -5,6 +5,7 @@
   justify-content: center;
   gap: 40px;
 }
+/* Testimonial */
 .Halil .All-p {
   display: flex;
   flex-direction: column;
@@ -12,7 +13,7 @@
   justify-content: center;
   text-align: center;
 }
-.Halil .All-p .our-team-p  {
+.Halil .All-p .our-team-p {
   font-family: var(--font-primary);
   font-size: 2.4rem;
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
@@ -21,7 +22,6 @@
   display: inline-block;
   -webkit-text-fill-color: transparent;
   margin-top: 60px;
-
 }
 .Halil .All-p .our-team-p1 {
   font-size: 21px;
@@ -207,22 +207,42 @@
   align-items: center;
   justify-content: space-between;
 }
+
 .Halil .Testimonial .Testimonial-left {
-  width: 95%;
-  display: flex;
-  flex-direction: column;
+  min-width: 95%;
   gap: 4px;
   line-height: 10px;
-  text-align: center;
   line-height: 25px;
+  align-items: last baseline;
+  /* border: 1px solid red; */
 }
+
+.Testimonial-left div {
+  max-height: 180px !important;
+  min-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.Testimonial-left .text {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
 .Halil .Testimonial .Testimonial-left .Testimonial-p1 {
   color: var(--color-primary-purple);
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   font-weight: bold;
-  line-height: 1px;
   margin-top: 60px;
+  font-weight: bolder;
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
+
 .Halil .Testimonial .Testimonial-left .Testimonial-p2 {
   color: white;
   font-size: var(--font-primary);
@@ -230,23 +250,28 @@
   font-size: 2.7rem;
   margin: 15px 0;
 }
+
 .Halil .Testimonial .Testimonial-left .Testimonial-p3 {
   color: var(--color-text-muted);
   margin: 10px 0;
 }
-.Halil .Testimonial .Testimonial-left .ReadMore {
+
+.Testimonial .readMore {
+  min-height: 100px;
+  align-items: center !important;
+  /* border: 1px solid red; */
+}
+
+.Halil .Testimonial .Testimonial-left .readMoreBtn {
   background-color: transparent;
   background-image: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
-  padding: 10px;
- width: 8%;
+  padding: 10px 30px;
   font-size: var(--font-primary);
   border-radius: 10px;
-  font-size: 15px;
-  margin: 0 auto;
-  margin-top: 5px;
 }
-/* PersonRate */
- .Person {
+
+/* PersonRate  Testimonial-p1*/
+.Person {
   width: 290px !important;
   height: 190px;
   border-radius: 10px;
@@ -287,7 +312,6 @@
   font-weight: bold;
   font-size: 1.1rem;
   margin-bottom: 20px;
-
 }
 .person-text {
   color: var(--color-text-light);
@@ -297,7 +321,6 @@
 .person-title {
   color: var(--color-text-muted);
   font-size: 0.8rem;
-
 }
 
 .swipe-hint {
@@ -314,7 +337,7 @@
   .GroupMember1 {
     width: 100%;
   }
-  .Halil .Testimonial .Testimonial-left .ReadMore{
+  .Halil .Testimonial .Testimonial-left .ReadMore {
     width: 90px;
   }
 }
@@ -336,7 +359,7 @@
   .Halil .my-swiper {
     width: 90vw;
   }
-    .Halil .Testimonial .Testimonial-left .ReadMore{
+  .Halil .Testimonial .Testimonial-left .ReadMore {
     width: 90px;
   }
 }
@@ -351,7 +374,7 @@
     display: flex;
     width: 90vw;
   }
-  .Halil .Testimonial .Testimonial-left .ReadMore{
+  .Halil .Testimonial .Testimonial-left .ReadMore {
     width: 90px;
   }
 }
@@ -381,7 +404,7 @@
   .GroupMember1 {
     width: 320px;
   }
-    .Halil .Testimonial .Testimonial-left .ReadMore{
+  .Halil .Testimonial .Testimonial-left .ReadMore {
     width: 90px;
   }
 }
@@ -406,7 +429,6 @@
   .GroupMember1 {
     width: 300px;
   }
-
 }
 @media (min-width: 1428px) {
   .Halil .Statistics {
@@ -418,5 +440,4 @@
   .GroupMember1 {
     width: 300px;
   }
-
 }

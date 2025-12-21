@@ -50,12 +50,14 @@
 @media (max-width: 768px) {
   .sectionTitleWrapper {
     margin-top: 100px !important;
+    max-width: 90%;
   }
 }
 
 @media (max-width: 576px) {
   .sectionTitleWrapper {
     margin-top: 20px !important;
+    max-width: 90%;
   }
   .mainTitle {
     font-size: 30px;
@@ -63,5 +65,5 @@
   .description {
     max-width: 331px;
     font-size: 12px;
-}
+  }
 }

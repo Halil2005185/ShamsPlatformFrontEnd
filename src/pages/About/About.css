@@ -3,9 +3,13 @@ section {
   width: 100%;
   overflow: visible;
 }
-/*team*/
+/*.smallTitle*/
 button {
   font-family: var(--font-primary);
+}
+
+.aboutPage .container {
+  max-width: 90%;
 }
 
 .about-image-content {
@@ -50,7 +54,7 @@ button {
   padding: 10px 40px;
 }
 
-.aboutPage section .smallTitle span {
+.aboutPage .smallTitle span {
   font-size: 1.5em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
@@ -150,6 +154,7 @@ button {
   min-width: 100%;
   height: fit-content;
   justify-content: center;
+  order: 1;
 }
 
 .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
@@ -158,6 +163,20 @@ button {
   object-fit: cover;
 }
 
+.learnAndCreateSection .sectionMainTitle h2 {
+  font-size: 1.5rem;
+  min-width: 100%;
+}
+.learnAndCreateSection .smallTitle {
+  font-size: 0.8rem;
+}
+.learnAndCreateSection .sectionDescription {
+  font-size: 1rem;
+}
+
+.learnAndCreateSection .sectionContent {
+  order: 0;
+}
 .aboutPage .whyChooseUs {
   text-align: center;
   flex-direction: column;
@@ -295,6 +314,11 @@ button {
 
 .aboutPage .cards {
   margin: 0 auto 100px;
+  max-width: 85%;
+}
+
+.aboutShareOpinoin {
+  margin-top: 50px;
 }
 
 .aboutPage .ourTeam {
@@ -355,12 +379,17 @@ button {
     min-width: 100%;
     height: 45vh;
     justify-content: center;
+    order: 1;
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
     min-height: 100%;
     min-width: 50%;
     max-width: 70%;
+  }
+
+  .learnAndCreateSection .sectionContent {
+    order: 0;
   }
 
   .aboutPage .whyChooseUs .sectionCards .cardContainer {
@@ -404,6 +433,7 @@ button {
     min-width: 100%;
     height: auto;
     justify-content: center;
+    order: 1;
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
@@ -524,7 +554,9 @@ button {
   }
 
   .aboutPage .Members {
-    width: 100%;
+    max-width: 80%;
     margin: 50px auto;
+    justify-content: space-between !important;
+    gap: 0;
   }
 }

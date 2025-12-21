@@ -114,7 +114,9 @@ export default function Contact() {
           </div>
         </form>
       </div>
-      <JoinUs />
+      <div className="contact-join-us">
+        <JoinUs />
+      </div>
     </section>
   );
 }
