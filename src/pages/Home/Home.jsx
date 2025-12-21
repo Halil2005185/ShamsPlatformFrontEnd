@@ -273,7 +273,11 @@ function Home() {
           />
         </div>
         <div className="working_img">
-          <img src="/public/homeimgs-removebg-preview.png" width={"300px"} alt="" />
+          <img
+            src="/public/homeimgs-removebg-preview.png"
+            width={"300px"}
+            alt=""
+          />
         </div>
       </div>
       <div className="elementor-section container flex ">

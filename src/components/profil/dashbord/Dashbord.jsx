@@ -80,7 +80,6 @@ function Dashbord({ dashbordData, section }) {
           <CursersMain /> {/* مكون الدورات */}
         </div>
       )}
- 
       {/* عرض معلومات الملف الشخصي إذا كان القسم "profile" */}
       {section === "profile" && (
         <div className="personal-info-section">

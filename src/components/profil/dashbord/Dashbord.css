@@ -19,8 +19,7 @@
 @media (max-width: 1000px) {
   .dashbord-boxs {
     overflow-x: auto;
-  flex-wrap: nowrap;
-
+    flex-wrap: nowrap;
   }
 }
 .dashbord-boxs::-webkit-scrollbar {

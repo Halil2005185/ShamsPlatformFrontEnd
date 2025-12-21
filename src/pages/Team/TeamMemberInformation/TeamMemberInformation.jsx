@@ -105,12 +105,11 @@ export const GroubMb = [
       },
       {
         type: "whatsapp",
-        url: "https://wa.me/905362329475"
-      }
+        url: "https://wa.me/905362329475",
+      },
     ],
   },
-]
-
+];
 
 export const iconMap = {
   email: FaRegEnvelope,

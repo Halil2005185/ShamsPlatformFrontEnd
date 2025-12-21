@@ -1,11 +1,15 @@
-import { FaArrowLeft, FaInstagram, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
-import { GroubMb } from "../../pages/Team/TeamMemberInformation/TeamMemberInformation"
-import { iconMap } from "../../pages/Team/TeamMemberInformation/TeamMemberInformation"
-import "../../pages/Team/Team.css"
+import {
+  FaArrowLeft,
+  FaInstagram,
+  FaLinkedinIn,
+  FaWhatsapp,
+} from "react-icons/fa";
+import { GroubMb } from "../../pages/Team/TeamMemberInformation/TeamMemberInformation";
+import { iconMap } from "../../pages/Team/TeamMemberInformation/TeamMemberInformation";
+import "../../pages/Team/Team.css";
 
 function GroupMemberCard({ img, title, icons, id }) {
-  const member = GroubMb.find(m => m.id === id)
-
+  const member = GroubMb.find((m) => m.id === id);
 
   return (
     <div className="GroupMember1">
@@ -14,26 +18,28 @@ function GroupMemberCard({ img, title, icons, id }) {
       </div>
       <div className="GroubMember1-div">
         <p className="title1">{title}</p>
-        <p className="text-title">
-          {member?.text}
-        </p>
+        <p className="text-title">{member?.text}</p>
         <div className="icon-div">
           {icons.map((item, index) => {
-            const Icon = iconMap[item.type]
+            const Icon = iconMap[item.type];
             return (
               <a
                 key={index}
                 href={item.url}
-                target={item.type === "email" || item.type === "phone" ? "_self" : "_blank"}
+                target={
+                  item.type === "email" || item.type === "phone"
+                    ? "_self"
+                    : "_blank"
+                }
                 rel="noopener noreferrer"
               >
                 <Icon />
               </a>
-            )
+            );
           })}
         </div>
       </div>
-    </div >
-  )
+    </div>
+  );
 }
-export default GroupMemberCard
+export default GroupMemberCard;
