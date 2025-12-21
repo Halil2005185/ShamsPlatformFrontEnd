@@ -7,8 +7,9 @@
 .Halil-NotFpounPage .Img {
   mix-blend-mode: darken;
   user-select: none;
-  width: 300px;
+  width: 200px;
   display: block;
+  padding-top: 30px;
 }
 .Error {
   z-index: -11;
@@ -16,7 +17,7 @@
   font-weight: bold;
   color: rgba(93, 94, 93, 0.499);
   position: absolute;
-  top: -100px;
+  top: 50px;
   right: 50%;
   transform: translate(45%, 0);
   font-family: var(--font-primary);
@@ -34,7 +35,7 @@
   font-weight: bold;
   font-family: var(--font-primary);
   font-size: 1.4rem;
-  margin: 5px 0;
+  margin:  5px 0;
 }
 .Halil-NotFpounPage .p-2 {
   font-weight: 700;
@@ -44,7 +45,6 @@
   background: linear-gradient(to left, #1dcffc, #ac01ff);
   width: fit-content;
   border-radius: 10px;
-  font-weight: bold;
   padding: 10px 40px;
   font-size: 1rem;
   margin: 0 auto;

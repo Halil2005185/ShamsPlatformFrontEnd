@@ -252,26 +252,8 @@
 @media (min-width: 920px) {
   .course-details {
     width: 90%;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 50px;
-  }
-
-  .overview-container {
     flex-direction: row;
-  }
-
-  .course-info-box {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-  .course-info-box .line-one,
-  .course-info-box .line-two {
-    display: flex;
-    max-width: fit-content;
-    flex-wrap: wrap;
-    gap: 50px;
+ align-items: center;
   }
 
   .course-details .left-col {
