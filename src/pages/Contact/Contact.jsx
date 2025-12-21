@@ -115,17 +115,14 @@ export default function Contact() {
           </div>
         </form>
       </div>
-<<<<<<< HEAD
       <JoinUs />
 
        <TeamBanner
               text= "تم تطوير هذه الصفحة من قبل الطالبة لجين"
             />
-=======
       <div className="contact-join-us">
-        <JoinUs />
+       
       </div>
->>>>>>> 1d1f58d45aed28ae45ac70d0ba8ca7bce59b9575
     </section>
   );
 }
