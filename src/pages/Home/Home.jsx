@@ -317,22 +317,8 @@ function Home() {
           eltext="الممارسة الإبداعية"
         />
       </div>
-      {/* <div className="Halil"> */}
+
         <div className="Testimonial container">
-          {/* <div className="Testimonial-left flex">
-            <div className="text flex">
-              <p className="Testimonial-p1">شهادة العملاء</p>
-              <p className="Testimonial-p2">رأي عملائنا</p>
-              <p className="Testimonial-p3">
-                خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-              </p>
-            </div>
-            <div className="readMore flex">
-              <Link className="readMoreBtn" to={"/"}>
-                اقرأ المزيد
-              </Link>
-            </div>
-          </div> */}
           <div className="testimonial-header flex">
             <div className="text flex">
               <p className="testimonial-label">شهادة العملاء</p>
@@ -347,26 +333,6 @@ function Home() {
               </Link>
             </div>
           </div>
-          {/* <div className="Testimonial-right">
-            <Swiper
-              className="my-swiper"
-              slidesPerView="auto"
-              spaceBetween={25}
-              loop={true}
-              freeMode={true}
-            >
-              {TotalPersonRate.map((person) => (
-                <SwiperSlide key={person.id}>
-                  <PersonRate
-                    img={person.img}
-                    name={person.name}
-                    text={person.text}
-                    title={person.title}
-                  />
-                </SwiperSlide>
-              ))}
-            </Swiper>
-          </div> */}
           <div className="testimonial-slider">
                     <Swiper
                         className="my-swiper"
