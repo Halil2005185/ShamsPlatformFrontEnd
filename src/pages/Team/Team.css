@@ -8,7 +8,7 @@
   overflow-x: hidden;
   padding-bottom: 50px;
 }
-/* /*Testimonial-left */
+/* /.my-swiper  read-more-btn*/
 
 .Halil .All-p {
   display: flex;
@@ -187,7 +187,7 @@
   justify-content: space-between;
 }
 
-.Halil .Testimonial .Testimonial-left {
+.Testimonial .testimonial-header {
   min-width: 95%;
   gap: 4px;
   line-height: 10px;
@@ -195,14 +195,14 @@
   align-items: last baseline;
 }
 
-.Testimonial-left div {
+.testimonial-header div {
   max-height: 180px !important;
   min-height: none !important;
   padding: 0 !important;
   margin: 0 !important;
 }
 
-.Testimonial-left .text {
+.testimonial-header .text {
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
@@ -219,7 +219,7 @@
 .stat-symbol {
   font-size: 2rem;
   font-weight: 700;
-  background: linear-gradient(to right, #7c4dff, #00b4ff);
+  background: linear-gradient(to right testimonial-slider, #7c4dff, #00b4ff);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -233,13 +233,13 @@
 }
 
 /* --- Testimonials Section --- */
-.team-testimonials {
+.Testimonial {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 40px;
   width: 95%;
-  margin: 0 auto;
+  margin: 20px auto 100px;
 }
 
 .testimonial-header {
@@ -249,7 +249,10 @@
 }
 
 .testimonial-label {
-  color: var(--color-primary-purple, #7c4dff);
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -262,10 +265,6 @@
   font-weight: 800;
   line-height: 1.1;
   margin-bottom: 25px;
-  background: linear-gradient(135deg, #fff 0%, #aaa 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .testimonial-desc {
@@ -275,29 +274,37 @@
   margin-bottom: 40px;
 }
 
+.readMore {
+  min-width: fit-content;
+}
+
 .read-more-btn {
   display: inline-block;
-  padding: 14px 40px;
+  padding: 15px 35px;
   background: linear-gradient(90deg, #00b4ff 0%, #7c4dff 100%);
   color: #fff;
-  border-radius: 50px;
+  border-radius: 20px;
   font-weight: 600;
   font-size: 1.1rem;
   text-decoration: none;
-  box-shadow: 0 10px 20px rgba(124, 77, 255, 0.3);
   transition: all 0.3s ease;
 }
 
 .read-more-btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 15px 30px rgba(124, 77, 255, 0.5);
+  background: linear-gradient(90deg, #7c4dff 0%, #00b4ff 100%);
 }
 
-.testimonial-slider {
+.Testimonial .testimonial-slider {
   flex: 1.5;
   width: 100%;
   max-width: 100%;
-  overflow: hidden;
+  overflow: hidden !important;
+}
+
+.my-swiper,
+.testimonial-slider {
+  max-width: inherit;
 }
 
 /* --- Testimonial Card --- */
@@ -380,15 +387,28 @@
   .GroupMember1 {
     width: 100%;
   }
-  .Halil .Testimonial .Testimonial-left .ReadMore {
+
+  .Testimonial {
+    margin: 75px auto;
+  }
+
+  .Testimonial .testimonial-header .readMore {
     width: 90px;
     flex-direction: column;
   }
 
-  .Halil .Testimonial .Testimonial-left {
+  .Testimonial .testimonial-header {
     width: 90px;
     flex-direction: column;
     align-items: flex-start;
+    text-align: right;
+  }
+
+  .testimonial-header .testimonial-title {
+    font-size: 2.1rem;
+  }
+  .read-more-btn {
+    padding: 10px 25px;
   }
 }
 
@@ -407,11 +427,11 @@
   .Halil .Person {
     width: 350px;
   }
-  .Halil .my-swiper {
+  .my-swiper {
     width: 90vw;
   }
-  .Halil .Testimonial .Testimonial-left .ReadMore {
-    width: 90px;
+  .Testimonial .testimonial-header .read-more-btn {
+    width: fit-content;
   }
 }
 @media (min-width: 700px) {
@@ -425,19 +445,38 @@
     display: flex;
     width: 90vw;
   }
-  .Halil .Testimonial .Testimonial-left {
+  .Testimonial {
+    margin: 20px auto 75px;
+  }
+  .Testimonial .testimonial-header {
     width: 90px;
     flex-direction: row;
-    align-items: flex-end;
+    align-items: center;
+    margin-top: 50px;
   }
-  .Halil .Testimonial .Testimonial-left .ReadMore {
-    width: 90px;
+
+  .testimonial-header .readMore {
+    margin-bottom: 10px;
   }
+  .Testimonial .testimonial-header .read-more-btn {
+    width: fit-content;
+  }
+
   .team-testimonials {
     width: 90%;
   }
+
+  .testimonial-header .testimonial-title {
+    font-size: 2.5rem;
+  }
+
+  .read-more-btn {
+    padding: 12px 30px;
+  }
+
   .testimonial-card {
     width: 320px;
+    border: 1px solid;
   }
 }
 @media (min-width: 780px) {
