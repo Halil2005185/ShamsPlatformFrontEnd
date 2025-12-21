@@ -245,7 +245,11 @@ body {
     /* flex-direction: column; */
     gap: 5px;
   }
-
+.video-container {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    min-height: auto;
+}
   .video-informations {
     flex-direction: column;
     gap: 10px;
@@ -255,6 +259,7 @@ body {
   .card-marker {
     min-width: fit-content;
     position: absolute;
+
     }
 
   .icon-down {
@@ -269,6 +274,7 @@ body {
     height: 40vh;
     border-radius: 10px;
   }
+
 }
 
 /* Medium Screens */

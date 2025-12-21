@@ -74,7 +74,7 @@
 }
 
 .coursesHero .courses-hero-image img {
-  width: 100%;
+  width: 90%;
   height: auto;
   object-fit: cover;
 }
@@ -183,7 +183,6 @@
     flex-direction: row;
     text-align: initial !important;
   }
-
   .coursesHero .courses-hero-content {
     width: auto;
     display: block;
