@@ -3,6 +3,7 @@ import "../../styles/global.css";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 
 import { useEffect } from "react";
@@ -34,11 +35,15 @@ export default function Courses() {
       />
 
       {/*cards component */}
-      <div className="arwacourses">
+      
       <AllCourseCards />
-      </div>
+  
       {/*JoinUs component */}
       <JoinUs />
+
+       <TeamBanner
+              text= "تم تطوير هذه الصفحة من قبل الطالبة أروى "
+            />
     </main>
   );
 }

@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
 import "./LongIn.css";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 function LongIn() {
     return (
+        <div>
         <div className="login-wrapper">
             <div className="login-container">
                 {/* Left Side (Welcome/Register) */}
@@ -40,6 +42,11 @@ function LongIn() {
                     </div>
                 </div>
             </div>
+        </div>
+
+          <TeamBanner
+             text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+         />
         </div>
     );
 }

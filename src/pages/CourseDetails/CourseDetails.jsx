@@ -7,6 +7,7 @@ import{FaClock} from "react-icons/fa";
 import { AiOutlineUsergroupAdd } from "react-icons/ai";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import courseImg from "../../../public/courseImg.png"
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 export default function CourseDetails() {
   const {id} = useParams();
@@ -345,9 +346,17 @@ let course = courses[id]
         </div>
       </div>
 
+<<<<<<< HEAD
+      <JoinUs />
+
+        <TeamBanner
+           text= "تم تطوير هذه الصفحة من قبل الطالبة لجين والطالبة شيماء"
+       />
+=======
      <div className="courseDetailsJoinUs">
        <JoinUs />
      </div>
+>>>>>>> 1d1f58d45aed28ae45ac70d0ba8ca7bce59b9575
     </>
   );
 }

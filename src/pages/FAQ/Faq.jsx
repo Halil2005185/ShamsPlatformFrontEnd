@@ -8,6 +8,7 @@ import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Blogcard from "../../components/Blogs/BlogCard";
 // import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 
 import img1 from "../../../public/tablet-and-computers.jpg";
@@ -156,6 +157,11 @@ export default function FAQ() {
 
       {/* ===== JoinUs ===== */}
       <JoinUs />
+
+       <TeamBanner
+         text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
+
     </div>
   );
 }

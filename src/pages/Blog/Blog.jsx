@@ -7,6 +7,8 @@ import img4 from "../../../public/BlogImg4.jpg"
 import img5 from "../../../public/BlogImg5.jpg"
 import img6 from "../../../public/BlogImg6.jpg"
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
+
 import { Link } from "react-router-dom"
 const BlogsCard = [
     { id: 1, img: img1, title: " كيف تبدأ رحلتك في البرمجة من الصفر ", text: "دليل عملي للطلاب المبتدئين لاختيار أول لغة برمجة وبناء أول مشروع" },
@@ -32,9 +34,17 @@ function Blog() {
                     </Link>
                 )}
             </div>
+<<<<<<< HEAD
+            <JoinUs />
+
+             <TeamBanner
+                    text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+                  />
+=======
             <div className="blogJoinUs">
                 <JoinUs />
             </div>
+>>>>>>> 1d1f58d45aed28ae45ac70d0ba8ca7bce59b9575
         </div>
     );
 }

@@ -10,6 +10,7 @@ import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Card from "../../components/Card/card.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 /*import imgs*/
 import aboutMainImg2 from "../../../public/aboutMainImg2.png"
@@ -302,10 +303,20 @@ function About() {
         </div>
       </div>
 
+<<<<<<< HEAD
+      <JoinUs />
+
+       <TeamBanner
+          text= "تم تطوير هذه الصفحة من قبل الطالبة شيماء"
+        />
+=======
       <div className="aboutJoinUs">
         <JoinUs />
       </div>
+>>>>>>> 1d1f58d45aed28ae45ac70d0ba8ca7bce59b9575
     </div>
+
+    
   );
 }
 export default About;
