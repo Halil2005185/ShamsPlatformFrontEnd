@@ -383,6 +383,7 @@ button {
     height: 45vh;
     justify-content: center;
     order: 1;
+    display: none;
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
@@ -431,12 +432,13 @@ button {
     max-width: 100%;
     object-fit: cover;
   }
-
   .aboutPage .learnAndCreateSectionImg {
     min-width: 100%;
     height: auto;
     justify-content: center;
+    display: none;
     order: 1;
+    margin: 0;
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {
@@ -478,6 +480,8 @@ button {
     min-width: 40%;
     max-width: 100%;
     height: 75vh;
+    order: 0;
+    display: block;
   }
 
   .aboutPage .learnAndCreateSection .learnAndCreateSectionImg img {

@@ -43,7 +43,7 @@ export default function Courses() {
 
        <TeamBanner
               text= "تم تطوير هذه الصفحة من قبل الطالبة أروى "
-            />
+       />
     </main>
   );
 }

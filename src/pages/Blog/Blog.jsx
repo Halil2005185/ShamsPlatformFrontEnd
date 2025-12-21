@@ -37,6 +37,12 @@ function Blog() {
             <div className="blogJoinUs">
                 <JoinUs />
             </div>
+         
+
+         <TeamBanner
+             text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+         />
+
         </div>
     );
 }

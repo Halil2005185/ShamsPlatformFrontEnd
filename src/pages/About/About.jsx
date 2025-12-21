@@ -306,9 +306,10 @@ function About() {
       <div className="aboutJoinUs">
         <JoinUs />
       </div>
+       <TeamBanner
+             text= "تم تطوير هذه الصفحة من قبل الطالبة شيماء"
+         />
     </div>
-
-    
   );
 }
 export default About;
