@@ -115,14 +115,17 @@ export default function Contact() {
           </div>
         </form>
       </div>
-      <JoinUs />
-
-       <TeamBanner
-              text= "تم تطوير هذه الصفحة من قبل الطالبة لجين"
-            />
       <div className="contact-join-us">
        
       </div>
+
+
+         {/*JoinUs component */}
+            <JoinUs />
+      
+             <TeamBanner
+               text= "تم تطوير هذه الصفحة من قبل الطالبة لجين"
+             />
     </section>
   );
 }

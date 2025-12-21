@@ -346,11 +346,6 @@ let course = courses[id]
         </div>
       </div>
 
-      <JoinUs />
-
-        <TeamBanner
-           text= "تم تطوير هذه الصفحة من قبل الطالبة لجين والطالبة شيماء"
-       />
      <div className="courseDetailsJoinUs">
        <JoinUs />
      </div>
