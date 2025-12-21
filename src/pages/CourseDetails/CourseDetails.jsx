@@ -345,7 +345,9 @@ let course = courses[id]
         </div>
       </div>
 
-      <JoinUs />
+     <div className="courseDetailsJoinUs">
+       <JoinUs />
+     </div>
     </>
   );
 }

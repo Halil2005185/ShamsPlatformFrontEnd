@@ -181,6 +181,10 @@
   font-family: var(--font-primary);
 }
 
+.courseDetailsJoinUs {
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
 @media (min-width: 576px) {
   .course-details {
     min-width: 90%;

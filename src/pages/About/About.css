@@ -3,7 +3,7 @@ section {
   width: 100%;
   overflow: visible;
 }
-
+/* shareopinion */
 button {
   font-family: var(--font-primary);
 }
@@ -321,10 +321,13 @@ button {
   margin-top: 50px;
 }
 
+.aboutJoinUs {
+  margin-top: 75px;
+}
+
 .aboutPage .ourTeam {
   margin: 50px auto;
   flex-wrap: wrap !important;
-  margin: 100px auto;
 }
 
 .aboutPage .Members {

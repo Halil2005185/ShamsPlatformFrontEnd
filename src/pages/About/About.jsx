@@ -302,7 +302,9 @@ function About() {
         </div>
       </div>
 
-      <JoinUs />
+      <div className="aboutJoinUs">
+        <JoinUs />
+      </div>
     </div>
   );
 }
