@@ -119,7 +119,6 @@ export default function Contact() {
        
       </div>
 
-
          {/*JoinUs component */}
             <JoinUs />
       
