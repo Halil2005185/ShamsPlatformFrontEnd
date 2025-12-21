@@ -4,6 +4,7 @@
   gap: 25px;
   margin-top: 20px;
 }
+/* img */
 
 .methodologySecti_contacht {
   width: 50%; /* نص العرض */
@@ -114,7 +115,7 @@
     width: 100%;
   }
   .featurimg img {
-    top: 290px;
+    display: none;
     width: 178px;
     right: 219px;
   }
@@ -124,7 +125,7 @@
     font-size: 15px;
   }
   .featurimg img {
-    display: none;
+    display: none !important;
   }
   .methodologySection_text {
     padding: 30px 24px;

@@ -4,7 +4,7 @@ import { FaArrowLeft } from "react-icons/fa";
 import { FaBookmark, FaRegBookmark } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
-function Card({ imageSrc, price, rating, title, description, link }) {
+ export default  function Card({ imageSrc, price, rating, title, description, link }) {
   const filledStars = "★".repeat(rating);
   const emptyStars = "★".repeat(5 - rating);
 
@@ -59,4 +59,3 @@ function Card({ imageSrc, price, rating, title, description, link }) {
     </div>
   );
 }
-export default Card;

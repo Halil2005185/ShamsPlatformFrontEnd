@@ -44,6 +44,8 @@ function App() {
         <Route path="/PrivacyPolicy" element={<PrivacyPolicy />} />
         <Route path="/TermsConditions" element={<TermsConditions />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
+        <Route path="/Team" element={<Team />} />
+
         <Route
           path="/Blog/BlogCard/:id"
           element={<InformationAboutTheWeb />}

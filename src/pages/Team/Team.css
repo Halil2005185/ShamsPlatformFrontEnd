@@ -8,9 +8,9 @@
   overflow-x: hidden;
   padding-bottom: 50px;
 }
+/* /*Testimonial-left */
 
-/* --- Header Section --- */
-.team-header {
+.Halil .All-p {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -27,8 +27,8 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 15px;
-  text-transform: uppercase;
   letter-spacing: 1px;
+  text-align: center;
 }
 
 .team-subtitle-wrapper {
@@ -37,6 +37,7 @@
   padding: 10px 30px;
   border-radius: 50px;
   border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
 }
 
 .team-subtitle {
@@ -44,6 +45,7 @@
   font-size: 1.2rem;
   color: var(--color-text-light, #ccc);
   margin: 0;
+  text-align: center;
 }
 
 /* --- Members Grid --- */
@@ -182,6 +184,28 @@
 .stat-number-wrapper {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+}
+
+.Halil .Testimonial .Testimonial-left {
+  min-width: 95%;
+  gap: 4px;
+  line-height: 10px;
+  line-height: 25px;
+  align-items: last baseline;
+}
+
+.Testimonial-left div {
+  max-height: 180px !important;
+  min-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.Testimonial-left .text {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
   gap: 5px;
   margin-bottom: 10px;
 }
@@ -214,17 +238,8 @@
   flex-direction: column;
   align-items: center;
   gap: 40px;
-  width: 90%;
-  max-width: 1400px;
+  width: 95%;
   margin: 0 auto;
-}
-
-@media (min-width: 1024px) {
-  .team-testimonials {
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-  }
 }
 
 .testimonial-header {
@@ -287,7 +302,7 @@
 
 /* --- Testimonial Card --- */
 .testimonial-card {
-  width: 320px;
+  width: 300px;
   background: rgba(255, 255, 255, 0.03);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -357,11 +372,81 @@
   gap: 10px;
   opacity: 0.7;
 }
+@media (min-width: 310px) {
+  .Members {
+    width: 100%;
+    margin: 0;
+  }
+  .GroupMember1 {
+    width: 100%;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore {
+    width: 90px;
+    flex-direction: column;
+  }
 
-/* --- Responsive Adjustments --- */
-@media (max-width: 768px) {
-  .team-title {
-    font-size: 2.2rem;
+  .Halil .Testimonial .Testimonial-left {
+    width: 90px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (min-width: 450px) {
+  .Statistics-Mobile-div-1,
+  .Statistics-Mobile-div-2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 60px;
+  }
+  .Halil .Statistics-Mobile {
+    width: 60vw;
+  }
+  .Halil .Person {
+    width: 350px;
+  }
+  .Halil .my-swiper {
+    width: 90vw;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore {
+    width: 90px;
+  }
+}
+@media (min-width: 700px) {
+  .Halil .Statistics {
+    width: 70vw;
+  }
+  .Halil .Statistics-Mobile {
+    display: none;
+  }
+  .Halil .Statistics {
+    display: flex;
+    width: 90vw;
+  }
+  .Halil .Testimonial .Testimonial-left {
+    width: 90px;
+    flex-direction: row;
+    align-items: flex-end;
+  }
+  .Halil .Testimonial .Testimonial-left .ReadMore {
+    width: 90px;
+  }
+  .team-testimonials {
+    width: 90%;
+  }
+  .testimonial-card {
+    width: 320px;
+  }
+}
+@media (min-width: 780px) {
+  .Halil .Statistics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 30px;
+    width: 90vw;
+    display: flex;
   }
 
   .team-statistics {
@@ -396,7 +481,12 @@
   .testimonial-info {
     align-items: center;
   }
+}
+
+@media (min-width: 1024px) {
   .team-testimonials {
-    width: 95%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
   }
 }

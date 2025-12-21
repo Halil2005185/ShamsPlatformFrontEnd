@@ -12,6 +12,7 @@ import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
@@ -19,6 +20,12 @@ import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
+
 
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -106,18 +113,10 @@ const TotalPersonRate = [
 function Home() {
   return (
     <div className="g-home">
-      <div class="team-banner flex">
-        <div class="team-glass flex">
-          <span class="team-dot"></span>
-          <p className="flex">
-            تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
-            <Link to="/Team" className="flex">
-              تعرّف على الفريق
-              <FaArrowLeft className="team-arrow" />
-            </Link>
-          </p>
-        </div>
-      </div>
+
+       <TeamBanner
+          text= "تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية."
+      />
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
@@ -288,38 +287,34 @@ function Home() {
       </div>
       <div className="elementor-section container flex ">
         <Elementor
-          color={"#00b4ff"}
+          color={"#7c4dff"}
           namber="8"
-          el_icon=""
-          eltext="سنوات الخبرة
-  "
+          el_icon={<MdCalendarToday />}
+          eltext="سنوات الخبرة"
         />
         <Elementor
-          color={"#7c4dff"}
+          color={"#00b4ff"}
           namber="35"
-          el_icon=""
+          el_icon={<FaTrophy />}
           eltext="تم انهاء المشروع"
         />
         <Elementor
           color={"#00b4ff"}
           namber="80"
-          el_icon="%"
-          eltext="استعادة الأموال
-  "
+          el_icon={<LuPercent />}
+          eltext="استعادة الأموال"
         />
         <Elementor
           color={"#00b4ff"}
           namber="30"
-          el_icon=""
-          eltext="  فريق الخبراء
-"
+          el_icon={<LuUsers />}
+          eltext="  فريق الخبراء"
         />
         <Elementor
           color={"#7c4dff"}
           namber="150"
-          el_icon="h"
-          eltext="الممارسة الإبداعية
-"
+          el_icon={<MdAccessTime />}
+          eltext="الممارسة الإبداعية"
         />
       </div>
       <div className="Halil">
@@ -379,6 +374,10 @@ function Home() {
           ))}
         </div>
       </div>{" "}
+
+       <TeamBanner
+          text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
     </div>
   );
 }

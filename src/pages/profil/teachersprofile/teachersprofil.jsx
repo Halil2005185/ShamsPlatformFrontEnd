@@ -5,6 +5,8 @@ import "./teachersprofil.css";
 import "./../../../styles/global.css";
 // استيراد بطاقة معلومات المستخدم
 import UserInfoCard from "./../../../components/profil/UserInfoCard";
+import TeamBanner from "../../../components/team-banner/team-banner.jsx";
+
 // استيراد أيقونات عامة
 import { FaUser, FaBook, FaCertificate } from "react-icons/fa";
 import {
@@ -138,6 +140,10 @@ function Teachersprofil() {
           </div>
         </div>
       </div>
+
+       <TeamBanner
+         text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
     </div>
   );
 }

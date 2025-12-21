@@ -11,6 +11,7 @@ import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 
 import { FreeMode, Pagination } from "swiper/modules";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 function Team() {
 
@@ -168,6 +169,10 @@ function Team() {
             </div>
             
             <JoinUs/>
+
+              <TeamBanner
+                 text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+              />
         </div>
     );
 }
