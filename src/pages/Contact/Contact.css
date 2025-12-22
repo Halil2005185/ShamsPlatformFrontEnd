@@ -154,9 +154,11 @@ body {
 .inputs textarea {
   width: 100%;
 }
-
 .contact-join-us {
   margin: 60px auto 30px;
+}
+.Container-team-son{
+  margin-top: 60px !important;
 }
 @media (min-width: 768px) {
   .form-login {

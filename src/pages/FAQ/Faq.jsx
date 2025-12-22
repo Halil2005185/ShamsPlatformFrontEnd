@@ -72,7 +72,8 @@ export default function FAQ() {
 
   return (
     <div className="faaq">
-      {/* ===== Header ===== */}
+     
+      {/* ===== Header ===== 
       <div className="FAQ-header">
         <div className="flex">
           <div className="faqtext">
@@ -82,7 +83,8 @@ export default function FAQ() {
           <div className="Faqimg"></div>
         </div>
       </div>
-
+      */}
+      
       {/* ===== Questions Section ===== */}
       <div className="question container flex">
         <div className="question_text">
@@ -161,6 +163,7 @@ export default function FAQ() {
 
        <TeamBanner
          text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+         TeamClass="Container-team-son"
       />
 
     </div>

@@ -131,16 +131,20 @@ function Team() {
                 </div>
             </div>
 
-            <div className="team-testimonials">
+            <div className="Testimonial container">
                 <div className="testimonial-header">
-                    <p className="testimonial-label">شهادة العملاء</p>
-                    <p className="testimonial-title">رأي عملائنا</p>
-                    <p className="testimonial-desc">
+                    <div className="text flex">
+                        <p className="testimonial-label">شهادة العملاء</p>
+                        <p className="testimonial-title">رأي عملائنا</p>
+                        <p className="testimonial-desc">
                         خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-                    </p>
-                    <Link className="read-more-btn" to={"/"}>
+                        </p>
+                    </div>
+                    <div className="readMore">
+                      <Link className="read-more-btn" to={"/"}>
                         اقرأ المزيد
-                    </Link>
+                      </Link>
+                    </div>
                 </div>
                 <div className="testimonial-slider">
                     <Swiper
