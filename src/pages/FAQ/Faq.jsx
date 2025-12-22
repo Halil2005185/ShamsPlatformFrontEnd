@@ -9,33 +9,18 @@ import Blogcard from "../../components/Blogs/BlogCard";
 // import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import TeamBanner from "../../components/team-banner/team-banner.jsx";
+import BlogCard from "../../components/Blogs/BlogCard"
 
 
-import img1 from "../../../public/tablet-and-computers.jpg";
-import img2 from "../../../public/printer-in-modern.jpg";
-import img3 from "../../../public/house-interior.jpg";
-
+import blogImg2 from "../../../public/BlogImg2.jpg";
+import blogImg3 from "../../../public/BlogImg3.jpg"
+import blogImg4 from "../../../public/BlogImg4.jpg"
 /* ================= Blog Cards ================= */
-const Blog_cardd = [
-  {
-    id: 1,
-    img: img1,
-    title: "أساسيات التعلّم الذاتي",
-    text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
-  },
-  {
-    id: 2,
-    img: img2,
-    title: "طرق فعّالة لتنظيم وقت الدراسة",
-    text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك.",
-  },
-  {
-    id: 3,
-    img: img3,
-    title: "كيف تختار الدورة المناسبة لك؟",
-    text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة.",
-  },
-];
+const BlogsCard = [
+    { id: 2, img: blogImg2, title: " مهارات ستحتاجها قبل الدخول لسوق العمل ", text: " أهم المهارات التقنية التي ترفع فرص التوظيف للطلاب والخريجين" },
+    { id: 3, img: blogImg3, title: " تنجح في تخصص الهندسة من السنة الأولى ", text: "نصائح دراسية وأدوات عملية تساعدك على التفوق في الهندسة " },
+    { id: 4, img: blogImg4, title: " بناء ملف أعمال قوي في التصميم ", text: "خطوات عملية لبناء الملف الشخصي يجذب الشركات والعملاء" },
+]
 
 /* ================= FAQ Card ================= */
 function FAQ_card({ card_text, card_body, isOpen, onToggle }) {
@@ -144,22 +129,20 @@ export default function FAQ() {
         />
       </div>
 
-      <div className="blog-section container">
-        <div className="down-card">
-          {Blog_cardd.map((card) => (
-            <Link key={card.id} to={`/pages/Blog/BlogCard/${card.id}`}>
-              <Blogcard
-                img={card.img}
-                title={card.title}
-                text={card.text}
-              />
-            </Link>
-          ))}
+      <div className="cnt container">
+        <div className="down-card flex">
+            {BlogsCard.map((card) =>
+                <Link to={`/Blog/BlogCard/${card.id}`}>
+                    <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} icon={card.icon} />
+                </Link>
+            )}
         </div>
       </div>
 
       {/* ===== JoinUs ===== */}
-      <JoinUs />
+      <div className="faqsJoinUs">
+        <JoinUs />
+      </div>
 
        <TeamBanner
          text= "تم تطوير هذه الصفحة من قبل الطالب سامي"

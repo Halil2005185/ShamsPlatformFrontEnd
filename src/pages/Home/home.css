@@ -4,7 +4,7 @@
   justify-content: center;
   margin-top: 10px;
 }
-/* elementor-section */
+/* */
 .g-home .container {
   max-width: 90%;
 }
@@ -318,7 +318,7 @@ main .buttun:hover {
 .box_text {
   width: 49%;
   padding: 20px;
-} /* النص الي مع الكروت cards*/
+} /* النص الي مع الكروت*/
 
 .d3-curses .box_text h5 {
   background: linear-gradient(50deg, #7c4dff 0%, #00b4ff 100%);
@@ -528,6 +528,7 @@ main .buttun:hover {
 .our_container {
   width: 50%;
 }
+
 @media (max-width: 1300px) {
   .our_working {
     flex-direction: column;

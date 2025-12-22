@@ -7,11 +7,17 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "../Team/Team.css";
 import PersonRate from "../../components/Team/PersonRate";
+import Elementor from "../../components/home/Elementor.jsx";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FreeMode, Pagination } from "swiper/modules";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
-import TeamBanner from "../../components/team-banner/team-banner.jsx";
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
 
 function Team() {
 
@@ -93,42 +99,37 @@ function Team() {
                 ))}
             </div>
 
-            <div className="team-statistics">
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">k</span>
-                        <span className="stat-value">{Project}</span>
-                    </div>
-                    <p className="stat-label">اكتمال المشروع</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">+</span>
-                        <span className="stat-value">{YearExperience}</span>
-                    </div>
-                    <p className="stat-label">سنوات خبرة</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">%</span>
-                        <span className="stat-value">{Money}</span>
-                    </div>
-                    <p className="stat-label">استرجاع المال</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">+</span>
-                        <span className="stat-value">{ExpertTeam}</span>
-                    </div>
-                    <p className="stat-label">فريق خبير</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">k</span>
-                        <span className="stat-value">{CreativePractice}</span>
-                    </div>
-                    <p className="stat-label">ممارسة إبداعية</p>
-                </div>
+           <div className="elementor-section container flex ">
+              <Elementor
+                color={"#7c4dff"}
+                namber="8"
+                el_icon={<MdCalendarToday />}
+                eltext="سنوات الخبرة"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="35"
+                el_icon={<FaTrophy />}
+                eltext="تم انهاء المشروع"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="80"
+                el_icon={<LuPercent />}
+                eltext="استعادة الأموال"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="30"
+                el_icon={<LuUsers />}
+                eltext="  فريق الخبراء"
+              />
+              <Elementor
+                color={"#7c4dff"}
+                namber="150"
+                el_icon={<MdAccessTime />}
+                eltext="الممارسة الإبداعية"
+              />
             </div>
 
             <div className="Testimonial container">
