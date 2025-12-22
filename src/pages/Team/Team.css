@@ -195,7 +195,7 @@
 .testimonial-header .text {
   flex-direction: column;
   align-items: flex-start;
-  justify-content: center;
+  justify-content: space-between;
   gap: 5px;
   margin-bottom: 10px;
 }
@@ -514,3 +514,4 @@
     justify-content: space-between;
   }
 }
+

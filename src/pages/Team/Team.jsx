@@ -132,7 +132,7 @@ function Team() {
             </div>
 
             <div className="Testimonial container">
-                <div className="testimonial-header">
+                <div className="testimonial-header flex">
                     <div className="text flex">
                         <p className="testimonial-label">شهادة العملاء</p>
                         <p className="testimonial-title">رأي عملائنا</p>
@@ -166,14 +166,11 @@ function Team() {
                         ))}
                     </Swiper>
                 </div>
-            </div>
-            
-            <div className="swipe-hint">
+                <div className="swipe-hint">
                  <span>→</span> اسحب <span>←</span>
             </div>
-            
+            </div>
             <JoinUs/>
-
               <TeamBanner
                  text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
               />
