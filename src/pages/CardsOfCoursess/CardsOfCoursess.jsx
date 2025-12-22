@@ -169,7 +169,7 @@ return (
       </div>
     </div>
     <TeamBanner
-    text="تم تطوير هذه الصفحة من قبل الطالبتين شيماء ولجين"
+    text="تم تطوير هذه الصفحة من قبل الطالبتان لجين وشيماء"
     TeamClass="Container-team-son"
     />
   </section>

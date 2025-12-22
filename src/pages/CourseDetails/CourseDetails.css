@@ -134,9 +134,11 @@
   transform: scale(1.02);
   background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
 }
-
+.what-you-get h3{
+  padding-top: 10px;
+}
 .listItems {
-  margin-top: 20px;
+  padding-top: 10px;
   flex-direction: column;
   gap: 10px;
   justify-content: flex-start;
@@ -204,6 +206,7 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    margin-top: 50px;
   }
 
   .overview-container {
@@ -300,4 +303,3 @@
   }
 }
 
-/* order */
