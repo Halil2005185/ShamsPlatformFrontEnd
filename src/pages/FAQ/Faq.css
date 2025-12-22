@@ -5,6 +5,7 @@
   width: 50%;
   height: 60vh;
 }
+
 .FAQ-header .flex {
   justify-content: center;
 }
@@ -33,6 +34,7 @@
   padding: 20px;
   border-radius: 16px;
   transition: all 1s;
+  min-height: inherit;
 }
 .coard_contanier .cardd .card_header.cardopen {
   background: linear-gradient(0, #7c4dff 0%, #00b4ff 100%);
@@ -72,7 +74,7 @@
 }
 
 .cardd {
-  max-height: 70px;
+  min-height: 70px;
   border-radius: 8px;
   margin-bottom: 12px;
   overflow: hidden;
@@ -149,21 +151,29 @@
   box-shadow: var(--box-shadow);
 }
 */
-.blog-section .down-card {
+/* .blog-section .down-card {
   display: grid;
   grid-template-columns: repeat(auto-fit, 350px);
   gap: 50px;
   justify-content: center;
+  align-items: center;
   margin-bottom: 70px;
-}
+
+ 
+} */
+
 .bolg_header_text {
   margin: 60px 0px 40px 0px;
 }
 .sectionTitleWrapper {
   margin-bottom: 70px;
 }
-.Container-team-son{
-  margin-top: 60px ;
+.Container-team-son {
+  margin-top: 60px;
+}
+
+.faqsJoinUs {
+  margin: 40px auto 0;
 }
 @media screen and (max-width: 1200px) {
   .FAQ-header .Faqimg {
@@ -174,7 +184,6 @@
   .FAQ-header .flex {
     justify-content: center;
     flex-direction: column;
-
   }
   .FAQ-header .faqtext {
     text-align: center;
@@ -198,13 +207,13 @@
     width: 100%;
   }
 
-    .down-card {
+  /* .down-card {
     display: flex;
     gap: 20px;
     justify-content: center;
-    align-items: center;
+    align-items: center !important;
     flex-wrap: wrap;
-  }
+  } */
   .mainTitle {
     font-size: 26px;
   }
@@ -219,7 +228,7 @@
     margin-bottom: 61px;
   }
   .question_text h2 {
-  font-size: 44px;
- margin: 0;
-}
+    font-size: 44px;
+    margin: 0;
+  }
 }

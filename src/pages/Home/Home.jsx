@@ -13,6 +13,7 @@ import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
 import TeamBanner from "../../components/team-banner/team-banner.jsx";
+import BlogCard from "../../components/Blogs/BlogCard"
 
 import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
@@ -30,34 +31,41 @@ import { LuPercent } from "react-icons/lu";
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
 import img3 from "../../../public/house-interior.jpg";
-import Blogcard from "../../components/Blogs/BlogCard";
+import blogImg2 from "../../../public/BlogImg2.jpg";
+import blogImg3 from "../../../public/BlogImg3.jpg"
+import blogImg4 from "../../../public/BlogImg4.jpg"
 import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
 
 import "swiper/css";
 
-const Blog_cardd = [
-  {
-    id: 1,
-    img: img1,
-    title: "أساسيات التعلّم الذاتي",
-    text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
-  },
+// const Blog_cardd = [
+//   {
+//     id: 1,
+//     img: img1,
+//     title: "أساسيات التعلّم الذاتي",
+//     text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
+//   },
 
-  {
-    id: 2,
-    img: img2,
-    title: "طرق فعّالة لتنظيم وقت الدراسة",
-    text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك في التعلم.",
-  },
+//   {
+//     id: 2,
+//     img: img2,
+//     title: "طرق فعّالة لتنظيم وقت الدراسة",
+//     text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك في التعلم.",
+//   },
 
-  {
-    id: 3,
-    img: img3,
-    title: "كيف تختار الدورة المناسبة لك؟",
-    text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة حسب مستواك واهتماماتك.",
-  },
-];
+//   {
+//     id: 3,
+//     img: img3,
+//     title: "كيف تختار الدورة المناسبة لك؟",
+//     text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة حسب مستواك واهتماماتك.",
+//   },
+// ];
+const BlogsCard = [
+    { id: 2, img: blogImg2, title: " مهارات ستحتاجها قبل الدخول لسوق العمل ", text: " أهم المهارات التقنية التي ترفع فرص التوظيف للطلاب والخريجين" },
+    { id: 3, img: blogImg3, title: " تنجح في تخصص الهندسة من السنة الأولى ", text: "نصائح دراسية وأدوات عملية تساعدك على التفوق في الهندسة " },
+    { id: 4, img: blogImg4, title: " بناء ملف أعمال قوي في التصميم ", text: "خطوات عملية لبناء الملف الشخصي يجذب الشركات والعملاء" },
+]
 const TotalPersonRate = [
         {
             id: 1,
@@ -360,18 +368,13 @@ function Home() {
         mainTitle="أفضل الدورات المتاحة لك"
         description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
       />
-      <div className="blog-section container">
-        <div className="down-card">
-          {Blog_cardd.map((card) => (
-            <Link to={`/Blog/BlogCard/${card.id}`}>
-              <Blogcard
-                key={card.id}
-                img={card.img}
-                title={card.title}
-                text={card.text}
-              />
-            </Link>
-          ))}
+      <div className="cnt container">
+        <div className="down-card flex">
+            {BlogsCard.map((card) =>
+                <Link to={`/Blog/BlogCard/${card.id}`}>
+                    <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} icon={card.icon} />
+                </Link>
+            )}
         </div>
       </div>{" "}
 

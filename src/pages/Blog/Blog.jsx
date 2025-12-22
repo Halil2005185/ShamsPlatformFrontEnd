@@ -21,13 +21,13 @@ const BlogsCard = [
 
 function Blog() {
     return (
-        <div className="cnt">
+        <div className="cnt container">
             <div className="up-part">
                 <p className="up-part-p1">مدوّنتنا</p>
                 <p className="up-part-p2">آخر المقالات والأخبار</p>
                 <p className="up-part-p3">نقدّم لك مجموعة من المقالات والأفكار التي نسلّط فيها الضوء على أحدث مشاريعنا، تجارب عملائنا، وأهم المعلومات في مجالات التصميم، التكنولوجيا، ريادة الأعمال، وغيرها. تصفّح آخر التحديثات وتعرّف على المزيد.</p>
             </div>
-            <div className="down-card">
+            <div className="down-card flex">
                 {BlogsCard.map((card) =>
                     <Link to={`/Blog/BlogCard/${card.id}`}>
                         <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} icon={card.icon} />
