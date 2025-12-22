@@ -480,6 +480,7 @@ button {
   }
   .aboutPage .learnAndCreateSection {
     flex-wrap: nowrap !important;
+    margin: 75px auto 0;
   }
 
   .aboutPage .learnAndCreateSectionImg {
