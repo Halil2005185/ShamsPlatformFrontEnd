@@ -19,7 +19,7 @@ export default function Contact() {
   };
   return (
       <section className="Text-Contact-us">
-        
+    
      <CoursesHeroSection
         image="./imgForContact.png"
         title="تواصل معنا"
@@ -124,6 +124,7 @@ export default function Contact() {
       
              <TeamBanner
                text= "تم تطوير هذه الصفحة من قبل الطالبة لجين"
+               TeamClass="Container-team-son"
              />
     </section>
   );
