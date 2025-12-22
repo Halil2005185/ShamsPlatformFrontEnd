@@ -165,7 +165,6 @@
 
   .down-card a {
     min-width: 20%;
-    /* max-width: 45%; */
   }
 }
 
@@ -175,7 +174,8 @@
   }
 
   .down-card a {
-    min-width: calc(90% / 3);
+    min-width: 20%;
+    max-width: 40%;
   }
 }
 
