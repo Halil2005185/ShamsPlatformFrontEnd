@@ -53,7 +53,7 @@ button {
   box-sizing: border-box;
   padding: 10px 40px;
 }
-
+/* red */
 .aboutPage .smallTitle span {
   font-size: 1.5em;
   font-weight: bolder;
@@ -331,7 +331,11 @@ button {
 }
 
 .aboutPage .Members {
-  margin-top: 50px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 50px auto;
 }
 
 .aboutPage .ourTeam .sectionMainTitle h2 {
@@ -407,6 +411,8 @@ button {
   .aboutPage .Members {
     width: 100%;
     flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
     margin: 50px auto;
   }
 }
@@ -474,6 +480,7 @@ button {
   }
   .aboutPage .learnAndCreateSection {
     flex-wrap: nowrap !important;
+    margin: 75px auto 0;
   }
 
   .aboutPage .learnAndCreateSectionImg {
@@ -563,7 +570,7 @@ button {
   .aboutPage .Members {
     max-width: 80%;
     margin: 50px auto;
-    justify-content: space-between !important;
+    justify-content: space-around !important;
     gap: 0;
   }
 }

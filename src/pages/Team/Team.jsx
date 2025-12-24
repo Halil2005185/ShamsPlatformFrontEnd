@@ -7,60 +7,67 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "../Team/Team.css";
 import PersonRate from "../../components/Team/PersonRate";
+import Elementor from "../../components/home/Elementor.jsx";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FreeMode, Pagination } from "swiper/modules";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
-import TeamBanner from "../../components/team-banner/team-banner.jsx";
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
 
 function Team() {
 
     const TotalPersonRate = [
         {
             id: 1,
-           img:"./Man-team.png",
+            img: "./Man-team.png",
             title: "عميل",
             name: "Halil",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 2,
-            img:"./teamGirlProfile-removebg-preview.png",
+            img: "./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Arwa",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 3,
-            img:"./Man-team.png",
+            img: "./Man-team.png",
             title: "عميل",
             name: "Sami",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 4,
-            img:"./teamGirlProfile-removebg-preview.png",
+            img: "./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Lujain",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 5,
-            img:"./teamGirlProfile-removebg-preview.png",
+            img: "./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Sheyma",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 6,
-            img:"./teamGirlProfile-removebg-preview.png",
+            img: "./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Maha",
             text: "كانت تجربة مميزة وانصح بها ",
         },
 
-        {id: 7,
-            img:"./Man-team.png",
+        {
+            id: 7,
+            img: "./Man-team.png",
             title: "عميل",
             name: "Abdulrahman",
             text: "كانت تجربة مميزة وانصح بها ",
@@ -72,7 +79,7 @@ function Team() {
     const [ExpertTeam] = useState(80);
     const [CreativePractice] = useState(280);
 
-    return (
+    return <>
         <div className="team-page">
             <div className="team-header">
                 <h1 className="team-title">فريقنا</h1>
@@ -93,87 +100,81 @@ function Team() {
                 ))}
             </div>
 
-            <div className="team-statistics">
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">k</span>
-                        <span className="stat-value">{Project}</span>
-                    </div>
-                    <p className="stat-label">اكتمال المشروع</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">+</span>
-                        <span className="stat-value">{YearExperience}</span>
-                    </div>
-                    <p className="stat-label">سنوات خبرة</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">%</span>
-                        <span className="stat-value">{Money}</span>
-                    </div>
-                    <p className="stat-label">استرجاع المال</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">+</span>
-                        <span className="stat-value">{ExpertTeam}</span>
-                    </div>
-                    <p className="stat-label">فريق خبير</p>
-                </div>
-                <div className="stat-card">
-                    <div className="stat-number-wrapper">
-                        <span className="stat-symbol">k</span>
-                        <span className="stat-value">{CreativePractice}</span>
-                    </div>
-                    <p className="stat-label">ممارسة إبداعية</p>
-                </div>
+            <div className="elementor-section container flex ">
+                <Elementor
+                    color={"#7c4dff"}
+                    namber="8"
+                    el_icon={<MdCalendarToday />}
+                    eltext="سنوات الخبرة"
+                />
+                <Elementor
+                    color={"#00b4ff"}
+                    namber="35"
+                    el_icon={<FaTrophy />}
+                    eltext="تم انهاء المشروع"
+                />
+                <Elementor
+                    color={"#00b4ff"}
+                    namber="80"
+                    el_icon={<LuPercent />}
+                    eltext="استعادة الأموال"
+                />
+                <Elementor
+                    color={"#00b4ff"}
+                    namber="30"
+                    el_icon={<LuUsers />}
+                    eltext="  فريق الخبراء"
+                />
+                <Elementor
+                    color={"#7c4dff"}
+                    namber="150"
+                    el_icon={<MdAccessTime />}
+                    eltext="الممارسة الإبداعية"
+                />
             </div>
 
-            <div className="team-testimonials">
-                <div className="testimonial-header">
-                    <p className="testimonial-label">شهادة العملاء</p>
-                    <p className="testimonial-title">رأي عملائنا</p>
-                    <p className="testimonial-desc">
-                        خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-                    </p>
-                    <Link className="read-more-btn" to={"/"}>
-                        اقرأ المزيد
-                    </Link>
+            <div className="Testimonial container">
+                <div className="testimonial-header flex">
+                    <div className="text flex">
+                        <p className="testimonial-label">شهادة العملاء</p>
+                        <p className="testimonial-title">رأي عملائنا</p>
+                        <p className="testimonial-desc">
+                            خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+                        </p>
+                        <Link className="read-more-btn" to={"/"}>
+                            اقرأ المزيد
+                        </Link>
+                    </div>
+                    <div className="testimonial-slider">
+                        <Swiper
+                            className="my-swiper"
+                            slidesPerView={"auto"}
+                            spaceBetween={25}
+                            loop={true}
+                            freeMode={true}
+                        >
+                            {TotalPersonRate.map((person) => (
+                                <SwiperSlide key={person.id} style={{ width: 'auto' }}>
+                                    <PersonRate
+                                        img={person.img}
+                                        text={person.text}
+                                        name={person.name}
+                                        title={person.title}
+                                    />
+                                </SwiperSlide>
+                            ))}
+                        </Swiper>
+                    </div>
+                    <div className="swipe-hint">
+                        <span>→</span> اسحب <span>←</span>
+                    </div>
                 </div>
-                <div className="testimonial-slider">
-                    <Swiper
-                        className="my-swiper"
-                        slidesPerView={"auto"}
-                        spaceBetween={25}
-                        loop={true}
-                        freeMode={true}
-                    >
-                        {TotalPersonRate.map((person) => (
-                            <SwiperSlide key={person.id} style={{width: 'auto'}}>
-                                <PersonRate
-                                    img={person.img}
-                                    text={person.text}
-                                    name={person.name}
-                                    title={person.title}
-                                />
-                            </SwiperSlide>
-                        ))}
-                    </Swiper>
-                </div>
+                <JoinUs />
+                <TeamBanner
+                    text="تم تطوير هذه الصفحة من قبل الطالب خليل"
+                />
             </div>
-            
-            <div className="swipe-hint">
-                 <span>→</span> اسحب <span>←</span>
-            </div>
-            
-            <JoinUs/>
-
-              <TeamBanner
-                 text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
-              />
         </div>
-    );
+    </>
 }
 export default Team;

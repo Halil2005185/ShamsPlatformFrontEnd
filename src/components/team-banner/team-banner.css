@@ -16,19 +16,15 @@
   border-radius: 50%;
   box-shadow: 0 0 10px #ac01ff;
 }
-
 .team-glass {
   min-width: 60%;
   padding: 12px 28px;
   border-radius: 18px;
-
   backdrop-filter: blur(12px);
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid #aa01ff42;
-
   justify-content: center;
   gap: 10px;
-
   box-shadow: 0 0 7px rgba(154, 90, 255, 0.15);
   animation: floatIn 0.6s ease;
 }

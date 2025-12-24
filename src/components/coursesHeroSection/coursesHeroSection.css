@@ -1,24 +1,20 @@
 .coursesHero {
   margin-bottom: 30px;
-  margin-top: 70px;
+  margin-top: 60px;
 }
-
 /* محتوى القسم */
 .coursesHero .courses-image-content {
   display: flex;
   justify-content: center;
 }
-
 /* النصوص */
 .coursesHero .courses-hero-content {
-  margin-top: 50px;
-  margin-right: 100px;
   display: flex !important;
   flex-direction: column;
   justify-content: flex-start;
   gap: 5px;
+  padding-top: 50px;
 }
-
 /* العنوان ( الدورات ) */
 .coursesHero .courses-hero-content .courses-hero-title {
   margin-bottom: 0 !important;
@@ -29,7 +25,6 @@
   display: inline-block;
   font-size: 40px;
 }
-
 /* الدسكربشن تحت العنوان */
 .coursesHero .courses-hero-content .courses-hero-description {
   max-width: 500px;
