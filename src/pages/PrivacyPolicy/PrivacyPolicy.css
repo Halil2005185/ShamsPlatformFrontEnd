@@ -3,6 +3,7 @@
   text-align: center;
   flex-direction: column;
   justify-content: center;
+  /* gap: 30px; */
 }
 
 .policyPage h1 {
@@ -16,21 +17,21 @@
   -webkit-text-fill-color: transparent;
 }
 
-.policyPage p {
-  font-size: 1rem;
-  margin-top: -10px;
+.policyPage {
+  font-size: 0.9rem;
 }
 
 .policyItem {
-  gap: 20px;
+  gap: 20px !important;
   align-items: flex-start;
-  flex-wrap: wrap;
+  flex-direction: column;
   margin-bottom: 35px;
 }
 
 .policyItem h3 {
-  max-width: 100%;
-  min-width: 90%;
+  max-width: 27% !important;
+  min-width: fit-content !important;
+  word-break: keep-all !important;
 }
 
 .descriptons {
@@ -38,6 +39,9 @@
 }
 
 @media (min-width: 578px) {
+  .policyPage {
+    gap: 25px;
+  }
   .policyPage h1 {
     font-size: 2.5rem;
     letter-spacing: 2px;
@@ -47,13 +51,10 @@
 
   .policyPage p {
     font-size: 1.2rem;
-    margin-top: -25px;
   }
 }
 
 @media (min-width: 768px) {
-  .policyPage p {
-  }
 }
 
 @media (min-width: 920px) {
@@ -64,11 +65,21 @@
     min-height: 50px;
   }
 
-  .policyItem h3 {
+  /* .policyItem h3 {
     max-width: 31%;
     min-width: 30%;
     height: fit-content;
     word-break: break-all;
+  } */
+
+  .policyItem {
+    flex-direction: row;
+    gap: 20px !important;
+  }
+
+  .policyItem h3 {
+    max-width: 27% !important;
+    min-width: 20% !important;
   }
 
   .descriptons {

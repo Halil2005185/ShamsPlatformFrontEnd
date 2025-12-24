@@ -349,6 +349,9 @@ let course = courses[id]
      <div className="courseDetailsJoinUs">
        <JoinUs />
      </div>
+     <TeamBanner
+     text="تم تطوير هذه الصفحة من قبل الطالبتان شيماء ولجين"
+     />
     </>
   );
 }

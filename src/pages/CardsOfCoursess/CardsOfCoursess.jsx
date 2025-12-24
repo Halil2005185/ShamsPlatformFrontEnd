@@ -6,6 +6,7 @@ import { FaPlus } from "react-icons/fa";
 import {FaAngleDown} from "react-icons/fa";
 import {FaAngleUp} from "react-icons/fa";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 // import sep1 from "../../../public/sep1.webp"
 
 export default function CardsOfCoursess() {
@@ -167,6 +168,10 @@ return (
         </div>
       </div>
     </div>
+    <TeamBanner
+    text="تم تطوير هذه الصفحة من قبل الطالبتان لجين وشيماء"
+    TeamClass="Container-team-son"
+    />
   </section>
 );
 }
