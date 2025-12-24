@@ -1,6 +1,6 @@
 .coursesHero {
   margin-bottom: 30px;
-  margin-top: 50px;
+  margin-top: 70px;
 }
 
 /* محتوى القسم */
@@ -34,7 +34,7 @@
 .coursesHero .courses-hero-content .courses-hero-description {
   max-width: 500px;
   line-height: 1.8;
-  font-size: 20px;
+  font-size: 18px;
 }
 
 /* الزر */
@@ -74,7 +74,7 @@
 }
 
 .coursesHero .courses-hero-image img {
-  width: 100%;
+  width: 90%;
   height: auto;
   object-fit: cover;
 }
@@ -123,11 +123,49 @@
 
 /* ريسبونسف */
 
-/*موبايل*/
+/*موبايل صغيؤ*/
 
-@media (min-width: 576px) {
+/*موبايل*/
+@media (min-width: 320px) {
+  .coursesHero{
+     margin-top: 40px;
+  }
+
   .coursesHero .courses-hero-image {
     max-width: 70%;
+  }
+  .coursesHero .courses-hero-content{
+    margin-top: 0;
+  }
+   .coursesHero .courses-hero-content .courses-hero-description {
+    font-size: 15px;
+  }
+  .coursesHero .courses-hero-content .courses-hero-title {
+    font-size: 30px;
+  }
+  .coursesHero .courses-hero-subtext{
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 576px) {
+   .coursesHero{
+     margin-top: 40px;
+  }
+  .coursesHero .courses-hero-image {
+    max-width: 70%;
+  }
+  .coursesHero .courses-hero-content{
+    margin-top: 0;
+  }
+   .coursesHero .courses-hero-content .courses-hero-description {
+    font-size: 15px;
+  }
+  .coursesHero .courses-hero-content .courses-hero-title {
+    font-size: 30px;
+  }
+  .coursesHero .courses-hero-subtext{
+    font-size: 13px;
   }
 }
 
@@ -136,6 +174,7 @@
   .coursesHero .courses-hero-image {
     max-width: 50%;
   }
+
 }
 
 /*لابتوب*/
@@ -144,7 +183,6 @@
     flex-direction: row;
     text-align: initial !important;
   }
-
   .coursesHero .courses-hero-content {
     width: auto;
     display: block;

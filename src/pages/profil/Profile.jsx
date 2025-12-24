@@ -1,5 +1,6 @@
 // استيراد useState لإدارة الحالة
 import { useState } from "react";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 // استيراد CSS
 import "./Profile.css";
 import "../../styles/global.css";
@@ -138,6 +139,10 @@ function Profil() {
           </div>
         </div>
       </div>
+
+       <TeamBanner
+         text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+        />
     </div>
   );
 }

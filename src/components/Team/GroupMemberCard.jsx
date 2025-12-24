@@ -12,14 +12,16 @@ function GroupMemberCard({ img, title, icons, id }) {
   const member = GroubMb.find((m) => m.id === id);
 
   return (
-    <div className="GroupMember1">
-      <div className="GroupMemberImg-div">
-        <img className="GroupMemberImg" src={img} alt={title} />
+    <div className="member-card">
+      <div className="member-image-wrapper">
+        <img className="member-image" src={img} alt={title} />
       </div>
-      <div className="GroubMember1-div">
-        <p className="title1">{title}</p>
-        <p className="text-title">{member?.text}</p>
-        <div className="icon-div">
+      <div className="member-info">
+        <p className="member-title">{title}</p>
+        <p className="member-role">
+          {member?.text}
+        </p>
+        <div className="member-socials">
           {icons.map((item, index) => {
             const Icon = iconMap[item.type];
             return (
@@ -32,6 +34,7 @@ function GroupMemberCard({ img, title, icons, id }) {
                     : "_blank"
                 }
                 rel="noopener noreferrer"
+                className="social-link"
               >
                 <Icon />
               </a>

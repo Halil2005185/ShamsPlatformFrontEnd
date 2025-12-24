@@ -8,6 +8,7 @@ import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import Blogcard from "../../components/Blogs/BlogCard";
 // import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 
 import img1 from "../../../public/tablet-and-computers.jpg";
@@ -86,7 +87,7 @@ export default function FAQ() {
       <div className="question container flex">
         <div className="question_text">
           <h4>الاسئله الشائعة</h4>
-          <h2>سؤال ذو صلة</h2>
+          <h1>سؤال ذو صلة</h1>
           <p>
             في هذا القسم تجد إجابات مختصرة وواضحة لأكثر الأسئلة شيوعًا حول
             الكورسات وطريقة التعلم، لمساعدتك على فهم كل ما تحتاجه بسهولة.
@@ -124,7 +125,8 @@ export default function FAQ() {
         </div>
 
         <div className="question_img">
-          <img src="/public/faq-AUCVSV9-800x962.png" alt="FAQ" />
+         <img src="/imageOfQuestions2.png" alt="FAQ" />
+
         </div>
       </div>
 
@@ -156,6 +158,11 @@ export default function FAQ() {
 
       {/* ===== JoinUs ===== */}
       <JoinUs />
+
+       <TeamBanner
+         text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
+
     </div>
   );
 }

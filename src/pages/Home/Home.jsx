@@ -12,6 +12,7 @@ import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
 import PersonRate from "../../components/Team/PersonRate.jsx";
 import Card from "../../components/Card/card.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FaPlay } from "react-icons/fa";
 import { FaRunning } from "react-icons/fa";
@@ -19,6 +20,12 @@ import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
+
 
 import img1 from "../../../public/tablet-and-computers.jpg";
 import img2 from "../../../public/printer-in-modern.jpg";
@@ -106,18 +113,10 @@ const TotalPersonRate = [
 function Home() {
   return (
     <div className="g-home">
-      <div class="team-banner flex">
-        <div class="team-glass flex">
-          <span class="team-dot"></span>
-          <p className="flex">
-            تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية.
-            <Link to="/Team" className="flex">
-              تعرّف على الفريق
-              <FaArrowLeft className="team-arrow" />
-            </Link>
-          </p>
-        </div>
-      </div>
+
+       <TeamBanner
+          text= "تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية."
+      />
       <main className="container flex">
         <div className="main_img">
           <img src="/Working-at-Office.png" alt="" />
@@ -212,12 +211,14 @@ function Home() {
       {/*  */}
       <MethodologyS />
       {/*  */}
-      <SectionTitle
-        subTitle="ميزات الدورات"
-        mainTitle="أفضل الدورات المتاحة لك"
-        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
-      />
-      <div className="cardss container">
+      <div className="coursesSectionTitle">
+        <SectionTitle
+          subTitle="ميزات الدورات"
+          mainTitle="أفضل الدورات المتاحة لك"
+          description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+        />
+      </div>
+      <div className="cards container">
         <Card
           imageSrc="/courses-image3.jpg"
           price="49.00"
@@ -244,7 +245,6 @@ function Home() {
         />
       </div>
       <div className="our_working container flex">
-        <div className="liner"></div>
         <div className="our_container">
           <p>كيف نعمل؟</p>
           <h3>آلية سير العمل</h3>
@@ -253,30 +253,33 @@ function Home() {
             وحتى النهاية. نحرص على أن تكون كل مرحلة منظمة وسهلة لضمان تجربة سلسة
             وفعّالة للمستخدم.
           </p>
-          <Our_lis
-            classNamess="akivs"
-            imgs={<FaRunning />}
-            our_titel="اختر دورتك"
-            our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع ..."
-          />
+            <div className="liner"></div>
+          <div className="working-steps flex">
+              <Our_lis
+                classNamess="akivs"
+                imgs={<FaRunning />}
+                our_titel="اختر دورتك"
+                our_p="نقدّم لك مجموعة واسعة من الدورات المصممة بعناية لتناسب جميع ..."
+              />
 
-          <Our_lis
-            imgs={<FaRegFileAlt />}
-            our_titel=" ارسل معلوماتك "
-            our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
-          />
+              <Our_lis
+                imgs={<FaRegFileAlt />}
+                our_titel=" ارسل معلوماتك "
+                our_p="بعد ارسل معلوماتك  يمكنك   بدء التعلم بسهولة..."
+              />
 
-          <Our_lis
-            imgs={<FaRegCreditCard />}
-            our_titel="أكمل عملية الشراء"
-            our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
-          />
+              <Our_lis
+                imgs={<FaRegCreditCard />}
+                our_titel="أكمل عملية الشراء"
+                our_p="قم بإتمام عملية التسجيل والدفع بخطوات بسيطة وسريعة..."
+              />
 
-          <Our_lis
-            imgs={<FaTools />}
-            our_titel="ابدأ رحلتك وتعلم"
-            our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
-          />
+              <Our_lis
+                imgs={<FaTools />}
+                our_titel="ابدأ رحلتك وتعلم"
+                our_p="ابدأ الآن رحلتك التعليمية معنا! ستتمكن من الوصول إلى الدروس..."
+              />
+          </div>
         </div>
         <div className="working_img">
           <img
@@ -288,51 +291,51 @@ function Home() {
       </div>
       <div className="elementor-section container flex ">
         <Elementor
-          color={"#00b4ff"}
+          color={"#7c4dff"}
           namber="8"
-          el_icon=""
-          eltext="سنوات الخبرة
-  "
+          el_icon={<MdCalendarToday />}
+          eltext="سنوات الخبرة"
         />
         <Elementor
-          color={"#7c4dff"}
+          color={"#00b4ff"}
           namber="35"
-          el_icon=""
+          el_icon={<FaTrophy />}
           eltext="تم انهاء المشروع"
         />
         <Elementor
           color={"#00b4ff"}
           namber="80"
-          el_icon="%"
-          eltext="استعادة الأموال
-  "
+          el_icon={<LuPercent />}
+          eltext="استعادة الأموال"
         />
         <Elementor
           color={"#00b4ff"}
           namber="30"
-          el_icon=""
-          eltext="  فريق الخبراء
-"
+          el_icon={<LuUsers />}
+          eltext="  فريق الخبراء"
         />
         <Elementor
           color={"#7c4dff"}
           namber="150"
-          el_icon="h"
-          eltext="الممارسة الإبداعية
-"
+          el_icon={<MdAccessTime />}
+          eltext="الممارسة الإبداعية"
         />
       </div>
       <div className="Halil">
         <div className="Testimonial">
-          <div className="Testimonial-left">
-            <p className="Testimonial-p1">شهادة العملاء</p>
-            <p className="Testimonial-p2">رأي عملائنا</p>
-            <p className="Testimonial-p3">
-              خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-            </p>
-            <Link className="ReadMore" to={"/"}>
-              اقرأ المزيد
-            </Link>
+          <div className="Testimonial-left flex">
+            <div className="text flex">
+              <p className="Testimonial-p1">شهادة العملاء</p>
+              <p className="Testimonial-p2">رأي عملائنا</p>
+              <p className="Testimonial-p3">
+                خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+              </p>
+            </div>
+            <div className="readMore flex">
+              <Link className="readMoreBtn" to={"/"}>
+                اقرأ المزيد
+              </Link>
+            </div>
           </div>
           <div className="Testimonial-right">
             <Swiper
@@ -375,6 +378,10 @@ function Home() {
           ))}
         </div>
       </div>{" "}
+
+       <TeamBanner
+          text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
+      />
     </div>
   );
 }
