@@ -24,50 +24,49 @@ function Team() {
     const TotalPersonRate = [
         {
             id: 1,
-            img: "./Man-team.png",
+           img:"./Man-team.png",
             title: "عميل",
             name: "Halil",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 2,
-            img: "./teamGirlProfile-removebg-preview.png",
+            img:"./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Arwa",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 3,
-            img: "./Man-team.png",
+            img:"./Man-team.png",
             title: "عميل",
             name: "Sami",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 4,
-            img: "./teamGirlProfile-removebg-preview.png",
+            img:"./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Lujain",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 5,
-            img: "./teamGirlProfile-removebg-preview.png",
+            img:"./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Sheyma",
             text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 6,
-            img: "./teamGirlProfile-removebg-preview.png",
+            img:"./teamGirlProfile-removebg-preview.png",
             title: "عميل",
             name: "Maha",
             text: "كانت تجربة مميزة وانصح بها ",
         },
 
-        {
-            id: 7,
-            img: "./Man-team.png",
+        {id: 7,
+            img:"./Man-team.png",
             title: "عميل",
             name: "Abdulrahman",
             text: "كانت تجربة مميزة وانصح بها ",
@@ -79,7 +78,7 @@ function Team() {
     const [ExpertTeam] = useState(80);
     const [CreativePractice] = useState(280);
 
-    return <>
+    return (
         <div className="team-page">
             <div className="team-header">
                 <h1 className="team-title">فريقنا</h1>
@@ -100,37 +99,37 @@ function Team() {
                 ))}
             </div>
 
-            <div className="elementor-section container flex ">
-                <Elementor
-                    color={"#7c4dff"}
-                    namber="8"
-                    el_icon={<MdCalendarToday />}
-                    eltext="سنوات الخبرة"
-                />
-                <Elementor
-                    color={"#00b4ff"}
-                    namber="35"
-                    el_icon={<FaTrophy />}
-                    eltext="تم انهاء المشروع"
-                />
-                <Elementor
-                    color={"#00b4ff"}
-                    namber="80"
-                    el_icon={<LuPercent />}
-                    eltext="استعادة الأموال"
-                />
-                <Elementor
-                    color={"#00b4ff"}
-                    namber="30"
-                    el_icon={<LuUsers />}
-                    eltext="  فريق الخبراء"
-                />
-                <Elementor
-                    color={"#7c4dff"}
-                    namber="150"
-                    el_icon={<MdAccessTime />}
-                    eltext="الممارسة الإبداعية"
-                />
+           <div className="elementor-section container flex ">
+              <Elementor
+                color={"#7c4dff"}
+                namber="8"
+                el_icon={<MdCalendarToday />}
+                eltext="سنوات الخبرة"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="35"
+                el_icon={<FaTrophy />}
+                eltext="تم انهاء المشروع"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="80"
+                el_icon={<LuPercent />}
+                eltext="استعادة الأموال"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="30"
+                el_icon={<LuUsers />}
+                eltext="  فريق الخبراء"
+              />
+              <Elementor
+                color={"#7c4dff"}
+                namber="150"
+                el_icon={<MdAccessTime />}
+                eltext="الممارسة الإبداعية"
+              />
             </div>
 
             <div className="Testimonial container">
@@ -139,42 +138,44 @@ function Team() {
                         <p className="testimonial-label">شهادة العملاء</p>
                         <p className="testimonial-title">رأي عملائنا</p>
                         <p className="testimonial-desc">
-                            خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+                        خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
                         </p>
-                        <Link className="read-more-btn" to={"/"}>
-                            اقرأ المزيد
-                        </Link>
                     </div>
-                    <div className="testimonial-slider">
-                        <Swiper
-                            className="my-swiper"
-                            slidesPerView={"auto"}
-                            spaceBetween={25}
-                            loop={true}
-                            freeMode={true}
-                        >
-                            {TotalPersonRate.map((person) => (
-                                <SwiperSlide key={person.id} style={{ width: 'auto' }}>
-                                    <PersonRate
-                                        img={person.img}
-                                        text={person.text}
-                                        name={person.name}
-                                        title={person.title}
-                                    />
-                                </SwiperSlide>
-                            ))}
-                        </Swiper>
-                    </div>
-                    <div className="swipe-hint">
-                        <span>→</span> اسحب <span>←</span>
+                    <div className="readMore">
+                      <Link className="read-more-btn" to={"/"}>
+                        اقرأ المزيد
+                      </Link>
                     </div>
                 </div>
-                <JoinUs />
-                <TeamBanner
-                    text="تم تطوير هذه الصفحة من قبل الطالب خليل"
-                />
+                <div className="testimonial-slider">
+                    <Swiper
+                        className="my-swiper"
+                        slidesPerView={"auto"}
+                        spaceBetween={25}
+                        loop={true}
+                        freeMode={true}
+                    >
+                        {TotalPersonRate.map((person) => (
+                            <SwiperSlide key={person.id} style={{width: 'auto'}}>
+                                <PersonRate
+                                    img={person.img}
+                                    text={person.text}
+                                    name={person.name}
+                                    title={person.title}
+                                />
+                            </SwiperSlide>
+                        ))}
+                    </Swiper>
+                </div>
+                <div className="swipe-hint">
+                 <span>→</span> اسحب <span>←</span>
             </div>
+            </div>
+            <JoinUs/>
+              <TeamBanner
+                 text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+              />
         </div>
-    </>
+    );
 }
 export default Team;
