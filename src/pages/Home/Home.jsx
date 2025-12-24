@@ -28,9 +28,7 @@ import { LuUsers } from "react-icons/lu";
 import { LuPercent } from "react-icons/lu";
 
 
-import img1 from "../../../public/tablet-and-computers.jpg";
-import img2 from "../../../public/printer-in-modern.jpg";
-import img3 from "../../../public/house-interior.jpg";
+
 import blogImg2 from "../../../public/BlogImg2.jpg";
 import blogImg3 from "../../../public/BlogImg3.jpg"
 import blogImg4 from "../../../public/BlogImg4.jpg"
