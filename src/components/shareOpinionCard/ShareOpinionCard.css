@@ -1,18 +1,20 @@
-.ShareOpinionCard {
-  max-height: fit-content;
+.contactCard {
   height: auto;
   box-sizing: border-box;
   justify-content: center !important;
   text-align: center;
-  padding: 30px 20px;
   border-radius: 25px;
   background-color: var(--color-bg-dark);
   box-shadow: var(--box-shadow);
   border: 2px solid var(--color-bg-box-border);
-  /* border: 1px solid red; */
 }
 
-.ShareOpinionCard .ShareOpinionCardContent {
+.shareOpinoin {
+  padding: 0;
+  min-height: 70vh;
+}
+
+.contactCard .ShareOpinionCardContent {
   flex-direction: column;
   justify-content: center;
   min-height: fit-content;
@@ -23,11 +25,11 @@
   gap: 25px;
   /* border: 1px solid red; */
 }
-.ShareOpinionCard * {
+.contactCard * {
   margin: 0;
 }
 
-.ShareOpinionCard .ShareOpinionSmallTitle span {
+.contactCard .ShareOpinionSmallTitle span {
   font-size: 1.1em;
   font-weight: bolder;
   background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
@@ -36,9 +38,9 @@
   -webkit-text-fill-color: transparent;
 }
 
-.ShareOpinionCard .contactUs button {
+.contactCard .contactUs button {
   /* margin-top: 15px; */
-  padding: 15px 35px;
+  padding: 10px 35px;
   font-size: 18px;
   border: none;
   border-radius: 15px;
@@ -53,7 +55,7 @@
   );
 }
 
-.ShareOpinionCard .ShareOpinionSectionImg {
+.contactCard .ShareOpinionSectionImg {
   max-width: 30%;
   min-width: 20%;
   max-height: 100%;
@@ -62,7 +64,7 @@
   flex-direction: column;
 }
 
-.ShareOpinionCard .ShareOpinionSectionImg img {
+.contactCard .ShareOpinionSectionImg img {
   min-height: auto;
   max-width: 100%;
   min-width: 50%;
@@ -72,40 +74,48 @@
 }
 
 @media (min-width: 578px) {
-  .ShareOpinionCard {
+  .contactCard {
     min-height: fit-content;
   }
 
-  .ShareOpinionCard .ShareOpinionCardContent {
+  .contactCard .ShareOpinionCardContent {
     min-height: fit-content;
     min-width: 90%;
     padding: 10px 0;
   }
+
+  .shareOpinoin {
+    padding: 0 50px;
+  }
+
+  .contactCard .contactUs button {
+    padding: 15px 35px;
+  }
 }
 
 @media (min-width: 768px) {
-  .ShareOpinionCard {
-    min-height: 70vh;
+  .contactCard {
+    min-height: 50vh;
     max-height: fit-content;
   }
 
-  .ShareOpinionCard .ShareOpinionCardContent {
+  .contactCard .ShareOpinionCardContent {
     padding: 0;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg img {
+  .contactCard .ShareOpinionSectionImg img {
     min-height: auto;
     min-width: auto;
     max-width: 35%;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
+  .contactCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
     top: -5%;
     right: 0%;
     display: block;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
+  .contactCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
     top: -5%;
     left: 0%;
     display: block;
@@ -113,35 +123,35 @@
 }
 
 @media (min-width: 920px) {
-  .ShareOpinionCard {
+  .contactCard {
     min-width: 90%;
     max-height: 45vh;
     min-height: fit-content;
   }
 
-  .ShareOpinionCard .ShareOpinionCardContent {
+  .contactCard .ShareOpinionCardContent {
     min-height: fit-content;
     min-width: 90%;
     position: relative;
     padding: 0;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg {
+  .contactCard .ShareOpinionSectionImg {
     opacity: 0.6;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg img {
+  .contactCard .ShareOpinionSectionImg img {
     max-width: 40%;
     min-width: 30%;
     position: absolute;
   }
 
-  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
+  .contactCard .ShareOpinionSectionImg .ShareOpinionSubsucribeFirstImg {
     top: 0%;
     right: -5%;
     display: block;
   }
-  .ShareOpinionCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
+  .contactCard .ShareOpinionSectionImg .ShareOpinionSubsucribeLastImg {
     top: 0%;
     left: -5%;
     display: block;
@@ -149,11 +159,11 @@
 }
 
 @media (min-width: 1200px) {
-  .ShareOpinionCard {
+  .contactCard {
     min-height: fit-content;
   }
 
-  .ShareOpinionCard .ShareOpinionCardContent {
+  .contactCard .ShareOpinionCardContent {
     min-width: 60%;
   }
 }

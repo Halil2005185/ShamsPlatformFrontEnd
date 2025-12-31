@@ -6,8 +6,11 @@ import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
 import MeethodsCries from "../../components/meethodeCreis/meethodecreis";
 import JoinUs from "../../components/JoinUs/JoinUs";
+import SectionTitle from "../../components/SectionTitle/SectionTitle";
+import Card from "../../components/Card/card.jsx";
 import ShareOpinionCard from "../../components/shareOpinionCard/ShareOpinionCard.jsx"
 import GroupMembers from "../../components/Team/GroupMemberCard.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 /*import imgs*/
 import aboutMainImg2 from "../../../public/aboutMainImg2.png"
@@ -25,36 +28,35 @@ import { Link } from "react-router-dom";
 import { FaAngleLeft } from "react-icons/fa";
 
 
-function PricingCard({ title, price, features }) {
-  // Split price and period for styling
-  const [amount, period] = price.split("/");
+// function PricingCard({ title, price, features }) {
+//   // Split price and period for styling
+//   const [amount, period] = price.split("/");
 
+//   return (
+//     <div className="pricingCard flex">
+//       <h3 className="pricingtitle">{title}</h3>
 
-  return (
-    <div className="pricingCard flex">
-      <h3 className="pricingtitle">{title}</h3>
+//       <p className="pricingPrice">
+//         <span className="priceAmount">{amount}</span>
+//         <span className="pricePeriod">/{period}</span>
+//       </p>
 
-      <p className="pricingPrice">
-        <span className="priceAmount">{amount}</span>
-        <span className="pricePeriod">/{period}</span>
-      </p>
+//       <hr />
+//       <ul className="flex">
+//         {features.map((item, index) => (
+//           <li key={index} className="flex">
+//             <FaAngleLeft className="angleIcon" />
+//             {item}
+//           </li>
+//         ))}
+//       </ul>
 
-      <hr />
-      <ul className="flex">
-        {features.map((item, index) => (
-          <li key={index} className="flex">
-            <FaAngleLeft className="angleIcon" />
-            {item}
-          </li>
-        ))}
-      </ul>
-
-      <Link to="/courses">
-        <button className="pricingBtn">اشتري الآن</button>
-      </Link>
-    </div>
-  );
-}
+//       <Link to="/courses">
+//         <button className="pricingBtn">اشتري الآن</button>
+//       </Link>
+//     </div>
+//   );
+// }
 
 function About() {
   const whatWeDoCards = [
@@ -86,19 +88,7 @@ function About() {
 
   const GroubMb = [
    
-    {
-    id: 4,
-    GirlImg,
-    title: "لجين",
-    text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
-    gender: "female",
-    icons: [
-      {
-        type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
-      },
-    ],
-  },  
+      
     {
     id: 5,
     GirlImg,
@@ -129,18 +119,16 @@ function About() {
     ],
   },
   {
-    id: 1,
-    img,
-    title: "خليل",
-    text: " تطوير الواجهة. تنظيم المحتوى.إدارة المشروع.المشروع قابل للتوسّع.يمكن إضافة دورات جديدة.يمكن دعم لغات متعددة.",
-    gender: "male",
+    id: 4,
+    GirlImg,
+    title: "لجين",
+    text: "تعمل على تصميم العناصر البصرية للمنصّة وتطوير الهوية البصرية. تهتم بجعل الواجهات بسيطة وسهلة للمستخدم.",
+    gender: "female",
     icons: [
-      { type: "instagram", url: "https://www.instagram.com/halilproskin" },
       {
         type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=ismailhalil073@gmail.com",
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
       },
-      { type: "whatsapp", url: "https://wa.me/905399879801" },
     ],
   }
   ];
@@ -155,7 +143,7 @@ function About() {
         description="نقدّم منصة تعليمية تهدف إلى توفير محتوى موثوق ومبسّط يساعد الطلاب والمتعلمين على اكتساب المهارات والمعرفة بسهولة."
         buttonText="تعرّف علينا أكثر"
         subtext="رحلتك التعليمية تبدأ من هنا، ومعنا تصبح أوضح وأسهل"
-        // imageClass="about-image-style"
+        imageClass="about-image-style"
       />
 
       <section className="container learnAndCreateSection flex">
@@ -248,65 +236,46 @@ function About() {
       <PartnerCompanies />
       <MeethodsCries />
 
-      <section className="pricingSection">
-        <div className="sectionHeader container flex">
-
-          <div className="headerText flex">
-            <div className="smallTitle"><span>عرض خاص</span></div>
-            <div className="sectionMainTitle">
-              <h2>أسعارنا وخططنا</h2>
-            </div>
-          </div>
-          
-          <Link to="/courses" className="loadMoreBtn">
-            <button>تحميل المزيد</button>
-          </Link>
-        </div>
-        <div className="priceCards container flex">
-          <PricingCard
-            btnClass="odd"
-            title="اشتراك الدورات التعليمية"
-            price="$29.99/شهريًا"
-            features={[
-              "أسئلة تدريبية أساسية",
-              "ملخصات رسومية للمحتوى",
-              "الوصول مدى الحياة",
-              "فيديوهات تعليمية مشروحة",
-              "دعم عبر الإنترنت 24/7"
-            ]}
+      <div className="coursesSectionTitle">
+        <SectionTitle
+          subTitle="ميزات الدورات"
+          mainTitle="أفضل الدورات المتاحة لك"
+          description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+        />
+      </div>
+      <div className="cards flex container">
+        <Card
+            imageSrc="/courses-image3.jpg"
+            price="49.00"
+            rating="4"
+            title="HTML"
+            description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
+            link="/courses/html"
           />
-
-          <PricingCard
-            btnClass="even"
-            title="باقة تطوير المهارات"
-            price="$59.99/شهريًا"
-            features={[
-              "أسئلة تدريبية متقدمة",
-              "مشاريع عملية قصيرة",
-              "الوصول مدى الحياة",
-              "مكتبة موارد إضافية (مقالات/ملفات)",
-              "دعم عبر الإنترنت 24/7"
-            ]}
+          <Card
+            imageSrc="/courses-image2.jpg"
+            price="59.00"
+            rating="4"
+            title="CSS"
+            description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
+            link="/courses/css"
           />
-          <PricingCard
-            btnClass="odd"
-            title="خطة التعليم الاحترافية"
-            price="$79.99/شهريًا"
-            features={[
-              "كل ميزات الباقات السابقة",
-              "جلسات تعليمية مباشرة",
-              "شهادات بعد الانتهاء",
-              "وصول غير محدود لجميع المحتويات",
-              "مجتمع تفاعلي للجميع "
-            ]}
+          <Card
+            imageSrc="/courses-image1.jpg"
+            price="69.00"
+            rating="5"
+            title="JavaScript"
+            description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
+            link="/courses/javascript"
           />
         </div>
-      </section>
 
-      <ShareOpinionCard />
+      <div className="aboutShareOpinoin">
+        <ShareOpinionCard />
+      </div>
 
 
-      <div className="ourTeam container">
+      <div className="ourTeam">
         <div className="sectionHeader container flex">
 
           <div className="headerText flex">
@@ -334,7 +303,12 @@ function About() {
         </div>
       </div>
 
-      <JoinUs />
+      <div className="aboutJoinUs">
+        <JoinUs />
+      </div>
+       <TeamBanner
+             text= "تم تطوير هذه الصفحة من قبل الطالبة شيماء"
+         />
     </div>
   );
 }

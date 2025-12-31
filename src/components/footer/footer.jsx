@@ -14,10 +14,10 @@ function Footer() {
     <footer>
       <div className="container">
         <div className="footer_tob flex">
-          <div className="footer_logo">
+          <div className="footer_logo flex">
             <Link to="/">
               <img
-                src="/public/headerlogo.png"
+                src="/public/headerLogo.png"
                 alt="footer_img"
                 className="img"
               />

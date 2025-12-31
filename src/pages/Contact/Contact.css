@@ -1,11 +1,10 @@
 body {
   overflow-x: hidden;
 }
-.Text-Contact-us{
+.Text-Contact-us {
   padding: 0;
   margin: 0;
 }
-
 /* تخطيط الفورم */
 .Contact-layout {
   margin-top: 7%;
@@ -13,7 +12,6 @@ body {
   justify-content: center;
   align-items: center;
   width: 100%;
-
 }
 /* خلفية الفورم */
 .form-login {
@@ -21,15 +19,15 @@ body {
   width: 66%;
   min-height: 460px;
   border-radius: 26px;
-   background:
-    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  background: linear-gradient(var(--color-bg-dark), var(--color-bg-dark))
+      padding-box,
+    linear-gradient(135deg, #ac01ff, #1dcffc, #ac01ff) border-box;
   border: 1px solid transparent;
   box-shadow: var(--box-shadow);
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-   padding: 35px;
+  padding: 35px;
   gap: 25px;
   overflow: hidden;
 }
@@ -65,7 +63,7 @@ body {
 }
 /* زر الإرسال */
 .submit {
-  background: linear-gradient(135deg, #1DCFFC, #AC01FF 70%);
+  background: linear-gradient(135deg, #1dcffc, #ac01ff 70%);
   cursor: pointer;
   color: var(--color-text-light);
   border: none;
@@ -75,7 +73,7 @@ body {
 }
 
 .submit:hover {
-  background: linear-gradient(135deg, #AC01FF, #1DCFFC 70%);
+  background: linear-gradient(135deg, #ac01ff, #1dcffc 70%);
 }
 
 /* النص + الأيقونات */
@@ -92,11 +90,12 @@ body {
 .Icon-container-merged span,
 .Icon-container-merged p {
   color: var(--color-text-light);
-    margin: 0;
+  margin: 0;
   padding: 0;
+
 }
 .Icon-container-merged span,
- .Icon-container-merged p {
+.Icon-container-merged p {
   font-size: 15px;
   color: var(--e-global-color-text);
 }
@@ -114,9 +113,9 @@ body {
   min-width: 60px;
   min-height: 60px;
   border-radius: 16px;
-  background:
-    linear-gradient(var(--color-bg-dark), var(--color-bg-dark)) padding-box,
-    linear-gradient(135deg, #AC01FF, #1DCFFC, #AC01FF) border-box;
+  background: linear-gradient(var(--color-bg-dark), var(--color-bg-dark))
+      padding-box,
+    linear-gradient(135deg, #ac01ff, #1dcffc, #ac01ff) border-box;
   border: 1px solid transparent;
 }
 .icon-text h4 {
@@ -139,45 +138,46 @@ body {
   width: 100%;
 }
 .Contact-us-img img {
-  width:50%;
+  width: 50%;
 }
 
 /*first mopile*/
-.form-login{
+.form-login {
   flex-direction: column;
   width: 95%;
   padding: 15px;
 }
-.Contact-us-img{
+.Contact-us-img {
   display: none;
 }
 .inputs input,
-.inputs textarea{
+.inputs textarea {
   width: 100%;
 }
-
-
-@media (min-width: 768px){
-.form-login {
-  flex-direction: row;
+.contact-join-us {
+  margin: 60px auto 30px;
 }
-.Contact-us-img{
-  display: block;
-}}
+.Container-team-son{
+  margin-top: 60px !important;
+}
+@media (min-width: 768px) {
+  .form-login {
+    flex-direction: row;
+  }
+  .Contact-us-img {
+    display: block;
+  }
+}
 
-@media (min-width: 992px){
-.form-login {
-  width: 73%;
-  padding: 35px;
-}}
+@media (min-width: 992px) {
+  .form-login {
+    width: 73%;
+    padding: 35px;
+  }
+}
 
-@media (min-width: 1200px){
-.form-login{
-  width: 60%;
-}}
-
-
-
-
-
-
+@media (min-width: 1200px) {
+  .form-login {
+    width: 60%;
+  }
+}

@@ -15,7 +15,7 @@ imageClass
     <div className="coursesHero">
       <div className={`courses-image-content ${containerClass || ""}`}>
         
-        <div className="courses-hero-content">
+        <div className="courses-hero-content flex">
           <h1 className="courses-hero-title">{title}</h1>
           <p className="courses-hero-description">{description}</p>
 
@@ -25,12 +25,12 @@ imageClass
                 href={buttonLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="courses-hero-btn"
+                className="page-title-hero-btn"
               >
                 {buttonText}
               </a>
             ) : (
-              <button className= "courses-hero-btn">
+              <button className= "page-title-hero-btn">
                 {buttonText}
               </button>
             )

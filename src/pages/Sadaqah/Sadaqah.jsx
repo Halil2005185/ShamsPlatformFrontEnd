@@ -1,6 +1,6 @@
 import "./Sadaqah.css";
 import "../../styles/global.css";
-
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 import AllCourseCards from "../../components/courescared/AllCourseCards.jsx";
 
 import { FaPhone, FaComments, FaEnvelope } from "react-icons/fa";
@@ -70,6 +70,11 @@ export default function Sadaqah() {
           </div>
         </div>
       </div>
+
+    <TeamBanner
+        text= "تم تطوير هذه الصفحة من قبل الطالبة أروى "
+      />
+
     </main>
   );
 }

@@ -74,7 +74,6 @@ function AllCourseCards() {
             link={item.link}
           />
         ))}
-
     </div>
   );
 }

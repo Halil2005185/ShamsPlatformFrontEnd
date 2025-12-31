@@ -2,140 +2,92 @@ import { useState } from "react";
 import "swiper/css/free-mode";
 import "swiper/css/pagination";
 import { Link } from "react-router-dom";
-import img from "../../../public/handsome-guy.jpg";
 import GroupMembers from "../../components/Team/GroupMemberCard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "../Team/Team.css";
 import PersonRate from "../../components/Team/PersonRate";
+import Elementor from "../../components/home/Elementor.jsx";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 import { FreeMode, Pagination } from "swiper/modules";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
+import { MdCalendarToday } from "react-icons/md";
+import { FaTrophy } from "react-icons/fa";
+import { MdAccessTime } from "react-icons/md";
+import { LuUsers } from "react-icons/lu";
+import { LuPercent } from "react-icons/lu";
 
 function Team() {
 
     const TotalPersonRate = [
         {
             id: 1,
-            img,
-            title: "Client",
+           img:"./Man-team.png",
+            title: "عميل",
             name: "Halil",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 2,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Arwa",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 3,
-            img,
-            title: "Client",
+            img:"./Man-team.png",
+            title: "عميل",
             name: "Sami",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 4,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Lujain",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 5,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Sheyma",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
         {
             id: 6,
-            img,
-            title: "Client",
+            img:"./teamGirlProfile-removebg-preview.png",
+            title: "عميل",
             name: "Maha",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
 
         {id: 7,
-            img,
-            title: "Client",
+            img:"./Man-team.png",
+            title: "عميل",
             name: "Abdulrahman",
-            text: "Lorem ipsum dolor sit amet, consectetur",
+            text: "كانت تجربة مميزة وانصح بها ",
         },
     ];
-    const [Project, SetProject] = useState(80);
-    const [YearExperience, SetYearExperience] = useState(90);
-    const [Money, SetMoney] = useState(100);
-    const [ExpertTeam, SetExpertTeam] = useState(80);
-    const [CreativePractice, SetCreativePractice] = useState(280);
-    //ScrollToTop
+    const [Project] = useState(80);
+    const [YearExperience] = useState(90);
+    const [Money] = useState(100);
+    const [ExpertTeam] = useState(80);
+    const [CreativePractice] = useState(280);
 
-    // useEffect(() => {
-    //     const target = 128
-    //     if (Project >= target) return
-
-    //     const timer = setTimeout(() => {
-    //         setProject(prev => prev + 1)
-    //     }, 20)
-
-    //     return () => clearTimeout(timer)
-    // }, [Project])
-
-    // useEffect(() => {
-    //     const target = 38
-    //     if (YearExperience >= target) return
-
-    //     const timer = setTimeout(() => {
-    //         setYearExperience(prev => prev + 1)
-    //     }, 100)
-
-    //     return () => clearTimeout(timer)
-    // }, [YearExperience])
-
-    // useEffect(() => {
-    //     const target = 100
-    //     if (Money >= target) return
-
-    //     const timer = setTimeout(() => {
-    //         setMoney(prev => prev + 1)
-    //     }, 50)
-
-    //     return () => clearTimeout(timer)
-    // }, [Money])
-
-    // useEffect(() => {
-    //     const target = 63
-    //     if (ExpertTeam >= target) return
-
-    //     const timer = setTimeout(() => {
-    //         setExpertTeam(prev => prev + 1)
-    //     }, 35)
-
-    //     return () => clearTimeout(timer)
-    // }, [ExpertTeam])
-
-    // useEffect(() => {
-    //     const target = 270
-    //     if (CreativePractice >= target) return
-
-    //     const timer = setTimeout(() => {
-    //         setCreativePractice(prev => prev + 1)
-    //     }, 100)
-
-    //     return () => clearTimeout(timer)
-    // }, [CreativePractice])
     return (
-        <div className="Halil">
-            <div className="All-p">
-                <h1 className="our-team-p">فريقنا</h1>
-                <div className="div-p">
-                    <p className="our-team-p1">التقِ مع فريق الخبراء أعضاء مشروعنا</p>
+        <div className="team-page">
+            <div className="team-header">
+                <h1 className="team-title">فريقنا</h1>
+                <div className="team-subtitle-wrapper">
+                    <p className="team-subtitle">التقِ مع فريق الخبراء أعضاء مشروعنا</p>
                 </div>
             </div>
-            <div className="Members">
+
+            <div className="team-members">
                 {GroubMb.map((person) => (
                     <GroupMembers
                         key={person.id}
@@ -146,119 +98,83 @@ function Team() {
                     />
                 ))}
             </div>
-            <div className="Statistics">
-                <div className="statis">
-                    <div className="numbers">
-                        <span className="operation">k</span>
-                        <span className="nmb">{Project}</span>
-                    </div>
-                    <p className="sta-p">اكتمال المشروع</p>
-                </div>
-                <div className="statis">
-                    <div className="numbers">
-                        <span className="operation">+</span>
-                        <span className="nmb">{YearExperience}</span>
-                    </div>
-                    <p className="sta-p">سنوات خبرة</p>
-                </div>
-                <div className="statis">
-                    <div className="numbers">
-                        <span className="operation">%</span>
-                        <span className="nmb">{Money}</span>
-                    </div>
-                    <p className="sta-p">استرجاع المال</p>
-                </div>
-                <div className="statis">
-                    <div className="numbers">
-                        <span className="operation">+</span>
-                        <span className="nmb">{ExpertTeam}</span>
-                    </div>
-                    <p className="sta-p">فريق خبير</p>
-                </div>
-                <div className="statis">
-                    <div className="numbers">
-                        <span className="operation">k</span>
-                        <span className="nmb">{CreativePractice}</span>
-                    </div>
-                    <p className="sta-p">ممارسة إبداعية</p>
-                </div>
-            </div>
-            <div className="Statistics-Mobile">
-                <div className="Statistics-Mobile-div-1">
-                    <div className="statis">
-                        <div className="numbers">
-                            <span className="operation">k</span>
-                            <span className="nmb">{Project}</span>
-                        </div>
-                        <p className="sta-p">اكتمال المشروع</p>
-                    </div>
-                    <div className="statis">
-                        <div className="numbers">
-                            <span className="operation">+</span>
-                            <span className="nmb">{YearExperience}</span>
-                        </div>
-                        <p className="sta-p">سنوات خبرة</p>
-                    </div>
-                </div>
-                <div className="Statistics-Mobile-div-2">
-                    <div className="statis">
-                        <div className="numbers">
-                            <span className="operation">%</span>
-                            <span className="nmb">{Money}</span>
-                        </div>
-                        <p className="sta-p">استرجاع المال</p>
-                    </div>
-                    <div className="statis">
-                        <div className="numbers">
-                            <span className="operation">+</span>
-                            <span className="nmb">{ExpertTeam}</span>
-                        </div>
-                        <p className="sta-p">فريق خبير</p>
-                    </div>
-                </div>
-                <div className="statis last-div">
-                    <div className="numbers">
-                        <span className="operation">k</span>
-                        <span className="nmb">{CreativePractice}</span>
-                    </div>
-                    <p className="sta-p">ممارسة إبداعية</p>
-                </div>
+
+           <div className="elementor-section container flex ">
+              <Elementor
+                color={"#7c4dff"}
+                namber="8"
+                el_icon={<MdCalendarToday />}
+                eltext="سنوات الخبرة"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="35"
+                el_icon={<FaTrophy />}
+                eltext="تم انهاء المشروع"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="80"
+                el_icon={<LuPercent />}
+                eltext="استعادة الأموال"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="30"
+                el_icon={<LuUsers />}
+                eltext="  فريق الخبراء"
+              />
+              <Elementor
+                color={"#7c4dff"}
+                namber="150"
+                el_icon={<MdAccessTime />}
+                eltext="الممارسة الإبداعية"
+              />
             </div>
 
-            <div className="Testimonial">
-                <div className="Testimonial-left">
-                    <p className="Testimonial-p1">شهادة العملاء</p>
-                    <p className="Testimonial-p2">رأي عملائنا</p>
-                    <p className="Testimonial-p3">
+            <div className="Testimonial container">
+                <div className="testimonial-header flex">
+                    <div className="text flex">
+                        <p className="testimonial-label">شهادة العملاء</p>
+                        <p className="testimonial-title">رأي عملائنا</p>
+                        <p className="testimonial-desc">
                         خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-                    </p>
-                    <Link className="ReadMore" to={"/"}>
+                        </p>
+                    </div>
+                    <div className="readMore">
+                      <Link className="read-more-btn" to={"/"}>
                         اقرأ المزيد
-                    </Link>
+                      </Link>
+                    </div>
                 </div>
-                <div className="Testimonial-right">
+                <div className="testimonial-slider">
                     <Swiper
                         className="my-swiper"
-                        slidesPerView="auto"
+                        slidesPerView={"auto"}
                         spaceBetween={25}
                         loop={true}
                         freeMode={true}
                     >
                         {TotalPersonRate.map((person) => (
-                            <SwiperSlide key={person.id}>
+                            <SwiperSlide key={person.id} style={{width: 'auto'}}>
                                 <PersonRate
                                     img={person.img}
-                                    name={person.name}
                                     text={person.text}
+                                    name={person.name}
                                     title={person.title}
                                 />
                             </SwiperSlide>
                         ))}
                     </Swiper>
                 </div>
+                <div className="swipe-hint">
+                 <span>→</span> اسحب <span>←</span>
             </div>
-            <div className="swipe-hint">→ اسحب ←</div>
+            </div>
             <JoinUs/>
+              <TeamBanner
+                 text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+              />
         </div>
     );
 }

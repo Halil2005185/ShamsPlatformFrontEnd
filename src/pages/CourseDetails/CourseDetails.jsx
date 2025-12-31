@@ -7,6 +7,7 @@ import{FaClock} from "react-icons/fa";
 import { AiOutlineUsergroupAdd } from "react-icons/ai";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import courseImg from "../../../public/courseImg.png"
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 export default function CourseDetails() {
   const {id} = useParams();
@@ -223,7 +224,7 @@ let course = courses[id]
   return (
     <>
       <div className="course-details container flex">
-        <div className="right-col">
+        <div className="right-col flex">
           <div className="left-side-header">
             <div className="courseDetails-title">
               <h1>{course.title}</h1>
@@ -321,7 +322,7 @@ let course = courses[id]
 
             <div className="what-you-get">
               <h3>ما ستحصل عليه</h3>
-              <div className="listItems">
+              <div className="listItems flex">
                 {course.whatYouWillGet.map((item, index) => (
                   <p key={index} className="flex">
                     <FaArrowLeft className="icon" size={15} /> {item}
@@ -345,8 +346,12 @@ let course = courses[id]
         </div>
       </div>
 
-      <JoinUs />
+     <div className="courseDetailsJoinUs">
+       <JoinUs />
+     </div>
+     <TeamBanner
+     text="تم تطوير هذه الصفحة من قبل الطالبتان شيماء ولجين"
+     />
     </>
   );
 }
- 

@@ -1,15 +1,14 @@
-/*Blog page Halil-BlogCard*/
 .cnt {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  margin: 60px auto 0;
 }
-
+/* grid */
 .cnt .up-part {
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 
 .cnt .up-part .up-part-p1 {
@@ -41,11 +40,10 @@
   width: 80%;
   margin: 15px auto;
 }
-
 .cnt .down-card {
-  margin-top: 10px;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  grid-template-columns: repeat(auto-fit, 350px);
+  flex-wrap: wrap;
   gap: 30px;
   justify-content: center;
   align-items: center;
@@ -56,15 +54,24 @@
   border: 1px solid #313648;
   border-radius: 15px;
   padding: 15px;
+  height: 380px;
 }
+.cnt .down-card {
+  min-width: 90%;
+}
+
+.down-card a {
+  min-width: 80%;
+}
+
 .Halil-BlogCard {
-  max-width: 350px;
-  max-height: 400px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   margin: 0 auto;
   gap: 5px;
+  height: 100%;
+  width: 100%;
 }
 .Halil-BlogCard .imgCard {
   width: 100%;
@@ -85,17 +92,20 @@
   font-family: var(--font-primary);
   margin: 0;
 }
+
 .Halil-BlogCard .BlogDiv2 {
   display: flex;
   align-items: center;
   gap: 5px;
   justify-content: space-between;
 }
+
 .Halil-BlogCard .BlogDiv2-div-1 {
   display: flex;
   align-items: center;
   gap: 15px;
 }
+
 .Halil-BlogCard .BlogCard-p4 {
   margin: 5px 0;
   font-family: var(--font-primary);
@@ -109,11 +119,12 @@
 .Halil-BlogCard:hover .ArrowIcon {
   transform: translateX(-5px);
 }
+
+.blogJoinUs {
+  margin: 50px auto 30px;
+}
+
 @media screen and (max-width: 1124px) {
-  .cnt .down-card {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 87%;
-  }
   .up-part-p3 {
     text-align: center;
   }
@@ -121,7 +132,7 @@
 
 @media screen and (max-width: 750px) {
   .cnt .down-card {
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    /* grid-template-columns: repeat(1, minmax(0, 1fr)); */
     width: 100%;
     margin-top: 15px;
   }
@@ -137,33 +148,63 @@
   }
 }
 
+@media (min-width: 520px) {
+  .cnt .down-card {
+    min-width: 90%;
+  }
+
+  .down-card a {
+    min-width: 80%;
+  }
+}
+
 @media screen and (min-width: 751px) {
   .cnt .down-card {
-    width: 100%;
+    min-width: 100%;
+  }
+
+  .down-card a {
+    min-width: 20%;
   }
 }
 
 @media screen and (min-width: 900px) {
   .cnt .down-card {
-    width: 82%;
+    min-width: 100%;
+  }
+
+  .down-card a {
+    min-width: 20%;
+    max-width: 40%;
   }
 }
 
 @media screen and (min-width: 1025px) {
   .cnt .down-card {
-    width: 80%;
+    min-width: 100%;
+  }
+
+  .down-card a {
+    min-width: calc(90% / 3);
   }
 }
 
 @media screen and (min-width: 1126px) {
   .cnt .down-card {
-    width: 100%;
+    min-width: 100%;
+  }
+
+  .down-card a {
+    min-width: calc(90% / 3);
   }
 }
 
 @media screen and (min-width: 1225px) {
-  .cnt .down- card {
+  .cnt .down-card {
     width: 95%;
+  }
+  .down-card a {
+    max-width: calc(90% / 3);
   }
 }
 
@@ -171,11 +212,19 @@
   .cnt .down-card {
     width: 90%;
   }
+
+  .down-card a {
+    max-width: calc(90% / 3);
+  }
 }
 
 @media screen and (min-width: 1425px) {
   .cnt .down-card {
     width: 80%;
+  }
+
+  .down-card a {
+    max-width: calc(90% / 3);
   }
 }
 
@@ -183,9 +232,17 @@
   .cnt .down-card {
     width: 75%;
   }
+
+  .down-card a {
+    min-width: calc(90% / 3);
+  }
 }
 @media screen and (min-width: 1625px) {
   .cnt .down-card {
     width: 65%;
+  }
+
+  .down-card a {
+    min-width: calc(90% / 3);
   }
 }

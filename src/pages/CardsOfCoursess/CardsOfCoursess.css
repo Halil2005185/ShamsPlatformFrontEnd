@@ -9,7 +9,7 @@ body {
   margin: 5% auto 0;
 }
 .cards-images {
-  max-width: 51%;
+  min-width: 43%;
 }
 .rightCol {
   display: flex;
@@ -18,9 +18,10 @@ body {
   width: 100%;
   position: relative;
 }
+
 /* الخط الأزرق */
 .timeline {
-  width: 1px;
+  width: 0.5px;
   background-color: #1dcffc;
   border-radius: 5px;
   position: absolute;
@@ -200,7 +201,9 @@ body {
   width: 100%;
   color: white;
 }
-
+.Container-team-son{
+  margin-top: 60px;
+}
 /* Small Screens */
 @media (max-width: 576px) {
   .cards-images {
@@ -244,7 +247,11 @@ body {
     /* flex-direction: column; */
     gap: 5px;
   }
-
+.video-container {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    min-height: auto;
+}
   .video-informations {
     flex-direction: column;
     gap: 10px;
@@ -254,13 +261,14 @@ body {
   .card-marker {
     min-width: fit-content;
     position: absolute;
-    font-size: 13px;
-  }
+
+    }
 
   .icon-down {
-    left: -30px;
+    left: -20px;
     top: 20px;
     position: absolute;
+    font-size: 20px;
   }
 
   .video-container video {
@@ -268,6 +276,7 @@ body {
     height: 40vh;
     border-radius: 10px;
   }
+
 }
 
 /* Medium Screens */
@@ -293,7 +302,7 @@ body {
   }
 }
 
-/* Large Screens */
+/* Large Screens cards-images*/
 @media (max-width: 992px) {
   .cards-images {
     max-width: 70%;

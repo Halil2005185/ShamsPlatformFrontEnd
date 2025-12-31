@@ -6,6 +6,7 @@ import { FaPlus } from "react-icons/fa";
 import {FaAngleDown} from "react-icons/fa";
 import {FaAngleUp} from "react-icons/fa";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 // import sep1 from "../../../public/sep1.webp"
 
 export default function CardsOfCoursess() {
@@ -17,7 +18,7 @@ export default function CardsOfCoursess() {
   //  بيانات الدورات
   const CoursesLessons = {
     1: {
-      image:"/12.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم JavaScript",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم JavaScript",
       lessons: [
@@ -33,7 +34,7 @@ export default function CardsOfCoursess() {
     },
 
     2: {
-      image:"/11.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم CSS",
       description: "هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم CSS",
       lessons: [
@@ -49,7 +50,7 @@ export default function CardsOfCoursess() {
     },
 
     3: {
-      image:"/11.png",
+      image:"/myCoursePageheroImg.png",
       title: "لوحة تعلم HTML",
       description:"هنا تجد جميع دروسك وواجباتك وكل ما تحتاجه لتعلم HTML",
       lessons: [
@@ -167,6 +168,10 @@ return (
         </div>
       </div>
     </div>
+    <TeamBanner
+    text="تم تطوير هذه الصفحة من قبل الطالبتان لجين وشيماء"
+    TeamClass="Container-team-son"
+    />
   </section>
 );
 }

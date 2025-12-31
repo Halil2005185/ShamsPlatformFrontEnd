@@ -1,7 +1,7 @@
 .card {
   position: relative;
   width: 350px;
-  min-height: 580px;
+  min-height: 550px;
   border-radius: 20px;
   padding: 1px;
   background: linear-gradient(#1f232f, #1f232f) padding-box,
@@ -14,7 +14,7 @@
 
 .card:hover {
   background: linear-gradient(#1f232f, #1f232f) padding-box,
-    linear-gradient(90deg, #1dcffc, #ac01ff) border-box;
+  linear-gradient(90deg, #1dcffc, #ac01ff) border-box;
 }
 
 /* صورة الكرت */
@@ -140,7 +140,7 @@
   .card {
     max-width: 90%;
     margin: 10px 0;
-    min-height: 540px;
+    min-height: 410px;
   }
 
   .card-image img {

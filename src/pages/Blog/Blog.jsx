@@ -7,6 +7,8 @@ import img4 from "../../../public/BlogImg4.jpg"
 import img5 from "../../../public/BlogImg5.jpg"
 import img6 from "../../../public/BlogImg6.jpg"
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
+
 import { Link } from "react-router-dom"
 const BlogsCard = [
     { id: 1, img: img1, title: " كيف تبدأ رحلتك في البرمجة من الصفر ", text: "دليل عملي للطلاب المبتدئين لاختيار أول لغة برمجة وبناء أول مشروع" },
@@ -18,23 +20,29 @@ const BlogsCard = [
 ]
 
 function Blog() {
-
-
     return (
-        <div className="cnt">
+        <div className="cnt container">
             <div className="up-part">
-                <p className="up-part-p1">مدوّ نتنا</p>
+                <p className="up-part-p1">مدوّنتنا</p>
                 <p className="up-part-p2">آخر المقالات والأخبار</p>
                 <p className="up-part-p3">نقدّم لك مجموعة من المقالات والأفكار التي نسلّط فيها الضوء على أحدث مشاريعنا، تجارب عملائنا، وأهم المعلومات في مجالات التصميم، التكنولوجيا، ريادة الأعمال، وغيرها. تصفّح آخر التحديثات وتعرّف على المزيد.</p>
             </div>
-            <div className="down-card">
+            <div className="down-card flex">
                 {BlogsCard.map((card) =>
                     <Link to={`/Blog/BlogCard/${card.id}`}>
                         <BlogCard key={card.id} img={card.img} title={card.title} text={card.text} icon={card.icon} />
                     </Link>
                 )}
             </div>
-            <JoinUs />
+            <div className="blogJoinUs">
+                <JoinUs />
+            </div>
+         
+
+         <TeamBanner
+             text= "تم تطوير هذه الصفحة من قبل الطالب خليل"
+         />
+
         </div>
     );
 }

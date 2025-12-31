@@ -4,20 +4,22 @@
   gap: 25px;
   margin-top: 20px;
 }
+/* img */
+
 .methodologySecti_contacht {
   width: 50%; /* نص العرض */
 }
+
 .methodologyStatss {
   width: 50%; /* نص العرض */
 }
-
+/* more_baout-titel */
 .methodologySection_text {
   box-shadow: 10px 10px 25px 0px #0e1015;
   background-color: var(--color-bg-dark); /* لون الخلفية */
   padding: 30px 50px; /* مساحة داخل الصندوق */
   border-radius: 30px; /* حواف مدورة */
-  margin-top: 100px;
-  margin-bottom: 100px;
+  margin-bottom: 50px;
 }
 
 .statBoxx {
@@ -40,7 +42,7 @@
   overflow: visible;
 }
 .circlee::before {
-  content: "";
+  content: '';
   position: absolute;
   width: 132px;
   height: 132px;
@@ -113,14 +115,17 @@
     width: 100%;
   }
   .featurimg img {
-    top: 290px;
+    display: none;
     width: 178px;
     right: 219px;
   }
 }
 @media (max-width: 500px) {
+  p {
+    font-size: 15px;
+  }
   .featurimg img {
-    display: none;
+    display: none !important;
   }
   .methodologySection_text {
     padding: 30px 24px;
@@ -139,6 +144,10 @@
     height: 139px;
   }
   .more_baout-titel {
-    font-size: 39px;
+    font-size: 30px;
+  }
+
+  .featureLists {
+    margin: 10px 0;
   }
 }

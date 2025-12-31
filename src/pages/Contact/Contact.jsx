@@ -3,6 +3,7 @@ import { FaPhone, FaEnvelope, FaMapMarkerAlt} from "react-icons/fa";
 import { useState } from "react"; 
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import CoursesHeroSection from "../../components/coursesHeroSection/coursesHeroSection.jsx";
+import TeamBanner from "../../components/team-banner/team-banner.jsx";
 import "../../styles/global.css";
 
 export default function Contact() {
@@ -18,7 +19,7 @@ export default function Contact() {
   };
   return (
       <section className="Text-Contact-us">
-        
+    
      <CoursesHeroSection
         image="./imgForContact.png"
         title="تواصل معنا"
@@ -114,7 +115,17 @@ export default function Contact() {
           </div>
         </form>
       </div>
-      <JoinUs />
+      <div className="contact-join-us">
+       
+      </div>
+
+         {/*JoinUs component */}
+            <JoinUs />
+      
+             <TeamBanner
+               text= "تم تطوير هذه الصفحة من قبل الطالبة لجين"
+               TeamClass="Container-team-son"
+             />
     </section>
   );
 }
