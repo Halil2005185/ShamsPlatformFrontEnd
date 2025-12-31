@@ -231,17 +231,72 @@
   color: var(--color-text-muted);
   margin: 10px 0;
 }
+/* #################################################################################### */
+/* #################################################################################### */
 .Halil .Testimonial .Testimonial-left .ReadMore {
-  background-color: transparent;
-  background-image: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
-  padding: 10px;
- width: 8%;
-  font-size: var(--font-primary);
+  position: relative;
+  padding: 20px 30px;
+  font-size: 1.4rem;
+  font-weight: bold;
   border-radius: 10px;
-  font-size: 15px;
+  cursor: pointer;
+  color: white;
+  overflow: hidden;
+  border: none;
+  width: fit-content;
   margin: 0 auto;
-  margin-top: 5px;
+  transition: scale ease .6s;
 }
+
+/* الطبقة الأساسية */
+.Halil .Testimonial .Testimonial-left .ReadMore::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+
+/* طبقة الهوفر */
+.Halil .Testimonial .Testimonial-left .ReadMore::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+}
+
+.Halil .Testimonial .Testimonial-left .ReadMore:hover::after {
+  opacity: 1;
+}
+
+.Halil .Testimonial .Testimonial-left .ReadMore:hover {
+  scale: 1.05;
+}
+/* @keyframes smooth-hover {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 50% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+} */
+/* #################################################################################### */
+/* #################################################################################### */
 /* PersonRate */
 .Halil .Person {
   width: 220px;

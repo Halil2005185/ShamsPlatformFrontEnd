@@ -217,7 +217,7 @@ main .play:hover {
 } /* لما تمرر الماوس تلف الدائرة */
 
 main .buttun {
-  transition: all 1s;
+  transition: all .7s;
   font-size: 18px;
   padding: 12px 40px;
   border-radius: 15px;
@@ -225,9 +225,26 @@ main .buttun {
   background: linear-gradient(to left, #1dcffc, #ac01ff);
 } /* زر البداية */
 
+/* طبقة مخفية بتظهر عند الهوفر */
+main .buttun::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 15px;
+}
+main .buttun:hover::after {
+    opacity: 1;
+}
 main .buttun:hover {
-  transform: scale(0.8);
-  background: linear-gradient(60deg, #1dcffc, #ac01ff);
+  transform: scale(1.03);
 } /* تأثير تكبير/تصغير عند الهوفر */
 
 @media (max-width: 1300px) {
@@ -348,11 +365,29 @@ main .buttun:hover {
   color: var(--color-text-light);
   border-radius: 15px;
   cursor: pointer;
-  transition: all 0.5s;
+  transition: all 0.7s;
 } /* زر اقرأ المزيد */
 
+.d3-curses .box_text button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 15px;
+}
+.d3-curses .box_text button:hover::after {
+  opacity: 1;
+}/* طبقة مخفية بتظهر عند الهوفر */
+
 .d3-curses .box_text button:hover {
-  transform: scale(0.9);
+  transform: scale(0.96);
 } /* الزر يصغر شوي عند الهوفر */
 
 .d3-curses .box_text p {

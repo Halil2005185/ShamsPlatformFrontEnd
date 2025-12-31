@@ -114,9 +114,27 @@
   color: white;
 }
 
+/* طبقة مخفية بتظهر عند الهوفر */
+.enroll-now button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 10px;
+}
+.enroll-now button:hover::after {
+  opacity: 1;
+}
+
 .enroll-now button:hover {
   transform: scale(1.02);
-  background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
 }
 
 .course-details .listItems p {

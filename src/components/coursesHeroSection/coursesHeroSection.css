@@ -48,18 +48,31 @@
     var(--color-primary-purple) 30%,
     var(--color-primary-blue)
   );
-
-  transition: 0.5s;
+  transition: 0.7s;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 
-/* عند تمرير الماوس على الزر */
-.courses-hero-content .courses-hero-btn:hover {
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-blue) 35%,
-    var(--color-primary-purple)
+/* طبقة مخفية بتظهر عند الهوفر */
+.courses-hero-content .courses-hero-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
   );
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+}
+/* عند تمرير الماوس على الزر */
+.courses-hero-content .courses-hero-btn:hover::after {
+  opacity: 1;
+}
+.courses-hero-content .courses-hero-btn:hover {
+  transform: scale(1.02);
 }
 
 /* الصورة */
