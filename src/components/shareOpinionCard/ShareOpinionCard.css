@@ -48,11 +48,44 @@
   text-align: center;
   color: white;
   transition: 0.3s;
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-purple) 25%,
-    var(--color-primary-blue)
+  position: relative;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.contactCard .contactUs button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
   );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+
+.contactCard .contactUs button::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+}
+
+.contactCard .contactUs button:hover::after {
+  opacity: 1;
+}
+
+.contactCard .contactUs button:hover {
+  transform: scale(1.03);
 }
 
 .contactCard .ShareOpinionSectionImg {

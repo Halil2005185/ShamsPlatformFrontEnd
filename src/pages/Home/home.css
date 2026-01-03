@@ -229,27 +229,44 @@ main .play:hover {
 
 main .buttun {
   transition: all 0.7s;
+  position: relative;
+  overflow: hidden;
   font-size: 18px;
   padding: 12px 40px;
   border-radius: 15px;
   box-shadow: var(--box-shadow);
-  background: linear-gradient(to left, #1dcffc, #ac01ff);
 } /* زر البداية */
 
 /* طبقة مخفية بتظهر عند الهوفر */
+main .buttun::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
 main .buttun::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(at top right, #ac01ff 0%, #1dcffc 100%);
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
   opacity: 0;
-  transition: opacity 0.7s ease;
+  transition: opacity .7s ease;
   z-index: -1;
-  border-radius: 15px;
 }
 main .buttun:hover::after {
   opacity: 1;
 }
+
 main .buttun:hover {
   transform: scale(1.03);
 } /* تأثير تكبير/تصغير عند الهوفر */
@@ -372,20 +389,34 @@ main .buttun:hover {
 
 .d3-curses .box_text button {
   padding: 15px 35px;
-  background: linear-gradient(to left, #1dcffc, #ac01ff);
   border: none;
   font-size: 18px;
   color: var(--color-text-light);
   border-radius: 15px;
   cursor: pointer;
+  position: relative;
+  overflow: hidden;
   transition: all 0.5s;
+  background-color: transparent;
 } /* زر اقرأ المزيد   */
 
+.d3-curses .box_text button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
 .d3-curses .box_text button::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(at top right, #ac01ff 0%, #1dcffc 100%);
+  background: radial-gradient(at top left, #ac01ff 0%, #1dcffc 100%);
   opacity: 0;
   transition: opacity 0.7s ease;
   z-index: -1;
@@ -396,7 +427,7 @@ main .buttun:hover {
 } /* طبقة مخفية بتظهر عند الهوفر */
 
 .d3-curses .box_text button:hover {
-  transform: scale(0.96);
+  transform: scale(1.03);
 } /* الزر يصغر شوي عند الهوفر */
 
 .d3-curses .box_text p {

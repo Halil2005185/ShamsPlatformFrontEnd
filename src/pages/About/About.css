@@ -130,19 +130,49 @@ button {
 }
 
 .aboutPage .readMore {
-  margin-top: 30px;
   padding: 12px 35px;
   font-size: 18px;
   border: none;
   border-radius: 15px;
   cursor: pointer;
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-purple) 25%,
-    var(--color-primary-blue)
-  );
+  position: relative;
+  overflow: hidden;
   color: white;
-  transition: 0.3s;
+  transition: 0.7s;
+  display: inline-block;
+}
+
+.aboutPage .readMore::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+  border-radius: inherit;
+}
+
+.aboutPage .readMore::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(at top left, #ac01ff 0%, #1dcffc 100%);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  z-index: -1;
+  border-radius: inherit;
+}
+
+.aboutPage .readMore:hover::after {
+  opacity: 1;
+} 
+
+.aboutPage .readMore:hover {
+  transform: scale(1.03);
 }
 
 .aboutPage .readMoreBtn:hover {
@@ -352,12 +382,45 @@ button {
   cursor: pointer;
   text-align: center;
   color: white;
-  transition: all 0.3s;
-  background: linear-gradient(45deg, #ac01ff, #1dcffc) border-box;
+  transition: all 0.6s;
+  background-color: transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutPage .sectionHeader button::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+
+.aboutPage .sectionHeader button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+}
+
+.aboutPage .sectionHeader button:hover::after {
+  opacity: 1;
 }
 
 .aboutPage button:hover {
-  background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
+  transform: scale(1.03);
 }
 
 @media (min-width: 576px) {
