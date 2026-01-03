@@ -7,7 +7,7 @@
   justify-content: center;
   /* background-color: transparent so global body background shows */
   font-family: var(--font-primary, "Cairo", sans-serif);
-  padding: 20px;
+  padding: 50px;
 }
 
 /* Glassmorphism Container */

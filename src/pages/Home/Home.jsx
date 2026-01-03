@@ -27,6 +27,8 @@ import { MdAccessTime } from "react-icons/md";
 import { LuUsers } from "react-icons/lu";
 import { LuPercent } from "react-icons/lu";
 
+
+
 import blogImg2 from "../../../public/BlogImg2.jpg";
 import blogImg3 from "../../../public/BlogImg3.jpg";
 import blogImg4 from "../../../public/BlogImg4.jpg";
