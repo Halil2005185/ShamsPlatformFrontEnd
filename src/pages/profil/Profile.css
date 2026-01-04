@@ -37,7 +37,6 @@
   gap: 30px; /* المسافة بين العناصر */
   flex-direction: column; /* ترتيب العناصر عمودي */
 }
-
 /* صورة الملف الشخصي داخل الرأس */
 .profil .profil_header .profilimg {
   width: 250px;
@@ -102,7 +101,6 @@
 /* البنر */
 .banner {
   display: flex;
-
   border-radius: 50%;
 }
 
