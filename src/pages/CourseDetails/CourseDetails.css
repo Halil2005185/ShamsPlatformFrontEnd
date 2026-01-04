@@ -125,15 +125,47 @@
   padding: 10px;
   font-size: 1rem;
   border: none;
-  transition: 1s;
-  background: linear-gradient(45deg, #ac01ff, #1dcffc) border-box;
+  transition: .7s;
+  background: radial-gradient(at top right, #ac01ff, #1dcffc) border-box;
   color: white;
 }
 
-.enroll-now button:hover {
-  transform: scale(1.02);
-  background: linear-gradient(45deg, #1dcffc, #ac01ff) border-box;
+/* .enroll-now button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+} */
+/* طبقة مخفية بتظهر عند الهوفر */
+.enroll-now button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 10px;
 }
+.enroll-now button:hover::after {
+  opacity: 1;
+}
+
+.enroll-now button:hover {
+  transform: scale(1.03);
+}
+
 .what-you-get h3{
   padding-top: 10px;
 }
@@ -177,11 +209,35 @@
 
 .use-coupon .coupon-input button {
   width: 30%;
+  transition: .7s;
   height: inherit;
   border-radius: 10px;
   color: var(--color-text-light);
   border: none;
-  background: linear-gradient(90deg, #ac01ff, #1dcffc) border-box;
+  background: radial-gradient(at top right, #ac01ff, #1dcffc) border-box;
+}
+
+.use-coupon .coupon-input button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.use-coupon .coupon-input button:hover::after {
+  opacity: 1;
+}
+
+.use-coupon .coupon-input button:hover {
+  transform: scale(1.03);
 }
 
 .use-coupon .coupon-input input {

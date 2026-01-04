@@ -205,7 +205,85 @@
   font-weight: 800;
   color: #fff;
 }
+/* #################################################################################### */
+/* #################################################################################### */
+.Halil .Testimonial .Testimonial-left .ReadMore {
+  position: relative;
+  padding: 20px 30px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  overflow: hidden;
+  border: none;
+  width: fit-content;
+  margin: 0 auto;
+  transition: scale ease .6s;
+}
 
+/* الطبقة الأساسية */
+.Halil .Testimonial .Testimonial-left .ReadMore::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+
+/* طبقة الهوفر */
+.Halil .Testimonial .Testimonial-left .ReadMore::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+}
+
+.Halil .Testimonial .Testimonial-left .ReadMore:hover::after {
+  opacity: 1;
+}
+
+.Halil .Testimonial .Testimonial-left .ReadMore:hover {
+  scale: 1.05;
+}
+/* @keyframes smooth-hover {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 50% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+} */
+/* #################################################################################### */
+/* #################################################################################### */
+/* PersonRate */
+.Halil .Person {
+  width: 220px;
+  height: 190px;
+  border-radius: 10px;
+  padding: 10px 20px 0 20px;
+  margin: 0;
+  flex-shrink: 0;
+  cursor: grab;
+  margin-right: 10px;
+  background-color: #4348591c;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
 .stat-symbol {
   font-size: 2rem;
   font-weight: 700;
