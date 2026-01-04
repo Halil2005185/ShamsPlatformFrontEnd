@@ -20,6 +20,7 @@
  */
   border-radius: 15px;
   position: relative;
+  margin-bottom: 40px;
 }
 .profilimgs {
   position: absolute;
@@ -90,13 +91,8 @@
 
 /* الحاوية الجانبية */
 .sidebae {
-  background: radial-gradient(circle at 20% 30%, #283a6b33 0%, transparent 40%),
-    radial-gradient(
-      circle at 80% 20%,
-      rgba(102, 34, 75, 0.475) 0%,
-      transparent 100%
-    ),
-    radial-gradient(circle at 50% 60%, #6f2b963a 0%, transparent 50%), #050010;
+  background-color: #4348591c;
+    box-shadow: var(--box-shadow); /* تأثير الظل */
   border-radius: 20px;
   width: 100%;
   align-items: flex-start;
@@ -106,7 +102,7 @@
 /* البنر */
 .banner {
   display: flex;
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
+
   border-radius: 50%;
 }
 
@@ -196,7 +192,7 @@
   box-shadow: var(--box-shadow);
   border-radius: 15px;
   padding: 2px;
-  background: linear-gradient(to right, #1dcffc, #ac01ff);
+
 }
 @media (max-width: 1300px) {
   .profilimgs {

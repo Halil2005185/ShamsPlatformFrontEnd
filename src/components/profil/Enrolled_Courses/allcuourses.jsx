@@ -7,7 +7,7 @@ function Allcuourses() {
       id: 1, // معرف الدورة
       reviewss: 3, // تقييم النجوم
       lessonsNum: 15, // عدد الدروس
-      titles: "PHP للمبتدئين والمتقدمين", // عنوان الدورة المعروض
+      titles: "دورة Html", // عنوان الدورة المعروض
       studentsNum: 54, // عدد الطلاب
       Percentage: 100, // نسبة الإنجاز
       reviews: 10, // عدد التقييمات
@@ -17,7 +17,7 @@ function Allcuourses() {
       id: 2,
       reviewss: 5,
       lessonsNum: 10,
-      titles: "دورت جافا CSS and HTML",
+      titles: "دورة Css",
       studentsNum: 44,
       Percentage: 98, // نسبة الإنجاز
       reviews: 150,
@@ -27,7 +27,7 @@ function Allcuourses() {
       id: 2,
       reviewss: 5,
       lessonsNum: 10,
-      titles: "دورت جافا CSS and HTML",
+      titles: "دورة Javascript",
       studentsNum: 44,
       Percentage: 99, // نسبة الإنجاز
       reviews: 150,
@@ -37,7 +37,7 @@ function Allcuourses() {
       id: 3,
       reviewss: 4,
       lessonsNum: 110,
-      titles: "دورات تمريض  و اسعافات اوليه",
+      titles: "دورة Figma",
       studentsNum: 120,
       Percentage: 10, // نسبة الإنجاز
       reviews: 11,
@@ -47,7 +47,7 @@ function Allcuourses() {
       id: 3,
       reviewss: 4,
       lessonsNum: 110,
-      titles: "دورات تمريض  و اسعافات اوليه",
+      titles: "دورة #C",
       studentsNum: 120,
       Percentage: 100, // نسبة الإنجاز
       reviews: 11,

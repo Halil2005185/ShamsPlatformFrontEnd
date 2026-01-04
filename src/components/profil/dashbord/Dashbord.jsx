@@ -4,7 +4,7 @@ import { Link } from "react-router-dom"; // لربط الصفحات داخل ا�
 
 // استيراد مكون صندوق لوحة التحكم
 import DashbordBox from "../dashbordbox/DashbordBox";
-import Myprofil from "../Myprofil/Myprofil";
+import Myprofile from "../Myprofile/Myprofile";
 // استيراد مكون الدورات المسجلة
 import CursersMain from "../Enrolled_Courses/cursersMain";
 import Wishlist from "../Wishlist/wishlist";
@@ -50,14 +50,17 @@ function Dashbord({ dashbordData, section }) {
     },
   ];
 
+
   return (
+ 
     <div className="dashobrd-contaniner">
       {" "}
       {/* الحاوية الرئيسية للوحة التحكم */}
-      {/* رأس لوحة التحكم */}
+      {/* رأس لوحة التحكم 
       <div className="dashbord-header">
         <h4>لوحه التحكم</h4>
       </div>
+      */}
       {/* عرض صناديق لوحة التحكم فقط إذا كان القسم "dashboard" */}
       {section === "dashboard" && (
         <div className="dashbord-boxs">
@@ -73,7 +76,7 @@ function Dashbord({ dashbordData, section }) {
             />
           ))}
         </div>
-      )}
+)}
       {/* عرض الدورات المسجلة إذا كان القسم "courses" */}
       {section === "courses" && (
         <div className="enrolled_Courses">
@@ -84,7 +87,7 @@ function Dashbord({ dashbordData, section }) {
       {section === "profile" && (
         <div className="personal-info-section">
           {ativcarddata.map((coursea) => (
-            <Myprofil
+            <Myprofile
               info_label={coursea.info_label}
               info_value={coursea.info_value}
             />
@@ -116,6 +119,7 @@ function Dashbord({ dashbordData, section }) {
       {section === "logout" && <Navigate to="/LongIn" />}
     </div>
   );
+
 }
 
 // تصدير المكون لاستخدامه في أجزاء أخرى من التطبيق
