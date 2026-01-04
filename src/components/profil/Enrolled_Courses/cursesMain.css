@@ -33,37 +33,24 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.164);
 }
 
-/* نجوم التقييم */
-.full,
-.half {
-  color: #ff9747; /* اللون البرتقالي للنجوم */
-}
-
-.star {
-  font-size: 15px; /* حجم النجوم */
-}
-
-/* قسم التقييمات */
-.reviews {
+/* السطر العلوي للكرت */
+.card-top {
   display: flex;
-  gap: 3px; /* المسافة بين النجوم والنص */
-  align-items: center; /* محاذاة عمودية */
+  justify-content: space-between; 
+  align-items: center;
+  margin-top: 8px;
 }
-
-.reviews span {
-  font-size: 14px; /* حجم نص التقييم */
+/* أيقونة الحفظ */
+.card-top .Fibookmark {
+  display: flex;
+  align-items: center;
 }
-
-/* زر الحفظ */
-.reviews .Fibookmark {
-  margin-right: 12px;
-}
-
 /* خط الإنجاز في بطاقة الدورة */
 .enroled_couresescard .copleteline {
   display: flex;
   width: 100%;
-  height: 5px;
+  height: 3px;
+  margin-top: 10px;
   position: relative;
   border-radius: 5px;
   background-color: rgba(255, 255, 255, 0.212); /* خلفية الخط الكاملة */
@@ -73,50 +60,52 @@
   content: "";
   position: absolute;
   display: flex;
-  height: 5px;
+  height: 3px;
   transition: all 1s; /* تأثير التحريك عند التغيير */
   width: var(--lineWidth); /* يعتمد على النسبة المئوية */
   background-color: #3eb75e; /* لون الخط المكتمل */
+    background-color: #1dcffc;
   border-radius: 5px;
 }
-
+.completenamber span{
+  font-size: 14px;
+}
 /* حجم بطاقة الدورة */
 .enroled_couresescard {
   width: 30%;
   transition: all 0.4s;
 }
+/*
 .enroled_couresescard:hover {
   transform: scale(1.03);
 }
-.enroled_couresescard h2:hover {
-  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
-
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
+*/
 
 /* صورة الدورة */
 .enroled_couresescard img {
   width: 100%;
   border-radius: 8px; /* حواف مستديرة */
 }
-
 /* عنوان الدورة */
 .enroled_couresescard h2 {
   margin: 5px 0;
-  transition: all 0.4s;
+    background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* عدد الدروس والطلاب */
 .numberOfStudents {
   display: flex;
-  gap: 25px; /* المسافة بين الدروس والطلاب */
+  gap: 25px; 
+  margin-bottom: 10px;
 }
 
 .lessons,
 .stundents {
   display: flex;
   gap: 5px; /* المسافة بين النص والأيقونة */
+  font-size:14px ;
 }
 
 /* قسم نسبة الإنجاز */
@@ -127,11 +116,12 @@
 /* تصميم البطاقة بشكل عام */
 .enroled_couresescard {
   box-shadow: var(--box-shadow); /* الظل الخارجي */
-  background: radial-gradient(circle at 20% 30%, #283a6b17 0%, transparent 40%),
-    radial-gradient(circle at 80% 20%, rgba(102, 34, 75, 0.253) 0%),
-    radial-gradient(circle at 80% 100%, #6f2b9617 0%, transparent 50%), #050010; /* الخلفية مع التدرجات */
+  background: linear-gradient(var(--color-bg-dark), var(--color-bg-dark))
+      padding-box,
+    linear-gradient(135deg, #ac01ff, #1dcffc, #ac01ff) border-box;
+  border: 1px solid transparent;
   border-radius: 20px;
-  padding: 30px;
+  padding: 22px;
   gap: 12px;
   flex-direction: column;
   display: flex;
@@ -144,7 +134,6 @@
   gap: 30px;
   margin-top: 10px;
   padding-bottom: 10px;
-
   justify-content: flex-start; /* مهم للسكرول */
 }
 .courses-content::-webkit-scrollbar {

@@ -28,7 +28,7 @@
 .reviews-content tr td {
     text-align: center;
     padding: 10px;
-    color: black;
+    color: white;
     font-size: 16px;
     font-weight: 600;
 }
@@ -36,16 +36,17 @@
     font-size: 34px;
     height: min-content;
     font-weight: 600;
-    margin-top: 10px;
+    margin-top: 10px; 
 }
 .reviews-content tbody tr:nth-child(odd) {
-    background-color: #ddd;
+    /* background-color: #ddd; */
+    background-color: transparent;
 }
 .reviews-content tbody tr:nth-child(even) {
-    background-color: white;
+    background: linear-gradient(to left, #d0f6ff2d, #c9a5db0e);
 }
 .reviews-content thead tr {
-    background-color: rgba(65, 105, 225, 0.85);
+    background: linear-gradient(to right, #1dcffc33, #aa01ff27);
 }
 .reviews-content thead tr th {
     padding: 10px;
@@ -81,7 +82,7 @@
 .browse-all span{
     margin-right: 5px;
 }
-@media (max-width:1299px) {
+@media (max-width:1300px) {
     .reviews-table {
         width:600px ;
     }

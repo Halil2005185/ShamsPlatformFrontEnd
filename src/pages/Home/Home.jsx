@@ -20,14 +20,11 @@ import { FaRunning } from "react-icons/fa";
 import { FaRegFileAlt } from "react-icons/fa";
 import { FaRegCreditCard } from "react-icons/fa";
 import { FaTools } from "react-icons/fa";
-import { FaArrowLeft } from "react-icons/fa";
-import { MdCalendarToday } from "react-icons/md";
-import { FaTrophy } from "react-icons/fa";
+import { FaBookOpen } from "react-icons/fa";
+import { FaProjectDiagram } from "react-icons/fa";
 import { MdAccessTime } from "react-icons/md";
-import { LuUsers } from "react-icons/lu";
-import { LuPercent } from "react-icons/lu";
-
-
+import { FaChalkboardTeacher } from "react-icons/fa";
+import { FaUserGraduate } from "react-icons/fa";
 
 import blogImg2 from "../../../public/BlogImg2.jpg";
 import blogImg3 from "../../../public/BlogImg3.jpg";
@@ -304,51 +301,53 @@ function Home() {
           <img src="/HomePhoto.png" width={"300px"} alt="" />
         </div>
       </div>
-      <div className="elementor-section container flex ">
-        <Elementor
-          color={"#7c4dff"}
-          namber="8"
-          el_icon={<MdCalendarToday />}
-          eltext="سنوات الخبرة"
-        />
-        <Elementor
-          color={"#00b4ff"}
-          namber="35"
-          el_icon={<FaTrophy />}
-          eltext="تم انهاء المشروع"
-        />
-        <Elementor
-          color={"#00b4ff"}
-          namber="80"
-          el_icon={<LuPercent />}
-          eltext="استعادة الأموال"
-        />
-        <Elementor
-          color={"#00b4ff"}
-          namber="30"
-          el_icon={<LuUsers />}
-          eltext="  فريق الخبراء"
-        />
-        <Elementor
-          color={"#7c4dff"}
-          namber="150"
-          el_icon={<MdAccessTime />}
-          eltext="الممارسة الإبداعية"
-        />
-      </div>
-      <div className="Testimonial container">
-        <div className="testimonial-header flex">
-          <div className="text flex">
-            <p className="testimonial-label">شهادة العملاء</p>
-            <p className="testimonial-title">رأي عملائنا</p>
-            <p className="testimonial-desc">
-              خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-            </p>
-          </div>
-          <div className="readMore">
-            <Link className="read-more-btn" to={"/"}>
-              اقرأ المزيد
-            </Link>
+       <div className="elementor-section container flex ">
+              <Elementor
+                color={"#7c4dff"}
+                namber="20+"
+                el_icon={<FaBookOpen />}
+                eltext="درس لكل دورة"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="1"
+                el_icon={<FaProjectDiagram />}
+                eltext="مشروع تطبيقي"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="100%"
+                el_icon={<FaUserGraduate />}
+                eltext="تعلم ذاتي"
+              />
+              <Elementor
+                color={"#00b4ff"}
+                namber="24/7"
+                el_icon={<MdAccessTime />}
+                eltext="وصول للمحتوى"
+              />
+              <Elementor
+                color={"#7c4dff"}
+                namber="10+"
+                el_icon={<FaChalkboardTeacher />}
+                eltext="مدرّسين خبراء"
+              />
+            </div>
+
+        <div className="Testimonial container">
+          <div className="testimonial-header flex">
+            <div className="text flex">
+              <p className="testimonial-label">شهادة العملاء</p>
+                    <p className="testimonial-title">رأي عملائنا</p>
+                    <p className="testimonial-desc">
+                        خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+                    </p>
+            </div>
+            <div className="readMore">
+              <Link className="read-more-btn" to={"/"}>
+                اقرأ المزيد
+              </Link>
+            </div>
           </div>
         </div>
         <div className="testimonial-slider">

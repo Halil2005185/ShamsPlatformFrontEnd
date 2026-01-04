@@ -103,22 +103,46 @@
   z-index: 10;
   padding: 0 10px;
   font-size: 1rem;
+  overflow: hidden;
   color: white;
   font-family: var(--font-primary);
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-purple) 30%,
-    var(--color-primary-blue)
-  );
   transition: 0.5s;
+  border-radius: 10px;
+}
+
+.contactCard .joinUsContent .joinUsEmailContainer .joinNow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
+  );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+.contactCard .joinUsContent .joinUsEmailContainer .joinNow::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%
+  );
+  opacity: 0;
+  transition: opacity .7s ease;
+  z-index: -1;
+  border-radius: 10px;
+}
+
+.contactCard .joinUsContent .joinUsEmailContainer .joinNow:hover::after {
+  opacity: 1;
 }
 
 .contactCard .joinUsContent .joinUsEmailContainer .joinNow:hover {
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-blue) 35%,
-    var(--color-primary-purple)
-  );
+  transform: scale(1.03);
 }
 
 .cardImgs {

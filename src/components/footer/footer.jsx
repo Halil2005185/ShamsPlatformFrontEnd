@@ -70,15 +70,15 @@ function Footer() {
             <a href="https://facebook.com" target="_blank">
               <FaInstagram />
             </a>
-            <a href="https://facebook.com" target="_blank">
+            {/* <a href="https://facebook.com" target="_blank">
               <FaTwitter />
-            </a>
+            </a> */}
             <a href="https://facebook.com" target="_blank">
               <FaYoutube />
             </a>
-            <a href="https://facebook.com" target="_blank">
+            {/* <a href="https://facebook.com" target="_blank">
               <FaLinkedinIn />
-            </a>
+            </a> */}
           </div>
         </div>
         <div className="footer_bottom flex">

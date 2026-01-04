@@ -42,22 +42,48 @@
   color: white;
   font-weight: bold;
   font-family: var(--font-primary);
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-purple) 30%,
-    var(--color-primary-blue)
-  );
-  transition: 0.5s;
+  position: relative;
+  transition: 0.7s;
+  background-color: transparent;
+  overflow: hidden;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
 }
 
-/* عند تمرير الماوس على الزر */
-.coursesHero .courses-hero-content .page-title-hero-btn:hover {
-  background: linear-gradient(
-    45deg,
-    var(--color-primary-blue) 35%,
-    var(--color-primary-purple)
+/* طبقة مخفية بتظهر عند الهوفر */
+.coursesHero .courses-hero-content .page-title-hero-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top right,
+    #1dcffc 0%,
+    #ac01ff 100%
   );
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+
+.coursesHero .courses-hero-content .page-title-hero-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    at top left,
+    #ac01ff 0%,
+    #1dcffc 100%);
+  transition: 0.5s;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity .6s ease;
+  z-index: -1;
+}
+/* عند تمرير الماوس على الزر */
+.coursesHero .courses-hero-content .page-title-hero-btn:hover::after {
+  opacity: 1;
+}
+.coursesHero .courses-hero-content .page-title-hero-btn:hover {
+  transform: scale(1.03);
 }
 
 /* الصورة */
