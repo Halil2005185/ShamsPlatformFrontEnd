@@ -16,7 +16,7 @@ import { Navigate } from "react-router-dom";
 function Dashbord({ dashbordData, section }) {
   const ativcarddata = [
     {
-      info_label: " تاريخ البدا",
+      info_label: " تاريخ البدأ",
       info_value: "February 25, 2025 6:01 am",
     },
     {
@@ -29,11 +29,7 @@ function Dashbord({ dashbordData, section }) {
     },
     {
       info_label: " اسم المستخدم ",
-      info_value: "سامي ",
-    },
-    {
-      info_label: " الاسم ",
-      info_value: "sami-963 ",
+        info_value: "sami-963 ",
     },
     {
       info_label: " الايميل ",
@@ -42,11 +38,6 @@ function Dashbord({ dashbordData, section }) {
     {
       info_label: " رقم الجوال ",
       info_value: "+49 15210379018 ",
-    },
-    {
-      info_label: " نبده عني ",
-      info_value:
-        " مرحبًا! اسمي سامي وأنا مبرمج شغوف وطموح. أتمتع بمهارات قوية في تطوير الويب والبرمجيات، وأسعى دائمًا لتحويل الأفكار إلى مشاريع واقعية ومبتكرة. أؤمن بالعمل الجاد والتعلم المستمر لتحقيق النجاح وإحداث فرق حقيقي في المجال التقني.  ",
     },
   ];
 

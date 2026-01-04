@@ -25,44 +25,14 @@ function Profil() {
   const FullName = "Sami Simeism"; // اسم المستخدم
 
   // state لتحديد القسم المعروض حاليًا
-  const [activeSection, setActiveSection] = useState("dashboard");
+  const [activeSection, setActiveSection] = useState("courses");
 
 
   // بيانات الصناديق في لوحة التحكم
-  const dashbordData = [
-    {/*
-    { iconkreis: <FaBook />, number: 10, name: "الدورات", color: "#ac01ff" },
-    {
-      iconkreis: <FaCertificate />,
-      number: 4,
-      name: "الشهادات",
-      color: "#1dcffd",
-    },
-    {
-      iconkreis: <FaCertificate />,
-      number: 4,
-      name: "الشهادات",
-      color: "#1dcfbc",
-    },
-    {
-      iconkreis: <FaCertificate />,
-      number: 4,
-      name: "الشهادات",
-      color: "#1d4ffc",
-    },
-    {
-      iconkreis: <FaCertificate />,
-      number: 4,
-      name: "الشهادات",
-      color: "#1dccfc",
-    },
-    { iconkreis: <FaUser />, number: 1, name: "المستخدمين", color: "#ac01ff" },
-     */}
-  ];
+  const dashbordData = [];
 
   // روابط القائمة الرئيسية
   const menuLinks = [
-    {/* label: "مركز التحكم", icon: <LuLayoutDashboard />, section: "dashboard" */},
     { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
     { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
     { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
@@ -148,6 +118,4 @@ function Profil() {
     </div>
   );
 }
-
-// تصدير مكون الملف الشخصي
 export default Profil;
