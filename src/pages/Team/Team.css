@@ -80,7 +80,7 @@
   width: 140px;
   height: 140px;
   border-radius: 50%;
- padding: 2px;
+  padding: 2px;
   background: linear-gradient(
     135deg,
     rgba(124, 77, 255, 0.5),
@@ -219,35 +219,27 @@
   border: none;
   width: fit-content;
   margin: 0 auto;
-  transition: scale ease .6s;
+  transition: scale ease 0.6s;
 }
 
 /* الطبقة الأساسية */
 .Halil .Testimonial .Testimonial-left .ReadMore::before {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    at top right,
-    #1dcffc 0%,
-    #ac01ff 100%
-  );
-  transition: opacity .6s ease;
+  background: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
+  transition: opacity 0.6s ease;
   z-index: -1;
 }
 
 /* طبقة الهوفر */
 .Halil .Testimonial .Testimonial-left .ReadMore::after {
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    at top right,
-    #ac01ff 0%,
-    #1dcffc 100%
-  );
+  background: radial-gradient(at top right, #ac01ff 0%, #1dcffc 100%);
   opacity: 0;
-  transition: opacity .7s ease;
+  transition: opacity 0.7s ease;
   z-index: -1;
 }
 
@@ -366,10 +358,6 @@
   overflow: hidden !important;
 }
 
-.my-swiper,
-.testimonial-slider {
-  max-width: inherit;
-}
 /* --- Testimonial Card --- */
 .testimonial-card {
   width: 300px;

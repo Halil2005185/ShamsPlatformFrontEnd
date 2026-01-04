@@ -11,13 +11,12 @@ import Elementor from "../../components/home/Elementor.jsx";
 import JoinUs from "../../components/JoinUs/JoinUs.jsx";
 import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
-import { FreeMode, Pagination } from "swiper/modules";
 import { GroubMb } from "./TeamMemberInformation/TeamMemberInformation"
-import { MdCalendarToday } from "react-icons/md";
-import { FaTrophy } from "react-icons/fa";
+import { FaBookOpen } from "react-icons/fa";
+import { FaProjectDiagram } from "react-icons/fa";
 import { MdAccessTime } from "react-icons/md";
-import { LuUsers } from "react-icons/lu";
-import { LuPercent } from "react-icons/lu";
+import { FaChalkboardTeacher } from "react-icons/fa";
+import { FaUserGraduate } from "react-icons/fa";
 
 function Team() {
 
@@ -102,33 +101,33 @@ function Team() {
            <div className="elementor-section container flex ">
               <Elementor
                 color={"#7c4dff"}
-                namber="8"
-                el_icon={<MdCalendarToday />}
-                eltext="سنوات الخبرة"
+                namber="20+"
+                el_icon={<FaBookOpen />}
+                eltext="درس لكل دورة"
               />
               <Elementor
                 color={"#00b4ff"}
-                namber="35"
-                el_icon={<FaTrophy />}
-                eltext="تم انهاء المشروع"
+                namber="1"
+                el_icon={<FaProjectDiagram />}
+                eltext="مشروع تطبيقي"
               />
               <Elementor
                 color={"#00b4ff"}
-                namber="80"
-                el_icon={<LuPercent />}
-                eltext="استعادة الأموال"
+                namber="100%"
+                el_icon={<FaUserGraduate />}
+                eltext="تعلم ذاتي"
               />
               <Elementor
                 color={"#00b4ff"}
-                namber="30"
-                el_icon={<LuUsers />}
-                eltext="  فريق الخبراء"
+                namber="24/7"
+                el_icon={<MdAccessTime />}
+                eltext="وصول للمحتوى"
               />
               <Elementor
                 color={"#7c4dff"}
-                namber="150"
-                el_icon={<MdAccessTime />}
-                eltext="الممارسة الإبداعية"
+                namber="10+"
+                el_icon={<FaChalkboardTeacher />}
+                eltext="مدرّسين خبراء"
               />
             </div>
 
