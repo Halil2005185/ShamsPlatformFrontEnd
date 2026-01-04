@@ -1,7 +1,7 @@
 header .headerImg {
   width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
-
+/* mobile-menu */
 header {
   padding: 20px 0 !important; /* مسافة فوق وتحت الهيدر */
   width: 100%; /* الهيدر ياخد كامل عرض الصفحة */
@@ -58,28 +58,101 @@ header .container {
   font-size: 19px; /* حجم ايقونة البحث */
 }
 
-.try-free-box {
+.currency {
   border-radius: 16px; /* حواف مدورة */
   padding: 1px; /* مساحة داخلية صغيرة */
   display: inline-block; /* زي الزر */
   background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج للغلاف */
   box-shadow: var(--box-shadow); /* ظل */
-  transition: all 0.7s; /* حركة سلسة */
+  transition: all 0.5s; /* حركة سلسة */
 }
 
-.try-free-box .inner {
+.currency .inner {
   display: inline-block;
   background: var(--color-bg-dark); /* لون خلفية داخلي */
   border-radius: 16px; /* نفس حواف الغلاف */
-  padding: 10px 19px; /* مساحة داخلية للكتابة */
+  padding: 10px; /* مساحة داخلية للكتابة */
   color: white; /* لون النص */
   text-decoration: none; /* بدون خط تحت النص */
   font-weight: bold; /* خط سميك */
   text-align: center; /* النص في النص */
 }
 
-.try-free-box:hover {
-  transform: scale(0.88); /* يصغر شوي لما تمرر عليه */
+.costum-select {
+  position: relative;
+  width: fit-content;
+  font-family: var(--font-primary);
+}
+
+.selected {
+  background-color: transparent;
+  border: 1px solid red;
+  border: 10px;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.options {
+  position: absolute;
+  top: 100%;
+  right: -15%;
+  width: 130%;
+  /* background-color: #0a1637e2; */
+  background: var(--color-bg-dark);
+  box-shadow: 1px 2.5px 8px 0px rgba(139, 139, 139, 0.2);
+  font-weight: normal;
+  margin-top: 5px;
+  z-index: 10;
+  border-radius: 15px;
+}
+
+.selected .arrow {
+  font-size: 15px;
+  margin-top: 2px;
+  height: fit-content;
+}
+
+.options li {
+  padding: 5px 16px;
+  text-align: right;
+  font-size: 0.95rem;
+}
+
+.options li hr {
+  height: 0.4px;
+  border-width: 1px;
+  border-color: rgba(0, 138, 206, 0.442);
+}
+
+/* 
+.inner select {
+  /* margin-left: 5px !important;
+background-color: transparent;
+color: white;
+border: none;
+font-family: var(--font-primary);
+cursor: pointer;
+padding: 10px 0; /* مساحة داخلية للكتابة 
+  border-radius: 10px;
+}
+
+.inner select:focus {
+  border: none;
+  outline: none;
+} */
+/* 
+.inner select option {
+  background-color: #0a1637;
+  border: none;
+  border-bottom: 1px solid green !important;
+  padding: 0 20px !important;
+  appearance: none;
+  text-align: center;
+  min-width: 100px;
+} */
+
+.currency:hover {
+  /* transform: scale(0.88); */
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
 /* --------------------------- */
@@ -152,7 +225,7 @@ header .container {
   opacity: 0; /* مخفي بالبداية */
   transform: translateY(10px); /* محاذاة تحت شوي */
   max-height: 0; /* ما يبين */
-  overflow: hidden; /* يخفي الزيادة */
+  overflow-y: scroll; /* يخفي الزيادة */
   pointer-events: none; /* ما ينفع تضغط عليه */
   transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.4s ease; /* حركة سلسة */
 }
@@ -178,6 +251,7 @@ header .container {
   ); /* تدرج */
   border-radius: 12px;
   transition: all 1s;
+  overflow-y: scroll;
 }
 
 .mobile-menu:hover {
@@ -199,23 +273,46 @@ header .container {
     width: 50%; /* يوسع اللوجو */
     justify-content: flex-start !important; /* على اليسار */
   }
-  .try-free-box .inner {
+  .currency .inner {
     margin-top: 10p;
     width: 100%;
     display: inline-block;
     background: var(--color-bg-dark);
     border-radius: 16px;
-    padding: 12px 87px;
+    box-sizing: border-box;
+    padding: 12px 80px;
     color: white;
     text-decoration: none;
     font-weight: bold;
     text-align: center;
   }
-  .try-free-box {
+  .currency {
     margin-top: 15px;
     border-radius: 16px;
     padding: 2px;
   }
+
+  .inner .costum-select {
+    min-width: 150% !important;
+  }
+
+  .costum-select .selected {
+    word-break: keep-all;
+    min-width: 100% !important;
+  }
+
+  .costum-select .options {
+    position: relative;
+    min-width: 150%;
+    right: -50%;
+    box-shadow: none;
+  }
+
+  .options li {
+    min-width: 110%;
+    text-align: center;
+  }
+
   .LongIn-box {
     margin-top: 15px;
     width: 100%;
@@ -258,6 +355,7 @@ header .container {
   padding: 25px; /* مسافة داخلية */
   transition: 0.4s ease; /* حركة سلسة */
   z-index: 9999; /* فوق كل شيء */
+  overflow-y: scroll;
 }
 
 .side-menu.show {
