@@ -4,7 +4,7 @@ import { Link } from "react-router-dom"; // لربط الصفحات داخل ا�
 
 // استيراد مكون صندوق لوحة التحكم
 import DashbordBox from "../../dashbordbox/DashbordBox";
-import Myprofil from "../../Myprofil/Myprofil";
+import Myprofile from "../../Myprofile/Myprofile";
 // استيراد مكون الدورات المسجلة
 import CursersMain from "../../Enrolled_Courses/cursersMain";
 import Wishlist from "../.././Wishlist/wishlist";
@@ -87,7 +87,7 @@ function D_teacher({ dashbordData, section }) {
       {section === "profile" && (
         <div className="personal-info-section">
           {ativcarddata.map((coursea) => (
-            <Myprofil
+            <Myprofile
               info_label={coursea.info_label}
               info_value={coursea.info_value}
             />

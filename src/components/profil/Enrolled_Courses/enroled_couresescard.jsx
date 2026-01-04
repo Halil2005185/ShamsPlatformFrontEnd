@@ -11,36 +11,39 @@ function Enroled_couresescard({
   couresesImg, // صورة الدورة
   title, // عنوان الدورة (لـ alt الصورة)
   titles, // العنوان المعروض في البطاقة
-  reviewss, // تقييم النجوم
   lessonsNum, // عدد الدروس
   studentsNum, // عدد الطلاب المسجلين
   Percentage, // نسبة الإنجاز
-  link, // رابط تحميل الشهادة
-  reviews, // عدد التقييمات
-  iconColor,
+    iconColor,
 }) {
   return (
     // الرابط الكامل للبطاقة يؤدي إلى صفحة تفاصيل الدورة
     <div className="enroled_couresescard">
-      {" "}
-      {/* البطاقة الآن غير قابلة للنقر بالكامل */}
       {/* صورة الدورة */}
       <Link to={`/CardsOfCoursess/${id}`}>
         <img src={couresesImg} alt={title} />
       </Link>
-      {/* قسم التقييمات والحفظ */}
-      <div className="reviews">
-        <Stars rating={reviewss} /> {/* مكون النجوم */}
-        <span>(التقيمات {reviews})</span> {/* عدد التقييمات */}
-        {/* زر الحفظ/المفضلة */}
-        <span className="Fibookmark">
+      {/*<div className="reviews">
+        <Stars rating={reviewss} /> 
+        <span>(التقيمات {reviews})</span> 
+           <span className="Fibookmark">
           {iconColor ? <BookmarkBtn fixedColor={iconColor} /> : <BookmarkBtn />}
         </span>
       </div>
-      {/* عنوان الدورة */}
-      <Link to={`/CardsOfCoursess/${id}`}>
-        <h2>{titles}</h2>
-      </Link>
+      */}
+
+  {/* سطر العنوان + أيقونة الحفظ */}
+  <div className="card-top">
+    <h2 className="course-title">{titles}</h2>
+    <span className="Fibookmark">
+      {iconColor ? (
+        <BookmarkBtn fixedColor={iconColor} />
+      ) : (
+        <BookmarkBtn />
+      )}
+    </span>
+  </div>
+
       {/* عدد الدروس وعدد الطلاب */}
       <div className="numberOfStudents">
         <div className="lessons">
@@ -66,15 +69,14 @@ function Enroled_couresescard({
           style={{ "--lineWidth": `${Percentage}%` }}
         ></span>
       </div>
-      {/* رابط تنزيل الشهادة */}
+      {/* رابط تنزيل الشهادة 
       <div className="dawnlaad">
         <Link to={link}>
           <p> تنزيل الشهادة</p>
         </Link>
       </div>
+      */}
     </div>
   );
 }
-
-// تصدير المكون لاستخدامه في أجزاء أخرى من التطبيق
 export default Enroled_couresescard;

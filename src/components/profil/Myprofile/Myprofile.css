@@ -1,0 +1,13 @@
+
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px; 
+  border-bottom: 1px solid grey;
+  max-width: 400px; 
+}
+.info-label {
+  width: 160px;  
+  flex-shrink: 0;
+}
+

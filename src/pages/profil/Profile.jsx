@@ -27,8 +27,10 @@ function Profil() {
   // state لتحديد القسم المعروض حاليًا
   const [activeSection, setActiveSection] = useState("dashboard");
 
+
   // بيانات الصناديق في لوحة التحكم
   const dashbordData = [
+    {/*
     { iconkreis: <FaBook />, number: 10, name: "الدورات", color: "#ac01ff" },
     {
       iconkreis: <FaCertificate />,
@@ -55,11 +57,12 @@ function Profil() {
       color: "#1dccfc",
     },
     { iconkreis: <FaUser />, number: 1, name: "المستخدمين", color: "#ac01ff" },
+     */}
   ];
 
   // روابط القائمة الرئيسية
   const menuLinks = [
-    { label: "مركز التحكم", icon: <LuLayoutDashboard />, section: "dashboard" },
+    {/* label: "مركز التحكم", icon: <LuLayoutDashboard />, section: "dashboard" */},
     { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
     { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
     { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
@@ -84,11 +87,9 @@ function Profil() {
           profileImg="/public/prifil.img.png" // صورة المستخدم
           fullName={FullName} // الاسم الكامل
           coursesNum={5} // عدد الدورات
-          certNum={4} // عدد الشهادات
           courseIcon={<FaBook />}
-          certIcon={<FaCertificate />}
           Courses={"الدورات"}
-          Certificates={"الشهادات"}
+        
         />
         {/* صورة جانبية للملف الشخصي */}
       </div>
@@ -137,6 +138,7 @@ function Profil() {
           <div className="mainn">
             <Dashbord dashbordData={dashbordData} section={activeSection} />
           </div>
+        
         </div>
       </div>
 

@@ -1,4 +1,5 @@
-function Myprofil({ info_label, info_value }) {
+import "./Myprofile.css";
+function Myprofile({ info_label, info_value }) {
   // بيانات الشخصيه
 
   return (
@@ -9,4 +10,4 @@ function Myprofil({ info_label, info_value }) {
   );
 }
 
-export default Myprofil;
+export default Myprofile;
