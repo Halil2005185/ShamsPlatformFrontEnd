@@ -9,7 +9,6 @@ function ProfileForm() {
     userName: "sami-963",
     phone: "+49 1521 0379018",
     occupation: "Full Stack Developer",
-    bio: " hallo ich bin sami ich kommme aus Sieyre",
     emil: "simesimsami@gmil.com",
   });
 
@@ -18,11 +17,10 @@ function ProfileForm() {
   // بنستخدمها حتى نعمل render للحقول تلقائي بدون تكرار كود
   const fields = [
     { label: "الاسم", name: "firstName", type: "text" },
-    { label: "الاسم الاخير ", name: "lastName", type: "text" },
+    { label: "الكنية", name: "lastName", type: "text" },
     { label: "اسم المستخدم", name: "userName", type: "text" },
     { label: "رقم الهاتف ", name: "phone", type: "text" },
-    { label: "الايمبل", name: "emil", type: "text" },
-    { label: "نبده عني", name: "bio", type: "textarea" },
+    { label: "الايميل", name: "emil", type: "text", className:" EmailInput"},
   ];
   
   // هاي الفنكشن بتشتغل كل ما تغيّر قيمة بأي input
