@@ -4,38 +4,16 @@ import "./header.css";
 import "../../styles/global.css";
 import { FaSearch, FaBars } from "react-icons/fa";
 import { MdClose } from "react-icons/md";
-// import { FiChevronDown } from "react-icons/fi";
-import { FaAngleUp, FaAngleDown } from "react-icons/fa";
-import ReactCountryFlag from "react-country-flag";
 
 // الروابط
 import { navLinks } from "../../constants/navLinks";
-import { useCurrency  } from "../../context/CurrencyContext";
+
 function Header() {
   const [openMenu, setOpenMenu] = useState(false);
   const location = useLocation();
 
   const menuRef = useRef(null);
   const buttonRef = useRef(null);
-
-
-  const currencies = [
-    { code: "USD", label: "دولار أمريكي" },
-    { code: "EUR", label: "يورو" },
-    { code: "TRY", label: "ليرة تركية" },
-    { code: "SYP", label: "ليرة سورية" },
-  ];
-
-  const [isOpen, setIsOpen] = useState(false);
-  const { currency, setCurrency } = useCurrency();
-
-  const toggleDropdown = () => setIsOpen(!isOpen);
-
-  const handleSelect = (code) => {
-    setCurrency(code);   // ✅ update global state
-    setIsOpen(false);
-  };
-
 
   const isActive = (path) => {
     if (path === "/") return location.pathname === "/";
@@ -74,7 +52,6 @@ function Header() {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  
   return (
     <header>
       <div className="container flex">
@@ -109,35 +86,10 @@ function Header() {
             </Link>
           </div>
 
-          <div className="currency flex">
-            {/* <Link to="/courses" className="inner">
+          <div className="try-free-box">
+            <Link to="/courses" className="inner">
               الدورات
-            </Link> */}
-            {/* <label>اختر العملة</label> */}
-            {/* <div className="inner">
-              <select name="currency">
-              <option value="اختر العملة">اختر العملة</option>
-              <option value="ليرة سورية">ليرة سورية</option>
-              <option value="ليرة تركي">ليرة تركي</option>
-              <option value="دولار امريكي">دولار امريكي</option>
-              <option value="يورو">يورو </option>
-            </select>
-            </div> */}
-            <div className="inner">
-              <div className="costum-select">
-                <div className="selected flex" onClick={toggleDropdown}>
-                    {currencies.find(c => c.code === currency)?.label}
-                  <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
-                </div>
-                {isOpen && (
-                  <ul className="options">
-                    {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency.code)}>  {currency.label} <hr /> </li> 
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </div>
+            </Link>
           </div>
 
           <div className="LongIn-box">
@@ -174,23 +126,10 @@ function Header() {
                 {link.label}
               </Link>
             ))}
-            <div className="currency">
-              <div className="inner">
-              <div className="costum-select">
-                <div className="selected flex" onClick={toggleDropdown}>
-                                      {currencies.find(c => c.code === currency)?.label}
-
-                  <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
-                </div>
-                {isOpen && (
-                  <ul className="options">
-                    {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency.code)}> {currency.label} <hr /> </li> 
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </div>
+            <div className="try-free-box">
+              <Link to="/courses" className="inner">
+                الدورات
+              </Link>
             </div>
             <div className="LongIn-box">
               <Link to={"/LongIn"} className="inner">

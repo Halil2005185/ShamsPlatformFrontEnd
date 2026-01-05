@@ -1,7 +1,5 @@
 import "./CourseDetails.css";
-import { useParams } from "react-router-dom";
-import { useCurrency } from "../../context/CurrencyContext.jsx"; 
-
+import { useParams } from "react-router-dom"
 import { FaCheck } from "react-icons/fa";
 import { FaArrowLeft } from "react-icons/fa";
 import {FaStar} from "react-icons/fa";
@@ -13,7 +11,6 @@ import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 export default function CourseDetails() {
   const {id} = useParams();
-  const { currency, convertPrice, symbols } = useCurrency();
 
   let courses = {
     html: {
@@ -21,7 +18,7 @@ export default function CourseDetails() {
       title: "دورة HTML",
       description:"تعلم أساسيات بناء مواقع الويب من الصفر عبر HTML. ستتعرف على البنية الصحيحة للصفحات، العناصر الدلالية، وإدارة المحتوى بشكل منظم. خلال الدورة ستقوم ببناء صفحات كاملة خطوة بخطوة، مع تطبيقات عملية على النماذج والجداول والوسائط. بنهاية الدورة ستكون قادراً على إنشاء صفحات متوافقة مع محركات البحث وقابلة للتطوير ",
       image: courseImg,
-      priceUSD: 49.00,
+      price: "$49.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "إتقان العناصر الدلالية وتنظيم هيكل الصفحة.",
@@ -50,7 +47,7 @@ export default function CourseDetails() {
       title: "دورة CSS",
       description:"أضف الجمال والاحترافية إلى صفحاتك عبر تعلم CSS بطرق بسيطة ومتدرجة. تبدأ الدورة بأساسيات التنسيق ثم تنتقل بك إلى تقنيات متقدمة مثل Flexbox وGrid. ستقوم ببناء صفحات متجاوبة تعمل على جميع الأجهزة مع تطبيقات عملية على الألوان، التأثيرات، والمسافات. كل درس مبني على الذي قبله لضمان فهم عميق وسهل للتصميم.",
       image: courseImg,
-      priceUSD: 59.00,
+      price: "$59.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "تعلم أنظمة التخطيط الحديثة (Flexbox وGrid).",
@@ -79,7 +76,7 @@ export default function CourseDetails() {
       title: "دورة JavaScript",
       description:"حوّل صفحاتك من ثابتة إلى تفاعلية عبر منهج عملي لتعلم JavaScript. نبدأ بالأساسيات مثل المتغيرات والدوال، ثم ننتقل تدريجياً للتعامل مع DOM وبناء وظائف حقيقية. ستقوم بإنشاء مشاريع صغيرة في كل مرحلة، مما يعزز الفهم ويجعلك تتعلم من خلال التجربة. الدورة تأخذك من مبتدئ إلى قادر على بناء صفحات ديناميكية بالكامل." ,
       image: courseImg,
-      priceUSD: 69.00,
+      price: "$69.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "إتقان أساسيات اللغة مثل المتغيرات والدوال.",
@@ -108,7 +105,7 @@ export default function CourseDetails() {
       title: "دورة C#",
       description:"تعلم لغة C# بطريقة واضحة تعتمد على التطبيق العملي منذ اليوم الأول. تبدأ الدورة بالأساسيات وتنتقل بك تدريجياً إلى مبادئ البرمجة الكائنية (OOP) وبناء مشاريع حقيقية. ستعمل على مهام متنوعة تشمل التعامل مع البيانات، التحكم في التدفق، واستخدام LINQ. بنهاية الدورة ستكون قادرًا على إنشاء برامج قوية وتنظيم كودك بشكل احترافي.",
       image: courseImg,
-      priceUSD: 79.00,
+      price: "$79.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "فهم البنية الأساسية للغة C#.",
@@ -137,7 +134,7 @@ export default function CourseDetails() {
       title: "دورة الفيزياء",
       description:"اكتشف عالم الفيزياء بطريقة سهلة ومنهجية تساعدك على فهم الحركة والقوى والطاقة. تعتمد الدورة على الشرح المبسط ثم التطبيق من خلال مسائل تدريبية ومشاريع قصيرة. نستخدم الرسوم البيانية والأمثلة الواقعية لتوضيح الأفكار المعقدة وتسهيل الاستيعاب. الهدف هو تحويل الفيزياء من مادة صعبة إلى علم ممتع وسهل الفهم.",
       image: courseImg,
-      priceUSD: 39.00,
+      price: "$39.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "وصول كامل إلى جميع المحاضرات.",
@@ -166,7 +163,7 @@ export default function CourseDetails() {
   title: "دورة Figma",
   description: "صمّم واجهات مستخدم احترافية خطوة بخطوة باستخدام Figma. نبدأ بتعلم الأدوات الأساسية ثم ننتقل إلى بناء مكونات وأطر عمل قابلة لإعادة الاستخدام. ستعمل على مشاريع تصميم حقيقية تشمل تطبيقات كاملة وصفحات متعددة. الدورة تركّز على التفكير التصميمي وتنظيم العمل وإنشاء نماذج تفاعلية عالية الجودة.",
   image: courseImg,
-  priceUSD: 39.00,
+  price: "$69.00",
   paymentType: "دفع لمرة واحدة",
   whatYouWillGet: [
     "واجبات عملية على تصميم واجهات.",
@@ -193,7 +190,7 @@ export default function CourseDetails() {
       title: "دورة الميكانيك",
       description:"تعلم أساسيات الميكانيك بشكل عملي يبدأ بالسكونيات ثم ينتقل إلى الديناميكيات. الدورة تقدم شروحات واضحة مدعومة بأمثلة هندسية واقعية، مع تطبيقات فورية لكل قانون تتعلمه. ستتدرّب على تحليل القوى، التوازن، الحركة، والدوران عبر مسائل عملية ومشاريع قصيرة. أسلوب الدورة يجعل المفاهيم المعقدة بسيطة ومباشرة.",
       image: courseImg,
-      priceUSD: 69.00,
+      price: "$59.00",
       paymentType: "دفع لمرة واحدة",
       whatYouWillGet: [
         "واجبات عملية على مسائل السكونيات والديناميكيات.",
@@ -219,12 +216,10 @@ export default function CourseDetails() {
 
   };
 
-let course = courses[id];
+let course = courses[id]
   if (!course){
     return <p></p>
 }
-
-console.log("currency:", currency);
 
   return (
     <>
@@ -311,10 +306,7 @@ console.log("currency:", currency);
 
           <div className="get-course">
             <div className="courseDetails-price flex">
-             <p>
-                <strong>{symbols[currency]}</strong>
-                {convertPrice(course.priceUSD)}
-              </p>
+              <p>{course.price}</p>
             </div>
 
             <span>الدفع لمرة واحدة</span>
@@ -362,5 +354,4 @@ console.log("currency:", currency);
      />
     </>
   );
-  
 }
