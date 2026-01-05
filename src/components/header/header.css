@@ -59,6 +59,7 @@ header .container {
 }
 
 .currency {
+  min-width: 135px;
   border-radius: 16px; /* حواف مدورة */
   padding: 1px; /* مساحة داخلية صغيرة */
   display: inline-block; /* زي الزر */
@@ -68,6 +69,7 @@ header .container {
 }
 
 .currency .inner {
+  min-width: 99%;
   display: inline-block;
   background: var(--color-bg-dark); /* لون خلفية داخلي */
   border-radius: 16px; /* نفس حواف الغلاف */
@@ -79,14 +81,14 @@ header .container {
 }
 
 .costum-select {
+  min-width: 99%;
   position: relative;
-  width: fit-content;
   font-family: var(--font-primary);
+  cursor: pointer;
 }
 
 .selected {
   background-color: transparent;
-  border: 1px solid red;
   border: 10px;
   cursor: pointer;
   gap: 5px;
@@ -97,13 +99,13 @@ header .container {
   top: 100%;
   right: -15%;
   width: 130%;
-  /* background-color: #0a1637e2; */
   background: var(--color-bg-dark);
   box-shadow: 1px 2.5px 8px 0px rgba(139, 139, 139, 0.2);
   font-weight: normal;
   margin-top: 5px;
   z-index: 10;
   border-radius: 15px;
+  overflow: hidden;
 }
 
 .selected .arrow {
@@ -115,6 +117,7 @@ header .container {
 .options li {
   padding: 5px 16px;
   text-align: right;
+  transition: 0.4s;
   font-size: 0.95rem;
 }
 
@@ -123,40 +126,16 @@ header .container {
   border-width: 1px;
   border-color: rgba(0, 138, 206, 0.442);
 }
-
-/* 
-.inner select {
-  /* margin-left: 5px !important;
-background-color: transparent;
-color: white;
-border: none;
-font-family: var(--font-primary);
-cursor: pointer;
-padding: 10px 0; /* مساحة داخلية للكتابة 
-  border-radius: 10px;
+.options li:hover {
+  background-color: rgba(0, 138, 206, 0.442);
 }
-
-.inner select:focus {
-  border: none;
-  outline: none;
-} */
-/* 
-.inner select option {
-  background-color: #0a1637;
-  border: none;
-  border-bottom: 1px solid green !important;
-  padding: 0 20px !important;
-  appearance: none;
-  text-align: center;
-  min-width: 100px;
-} */
-
 .currency:hover {
   /* transform: scale(0.88); */
   background: linear-gradient(to right, #1dcffc, #ac01ff); /* يغير التدرج */
 }
 /* --------------------------- */
 .LongIn-box {
+  min-width: fit-content;
   border-radius: 16px; /* حواف مدورة */
   padding: 1px; /* مساحة داخلية صغيرة */
   display: inline-block; /* زي الزر */

@@ -10,7 +10,7 @@ import ReactCountryFlag from "react-country-flag";
 
 // الروابط
 import { navLinks } from "../../constants/navLinks";
-
+import { useCurrency  } from "../../context/CurrencyContext";
 function Header() {
   const [openMenu, setOpenMenu] = useState(false);
   const location = useLocation();
@@ -18,22 +18,24 @@ function Header() {
   const menuRef = useRef(null);
   const buttonRef = useRef(null);
 
+
   const currencies = [
-   'ليرة سورية',
-    'ليرة تركي',
-    'دولار أمريكي',
-    'يورو',
+    { code: "USD", label: "دولار أمريكي" },
+    { code: "EUR", label: "يورو" },
+    { code: "TRY", label: "ليرة تركية" },
+    { code: "SYP", label: "ليرة سورية" },
   ];
 
-  //choose currency
   const [isOpen, setIsOpen] = useState(false);
-  const [selected, setSelected] = useState('اختر العملة');
-  
+  const { currency, setCurrency } = useCurrency();
+
   const toggleDropdown = () => setIsOpen(!isOpen);
-  const handleSelect = (curreny) => {
-    setSelected(curreny);
+
+  const handleSelect = (code) => {
+    setCurrency(code);   // ✅ update global state
     setIsOpen(false);
   };
+
 
   const isActive = (path) => {
     if (path === "/") return location.pathname === "/";
@@ -124,13 +126,13 @@ function Header() {
             <div className="inner">
               <div className="costum-select">
                 <div className="selected flex" onClick={toggleDropdown}>
-                  {selected}
+                    {currencies.find(c => c.code === currency)?.label}
                   <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
                 </div>
                 {isOpen && (
                   <ul className="options">
                     {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency)}>  {currency} <hr /> </li> 
+                      <li key={index} onClick={() => handleSelect(currency.code)}>  {currency.label} <hr /> </li> 
                     ))}
                   </ul>
                 )}
@@ -176,13 +178,14 @@ function Header() {
               <div className="inner">
               <div className="costum-select">
                 <div className="selected flex" onClick={toggleDropdown}>
-                  {selected}
+                                      {currencies.find(c => c.code === currency)?.label}
+
                   <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
                 </div>
                 {isOpen && (
                   <ul className="options">
                     {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency)}> {currency} <hr /> </li> 
+                      <li key={index} onClick={() => handleSelect(currency.code)}> {currency.label} <hr /> </li> 
                     ))}
                   </ul>
                 )}
