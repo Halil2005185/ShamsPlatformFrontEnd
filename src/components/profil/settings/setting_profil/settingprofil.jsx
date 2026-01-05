@@ -5,14 +5,14 @@ function Settingprofil() {
   const FullName = "Sami Simeism"; // اسم المستخدم
   return (
     <div className="st-profil-conanier">
-      <div className="profil_header profil_header-sttintgs ">
-        <img className="profilimgs" src="/public/profilheader.png" alt="" />
-        <UserInfoCard
+      {/* <div className="profil_header profil_header-sttintgs ">
+        {/* <img className="profilimgs" src="/public/profilheader.png" alt="" /> */}
+        {/* <UserInfoCard
           profileImg="/public/prifil.img.png" // صورة المستخدم
           fullName={FullName} // الاسم الكامل
-        />
-        {/* صورة جانبية للملف الشخصي */}
-      </div>
+        /> */}
+        {/* صورة جانبية للملف الشخصي 
+      </div> */}
       <div className="userData">
         <ProfileForm />
       </div>
