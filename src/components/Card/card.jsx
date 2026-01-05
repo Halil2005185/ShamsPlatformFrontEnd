@@ -3,12 +3,22 @@ import "./card.css";
 import { FaArrowLeft } from "react-icons/fa";
 import { FaBookmark, FaRegBookmark } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import { useCurrency } from "../../context/CurrencyContext";
 
- export default  function Card({ imageSrc, price, rating, title, description, link }) {
+export default function Card({
+  imageSrc,
+  priceUSD,
+  rating,
+  title,
+  description,
+  link,
+}) {
   const filledStars = "★".repeat(rating);
   const emptyStars = "★".repeat(5 - rating);
 
   const [saved, setSaved] = useState(false);
+
+  const { currency, convertPrice, symbols } = useCurrency();
 
   return (
     <div className="card">
@@ -19,8 +29,8 @@ import { Link } from "react-router-dom";
       <div className="startsAndPrice">
         <div className="price">
           <p>
-            <strong>$</strong>
-            {price}
+            <strong>{symbols[currency]}</strong>
+            {convertPrice(priceUSD)}
           </p>
         </div>
 
@@ -34,19 +44,15 @@ import { Link } from "react-router-dom";
 
       <div className="card-content">
         <h3 className="card-title">{title}</h3>
-
         <p className="card-description">{description}</p>
 
-        {/*  زر الحفظ + اقرأ المزيد */}
         <div className="readMoreRow">
-        
-
           <Link to={link} className="readMoreLink-inner">
             <p>اقرأ المزيد</p>
             <FaArrowLeft />
           </Link>
 
-            <button
+          <button
             type="button"
             className={`save-btn-inline ${saved ? "active" : ""}`}
             onClick={() => setSaved(!saved)}
