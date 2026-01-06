@@ -38,7 +38,6 @@
   display: flex;
   justify-content: space-between; 
   align-items: center;
-  margin-top: 8px;
 }
 /* أيقونة الحفظ */
 .card-top .Fibookmark {
@@ -67,14 +66,21 @@
     background-color: #1dcffc;
   border-radius: 5px;
 }
+.completenamber{
+  display: flex;
+  justify-content: space-between;
+}
 .completenamber span{
   font-size: 14px;
 }
 /* حجم بطاقة الدورة */
 .enroled_couresescard {
-  width: 30%;
   transition: all 0.4s;
+max-width: 30%;   
+  flex: 0 0 auto;
+  box-sizing: border-box;
 }
+
 /*
 .enroled_couresescard:hover {
   transform: scale(1.03);

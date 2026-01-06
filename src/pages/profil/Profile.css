@@ -91,7 +91,7 @@
 /* الحاوية الجانبية */
 .sidebae {
   background-color: #4348591c;
-    box-shadow: var(--box-shadow); /* تأثير الظل */
+  box-shadow: var(--box-shadow); /* تأثير الظل */
   border-radius: 20px;
   width: 100%;
   align-items: flex-start;
@@ -251,6 +251,4 @@
     justify-content: center !important;
     gap: 20px;
   }
-
 }
-

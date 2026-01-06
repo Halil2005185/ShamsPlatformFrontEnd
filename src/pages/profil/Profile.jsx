@@ -54,9 +54,9 @@ function Profil() {
         <img className="profilimgs" src="/public/profilheader.png" alt="" />
 
         <UserInfoCard
-          profileImg="/public/prifil.img.png" // صورة المستخدم
-          fullName={FullName} // الاسم الكامل
-          coursesNum={5} // عدد الدورات
+          profileImg="/public/prifil.img.png" 
+          fullName={FullName} 
+          coursesNum={5} 
           courseIcon={<FaBook />}
           Courses={"الدورات"}
         
