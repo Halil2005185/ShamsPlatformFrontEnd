@@ -29,8 +29,11 @@ function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const { currency, setCurrency } = useCurrency();
 
-  const toggleDropdown = () => setIsOpen(!isOpen);
-
+  // const toggleDropdown = () => setIsOpen(!isOpen);
+  const toggleDropdown = () => {
+    console.log("toggle");
+    setIsOpen(prev => !prev);
+  };
   const handleSelect = (code) => {
     setCurrency(code);   // ✅ update global state
     setIsOpen(false);

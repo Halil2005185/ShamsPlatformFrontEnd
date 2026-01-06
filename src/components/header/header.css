@@ -65,6 +65,7 @@ header .container {
   display: inline-block; /* زي الزر */
   background: linear-gradient(to left, #1dcffc, #ac01ff); /* تدرج للغلاف */
   box-shadow: var(--box-shadow); /* ظل */
+  overflow: visible;
   transition: all 0.5s; /* حركة سلسة */
 }
 
@@ -77,6 +78,7 @@ header .container {
   color: white; /* لون النص */
   text-decoration: none; /* بدون خط تحت النص */
   font-weight: bold; /* خط سميك */
+  overflow: visible;
   text-align: center; /* النص في النص */
 }
 
@@ -85,6 +87,7 @@ header .container {
   position: relative;
   font-family: var(--font-primary);
   cursor: pointer;
+  overflow: visible;
 }
 
 .selected {
