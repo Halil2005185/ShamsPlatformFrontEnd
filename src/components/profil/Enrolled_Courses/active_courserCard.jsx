@@ -35,7 +35,7 @@ function Ativcardcard() {
   ];
 
   return (
-    <div className="courses-content">
+    <div className="courses-content" style={{border: "red"}}>
       {coursesDatasA.map((course) => (
         <Enroled_couresescard
           key={course.id}

@@ -190,7 +190,6 @@
   box-shadow: var(--box-shadow);
   border-radius: 15px;
   padding: 2px;
-
 }
 @media (max-width: 1300px) {
   .profilimgs {
