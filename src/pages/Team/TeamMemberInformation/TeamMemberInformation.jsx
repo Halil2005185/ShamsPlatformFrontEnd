@@ -60,8 +60,15 @@ export const GroubMb = [
     icons: [
       {
         type: "email",
-        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com",
-      },
+        url: "https://mail.google.com/mail/?view=cm&fs=1&to=lujainmamoun47@gmail.com"},
+        {
+          type:"linkedin",
+          url:"https://www.linkedin.com/in/lujain-mamoun-40424a3a5",
+        },
+        {
+          type:"whatsapp",
+          url: "https://wa.me/905385674783"
+        }
     ],
   },
   {
