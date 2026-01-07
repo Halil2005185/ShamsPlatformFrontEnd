@@ -372,27 +372,27 @@ function Home() {
         </div>
       </div>
       {/* </div> */}
-      <SectionTitle
-        subTitle="ميزات الدورات"
-        mainTitle="أفضل الدورات المتاحة لك"
-        description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
-      />
-      <div className="cnt container">
-        <div className="down-card flex">
-          {BlogsCard.map((card) => (
-            <Link to={`/Blog/BlogCard/${card.id}`}>
-              <BlogCard
-                key={card.id}
-                img={card.img}
-                title={card.title}
-                text={card.text}
-                icon={card.icon}
-              />
-            </Link>
-          ))}
-        </div>
-      </div>{" "}
-      <TeamBanner text="تم تطوير هذه الصفحة من قبل الطالب سامي" />
+      // <SectionTitle
+      //   subTitle="ميزات الدورات"
+      //   mainTitle="أفضل الدورات المتاحة لك"
+      //   description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
+      // />
+      // <div className="cnt container">
+      //   <div className="down-card flex">
+      //     {BlogsCard.map((card) => (
+      //       <Link to={`/Blog/BlogCard/${card.id}`}>
+      //         <BlogCard
+      //           key={card.id}
+      //           img={card.img}
+      //           title={card.title}
+      //           text={card.text}
+      //           icon={card.icon}
+      //         />
+      //       </Link>
+      //     ))}
+      //   </div>
+      // </div>{" "}
+      // <TeamBanner text="تم تطوير هذه الصفحة من قبل الطالب سامي" />
     </div>
   );
 }
