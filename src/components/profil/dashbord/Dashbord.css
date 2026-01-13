@@ -1,8 +1,10 @@
-.dashobrd-contaniner {
+.dashbord-contaniner {
   padding: 20px 40px;
   position: relative; /* مهم للماسك */
   margin: 2px;
   border-radius: 15px;
+   display: flex;
+  flex-direction: row; /* الافتراضي للديسكتوب */
 }
 /*
 .dashbord-header h4 {

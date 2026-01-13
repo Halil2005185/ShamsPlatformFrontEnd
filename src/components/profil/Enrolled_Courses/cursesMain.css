@@ -6,7 +6,7 @@
   padding: 0 5px;
   margin: 10px 0;
 }
-
+/* dashboard-sidebae mainn */
 /* كل تبويب */
 .courses-tabs li {
   position: relative; /* ضروري لتحديد خط التفعيل ::after */
@@ -17,7 +17,7 @@
 
 /* التبويب النشط */
 .courses-container .courses-tabs li.active::after {
-  content: "";
+  content: '';
   position: absolute;
   width: 118%; /* عرض الخط تحت التبويب */
   height: 2px;
@@ -25,6 +25,10 @@
   bottom: -11px; /* وضع الخط تحت التبويب */
   left: -11px;
   border-radius: 4px;
+}
+
+.enrolled_Courses {
+  overflow-x: hidden;
 }
 
 /* رأس قسم الدورات */
@@ -36,9 +40,8 @@
 /* السطر العلوي للكرت */
 .card-top {
   display: flex;
-  justify-content: space-between; 
+  justify-content: space-between;
   align-items: center;
-  margin-top: 8px;
 }
 /* أيقونة الحفظ */
 .card-top .Fibookmark {
@@ -57,24 +60,32 @@
 }
 
 .enroled_couresescard .copleteline::after {
-  content: "";
+  content: '';
   position: absolute;
   display: flex;
   height: 3px;
   transition: all 1s; /* تأثير التحريك عند التغيير */
   width: var(--lineWidth); /* يعتمد على النسبة المئوية */
   background-color: #3eb75e; /* لون الخط المكتمل */
-    background-color: #1dcffc;
+  background-color: #1dcffc;
   border-radius: 5px;
 }
-.completenamber span{
+.completenamber {
+  display: flex;
+  justify-content: space-between;
+}
+.completenamber span {
   font-size: 14px;
 }
+
 /* حجم بطاقة الدورة */
-.enroled_couresescard {
-  width: 30%;
+.enrolled_Courses .enroled_couresescard {
   transition: all 0.4s;
+  width: 30%;
+  flex: 0 0 auto;
+  box-sizing: border-box;
 }
+
 /*
 .enroled_couresescard:hover {
   transform: scale(1.03);
@@ -89,7 +100,7 @@
 /* عنوان الدورة */
 .enroled_couresescard h2 {
   margin: 5px 0;
-    background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
+  background: linear-gradient(45deg, #ac01ff, #1dcffc); /* التدرج */
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -97,7 +108,8 @@
 /* عدد الدروس والطلاب */
 .numberOfStudents {
   display: flex;
-  gap: 25px; 
+  flex-wrap: wrap;
+  gap: 25px;
   margin-bottom: 10px;
 }
 
@@ -105,7 +117,7 @@
 .stundents {
   display: flex;
   gap: 5px; /* المسافة بين النص والأيقونة */
-  font-size:14px ;
+  font-size: 14px;
 }
 
 /* قسم نسبة الإنجاز */
@@ -130,11 +142,11 @@
 /* محتوى الدورات */
 .courses-content {
   display: flex;
-  overflow-x: auto;
   gap: 30px;
   margin-top: 10px;
   padding-bottom: 10px;
   justify-content: flex-start; /* مهم للسكرول */
+  overflow-x: scroll;
 }
 .courses-content::-webkit-scrollbar {
   height: 4px;
@@ -197,7 +209,7 @@
   position: relative;
 }
 .courespreis .preis .vetuspreis::after {
-  content: "";
+  content: '';
   position: absolute;
   width: 30px;
   bottom: 10px;
@@ -218,9 +230,14 @@
 .learnmore:hover svg {
   transform: translateX(-10px);
 }
+
+.wishlist_c {
+  max-width: 100%;
+}
+
 @media (max-width: 1300px) {
   .enroled_couresescard {
-    width: 40%;
+    min-width: 40%;
   }
 }
 @media (max-width: 1000px) {
@@ -239,21 +256,22 @@
   }
 
   .profil .mainn {
-    width: 50%;
+    width: 60%;
   }
   .dashboard-sidebae {
-    width: 50%;
+    width: 40%;
   }
   .enroled_couresescard {
-    width: 100%;
+    max-width: 100%;
+    min-width: 80%;
   }
   .personal-info-section .info-row:last-child {
     flex-direction: column;
   }
 
-     .info-label {
-  width: 100%;
-}
+  .info-label {
+    width: 100%;
+  }
 }
 
 @media (max-width: 800px) {
@@ -279,9 +297,14 @@
   .dashboard-sidebae {
     width: 100%;
   }
-    .info-label {
-  width: 30%;
-}
+  .info-label {
+    width: 30%;
+  }
+
+  .enroled_couresescard {
+    max-width: 100%;
+    min-width: 65%;
+  }
 }
 @media (max-width: 500px) {
   .user-card {
@@ -302,6 +325,10 @@
     margin: 15px 0;
   }
   .info-label {
-  width: 40%;
-}
+    width: 40%;
+  }
+
+  .enroled_couresescard {
+    min-width: 100%;
+  }
 }

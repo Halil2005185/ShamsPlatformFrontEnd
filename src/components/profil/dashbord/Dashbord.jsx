@@ -44,7 +44,7 @@ function Dashbord({ dashbordData, section }) {
 
   return (
  
-    <div className="dashobrd-contaniner">
+    <div className="dashbord-contaniner">
       {" "}
       {/* الحاوية الرئيسية للوحة التحكم */}
       {/* رأس لوحة التحكم 

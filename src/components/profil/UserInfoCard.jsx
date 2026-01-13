@@ -2,10 +2,7 @@ function UserInfoCard({
   profileImg, // صورة المستخدم
   fullName, // اسم المستخدم
   coursesNum, // عدد الكورسات
-  certNum, // عدد الشهادات
   courseIcon, // أيقونة الكورسات
-  certIcon, // أيقونة الشهادات
-  Certificates,
   Courses,
   profileImgST,
   fullNameST,
@@ -27,9 +24,7 @@ function UserInfoCard({
               {Courses} {coursesNum} {courseIcon}
             </span>
 
-            <span className="stat-item">
-              {Certificates} {certNum} {certIcon}
-            </span>
+ 
           </div>
         </div>
       </div>

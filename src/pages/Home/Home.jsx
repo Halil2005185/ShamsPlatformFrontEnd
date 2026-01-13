@@ -25,57 +25,12 @@ import { FaProjectDiagram } from "react-icons/fa";
 import { MdAccessTime } from "react-icons/md";
 import { FaChalkboardTeacher } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
-
-import blogImg2 from "../../../public/BlogImg2.jpg";
-import blogImg3 from "../../../public/BlogImg3.jpg";
-import blogImg4 from "../../../public/BlogImg4.jpg";
 import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
-
+import axios from "axios";
 import "swiper/css";
+import { useEffect } from "react";
 
-// const Blog_cardd = [
-//   {
-//     id: 1,
-//     img: img1,
-//     title: "أساسيات التعلّم الذاتي",
-//     text: "مقال يقدم نظرة شاملة حول كيف تبدأ رحلتك التعليمية خطوة بخطوة وبأسلوب مبسط.",
-//   },
-
-//   {
-//     id: 2,
-//     img: img2,
-//     title: "طرق فعّالة لتنظيم وقت الدراسة",
-//     text: "تعرف على أفضل الأساليب والطرق التي تساعدك على إدارة وقتك وتحسين إنتاجيتك في التعلم.",
-//   },
-
-//   {
-//     id: 3,
-//     img: img3,
-//     title: "كيف تختار الدورة المناسبة لك؟",
-//     text: "مقال يشرح أهم المعايير التي تساعدك في اختيار الدورة المناسبة حسب مستواك واهتماماتك.",
-//   },
-// ];
-const BlogsCard = [
-  {
-    id: 2,
-    img: blogImg2,
-    title: " مهارات ستحتاجها قبل الدخول لسوق العمل ",
-    text: " أهم المهارات التقنية التي ترفع فرص التوظيف للطلاب والخريجين",
-  },
-  {
-    id: 3,
-    img: blogImg3,
-    title: " تنجح في تخصص الهندسة من السنة الأولى ",
-    text: "نصائح دراسية وأدوات عملية تساعدك على التفوق في الهندسة ",
-  },
-  {
-    id: 4,
-    img: blogImg4,
-    title: " بناء ملف أعمال قوي في التصميم ",
-    text: "خطوات عملية لبناء الملف الشخصي يجذب الشركات والعملاء",
-  },
-];
 const TotalPersonRate = [
   {
     id: 1,
@@ -130,6 +85,23 @@ const TotalPersonRate = [
 ];
 
 function Home() {
+  const getCourses = async () => {
+    console.log("first");
+    console.log(import.meta.env.API_BASE_URL, "import.meta.env.ABI_BASE_URL");
+    try {
+      const res = await axios.get(
+        `${import.meta.env.VITE_API_BASE_URL}/courses`
+      );
+      console.log("response", res);
+    } catch (error) {
+      console.log(error);
+    }
+  };
+
+  useEffect(() => {
+    getCourses();
+  }, []);
+
   return (
     <div className="g-home">
       <TeamBanner text="تم تطوير هذا الموقع من قبل طلاب هذه المنصة التعليمية." />
@@ -237,7 +209,7 @@ function Home() {
       <div className="cards container">
         <Card
           imageSrc="/courses-image3.jpg"
-          price="49.00"
+          priceUSD="49.00"
           rating="4"
           title="HTML"
           description="تعلم أساسيات بناء صفحات الويب باستخدام HTML من خلال خطوات عملية. تبدأ الدورة بشرح العناصر الدلالية وتنظيم هيكل الصفحة، ثم ستقوم ببناء صفحات كاملة مع النماذج والجداول والوسائط."
@@ -245,7 +217,7 @@ function Home() {
         />
         <Card
           imageSrc="/courses-image2.jpg"
-          price="59.00"
+          priceUSD="59.00"
           rating="4"
           title="CSS"
           description="أضف الجمال والتنسيق إلى صفحاتك باستخدام CSS الحديثة بأسلوب عملي وممتع. تبدأ الدورة بأساسيات التنسيق والألوان، ثم تتقدم إلى تقنيات متقدمة مثل Flexbox وGrid وتصميم الصفحات المتجاوبة."
@@ -253,7 +225,7 @@ function Home() {
         />
         <Card
           imageSrc="/courses-image1.jpg"
-          price="69.00"
+          priceUSD="69.00"
           rating="5"
           title="JavaScript"
           description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
@@ -301,98 +273,75 @@ function Home() {
           <img src="/HomePhoto.png" width={"300px"} alt="" />
         </div>
       </div>
-       <div className="elementor-section container flex ">
-              <Elementor
-                color={"#7c4dff"}
-                namber="20+"
-                el_icon={<FaBookOpen />}
-                eltext="درس لكل دورة"
-              />
-              <Elementor
-                color={"#00b4ff"}
-                namber="1"
-                el_icon={<FaProjectDiagram />}
-                eltext="مشروع تطبيقي"
-              />
-              <Elementor
-                color={"#00b4ff"}
-                namber="100%"
-                el_icon={<FaUserGraduate />}
-                eltext="تعلم ذاتي"
-              />
-              <Elementor
-                color={"#00b4ff"}
-                namber="24/7"
-                el_icon={<MdAccessTime />}
-                eltext="وصول للمحتوى"
-              />
-              <Elementor
-                color={"#7c4dff"}
-                namber="10+"
-                el_icon={<FaChalkboardTeacher />}
-                eltext="مدرّسين خبراء"
-              />
-            </div>
+      <div className="elementor-section container flex ">
+        <Elementor
+          color={"#7c4dff"}
+          namber="20+"
+          el_icon={<FaBookOpen />}
+          eltext="درس لكل دورة"
+        />
+        <Elementor
+          color={"#00b4ff"}
+          namber="1"
+          el_icon={<FaProjectDiagram />}
+          eltext="مشروع تطبيقي"
+        />
+        <Elementor
+          color={"#00b4ff"}
+          namber="100%"
+          el_icon={<FaUserGraduate />}
+          eltext="تعلم ذاتي"
+        />
+        <Elementor
+          color={"#00b4ff"}
+          namber="24/7"
+          el_icon={<MdAccessTime />}
+          eltext="وصول للمحتوى"
+        />
+        <Elementor
+          color={"#7c4dff"}
+          namber="10+"
+          el_icon={<FaChalkboardTeacher />}
+          eltext="مدرّسين خبراء"
+        />
+      </div>
 
-        <div className="Testimonial container">
-          <div className="testimonial-header flex">
-            <div className="text flex">
-              <p className="testimonial-label">شهادة العملاء</p>
-                    <p className="testimonial-title">رأي عملائنا</p>
-                    <p className="testimonial-desc">
-                        خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
-                    </p>
-            </div>
-            <div className="readMore">
-              <Link className="read-more-btn" to={"/"}>
-                اقرأ المزيد
-              </Link>
-            </div>
+      <div className="Testimonial container">
+        <div className="testimonial-header flex">
+          <div className="text flex">
+            <p className="testimonial-label">شهادة العملاء</p>
+            <p className="testimonial-title">رأي عملائنا</p>
+            <p className="testimonial-desc">
+              خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
+            </p>
+          </div>
+          <div className="readMore">
+            <Link className="read-more-btn" to={"/"}>
+              اقرأ المزيد
+            </Link>
           </div>
         </div>
-        <div className="testimonial-slider">
-          <Swiper
-            className="my-swiper"
-            slidesPerView={"auto"}
-            spaceBetween={25}
-            loop={true}
-            freeMode={true}
-          >
-            {TotalPersonRate.map((person) => (
-              <SwiperSlide key={person.id} style={{ width: "auto" }}>
-                <PersonRate
-                  img={person.img}
-                  text={person.text}
-                  name={person.name}
-                  title={person.title}
-                />
-              </SwiperSlide>
-            ))}
-          </Swiper>
-        </div>
       </div>
-      {/* </div> */}
-      // <SectionTitle
-      //   subTitle="ميزات الدورات"
-      //   mainTitle="أفضل الدورات المتاحة لك"
-      //   description="نوفر لك دورات تعليمية شاملة تساعدك على تطوير مهاراتك بوضوح وسهولة. جميع الدروس مصممة لتناسب مختلف المستويات مع شرح مبسّط وتمارين تطبيقية."
-      // />
-      // <div className="cnt container">
-      //   <div className="down-card flex">
-      //     {BlogsCard.map((card) => (
-      //       <Link to={`/Blog/BlogCard/${card.id}`}>
-      //         <BlogCard
-      //           key={card.id}
-      //           img={card.img}
-      //           title={card.title}
-      //           text={card.text}
-      //           icon={card.icon}
-      //         />
-      //       </Link>
-      //     ))}
-      //   </div>
-      // </div>{" "}
-      // <TeamBanner text="تم تطوير هذه الصفحة من قبل الطالب سامي" />
+      <div className="testimonial-slider">
+        <Swiper
+          className="my-swiper"
+          slidesPerView={"auto"}
+          spaceBetween={25}
+          loop={true}
+          freeMode={true}
+        >
+          {TotalPersonRate.map((person) => (
+            <SwiperSlide key={person.id} style={{ width: "auto" }}>
+              <PersonRate
+                img={person.img}
+                text={person.text}
+                name={person.name}
+                title={person.title}
+              />
+            </SwiperSlide>
+          ))}
+        </Swiper>
+      </div>
     </div>
   );
 }

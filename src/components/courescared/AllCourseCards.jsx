@@ -8,12 +8,13 @@ import coursesImage5 from "../../../public/courses-image5.jpg";
 import coursesImage6 from "../../../public/courses-image6.jpg";
 import coursesImage1 from "../../../public/courses-image1.jpg";
 import coursesImage2 from "../../../public/courses-image2.jpg";
+
 function AllCourseCards() {
   const courses = [
     {
       id: 1,
       imageSrc: coursesImage3,
-      price: "$49",
+      priceUSD: 49,
       rating: 4,
       title: "HTML",
       description:
@@ -23,7 +24,7 @@ function AllCourseCards() {
     {
       id: 2,
       imageSrc: coursesImage2,
-      price: "$59",
+      priceUSD: 59,
       rating: 4,
       title: "CSS",
       description:
@@ -33,7 +34,7 @@ function AllCourseCards() {
 
     {
       imageSrc: coursesImage1,
-      price: "69.00",
+      priceUSD: 69.0,
       rating: 4,
       title: "JavaScript",
       description:
@@ -42,7 +43,7 @@ function AllCourseCards() {
     },
     {
       imageSrc: coursesImage4,
-      price: "79.00",
+      priceUSD: 79.0,
       rating: 4,
       title: "C#",
       description:
@@ -51,7 +52,7 @@ function AllCourseCards() {
     },
     {
       imageSrc: coursesImage5,
-      price: "39.00",
+      priceUSD: 39.0,
       rating: 4,
       title: "Figma",
       description:
@@ -60,7 +61,7 @@ function AllCourseCards() {
     },
     {
       imageSrc: coursesImage6,
-      price: "69.00",
+      priceUSD: 69.0,
       rating: 4,
       title: "Mechanics",
       description:
@@ -72,16 +73,16 @@ function AllCourseCards() {
   return (
     <div className="cards">
       {courses.map((item, index) => (
-          <Card
-            key={index}
-            imageSrc={item.imageSrc}
-            price={item.price}
-            rating={item.rating}
-            title={item.title}
-            description={item.description}
-            link={item.link}
-          />
-        ))}
+        <Card
+          key={index}
+          imageSrc={item.imageSrc}
+          priceUSD={item.priceUSD} // 👈 MUST EXIST
+          rating={item.rating}
+          title={item.title}
+          description={item.description}
+          link={item.link}
+        />
+      ))}
     </div>
   );
 }
