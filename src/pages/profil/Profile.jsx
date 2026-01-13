@@ -11,7 +11,7 @@ import { FaUser, FaBook, FaCertificate } from "react-icons/fa";
 import {
   LuLayoutDashboard, // أيقونة لوحة التحكم
   LuUser, // أيقونة الملف الشخصي
-  LuBookOpen, // أيقونة الدورات المسجّلة
+  LuBookOpen, // أيقونة الدورات المسجّلة:
   LuBookmark, // أيقونة المحفوظات
   LuFileText, // أيقونة الطلبات
   LuSettings, // أيقونة الإعدادات

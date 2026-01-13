@@ -99,7 +99,7 @@ header .container {
 
 .options {
   position: absolute;
-  top: 100%;
+  top: 120%;
   right: -15%;
   width: 130%;
   background: var(--color-bg-dark);
@@ -110,27 +110,26 @@ header .container {
   border-radius: 15px;
   overflow: hidden;
 }
-
 .selected .arrow {
   font-size: 15px;
   margin-top: 2px;
   height: fit-content;
 }
-
 .options li {
-  padding: 5px 16px;
+  padding: 8px 16px;
   text-align: right;
   transition: 0.4s;
   font-size: 0.95rem;
 }
-
 .options li hr {
   height: 0.4px;
+  margin-top: 4px;
   border-width: 1px;
   border-color: rgba(0, 138, 206, 0.442);
+
 }
 .options li:hover {
-  background-color: rgba(0, 138, 206, 0.442);
+  background-color:rgba(0, 138, 206, 0.442);
 }
 .currency:hover {
   /* transform: scale(0.88); */

@@ -47,7 +47,7 @@ export default function Contact() {
                 setFormInput({ ...formInput, Email: e.target.value })
               }
               type="text"
-              placeholder="الايميل"
+              placeholder="الكنية"
             />
 
             <input
@@ -55,8 +55,9 @@ export default function Contact() {
               onChange={(e) =>
                 setFormInput({ ...formInput, YourSubject: e.target.value })
               }
-              type="text"
-              placeholder="الموضوع"
+              type="tel"
+              placeholder="رقم الهاتف"
+              dir="rtl"
             />
 
             <textarea
@@ -64,7 +65,7 @@ export default function Contact() {
               onChange={(e) =>
                 setFormInput({ ...formInput, YourMessage: e.target.value })
               }
-              placeholder="الرسالة"
+              placeholder="الموضوع"
               rows="10"
             ></textarea>
 
