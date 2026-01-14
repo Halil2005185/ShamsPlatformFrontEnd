@@ -11,7 +11,7 @@ export default function Card({
   rating,
   title,
   description,
-  link,
+  link 
 }) {
   const filledStars = "★".repeat(rating);
   const emptyStars = "★".repeat(5 - rating);

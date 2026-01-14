@@ -11,7 +11,6 @@ function Enroled_couresescard({
   titles,
   lessonsNum,
   studentsNum,
-
   iconColor,
 }) {
   return (
@@ -23,14 +22,13 @@ function Enroled_couresescard({
       {/* سطر العنوان + أيقونة الحفظ */}
       <div className="card-top">
         <h2 className="course-title">{titles}</h2>
-
        <span
-  className="Fibookmark"
-  onClick={(e) => {
-    e.preventDefault();
-    e.stopPropagation();
-  }}
->
+        className="Fibookmark"
+        onClick={(e) => {
+          e.preventDefault();
+          e.stopDefault();
+}}>
+
   {iconColor ? (
     <BookmarkBtn fixedColor={iconColor} />
   ) : (
