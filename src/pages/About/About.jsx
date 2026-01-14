@@ -24,8 +24,9 @@ import img from "../../../public/handsome-guy.jpg";
 
 /*import icons */
 import { Link } from "react-router-dom";
-// import { FaArrowLeft } from "react-icons/fa";
-import { FaAngleLeft } from "react-icons/fa";
+import { useState, useEffect } from "react";
+import { getCourses  } from "../../api/courses.js";
+
 
 
 // function PricingCard({ title, price, features }) {
@@ -87,8 +88,7 @@ function About() {
   ];
 
   const GroubMb = [
-   
-      
+    
     {
     id: 5,
     GirlImg,
@@ -133,6 +133,20 @@ function About() {
   }
   ];
 
+  const [courses, setCourses] = useState([]);
+  const featuredCourses = courses.slice(0, 3);
+  useEffect(() => {
+    const fetchCourses = async() => {
+      try {
+        const data = await getCourses();
+        setCourses(data);
+      }catch (err){
+        console.log("Failed to fetch courses", err);
+      }
+    };
+  
+    fetchCourses();
+  }, []);
 
   return (
     <div className="aboutPage">
@@ -244,7 +258,7 @@ function About() {
         />
       </div>
       <div className="cards flex container">
-        <Card
+        {/* <Card
           imageSrc="/courses-image3.jpg"
           priceUSD="49.00"
           rating="4"
@@ -267,7 +281,24 @@ function About() {
           title="JavaScript"
           description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
           link="/courses/javascript"
-        />
+        /> */}
+
+
+         {featuredCourses.map(course => (
+          <Card
+            key={course._id}                          // unique course ID
+            title={course.name}                        // "Tailwind Css"
+            description={course.description}           // course description from backend
+            imageSrc="/default-course.jpg"             // backend doesn't have image, using placeholder
+            priceUSD="Free"                            // backend doesn't provide price, you can set default
+            rating="4"                                 // no rating in backend, optional default
+            link={`/course/${course._id}`}             // link using course ID
+            teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`} // teacher name
+            lessonsCount={course.lessons.length}       // number of lessons
+            studentsCount={course.students.length}     // number of enrolled students
+          />
+        ))}
+
         </div>
 
       <div className="aboutShareOpinoin">

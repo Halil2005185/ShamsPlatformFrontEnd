@@ -16,7 +16,7 @@ export const CurrencyProvider = ({ children }) => {
     USD: "$",
     EUR: "€",
     TRY: "₺",
-    SYP: "SYP",
+    SYP: "£",
   };
 
   const convertPrice = (priceUSD) => {

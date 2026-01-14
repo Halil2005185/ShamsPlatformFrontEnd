@@ -19,12 +19,13 @@ function Header() {
   const buttonRef = useRef(null);
 
 
-  const currencies = [
-    { code: "USD", label: "دولار أمريكي" },
-    { code: "EUR", label: "يورو" },
-    { code: "TRY", label: "ليرة تركية" },
-    { code: "SYP", label: "ليرة سورية" },
-  ];
+ const currencies = [
+  { code: "USD", label: "دولار أمريكي", symbol: "$" },
+  { code: "EUR", label: "يورو", symbol: "€" },
+  { code: "TRY", label: "ليرة تركية", symbol: "₺" },
+  { code: "SYP", label: "ليرة سورية", symbol: "£" }, // often represented with £ or LS
+];
+
 
   const [isOpen, setIsOpen] = useState(false);
   const { currency, setCurrency } = useCurrency();
@@ -113,32 +114,28 @@ function Header() {
           </div>
 
           <div className="currency flex">
-            {/* <Link to="/courses" className="inner">
-              الدورات
-            </Link> */}
-            {/* <label>اختر العملة</label> */}
-            {/* <div className="inner">
-              <select name="currency">
-              <option value="اختر العملة">اختر العملة</option>
-              <option value="ليرة سورية">ليرة سورية</option>
-              <option value="ليرة تركي">ليرة تركي</option>
-              <option value="دولار امريكي">دولار امريكي</option>
-              <option value="يورو">يورو </option>
-            </select>
-            </div> */}
-            <div className="inner">
-              <div className="costum-select">
-                <div className="selected flex" onClick={toggleDropdown}>
+            <div className="inner flex">
+              <div className="costum-select flex">
+                
+               <div className="selected flex" onClick={toggleDropdown}>
+                  <div className="flex">
+                    <span>{currencies.find(c => c.code === currency)?.symbol}</span>
                     {currencies.find(c => c.code === currency)?.label}
+                  </div>
                   <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
                 </div>
+
                 {isOpen && (
-                  <ul className="options">
-                    {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency.code)}>  {currency.label} <hr /> </li> 
-                    ))}
-                  </ul>
+                 <ul className="options">
+                  {currencies.map((currency, index) => (
+                    <li key={index} onClick={() => handleSelect(currency.code)}>
+                      <span>{currency.symbol}</span> {currency.label} 
+                      <hr />
+                    </li>
+                  ))}
+                </ul>
                 )}
+
               </div>
             </div>
           </div>
@@ -177,20 +174,24 @@ function Header() {
                 {link.label}
               </Link>
             ))}
-            <div className="currency">
-              <div className="inner">
-              <div className="costum-select">
-                <div className="selected flex" onClick={toggleDropdown}>
-                                      {currencies.find(c => c.code === currency)?.label}
-
+            <div className="currency flex">
+              <div className="inner flex">
+              <div className="costum-select flex">
+               <div className="selected flex" onClick={toggleDropdown}>
+                  {currencies.find(c => c.code === currency)?.label}
+                  <span>{currencies.find(c => c.code === currency)?.symbol}</span>
                   <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
                 </div>
+
                 {isOpen && (
-                  <ul className="options">
-                    {currencies.map((currency, index) => (
-                      <li key={index} onClick={() => handleSelect(currency.code)}> {currency.label} <hr /> </li> 
-                    ))}
-                  </ul>
+                 <ul className="options">
+                  {currencies.map((currency, index) => (
+                    <li key={index} onClick={() => handleSelect(currency.code)}>
+                      {currency.label} {currency.symbol}
+                      <hr />
+                    </li>
+                  ))}
+                </ul>
                 )}
               </div>
             </div>

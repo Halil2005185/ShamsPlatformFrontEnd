@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
+import { useEffect, useState } from "react";
+import { getCourses  } from "../../api/courses.js";
 
 import "../Team/Team.css";
 import "../Home/home.css";
@@ -27,9 +29,7 @@ import { FaChalkboardTeacher } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
 import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
-import axios from "axios";
 import "swiper/css";
-import { useEffect } from "react";
 
 const TotalPersonRate = [
   {
@@ -85,21 +85,38 @@ const TotalPersonRate = [
 ];
 
 function Home() {
-  const getCourses = async () => {
-    console.log("first");
-   console.log(import.meta.env.VITE_API_BASE_URL, "VITE_API_BASE_URL");
-    try {
-      const res = await axios.get(
-        `${import.meta.env.VITE_API_BASE_URL}/courses`
-      );
-      console.log("response", res);
-    } catch (error) {
-      console.log(error);
-    }
-  };
+  // const getCourses = async () => {
+  //   console.log("first");
+  //   console.log(import.meta.env.API_BASE_URL, "import.meta.env.ABI_BASE_URL");
+  //   try {
+  //     const res = await axios.get(
+  //       `${import.meta.env.VITE_API_BASE_URL}/courses`
+  //     );
+  //     console.log("response", res);
+  //   } catch (error) {
+  //     console.log(error);
+  //   }
+  // };
 
+  
+
+  // useEffect(() => {
+  //   getCourses();
+  // }, []);
+
+  const [courses, setCourses] = useState([]);
+  const featuredCourses = courses.slice(0, 3);
   useEffect(() => {
-    getCourses();
+    const fetchCourses = async() => {
+      try {
+        const data = await getCourses();
+        setCourses(data);
+      }catch (err){
+        console.log("Failed to fetch courses", err);
+      }
+    };
+
+    fetchCourses();
   }, []);
 
   return (
@@ -151,7 +168,7 @@ function Home() {
               هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
               المتخصصين في المجال.
             </p>
-            <button>اقرا المزيد</button>
+            <Link to={"/about"}><button>اقرا المزيد</button></Link>
           </div>
           <CourseCard
             description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
@@ -207,7 +224,7 @@ function Home() {
         />
       </div>
       <div className="cards container">
-        <Card
+        {/* <Card
           imageSrc="/courses-image3.jpg"
           priceUSD="49.00"
           rating="4"
@@ -230,7 +247,24 @@ function Home() {
           title="JavaScript"
           description="حوّل صفحاتك من ساكنة إلى تفاعلية باستخدام JavaScript بطريقة عملية ومباشرة. تبدأ الدورة بالأساسيات مثل المتغيرات والدوال، ثم تتعلم التحكم في DOM والأحداث، والعمل مع البيانات عبر Fetch وPromises. ستطبق كل مفهوم في مشاريع صغيرة، لتتمكن بنهاية الدورة من بناء صفحات ديناميكية وتفاعلية بشكل كامل."
           link="/courses/javascript"
-        />
+        /> */}
+
+        {featuredCourses.map(course => (
+  <Card
+    key={course._id}                          // unique course ID
+    title={course.name}                        // "Tailwind Css"
+    description={course.description}           // course description from backend
+    imageSrc="/default-course.jpg"             // backend doesn't have image, using placeholder
+    priceUSD="Free"                            // backend doesn't provide price, you can set default
+    rating="4"                                 // no rating in backend, optional default
+    link={`/course/${course._id}`}             // link using course ID
+    teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`} // teacher name
+    lessonsCount={course.lessons.length}       // number of lessons
+    studentsCount={course.students.length}     // number of enrolled students
+  />
+))}
+
+
       </div>
       <div className="our_working container flex">
         <div className="our_container">

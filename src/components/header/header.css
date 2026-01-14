@@ -59,7 +59,8 @@ header .container {
 }
 
 .currency {
-  min-width: 135px;
+  min-width: 145px;
+  height: 45px;
   border-radius: 16px; /* حواف مدورة */
   padding: 1px; /* مساحة داخلية صغيرة */
   display: inline-block; /* زي الزر */
@@ -70,11 +71,11 @@ header .container {
 }
 
 .currency .inner {
-  min-width: 99%;
+  min-width: 100% !important;
+  min-height: 99%;
   display: inline-block;
   background: var(--color-bg-dark); /* لون خلفية داخلي */
   border-radius: 16px; /* نفس حواف الغلاف */
-  padding: 10px; /* مساحة داخلية للكتابة */
   color: white; /* لون النص */
   text-decoration: none; /* بدون خط تحت النص */
   font-weight: bold; /* خط سميك */
@@ -83,18 +84,34 @@ header .container {
 }
 
 .costum-select {
-  min-width: 99%;
+  min-width: 100% !important;
+  min-height: 43px;
   position: relative;
   font-family: var(--font-primary);
   cursor: pointer;
   overflow: visible;
+  padding: 0 10px;
 }
 
 .selected {
+  min-width: 100%;
+  min-height: inherit;
   background-color: transparent;
   border: 10px;
   cursor: pointer;
   gap: 5px;
+  /* justify-content: flex-start !important; */
+}
+
+.selected div {
+  gap: 5px;
+}
+
+.selected span:first-child,
+.options span {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #00b4ff;
 }
 
 .options {
@@ -110,6 +127,7 @@ header .container {
   border-radius: 15px;
   overflow: hidden;
 }
+
 .selected .arrow {
   font-size: 15px;
   margin-top: 2px;
@@ -126,10 +144,9 @@ header .container {
   margin-top: 4px;
   border-width: 1px;
   border-color: rgba(0, 138, 206, 0.442);
-
 }
 .options li:hover {
-  background-color:rgba(0, 138, 206, 0.442);
+  background-color: rgba(0, 138, 206, 0.442);
 }
 .currency:hover {
   /* transform: scale(0.88); */
