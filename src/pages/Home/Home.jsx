@@ -87,7 +87,7 @@ const TotalPersonRate = [
 function Home() {
   const getCourses = async () => {
     console.log("first");
-    console.log(import.meta.env.API_BASE_URL, "import.meta.env.ABI_BASE_URL");
+   console.log(import.meta.env.VITE_API_BASE_URL, "VITE_API_BASE_URL");
     try {
       const res = await axios.get(
         `${import.meta.env.VITE_API_BASE_URL}/courses`

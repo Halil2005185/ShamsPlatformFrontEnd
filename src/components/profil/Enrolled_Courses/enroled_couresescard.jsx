@@ -11,7 +11,7 @@ function Enroled_couresescard({
   titles,
   lessonsNum,
   studentsNum,
-  Percentage,
+
   iconColor,
 }) {
   return (
@@ -19,19 +19,24 @@ function Enroled_couresescard({
       {/* صورة الدورة */}
       <Link to={`/CardsOfCoursess/${id}`}>
         <img src={couresesImg} alt={title} />
-      </Link>
-
+      
       {/* سطر العنوان + أيقونة الحفظ */}
       <div className="card-top">
         <h2 className="course-title">{titles}</h2>
 
-        <span className="Fibookmark">
-          {iconColor ? (
-            <BookmarkBtn fixedColor={iconColor} />
-          ) : (
-            <BookmarkBtn />
-          )}
-        </span>
+       <span
+  className="Fibookmark"
+  onClick={(e) => {
+    e.preventDefault();
+    e.stopPropagation();
+  }}
+>
+  {iconColor ? (
+    <BookmarkBtn fixedColor={iconColor} />
+  ) : (
+    <BookmarkBtn />
+  )}
+</span>
       </div>
 
       {/* عدد الدروس والطلاب */}
@@ -49,7 +54,7 @@ function Enroled_couresescard({
         </div>
       </div>
 
-      {/* نسبة الإنجاز */}
+      {/* نسبة الإنجاز 
       <div className="comolete">
         <div className="completenamber">
           <span>مكتمل</span>
@@ -61,6 +66,8 @@ function Enroled_couresescard({
           style={{ "--lineWidth": `${Percentage}%` }}
         ></span>
       </div>
+      */}
+      </Link>
     </div>
   );
 }
