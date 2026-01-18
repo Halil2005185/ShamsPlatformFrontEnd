@@ -2,14 +2,17 @@ import Card from "../../components/Card/card.jsx";
 import "../../pages/courses/courses.css";
 import "../Card/card.css";
 import "../../styles/global.css";
-import coursesImage3 from "../../../public/courses-image3.jpg";
-import coursesImage4 from "../../../public/courses-image4.jpg";
-import coursesImage5 from "../../../public/courses-image5.jpg";
-import coursesImage6 from "../../../public/courses-image6.jpg";
-import coursesImage1 from "../../../public/courses-image1.jpg";
-import coursesImage2 from "../../../public/courses-image2.jpg";
+import { useEffect, useState } from "react";
+import { getCourses } from "../../api/courses";
+//import coursesImage3 from "../../../public/courses-image3.jpg";
+//import coursesImage4 from "../../../public/courses-image4.jpg";
+//import coursesImage5 from "../../../public/courses-image5.jpg";
+//import coursesImage6 from "../../../public/courses-image6.jpg";
+//import coursesImage1 from "../../../public/courses-image1.jpg";
+//import coursesImage2 from "../../../public/courses-image2.jpg";
 
 function AllCourseCards() {
+  {/*
   const courses = [
     {
       id: 1,
@@ -69,22 +72,35 @@ function AllCourseCards() {
       link: "/courses/mechanics",
     },
   ];
+*/}
+  const [courses, setCourses] = useState([]);
+  useEffect(() => {
+    const fetchCourses = async () => {
+    try{
+      const data = await getCourses();
+      setCourses(data);
+      
+    }catch (error){
+      console.log("Failed to fetch courses", error);
+}};
+
+fetchCourses();
+}, []);
 
   return (
     <div className="cards">
-      {courses.map((item, index) => (
+      {courses.map(course =>(
         <Card
-          key={index}
-          imageSrc={item.imageSrc}
-          priceUSD={item.priceUSD} // 👈 MUST EXIST
-          rating={item.rating}
-          title={item.title}
-          description={item.description}
-          link={item.link}
+          key={course._id}
+          imageSrc={course.image ? course.image : "/default-course.jpg"}
+          priceUSD={course.price ? course.price : "0"}
+          rating={course.rating ? course.rating : 4}
+          title={course.name}
+          description={course.description}
+          link={`/courses/${course._id}`}
         />
       ))}
     </div>
   );
 }
-
 export default AllCourseCards;

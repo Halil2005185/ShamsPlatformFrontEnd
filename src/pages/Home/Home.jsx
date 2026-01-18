@@ -29,7 +29,6 @@ import { FaChalkboardTeacher } from "react-icons/fa";
 import { FaUserGraduate } from "react-icons/fa";
 import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
-import axios from "axios";
 import "swiper/css";
 
 const TotalPersonRate = [
@@ -253,21 +252,20 @@ function Home() {
           link="/courses/javascript"
         /> */}
 
-        {featuredCourses.map(course => (
-          <Card
-            key={course._id}
-            title={course.name}
-            description={course.description}
-            imageSrc="/default-course.jpg"
-            priceUSD="Free"
-            rating="4"
-            link={`/course/${course._id}`}
-            teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`}
-            lessonsCount={course.lessons.length}
-            studentsCount={course.students.length}
-          />
-        ))}
-
+      {featuredCourses.map(course => (
+        <Card
+          key={course._id}                          // unique course ID
+          title={course.name}                        // "Tailwind Css"
+          description={course.description}           // course description from backend
+          imageSrc={course.image ? course.image : "/default-course.jpg"}
+          priceUSD={course.price ? course.price : "0"}
+          rating={course.rating ? course.rating : 4}                                
+          link={`/courses/${course._id}`}             // link using course ID
+          teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`} // teacher name
+          lessonsCount={course.lessons.length}       // number of lessons
+          studentsCount={course.students.length}     // number of enrolled students
+        />
+      ))}
 
       </div>
       <div className="our_working container flex">

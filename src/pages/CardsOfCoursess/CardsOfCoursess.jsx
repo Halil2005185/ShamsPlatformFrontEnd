@@ -165,7 +165,7 @@ export default function CardsOfCoursess() {
   course.lessons.forEach((_, index) => {
     initialProgress[index] = 2;
   });
-  const [progresses, setProgresses] = useState(initialProgress);
+  //const [progresses, setProgresses] = useState(initialProgress);
 
   return (
     <section className="course-content">
@@ -215,6 +215,7 @@ export default function CardsOfCoursess() {
                   </div>
 
                   <div className="progress-container flex">
+                    {/*
                     <div className="compelted flex">
                       <div className="video-timeline">
                         <div
@@ -225,8 +226,8 @@ export default function CardsOfCoursess() {
                       <span className="card-progress">
                         {progresses[index]}%
                       </span>
-                    </div>
-
+                    </div
+*/}
                     <div className="card-marker flex">
                       {activeCard === index ? (
                         <FaAngleDown className="icon-down" />

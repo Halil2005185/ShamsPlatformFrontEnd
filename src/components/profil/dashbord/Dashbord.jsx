@@ -36,7 +36,7 @@ function Dashbord({ dashbordData, section }) {
       info_value: "simesmsami@gmail.com ",
     },
     {
-      info_label: " رقم الجوال ",
+      info_label: "رقم الهاتف",
       info_value: "+49 15210379018 ",
     },
   ];
