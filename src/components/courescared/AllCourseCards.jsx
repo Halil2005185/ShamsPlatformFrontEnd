@@ -4,12 +4,12 @@ import "../Card/card.css";
 import "../../styles/global.css";
 import { useEffect, useState } from "react";
 import { getCourses } from "../../api/courses";
-//import coursesImage3 from "../../../public/courses-image3.jpg";
-//import coursesImage4 from "../../../public/courses-image4.jpg";
-//import coursesImage5 from "../../../public/courses-image5.jpg";
-//import coursesImage6 from "../../../public/courses-image6.jpg";
-//import coursesImage1 from "../../../public/courses-image1.jpg";
-//import coursesImage2 from "../../../public/courses-image2.jpg";
+import coursesImage3 from "../../../public/courses-image3.jpg";
+import coursesImage4 from "../../../public/courses-image4.jpg";
+import coursesImage5 from "../../../public/courses-image5.jpg";
+import coursesImage6 from "../../../public/courses-image6.jpg";
+import coursesImage1 from "../../../public/courses-image1.jpg";
+import coursesImage2 from "../../../public/courses-image2.jpg";
 
 function AllCourseCards() {
   {/*
@@ -92,7 +92,7 @@ fetchCourses();
       {courses.map(course =>(
         <Card
           key={course._id}
-          imageSrc={course.image ? course.image : "/default-course.jpg"}
+          imageSrc={course.image ? course.image : coursesImage3}
           priceUSD={course.price ? course.price : "0"}
           rating={course.rating ? course.rating : 4}
           title={course.name}
