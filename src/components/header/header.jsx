@@ -115,7 +115,7 @@ function Header() {
 
           <div className="currency flex">
             <div className="inner flex">
-              <div className="costum-select flex">
+              <div className="costum-select ">
                 
                <div className="selected flex" onClick={toggleDropdown}>
                   <div className="flex">
@@ -174,12 +174,21 @@ function Header() {
                 {link.label}
               </Link>
             ))}
+            
+            <div className="LongIn-box">
+              <Link to={"/LongIn"} className="inner">
+                تسجيل الدخول
+              </Link>
+            </div>
+
             <div className="currency flex">
               <div className="inner flex">
               <div className="costum-select flex">
                <div className="selected flex" onClick={toggleDropdown}>
-                  {currencies.find(c => c.code === currency)?.label}
-                  <span>{currencies.find(c => c.code === currency)?.symbol}</span>
+                  <div className="flex">
+                    <span>{currencies.find(c => c.code === currency)?.symbol}</span>
+                    {currencies.find(c => c.code === currency)?.label}
+                  </div>
                   <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
                 </div>
 
@@ -187,7 +196,7 @@ function Header() {
                  <ul className="options">
                   {currencies.map((currency, index) => (
                     <li key={index} onClick={() => handleSelect(currency.code)}>
-                      {currency.label} {currency.symbol}
+                      <span>{currency.symbol}</span> {currency.label} 
                       <hr />
                     </li>
                   ))}
@@ -195,11 +204,6 @@ function Header() {
                 )}
               </div>
             </div>
-            </div>
-            <div className="LongIn-box">
-              <Link to={"/LongIn"} className="inner">
-                تسجيل الدخول
-              </Link>
             </div>
           </div>
         </div>

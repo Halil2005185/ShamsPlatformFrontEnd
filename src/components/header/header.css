@@ -1,7 +1,7 @@
 header .headerImg {
   width: 80%; /* حجم الصورة جوه الهيدر 80% */
 }
-/* mobile-menu */
+/* options */
 header {
   padding: 20px 0 !important; /* مسافة فوق وتحت الهيدر */
   width: 100%; /* الهيدر ياخد كامل عرض الصفحة */
@@ -125,7 +125,6 @@ header .container {
   margin-top: 5px;
   z-index: 10;
   border-radius: 15px;
-  overflow: hidden;
 }
 
 .selected .arrow {
@@ -133,7 +132,7 @@ header .container {
   margin-top: 2px;
   height: fit-content;
 }
-.options li {
+.inner .options li {
   padding: 8px 16px;
   text-align: right;
   transition: 0.4s;
@@ -225,7 +224,10 @@ header .container {
   max-height: 0; /* ما يبين */
   overflow-y: scroll; /* يخفي الزيادة */
   pointer-events: none; /* ما ينفع تضغط عليه */
-  transition: opacity 0.3s ease, transform 0.3s ease, max-height 0.4s ease; /* حركة سلسة */
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    max-height 0.4s ease; /* حركة سلسة */
 }
 
 .menu.show {
@@ -249,7 +251,6 @@ header .container {
   ); /* تدرج */
   border-radius: 12px;
   transition: all 1s;
-  overflow-y: scroll;
 }
 
 .mobile-menu:hover {
@@ -271,43 +272,38 @@ header .container {
     width: 50%; /* يوسع اللوجو */
     justify-content: flex-start !important; /* على اليسار */
   }
+
   .currency .inner {
-    margin-top: 10p;
     width: 100%;
     display: inline-block;
     background: var(--color-bg-dark);
     border-radius: 16px;
     box-sizing: border-box;
-    padding: 12px 80px;
+    padding: 5px 0px;
     color: white;
     text-decoration: none;
     font-weight: bold;
     text-align: center;
+    overflow: hidden;
+    max-height: inherit;
   }
   .currency {
     margin-top: 15px;
     border-radius: 16px;
     padding: 2px;
-  }
-
-  .inner .costum-select {
-    min-width: 150% !important;
-  }
-
-  .costum-select .selected {
-    word-break: keep-all;
-    min-width: 100% !important;
+    min-height: fit-content;
+    overflow: hidden;
   }
 
   .costum-select .options {
     position: relative;
-    min-width: 150%;
-    right: -50%;
+    max-width: 100%;
+    right: 0%;
     box-shadow: none;
   }
 
   .options li {
-    min-width: 110%;
+    /* min-width: 110%; */
     text-align: center;
   }
 
@@ -358,6 +354,19 @@ header .container {
 
 .side-menu.show {
   right: 0; /* تظهر من اليمين */
+}
+
+.side-menu {
+  overflow: auto;
+}
+
+.side-menu::-webkit-scrollbar {
+  width: 5px;
+}
+
+.side-menu::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #aa01ff5d, #1dcffc56);
+  border-radius: 10px;
 }
 
 /* الهيدر بالقائمة */
@@ -498,6 +507,10 @@ header .container {
 @media (min-width: 920px) {
   header {
     padding: 0 !important;
+  }
+
+  .inner .costum-select {
+    display: block;
   }
 }
 
