@@ -89,7 +89,7 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src="/headerLogo.png" alt="logo" className="headerImg" />
+            <img src="/headerlogo.png" alt="logo" className="headerImg" />
           </Link>
         </div>
 
