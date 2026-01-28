@@ -20,7 +20,7 @@ import {
 } from "react-icons/lu";
 
 // استيراد مكون لوحة التحكم
-import D_teacher from "./../../../components/profil/teachersprofil/dasbordteachers/D-teacher";
+import D_teacher from "./../../../components/profil/teachersprofil/dasbordteachers/d-teacher.jsx";
 
 function Teachersprofil() {
   const FullName = "Sami Simeism"; // اسم المستخدم
@@ -140,10 +140,7 @@ function Teachersprofil() {
           </div>
         </div>
       </div>
-
-       <TeamBanner
-         text= "تم تطوير هذه الصفحة من قبل الطالب سامي وعبد الرحمن"
-      />
+      <TeamBanner text="تم تطوير هذه الصفحة من قبل الطالب سامي وعبد الرحمن" />
     </div>
   );
 }
