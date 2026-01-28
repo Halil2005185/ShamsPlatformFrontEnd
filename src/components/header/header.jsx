@@ -89,11 +89,7 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img
-              src="/public/headerLogo.png"
-              alt="logo"
-              className="headerImg"
-            />
+            <img src="/headerLogo.png" alt="logo" className="headerImg" />
           </Link>
         </div>
 
@@ -168,7 +164,7 @@ function Header() {
         <div className={`side-menu ${openMenu ? "show" : ""}`} ref={menuRef}>
           <div className="side-header">
             <div className="logo">
-              <img src="/public/headerlogo.png" alt="logo" />
+              <img src="/headerlogo.png" alt="logo" />
             </div>
             <div className="close-btn" onClick={toggleMenu}>
               <MdClose className="MdClose" />
