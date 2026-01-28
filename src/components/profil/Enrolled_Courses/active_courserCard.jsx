@@ -1,8 +1,10 @@
 import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
+import courseImg from "../../../../public/course-online-02.jpg"
+
 function Ativcardcard() {
   const coursesDatasA = [
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg ,
       id: 1,
       reviewss: 3,
       lessonsNum: 15,
@@ -12,7 +14,7 @@ function Ativcardcard() {
       reviews: 10,
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg ,
       id: 2,
       reviewss: 5,
       lessonsNum: 10,
@@ -22,7 +24,7 @@ function Ativcardcard() {
       reviews: 150,
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg ,
       id: 3,
       reviewss: 4,
       lessonsNum: 110,

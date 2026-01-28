@@ -31,6 +31,9 @@ import Our_lis from "../../components/home/Our_lis.jsx";
 import Elementor from "../../components/home/Elementor.jsx";
 import "swiper/css";
 
+import coursesImage3 from "../../../public/courses-image3.jpg";
+
+
 const TotalPersonRate = [
   {
     id: 1,
@@ -254,16 +257,13 @@ function Home() {
 
       {featuredCourses.map(course => (
         <Card
-          key={course._id}                          // unique course ID
-          title={course.name}                        // "Tailwind Css"
-          description={course.description}           // course description from backend
-          imageSrc={course.image ? course.image : "/default-course.jpg"}
+          key={course._id}
+          imageSrc={course.image ? course.image : coursesImage3}
           priceUSD={course.price ? course.price : "0"}
-          rating={course.rating ? course.rating : 4}                                
-          link={`/courses/${course._id}`}             // link using course ID
-          teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`} // teacher name
-          lessonsCount={course.lessons.length}       // number of lessons
-          studentsCount={course.students.length}     // number of enrolled students
+          rating={course.rating ? course.rating : 4}
+          title={course.name}
+          description={course.description}
+          link={`/courses/${course._id}`}
         />
       ))}
 

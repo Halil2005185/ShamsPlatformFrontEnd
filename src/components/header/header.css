@@ -91,6 +91,7 @@ header .container {
   cursor: pointer;
   overflow: visible;
   padding: 0 10px;
+  display: block;
 }
 
 .selected {
@@ -295,6 +296,10 @@ header .container {
     overflow: hidden;
   }
 
+  .inner .costum-select {
+    display: block;
+  }
+
   .costum-select .options {
     position: relative;
     max-width: 100%;
@@ -303,7 +308,6 @@ header .container {
   }
 
   .options li {
-    /* min-width: 110%; */
     text-align: center;
   }
 
@@ -510,7 +514,7 @@ header .container {
   }
 
   .inner .costum-select {
-    display: block;
+    display: block !important;
   }
 }
 

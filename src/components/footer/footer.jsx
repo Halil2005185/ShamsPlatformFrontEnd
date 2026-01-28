@@ -9,6 +9,8 @@ import {
   FaLinkedinIn,
 } from "react-icons/fa";
 
+import headerLogo from "../../../public/headerLogo.png"
+
 function Footer() {
   return (
     <footer>
@@ -17,7 +19,7 @@ function Footer() {
           <div className="footer_logo flex">
             <Link to="/">
               <img
-                src="/public/headerLogo.png"
+                src={headerLogo}
                 alt="footer_img"
                 className="img"
               />
