@@ -9,8 +9,8 @@ import { FaAngleUp, FaAngleDown } from "react-icons/fa";
 //import ReactCountryFlag from "react-country-flag";
 
 // الروابط
-import { navLinks } from "../../constants/navLinks";
-import { useCurrency  } from "../../context/CurrencyContext";
+
+import { useCurrency } from "../../context/CurrencyContext";
 function Header() {
   const [openMenu, setOpenMenu] = useState(false);
   const location = useLocation();
@@ -18,14 +18,20 @@ function Header() {
   const menuRef = useRef(null);
   const buttonRef = useRef(null);
 
+  const navLinks = [
+    { label: "الصفحة الرئيسية", path: "/" },
+    { label: "الدورات", path: "/courses" },
+    { label: "مدونة", path: "/Blog" },
+    { label: "صدقة جارية", path: "/sadaqah" },
+    { label: "تواصل معنا", path: "/contact" },
+  ];
 
- const currencies = [
-  { code: "USD", label: "دولار أمريكي", symbol: "$" },
-  { code: "EUR", label: "يورو", symbol: "€" },
-  { code: "TRY", label: "ليرة تركية", symbol: "₺" },
-  { code: "SYP", label: "ليرة سورية", symbol: "£" }, // often represented with £ or LS
-];
-
+  const currencies = [
+    { code: "USD", label: "دولار أمريكي", symbol: "$" },
+    { code: "EUR", label: "يورو", symbol: "€" },
+    { code: "TRY", label: "ليرة تركية", symbol: "₺" },
+    { code: "SYP", label: "ليرة سورية", symbol: "£" }, // often represented with £ or LS
+  ];
 
   const [isOpen, setIsOpen] = useState(false);
   const { currency, setCurrency } = useCurrency();
@@ -33,13 +39,12 @@ function Header() {
   // const toggleDropdown = () => setIsOpen(!isOpen);
   const toggleDropdown = () => {
     console.log("toggle");
-    setIsOpen(prev => !prev);
+    setIsOpen((prev) => !prev);
   };
   const handleSelect = (code) => {
-    setCurrency(code);   // ✅ update global state
+    setCurrency(code); // ✅ update global state
     setIsOpen(false);
   };
-
 
   const isActive = (path) => {
     if (path === "/") return location.pathname === "/";
@@ -78,21 +83,19 @@ function Header() {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  
   return (
     <header>
       <div className="container flex">
-
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src="/public/headerLogo.png" alt="logo" className="headerImg" />
+            <img src="/headerlogo.png" alt="logo" className="headerImg" />
           </Link>
         </div>
 
         {/* Desktop Links */}
         <div className="links flex">
-          {navLinks.map((link) => (
+          {navLinks?.map((link) => (
             <Link
               key={link.path}
               to={link.path}
@@ -116,26 +119,31 @@ function Header() {
           <div className="currency flex">
             <div className="inner flex">
               <div className="costum-select ">
-                
-               <div className="selected flex" onClick={toggleDropdown}>
+                <div className="selected flex" onClick={toggleDropdown}>
                   <div className="flex">
-                    <span>{currencies.find(c => c.code === currency)?.symbol}</span>
-                    {currencies.find(c => c.code === currency)?.label}
+                    <span>
+                      {currencies.find((c) => c.code === currency)?.symbol}
+                    </span>
+                    {currencies.find((c) => c.code === currency)?.label}
                   </div>
-                  <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
+                  <span className="arrow">
+                    {isOpen ? <FaAngleUp /> : <FaAngleDown />}
+                  </span>
                 </div>
 
                 {isOpen && (
-                 <ul className="options">
-                  {currencies.map((currency, index) => (
-                    <li key={index} onClick={() => handleSelect(currency.code)}>
-                      <span>{currency.symbol}</span> {currency.label} 
-                      <hr />
-                    </li>
-                  ))}
-                </ul>
+                  <ul className="options">
+                    {currencies.map((currency, index) => (
+                      <li
+                        key={index}
+                        onClick={() => handleSelect(currency.code)}
+                      >
+                        <span>{currency.symbol}</span> {currency.label}
+                        <hr />
+                      </li>
+                    ))}
+                  </ul>
                 )}
-
               </div>
             </div>
           </div>
@@ -156,7 +164,7 @@ function Header() {
         <div className={`side-menu ${openMenu ? "show" : ""}`} ref={menuRef}>
           <div className="side-header">
             <div className="logo">
-              <img src="/public/headerlogo.png" alt="logo" />
+              <img src="/headerlogo.png" alt="logo" />
             </div>
             <div className="close-btn" onClick={toggleMenu}>
               <MdClose className="MdClose" />
@@ -174,7 +182,7 @@ function Header() {
                 {link.label}
               </Link>
             ))}
-            
+
             <div className="LongIn-box">
               <Link to={"/LongIn"} className="inner">
                 تسجيل الدخول
@@ -183,31 +191,37 @@ function Header() {
 
             <div className="currency flex">
               <div className="inner flex">
-              <div className="costum-select flex">
-               <div className="selected flex" onClick={toggleDropdown}>
-                  <div className="flex">
-                    <span>{currencies.find(c => c.code === currency)?.symbol}</span>
-                    {currencies.find(c => c.code === currency)?.label}
+                <div className="costum-select flex">
+                  <div className="selected flex" onClick={toggleDropdown}>
+                    <div className="flex">
+                      <span>
+                        {currencies.find((c) => c.code === currency)?.symbol}
+                      </span>
+                      {currencies.find((c) => c.code === currency)?.label}
+                    </div>
+                    <span className="arrow">
+                      {isOpen ? <FaAngleUp /> : <FaAngleDown />}
+                    </span>
                   </div>
-                  <span className="arrow">{isOpen ? <FaAngleUp /> : <FaAngleDown /> }</span>
-                </div>
 
-                {isOpen && (
-                 <ul className="options">
-                  {currencies.map((currency, index) => (
-                    <li key={index} onClick={() => handleSelect(currency.code)}>
-                      <span>{currency.symbol}</span> {currency.label} 
-                      <hr />
-                    </li>
-                  ))}
-                </ul>
-                )}
+                  {isOpen && (
+                    <ul className="options">
+                      {currencies.map((currency, index) => (
+                        <li
+                          key={index}
+                          onClick={() => handleSelect(currency.code)}
+                        >
+                          <span>{currency.symbol}</span> {currency.label}
+                          <hr />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
               </div>
-            </div>
             </div>
           </div>
         </div>
-
       </div>
     </header>
   );
