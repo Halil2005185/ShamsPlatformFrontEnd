@@ -1,54 +1,42 @@
 import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
-import courseImg from "../../../../public/course-online-02.jpg"
+import courseImg from "../../../../public/course-online-02.jpg";
+import CourseCardSkeleton from "../../skeletons/CourseCardSkeleton";
 
-function Ativcardcard() {
-  const coursesDatasA = [
-    {
-      couresesImg: courseImg ,
-      id: 1,
-      reviewss: 3,
-      lessonsNum: 15,
-      titles: "دورة Html",
-      studentsNum: 54,
-      Percentage: 70,
-      reviews: 10,
-    },
-    {
-      couresesImg: courseImg ,
-      id: 2,
-      reviewss: 5,
-      lessonsNum: 10,
-      titles: "دورة Css",
-      studentsNum: 44,
-      Percentage: 50,
-      reviews: 150,
-    },
-    {
-      couresesImg: courseImg ,
-      id: 3,
-      reviewss: 4,
-      lessonsNum: 110,
-      titles: "دورة Javascript",
-      studentsNum: 120,
-      Percentage: 21,
-      reviews: 11,
-    },
+function Ativcardcard({ userCourses = [], loading = false }) {
+  if (loading) {
+    return (
+      <div className="courses-content">
+        {[1, 2, 3].map((index) => (
+          <CourseCardSkeleton key={index} />
+        ))}
+      </div>
+    );
+  }
 
-  ];
+  if (!userCourses || userCourses.length === 0) {
+    return (
+      <div
+        className="courses-content"
+        style={{ textAlign: "center", padding: "20px" }}
+      >
+        <p>لا توجد دورات نشطة حالياً</p>
+      </div>
+    );
+  }
 
   return (
-    <div className="courses-content" style={{border: "red"}}>
-      {coursesDatasA.map((course) => (
+    <div className="courses-content">
+      {userCourses.map((course) => (
         <Enroled_couresescard
-          key={course.id}
-          id={course.id}
-          couresesImg={course.couresesImg}
-          titles={course.titles}
-          reviewss={course.reviewss}
-          lessonsNum={course.lessonsNum}
-          studentsNum={course.studentsNum}
-          Percentage={course.Percentage}
-          reviews={course.reviews}
+          key={course._id || course.id}
+          id={course._id || course.id}
+          couresesImg={course.image || courseImg}
+          titles={course.name || course.title}
+          reviewss={course.rating || 4}
+          lessonsNum={course.lessons?.length || 0}
+          studentsNum={course.students?.length || 0}
+          Percentage={course.progress || 0}
+          reviews={course.reviews || 0}
         />
       ))}
     </div>

@@ -1,8 +1,46 @@
-import { Link } from "react-router-dom";
+import { useState } from "react";
+import { Link, useNavigate } from "react-router-dom";
 import "./LongIn.css";
 import TeamBanner from "../../components/team-banner/team-banner.jsx";
+import { loginUser } from "../../api/auth.js";
+import { useAuth } from "../../context/AuthContext";
 
 function LongIn() {
+    const [username, setUsername] = useState("");
+    const [password, setPassword] = useState("");
+    const [error, setError] = useState("");
+    const [loading, setLoading] = useState(false);
+    const navigate = useNavigate();
+    const { login } = useAuth();
+
+    const handleSubmit = async (e) => {
+        e.preventDefault();
+        setError("");
+        setLoading(true);
+
+        if (!username || !password) {
+            setError("يرجى إدخال اسم المستخدم وكلمة المرور");
+            setLoading(false);
+            return;
+        }
+
+        try {
+            const response = await loginUser(username, password);
+            // Update auth context
+            if (response.user) {
+                login(response.user);
+            }
+            // Login successful - redirect to user dashboard
+            navigate("/profile");
+        } catch (err) {
+            // Handle error from API
+            const errorMessage = err.response?.data?.message || "فشل تسجيل الدخول. يرجى التحقق من بياناتك";
+            setError(errorMessage);
+        } finally {
+            setLoading(false);
+        }
+    };
+
     return (
         <div>
         <div className="login-wrapper">
@@ -12,7 +50,9 @@ function LongIn() {
                     <div className="welcome-content">
                         <h2>أهلاً بك في منصة شمس التعليمية</h2>
                         <p>هل لا تملك حساباً بعد؟</p>
-
+                        <Link to="/CreateAnAccount" className="register-link">
+                            إنشاء حساب جديد
+                        </Link>
                     </div>
                 </div>
 
@@ -24,19 +64,52 @@ function LongIn() {
                             <p>مرحباً بك مجدداً، يرجى إدخال بياناتك</p>
                         </div>
 
-                        <form className="login-form">
+                        {error && (
+                            <div className="error-message" style={{
+                                color: "#ff4444",
+                                backgroundColor: "#ffe6e6",
+                                padding: "10px",
+                                borderRadius: "5px",
+                                marginBottom: "15px",
+                                textAlign: "center"
+                            }}>
+                                {error}
+                            </div>
+                        )}
+
+                        <form className="login-form" onSubmit={handleSubmit}>
                             <div className="input-group">
-                                <label htmlFor="email">البريد الإلكتروني</label>
-                                <input type="email" id="email" placeholder="example@email.com" />
+                                <label htmlFor="username">اسم المستخدم</label>
+                                <input 
+                                    type="text" 
+                                    id="username" 
+                                    placeholder="أدخل اسم المستخدم"
+                                    value={username}
+                                    onChange={(e) => setUsername(e.target.value)}
+                                    required
+                                    disabled={loading}
+                                />
                             </div>
 
                             <div className="input-group">
                                 <label htmlFor="password">كلمة المرور</label>
-                                <input type="password" id="password" placeholder="••••••••" />
+                                <input 
+                                    type="password" 
+                                    id="password" 
+                                    placeholder="••••••••"
+                                    value={password}
+                                    onChange={(e) => setPassword(e.target.value)}
+                                    required
+                                    disabled={loading}
+                                />
                             </div>
 
-                            <button className="btn-primary" type="submit">
-                                تسجيل الدخول
+                            <button 
+                                className="btn-primary" 
+                                type="submit"
+                                disabled={loading}
+                            >
+                                {loading ? "جاري تسجيل الدخول..." : "تسجيل الدخول"}
                             </button>
                         </form>
                     </div>

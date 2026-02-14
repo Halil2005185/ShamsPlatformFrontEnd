@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { useEffect, useState } from "react";
-import { getCourses  } from "../../api/courses.js";
+import { getCourses } from "../../api/courses.js";
 
 import "../Team/Team.css";
 import "../Home/home.css";
@@ -9,6 +9,7 @@ import "..//../styles/global.css";
 
 import "..//../components/header/header.jsx";
 import CourseCard from "..//../components/courescared/Course3d.jsx";
+import CourseCardSkeleton from "../../components/skeletons/CourseCardSkeleton";
 import PartnerCompanies from "../../components/PartnerCompanies/PartnerCompanies";
 import MethodologyS from "../../components/meethodeCreis/meethodecreis.jsx";
 import SectionTitle from "../../components/SectionTitle/SectionTitle";
@@ -32,7 +33,6 @@ import Elementor from "../../components/home/Elementor.jsx";
 import "swiper/css";
 
 import coursesImage3 from "../../../public/courses-image3.jpg";
-
 
 const TotalPersonRate = [
   {
@@ -101,24 +101,24 @@ function Home() {
   //   }
   // };
 
-  
-
   // useEffect(() => {
   //   getCourses();
   // }, []);
 
-
-
-  
   const [courses, setCourses] = useState([]);
+  const [coursesLoading, setCoursesLoading] = useState(true);
   const featuredCourses = courses.slice(0, 3);
+
   useEffect(() => {
-    const fetchCourses = async() => {
+    const fetchCourses = async () => {
       try {
+        setCoursesLoading(true);
         const data = await getCourses();
         setCourses(data);
-      }catch (err){
+      } catch (err) {
         console.log("Failed to fetch courses", err);
+      } finally {
+        setCoursesLoading(false);
       }
     };
 
@@ -161,61 +161,70 @@ function Home() {
         </div>
       </main>
       <div className="container d3-curses ">
-        <div className="boxs_tob flex">
-          <div className="box_text">
-            <h5>ماذا نقدّم؟</h5>
-
-            <h3>
-              نحن نقدّم لك دورة
-              <span> شاملة ومتكاملة</span>
-            </h3>
-            <p>
-              {" "}
-              هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
-              المتخصصين في المجال.
-            </p>
-            <Link to={"/about"}><button>اقرا المزيد</button></Link>
+        {coursesLoading ? (
+          <div className="boxs_tob flex">
+            <div className="box_text">
+              <h5>ماذا نقدّم؟</h5>
+              <h3>
+                نحن نقدّم لك دورة
+                <span> شاملة ومتكاملة</span>
+              </h3>
+              <p>
+                {" "}
+                هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
+                المتخصصين في المجال.
+              </p>
+              <Link to={"/about"}>
+                <button>اقرا المزيد</button>
+              </Link>
+            </div>
+            {[1, 2].map((index) => (
+              <CourseCardSkeleton key={index} />
+            ))}
           </div>
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس جافا سكريبت"
-            imgSrc="/icon-1.png"
-          />
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس React"
-            imgSrc="/icon-2.png"
-          />
-        </div>
-        <div className="boxs_tob flex">
-          <CourseCard
-            className=""
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس جافا سكريبت"
-            imgSrc="/icon-3.png"
-          />
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس React"
-            imgSrc="/icon-6.png"
-          />
-          <CourseCard
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            title="كورس React"
-            imgSrc="/icon-7.png"
-          />
-          <CourseCard
-            title="كورس التصميم 3D"
-            description="    هنا تتعلم جميع أساسيات الجافا سكربت بشكل احترافي، مع أفضل المدرسين
-              المتخصصين في المجال."
-            imgSrc="/icon-5.png"
-          />
-        </div>
+        ) : courses.length > 0 ? (
+          <>
+            <div className="boxs_tob flex">
+              <div className="box_text">
+                <h5>ماذا نقدّم؟</h5>
+                <h3>
+                  نحن نقدّم لك دورة
+                  <span> شاملة ومتكاملة</span>
+                </h3>
+                <p>
+                  {" "}
+                  هنا تتعلّم جميع الأساسيات بطريقة احترافية، مع أفضل المدرّسين
+                  المتخصصين في المجال.
+                </p>
+                <Link to={"/about"}>
+                  <button>اقرا المزيد</button>
+                </Link>
+              </div>
+              {courses.slice(0, 2).map((course) => (
+                <CourseCard
+                  key={course._id}
+                  description={course.description}
+                  title={course.name}
+                  imgSrc={course.image || "/icon-1.png"}
+                  link={`/courses/${course._id}`}
+                />
+              ))}
+            </div>
+            {courses.length > 2 && (
+              <div className="boxs_tob flex">
+                {courses.slice(2, 5).map((course) => (
+                  <CourseCard
+                    key={course._id}
+                    description={course.description}
+                    title={course.name}
+                    imgSrc={course.image || "/icon-1.png"}
+                    link={`/courses/${course._id}`}
+                  />
+                ))}
+              </div>
+            )}
+          </>
+        ) : null}
       </div>
       {/*  */}
       <PartnerCompanies />
@@ -255,18 +264,17 @@ function Home() {
           link="/courses/javascript"
         /> */}
 
-      {featuredCourses.map(course => (
-        <Card
-          key={course._id}
-          imageSrc={course.image ? course.image : coursesImage3}
-          priceUSD={course.price ? course.price : "0"}
-          rating={course.rating ? course.rating : 4}
-          title={course.name}
-          description={course.description}
-          link={`/courses/${course._id}`}
-        />
-      ))}
-
+        {featuredCourses.map((course) => (
+          <Card
+            key={course._id}
+            imageSrc={course.image ? course.image : coursesImage3}
+            priceUSD={course.price ? course.price : "0"}
+            rating={course.rating ? course.rating : 4}
+            title={course.name}
+            description={course.description}
+            link={`/courses/${course._id}`}
+          />
+        ))}
       </div>
       <div className="our_working container flex">
         <div className="our_container">
@@ -334,12 +342,6 @@ function Home() {
           el_icon={<MdAccessTime />}
           eltext="وصول للمحتوى"
         />
-        <Elementor
-          color={"#7c4dff"}
-          namber="10+"
-          el_icon={<FaChalkboardTeacher />}
-          eltext="مدرّسين خبراء"
-        />
       </div>
 
       <div className="Testimonial container">
@@ -350,11 +352,6 @@ function Home() {
             <p className="testimonial-desc">
               خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
             </p>
-          </div>
-          <div className="readMore">
-            <Link className="read-more-btn" to={"/"}>
-              اقرأ المزيد
-            </Link>
           </div>
         </div>
       </div>

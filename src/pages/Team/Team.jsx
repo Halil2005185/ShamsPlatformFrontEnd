@@ -82,9 +82,7 @@ function Team() {
       <div className="team-header">
         <h1 className="team-title">فريقنا</h1>
         <div className="team-subtitle-wrapper">
-          <p className="team-subtitle">
-            التقِ مع فريق الخبراء أعضاء مشروعنا
-          </p>
+          <p className="team-subtitle">التقِ مع فريق الخبراء أعضاء مشروعنا</p>
         </div>
       </div>
 
@@ -92,9 +90,7 @@ function Team() {
         {GroubMb.map((person) => (
           <GroupMembers
             key={person.id}
-            img={
-              person.gender === "male" ? person.img : person.GirlImg
-            }
+            img={person.gender === "male" ? person.img : person.GirlImg}
             title={person.title}
             id={person.id}
             icons={person.icons}
@@ -127,12 +123,6 @@ function Team() {
           el_icon={<MdAccessTime />}
           eltext="وصول للمحتوى"
         />
-        <Elementor
-          color={"#7c4dff"}
-          namber="10+"
-          el_icon={<FaChalkboardTeacher />}
-          eltext="مدرّسين خبراء"
-        />
       </div>
 
       <div className="Testimonial container">
@@ -143,11 +133,6 @@ function Team() {
             <p className="testimonial-desc">
               خدمة مميزة وجودة عالية جعلت تجربتنا أفضل مما توقّعنا.
             </p>
-          </div>
-          <div className="readMore">
-            <Link className="read-more-btn" to={"/"}>
-              اقرأ المزيد
-            </Link>
           </div>
         </div>
 
@@ -160,10 +145,7 @@ function Team() {
             freeMode={true}
           >
             {TotalPersonRate.map((person) => (
-              <SwiperSlide
-                key={person.id}
-                style={{ width: "auto" }}
-              >
+              <SwiperSlide key={person.id} style={{ width: "auto" }}>
                 <PersonRate
                   img={person.img}
                   text={person.text}
@@ -187,5 +169,3 @@ function Team() {
 }
 
 export default Team;
-
-

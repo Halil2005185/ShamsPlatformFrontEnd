@@ -1,253 +1,416 @@
-/* رأس الملف الشخصي */
-.profil .profil_header {
-  overflow: hidden;
-  padding: 20px;
-  box-shadow: var(--box-shadow); /* تأثير الظل */
+/* Profile Page Wrapper */
+.profil-page-wrapper {
   width: 100%;
-  display: flex;
-  border: solid 1px #1dcffc;
-  justify-content: space-between; /* توزيع العناصر على الجانبين */
-  /* background: radial-gradient(circle at 20% 30%, #283a6b86 0%, transparent 40%),
-    radial-gradient(
-      circle at 80% 20%,
-      rgba(102, 34, 75, 0.475) 0%,
-      transparent 100%
-    ),
-    radial-gradient(circle at 50% 60%, #6e2b9675 0%, transparent 50%), #050010; خلفية متدرجة متعددة */
-  /* background-image: url(/public/rpifil.imgheader.png);
-    background-repeat: no-repeat;
-    background-size: cover;
- */
-  border-radius: 15px;
-  position: relative;
-  margin-bottom: 40px;
-}
-.profilimgs {
-  position: absolute;
-  width: 100%;
-  left: -5px;
-  top: -49px;
-  z-index: -55;
-  opacity: 0.3;
-  overflow: hidden;
-}
-/* الحاوية الرئيسية للملف الشخصي */
-.profil {
-  margin-top: 50px;
-  gap: 30px; /* المسافة بين العناصر */
-  flex-direction: column; /* ترتيب العناصر عمودي */
-}
-/* صورة الملف الشخصي داخل الرأس */
-.profil .profil_header .profilimg {
-  width: 250px;
-  transition: all 1s;
-  border-radius: 50%; /* تجعل الصورة دائرية */
-  margin: 10px;
-  opacity: 0.6;
-}
-
-/* بطاقة المستخدم */
-.user-card {
-  display: flex;
-  padding: 50px;
-  flex-direction: row-reverse; /* ترتيب العناصر من اليمين لليسار */
-  align-items: flex-end; /* محاذاة العناصر لأسفل */
-}
-
-.user-card .user-box {
-  display: flex;
-  gap: 20px; /* المسافة بين عناصر البوكس */
-}
-
-/* معلومات المستخدم */
-.user-info {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  background: var(--color-bg-dark);
+  padding-bottom: 40px;
 }
 
-.user-info h2 {
-  margin-bottom: 5px;
-}
-
-.user-info .stats {
-  display: flex;
-  gap: 20px; /* المسافة بين الإحصائيات */
-}
-
-/* صورة مصغرة للمستخدم */
-.avatar {
-  width: 100px;
-  margin: 3px;
-  border-radius: 50%;
-}
-
-/* اللوحة الرئيسية */
-.profil .mainn {
-  width: 75%; /* عرض اللوحة */
-  border-radius: 15px;
-}
-
-/* الحاوية الجانبية */
-.sidebae {
-  background-color: #4348591c;
-  box-shadow: var(--box-shadow); /* تأثير الظل */
-  border-radius: 20px;
+/* Team Banner */
+.profil-team-banner {
   width: 100%;
-  align-items: flex-start;
-  flex-direction: row; /* ترتيب عناصر القائمة أفقياً */
-}
-
-/* البنر */
-.banner {
-  display: flex;
-  border-radius: 50%;
-}
-
-/* القسم الجانبي للوحة التحكم */
-.dashboard-sidebae {
-  width: 25%; /* عرض القائمة الجانبية */
-  padding: 10px;
-  border-radius: 15px;
-}
-
-/* عناصر القائمة */
-.dashboard-sidebae .menu-item {
-  padding: 18px;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  border-radius: 11px;
-  justify-content: space-between;
-  height: 100%;
-}
-
-.dashboard-sidebae .menu-item h4 {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
-  padding: 13px 0;
-  font-size: 19px;
-  font-weight: 500;
-  color: white;
-  margin: 0px 0px 22px 0px;
-}
-
-.dashboard-sidebae .menu-item ul {
-  padding: 0;
+  padding: 20px 0 0 0;
   margin: 0;
 }
 
-.dashboard-sidebae .menu-item ul li {
-  margin-bottom: 15px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.164);
+/* Main Container */
+.profil-main-container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 32px auto 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 32px;
+  align-items: start;
 }
 
-.dashboard-sidebae .menu-item ul li:last-child {
-  margin-bottom: 0px;
+/* Sidebar */
+.profil-sidebar {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 20px;
+  height: fit-content;
 }
 
-/* روابط القائمة */
-.menu-item .linksboxMenu {
+.sidebar-header {
+  text-align: center;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 24px;
+}
+
+.sidebar-avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 16px auto;
+  position: relative;
+}
+
+.sidebar-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(29, 207, 252, 0.3);
+  box-shadow: 0 4px 20px rgba(29, 207, 252, 0.2);
+}
+
+.sidebar-username {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1dcffc 0%, #ac01ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar-role {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 400;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-nav-item {
   display: flex;
   align-items: center;
-  margin-bottom: 11px;
-  gap: 10px;
-  background: none; /* إزالة الخلفية الافتراضية للزر */
-  border: none; /* إزالة إطار الزر */
-  color: white;
-  font-size: 16px;
-  width: 100%;
-  text-align: left;
+  gap: 12px;
+  padding: 14px 16px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  font-weight: 500;
   cursor: pointer;
-  padding: 10px;
-  border-radius: 8px;
-}
-
-/* تأثير عند المرور بالماوس */
-.menu-item .linksboxMenu:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-}
-
-/* القسم النشط */
-.menu-item .linksboxMenu.activees {
-  background: linear-gradient(to right, #1dcffc41, #aa01ff44);
-  color: white;
-}
-
-/* إزالة حدود محددة للقائمة */
-.menu-item li:last-child,
-.menu-item li:nth-child(7) {
-  border-bottom: none !important;
-}
-
-/* حجم النص داخل span في الروابط */
-.menu-item a span {
-  font-size: 16px;
-}
-
-/* حاوية الخلفية العامة */
-.bacsidebae {
+  transition: all 0.25s ease;
   width: 100%;
-  box-shadow: var(--box-shadow);
-  border-radius: 15px;
-  padding: 2px;
+  text-align: right;
+  justify-content: flex-start;
 }
-@media (max-width: 1300px) {
-  .profilimgs {
-    top: 3px;
-  }
+
+.sidebar-nav-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.9);
+  border-color: rgba(255, 255, 255, 0.1);
 }
-@media (max-width: 1000px) {
-  .profilimgs {
-    width: 125%;
-    right: 5px;
+
+.sidebar-nav-item.active {
+  background: linear-gradient(135deg, rgba(29, 207, 252, 0.2) 0%, rgba(172, 1, 255, 0.2) 100%);
+  color: #ffffff !important;
+  font-weight: 600;
+  border-color: rgba(29, 207, 252, 0.4);
+  box-shadow: 0 2px 8px rgba(29, 207, 252, 0.15);
+  position: relative;
+  z-index: 1;
+}
+
+.sidebar-nav-item.active .nav-icon {
+  color: rgba(29, 207, 252, 1) !important;
+}
+
+.sidebar-nav-item.active .nav-label {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 10;
+}
+
+/* Ensure all text content in active item is visible */
+.sidebar-nav-item.active * {
+  color: inherit;
+}
+
+.sidebar-nav-item.active span {
+  color: #ffffff !important;
+}
+
+.sidebar-nav-item.logout-item {
+  color: rgba(255, 100, 100, 0.8);
+}
+
+.sidebar-nav-item.logout-item:hover {
+  background: rgba(255, 0, 0, 0.1);
+  border-color: rgba(255, 0, 0, 0.2);
+  color: rgba(255, 100, 100, 1);
+}
+
+.nav-icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  color: inherit;
+  transition: color 0.25s ease;
+}
+
+.nav-label {
+  flex: 1;
+}
+
+.sidebar-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 16px 0;
+}
+
+/* Main Content */
+.profil-main-content {
+  width: 100%;
+  min-height: 600px;
+}
+
+/* Student Info Section - Redesigned */
+.student-info-section {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.info-section-header {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid rgba(29, 207, 252, 0.2);
+}
+
+.info-section-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1dcffc 0%, #ac01ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.info-section-header p {
+  margin: 0;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.info-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.info-card {
+  background: linear-gradient(135deg, rgba(29, 207, 252, 0.08) 0%, rgba(172, 1, 255, 0.08) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.info-card:hover {
+  border-color: rgba(29, 207, 252, 0.3);
+  box-shadow: 0 4px 16px rgba(29, 207, 252, 0.15);
+  transform: translateY(-2px);
+}
+
+.info-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(29, 207, 252, 0.2) 0%, rgba(172, 1, 255, 0.2) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(29, 207, 252, 1);
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.info-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-card-content label {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-card-content p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Courses Section */
+.profil-courses-section {
+  width: 100%;
+}
+
+.profil-courses-section .courses-container {
+  width: 100%;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .profil-main-container {
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    padding: 0 16px;
   }
-  .user-card .user-box {
-    gap: 8px;
+
+  .sidebar-avatar {
+    width: 80px;
+    height: 80px;
   }
-  .user-info h2 {
+
+  .sidebar-username {
     font-size: 18px;
   }
-  .stat-item {
+
+  .info-cards-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .student-info-section {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profil-main-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 16px;
+  }
+
+  .profil-sidebar {
+    position: static;
+    order: 2;
+  }
+
+  .sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-align: right;
+    padding-bottom: 20px;
+  }
+
+  .sidebar-avatar {
+    width: 60px;
+    height: 60px;
+    margin: 0;
+  }
+
+  .sidebar-username {
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .sidebar-role {
+    display: none;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sidebar-nav-item {
+    flex: 1;
+    min-width: calc(50% - 4px);
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .nav-label {
     font-size: 13px;
   }
-  .dashbord-boxs .D-box {
-    width: 100%;
+
+  .sidebar-divider {
+    display: none;
   }
-  .profil .mainn {
-    width: 50%;
+
+  .student-info-section {
+    padding: 24px;
+    border-radius: 20px;
   }
-  .dashboard-sidebae {
-    width: 50%;
+
+  .info-section-header h2 {
+    font-size: 24px;
+  }
+
+  .info-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .info-card {
+    padding: 20px;
   }
 }
 
-@media (max-width: 800px) {
-  .user-card {
-    display: flex;
-    padding: 10px;
-  }
-  .profilimgs {
-    width: 130%;
-    right: -20px;
-    top: -20px;
-  }
-  .avatar {
-    width: 70px;
+@media (max-width: 480px) {
+  .profil-main-container {
+    padding: 0 12px;
   }
 
-  .sidebae {
+  .profil-sidebar {
+    padding: 20px;
+  }
+
+  .sidebar-nav-item {
+    min-width: 100%;
+  }
+
+  .student-info-section {
+    padding: 20px;
+  }
+
+  .info-section-header h2 {
+    font-size: 20px;
+  }
+
+  .info-card {
     flex-direction: column;
+    text-align: center;
+    align-items: center;
   }
-  .profil .mainn {
-    width: 100%;
-  }
-  .dashboard-sidebae {
-    width: 100%;
-  }
-}
-@media (max-width: 500px) {
-  .courses-container .courses-tabs {
-    justify-content: center !important;
-    gap: 20px;
+
+  .info-card-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
   }
 }

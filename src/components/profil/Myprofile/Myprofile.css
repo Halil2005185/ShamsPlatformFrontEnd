@@ -1,59 +1,106 @@
 .info-row {
   display: flex;
-  align-items: flex-start;
-  gap: 40px;
-  font-size: 19px;
-  margin: 0 40px 22px 0;
+  flex-direction: column;
+  padding: 20px 25px;
+  margin-bottom: 15px;
+  background: var(--color-bg-dark);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
   position: relative;
+  overflow: hidden;
 }
 
-.info-row::after {
+.info-row::before {
   content: '';
   position: absolute;
+  left: 0;
+  top: 0;
   bottom: 0;
-  left: 6%; 
-  width: 95%;
-  border-bottom: 1px solid  #9aa0a7; 
+  width: 4px;
+  background: linear-gradient(to bottom, #1dcffc, #ac01ff);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.info-row:hover {
+  border-color: rgba(29, 207, 252, 0.3);
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(29, 207, 252, 0.1);
+}
+
+.info-row:hover::before {
+  opacity: 1;
+}
+
+.info-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.info-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.info-icon {
+  color: #1dcffc;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
 }
 
 .info-label {
-  font-size: 17px !important;
-  flex-shrink: 0; 
-  min-width: max-content;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-light);
+  background: linear-gradient(to right, #1dcffc, #ac01ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
+
 .info-value {
-  font-size: 17px !important;
-  color: #dcdcdc; ;
+  font-size: 18px;
+  color: #dcdcdc;
+  padding-right: 30px;
+  word-break: break-word;
 }
-@media (max-width: 576px) {
-.info-row {
-    max-width: 100%;
-    gap: 0;
-}
-}
+
 @media (max-width: 768px) {
-.info-row {
-    margin: 0 ;
-    justify-content: center; 
-    max-width: 100%; 
-    gap: 0;
+  .info-row {
+    padding: 15px 20px;
+    margin-bottom: 12px;
   }
-}
-@media (max-width: 992px) {
-.info-row {
-    flex-direction: column;
-    gap: 0;
-}
-.info-row::after {
-    left: 8%;
-    width: 92%;
-}
-}
-@media (max-width: 1200px) {
-.info-row {
-   flex-direction: column;
-   gap: 0;
+
+  .info-label {
+    font-size: 15px;
+  }
+
+  .info-value {
+    font-size: 16px;
+    padding-right: 20px;
+  }
+
+  .info-icon {
+    font-size: 16px;
   }
 }
 
+@media (max-width: 576px) {
+  .info-row {
+    padding: 12px 15px;
+  }
 
+  .info-label {
+    font-size: 14px;
+  }
+
+  .info-value {
+    font-size: 15px;
+    padding-right: 15px;
+  }
+}

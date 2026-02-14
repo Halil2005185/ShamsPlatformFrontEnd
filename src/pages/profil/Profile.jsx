@@ -1,32 +1,99 @@
-// استيراد useState لإدارة الحالة
-import { useState } from "react";
+// استيراد useState وuseEffect لإدارة الحالة
+import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import TeamBanner from "../../components/team-banner/team-banner.jsx";
 // استيراد CSS
 import "./Profile.css";
 import "../../styles/global.css";
 // استيراد بطاقة معلومات المستخدم
-import UserInfoCard from "../../components/profil/UserInfoCard";
-// استيراد أيقونات عامة
+
 import { FaUser, FaBook, FaCertificate } from "react-icons/fa";
 import {
-  LuLayoutDashboard, // أيقونة لوحة التحكم
   LuUser, // أيقونة الملف الشخصي
   LuBookOpen, // أيقونة الدورات المسجّلة:
-  LuBookmark, // أيقونة المحفوظات
-  LuFileText, // أيقونة الطلبات
-  LuSettings, // أيقونة الإعدادات
   LuLogOut, // أيقونة تسجيل الخروج
 } from "react-icons/lu";
 
 // استيراد مكون لوحة التحكم
 import Dashbord from "../../components/profil/dashbord/Dashbord";
-import profileHeader from "../../../public/profilheader.png"
+import { useAuth } from "../../context/AuthContext";
+import { getUserCourses, getCourses } from "../../api/courses";
+import { logoutUser } from "../../api/auth";
+import LogoutConfirmModal from "../../components/profil/LogoutConfirmModal";
+import ProfileSkeleton from "../../components/skeletons/ProfileSkeleton";
+
 function Profil() {
-  const FullName = "Sami Simeism"; // اسم المستخدم
+  const { user, isAuthenticated, logout, loading: authLoading } = useAuth();
+  const navigate = useNavigate();
+  const [userCourses, setUserCourses] = useState([]);
+  const [allCourses, setAllCourses] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [showLogoutModal, setShowLogoutModal] = useState(false);
+
+  // Redirect to login if not authenticated (only after auth loading is complete)
+  useEffect(() => {
+    if (!authLoading && !isAuthenticated) {
+      navigate("/LongIn");
+    }
+  }, [isAuthenticated, authLoading, navigate]);
+
+  // Fetch user courses and all courses when component loads
+  useEffect(() => {
+    const fetchCourses = async () => {
+      if (user?._id) {
+        try {
+          setLoading(true);
+          // Fetch user enrolled courses
+          const enrolledCourses = await getUserCourses(user._id);
+          setUserCourses(enrolledCourses);
+
+          // Fetch all available courses
+          const allCoursesData = await getCourses();
+          setAllCourses(allCoursesData);
+        } catch (error) {
+          console.error("Failed to fetch courses:", error);
+        } finally {
+          setLoading(false);
+        }
+      }
+    };
+
+    if (isAuthenticated && user?._id) {
+      fetchCourses();
+    }
+  }, [user, isAuthenticated]);
+
+  // Get user full name
+  const FullName =
+    user?.firstName && user?.lastName
+      ? `${user.firstName} ${user.lastName}`
+      : user?.username || "المستخدم";
 
   // state لتحديد القسم المعروض حاليًا
   const [activeSection, setActiveSection] = useState("courses");
 
+  // Handle logout confirmation
+  const handleLogoutClick = () => {
+    setShowLogoutModal(true);
+  };
+
+  // Confirm logout
+  const handleLogoutConfirm = () => {
+    logout();
+    logoutUser();
+    setShowLogoutModal(false);
+    navigate("/LongIn");
+  };
+
+  // Cancel logout
+  const handleLogoutCancel = () => {
+    setShowLogoutModal(false);
+  };
+
+  // Show loading while checking authentication
+  if (authLoading) {
+    return <ProfileSkeleton />;
+  }
 
   // بيانات الصناديق في لوحة التحكم
   const dashbordData = [];
@@ -35,86 +102,153 @@ function Profil() {
   const menuLinks = [
     { label: "الدورات", icon: <LuBookOpen />, section: "courses" },
     { label: "ملفي الشخصي", icon: <LuUser />, section: "profile" },
-    { label: "المحفوظات", icon: <LuBookmark />, section: "wishlist" },
-    // { label: "الطلبات", icon: <LuFileText />, section: "orders" },
-  ];
-
-  // روابط المستخدم (الإعدادات وتسجيل الخروج)
-  const userLinks = [
-    { label: "الاعدادات", icon: <LuSettings />, section: "settings" },
-    { label: "تسجيل خروج", icon: <LuLogOut />, section: "logout" },
   ];
 
   return (
-    <div className="profil flex container">
-      {" "}
-      {/* الحاوية الرئيسية */}
-      {/* رأس الملف الشخصي */}
-      <div className="profil_header">
-        <img className="profilimgs" src={profileHeader} alt="" />
-
-        <UserInfoCard
-          profileImg="/public/prifil.img.png" 
-          fullName={FullName} 
-          coursesNum={5} 
-          courseIcon={<FaBook />}
-          Courses={"الدورات"}
-        
-        />
-        {/* صورة جانبية للملف الشخصي */}
+    <div className="profil-page-wrapper">
+      {/* Team Banner at the top */}
+      <div className="profil-team-banner">
+        <TeamBanner text="تم تطوير هذه الصفحة من قبل الطالب سامي" />
       </div>
-      {/* القسم الجانبي واللوحة */}
-      <div className="bacsidebae">
-        <div className="sidebae flex">
-          {/* القائمة الجانبية */}
-          <div className="dashboard-sidebae">
-            <div className="menu-item">
-              <h4>مرحبا: {FullName}</h4> {/* تحية المستخدم */}
-              <ul>
-                {/* روابط القائمة الرئيسية */}
-                {menuLinks.map((item, index) => (
-                  <li key={index}>
-                    <button
-                      className={`linksboxMenu ${
-                        activeSection === item.section ? "activees" : ""
-                      }`}
-                      onClick={() => setActiveSection(item.section)} // تغيير القسم عند الضغط
-                    >
-                      {item.icon} {/* أيقونة القسم */}
-                      <span>{item.label}</span> {/* اسم القسم */}
-                    </button>
-                  </li>
-                ))}
-                <h5 className="userspan">تعديل</h5> {/* عنوان روابط المستخدم */}
-                {/* روابط المستخدم */}
-                {userLinks.map((item, index) => (
-                  <li key={index}>
-                    <button
-                      className={`linksboxMenu ${
-                        activeSection === item.section ? "activees" : ""
-                      }`}
-                      onClick={() => setActiveSection(item.section)}
-                    >
-                      {item.icon}
-                      <span>{item.label}</span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
+
+      {/* Main Container */}
+      <div className="profil-main-container">
+        {/* Left Sidebar - Navigation */}
+        <aside className="profil-sidebar">
+          <div className="sidebar-header">
+            <div className="sidebar-avatar">
+              <img
+                src="/public/prifil.img.png"
+                alt={FullName}
+                className="sidebar-avatar-img"
+              />
             </div>
+            <h3 className="sidebar-username">{FullName}</h3>
+            <p className="sidebar-role">طالب</p>
           </div>
 
-          {/* اللوحة الرئيسية */}
-          <div className="mainn">
-            <Dashbord dashbordData={dashbordData} section={activeSection} />
-          </div>
-        
-        </div>
+          <nav className="sidebar-nav">
+            {menuLinks.map((item, index) => (
+              <button
+                key={index}
+                className={`sidebar-nav-item ${
+                  activeSection === item.section ? "active" : ""
+                }`}
+                onClick={() => setActiveSection(item.section)}
+              >
+                <span className="nav-icon">{item.icon}</span>
+                <span className="nav-label">{item.label}</span>
+              </button>
+            ))}
+            <div className="sidebar-divider"></div>
+            <button
+              className="sidebar-nav-item logout-item"
+              onClick={handleLogoutClick}
+            >
+              <span className="nav-icon">
+                <LuLogOut />
+              </span>
+              <span className="nav-label">تسجيل خروج</span>
+            </button>
+          </nav>
+        </aside>
+
+        {/* Main Content Area */}
+        <main className="profil-main-content">
+          {/* Student Info Section - Redesigned */}
+          {activeSection === "profile" && (
+            <div className="student-info-section">
+              <div className="info-section-header">
+                <h2>معلوماتي الشخصية</h2>
+                <p>إدارة معلومات حسابك الشخصي</p>
+              </div>
+              <div className="info-cards-grid">
+                <div className="info-card">
+                  <div className="info-card-icon">
+                    <FaUser />
+                  </div>
+                  <div className="info-card-content">
+                    <label>الاسم الكامل</label>
+                    <p>{FullName}</p>
+                  </div>
+                </div>
+                <div className="info-card">
+                  <div className="info-card-icon">
+                    <FaUser />
+                  </div>
+                  <div className="info-card-content">
+                    <label>اسم المستخدم</label>
+                    <p>{user?.username || "غير متوفر"}</p>
+                  </div>
+                </div>
+                <div className="info-card">
+                  <div className="info-card-icon">
+                    <FaBook />
+                  </div>
+                  <div className="info-card-content">
+                    <label>عدد الدورات المسجلة</label>
+                    <p>{userCourses.length} دورة</p>
+                  </div>
+                </div>
+                {user?.phone && (
+                  <div className="info-card">
+                    <div className="info-card-icon">
+                      <FaUser />
+                    </div>
+                    <div className="info-card-content">
+                      <label>رقم الهاتف</label>
+                      <p>{user.phone}</p>
+                    </div>
+                  </div>
+                )}
+                {user?.country && (
+                  <div className="info-card">
+                    <div className="info-card-icon">
+                      <FaUser />
+                    </div>
+                    <div className="info-card-content">
+                      <label>الدولة</label>
+                      <p>{user.country}</p>
+                    </div>
+                  </div>
+                )}
+                {user?.role && (
+                  <div className="info-card">
+                    <div className="info-card-icon">
+                      <FaCertificate />
+                    </div>
+                    <div className="info-card-content">
+                      <label>الدور</label>
+                      <p>{user.role === "student" ? "طالب" : user.role}</p>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* Courses Section */}
+          {activeSection === "courses" && (
+            <div className="profil-courses-section">
+              <Dashbord
+                dashbordData={dashbordData}
+                section={activeSection}
+                userCourses={userCourses}
+                allCourses={allCourses}
+                loading={loading}
+                user={user}
+              />
+            </div>
+          )}
+        </main>
       </div>
 
-       <TeamBanner
-         text= "تم تطوير هذه الصفحة من قبل الطالب سامي"
-        />
+      {/* Logout Confirmation Modal */}
+      <LogoutConfirmModal
+        isOpen={showLogoutModal}
+        onConfirm={handleLogoutConfirm}
+        onCancel={handleLogoutCancel}
+      />
     </div>
   );
 }

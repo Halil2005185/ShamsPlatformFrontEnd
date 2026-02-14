@@ -3,9 +3,14 @@ import { useState } from "react";
 import "./cursesMain.css"; // CSS خاص بالدورات
 import Ativcardcard from "./active_courserCard";
 import Allcuourses from "./allcuourses";
-function CursersMain() {
+function CursersMain({
+  userCourses = [],
+  allCourses = [],
+  user = null,
+  loading = false,
+}) {
   const [activeTab, setActiveTab] = useState(0);
-  // state لتحديد التبويب النشط: 0 = المسجّلة، 1 = النشِطة، 2 = جميع الدورات
+  // state لتحديد التبويب النشط: 0 = النشِطة، 1 = جميع الدورات
 
   // بيانات الدورات
 
@@ -36,8 +41,12 @@ function CursersMain() {
       </div>
       {/* محتوى الدورات */}
       <div className="courses-content">
-        {activeTab ===  1&& <Allcuourses />}
-        {activeTab === 0 && <Ativcardcard />}
+        {activeTab === 1 && (
+          <Allcuourses allCourses={allCourses} user={user} loading={loading} />
+        )}
+        {activeTab === 0 && (
+          <Ativcardcard userCourses={userCourses} loading={loading} />
+        )}
       </div>
     </div>
   );

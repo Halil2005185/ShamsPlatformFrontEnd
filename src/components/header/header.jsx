@@ -5,11 +5,14 @@ import "../../styles/global.css";
 import { FaSearch, FaBars } from "react-icons/fa";
 import { MdClose } from "react-icons/md";
 import { FaAngleUp, FaAngleDown } from "react-icons/fa";
-import headerlogo from "../../../public/headerlogo.png"
+import headerlogo from "../../../public/headerlogo.png";
 // الروابط
 
 import { useCurrency } from "../../context/CurrencyContext";
+import { useAuth } from "../../context/AuthContext";
+
 function Header() {
+  const { isAuthenticated, user } = useAuth();
   const [openMenu, setOpenMenu] = useState(false);
   const location = useLocation();
 
@@ -146,11 +149,35 @@ function Header() {
             </div>
           </div>
 
-          <div className="LongIn-box">
-            <Link to={"/LongIn"} className="inner">
-              تسجيل الدخول
-            </Link>
-          </div>
+          {isAuthenticated ? (
+            <div className="profile-image-box">
+              <Link to={"/profile"} className="profile-image-link">
+                {user?.profileImage ? (
+                  <img
+                    src={user.profileImage}
+                    alt="Profile"
+                    className="profile-image"
+                    onError={(e) => {
+                      e.target.style.display = "none";
+                      e.target.nextSibling.style.display = "flex";
+                    }}
+                  />
+                ) : null}
+                <div
+                  className="profile-initials"
+                  style={{ display: user?.profileImage ? "none" : "flex" }}
+                >
+                  {user?.username?.charAt(0).toUpperCase() || "U"}
+                </div>
+              </Link>
+            </div>
+          ) : (
+            <div className="LongIn-box">
+              <Link to={"/LongIn"} className="inner">
+                تسجيل الدخول
+              </Link>
+            </div>
+          )}
         </div>
 
         {/* Mobile Menu Button */}
@@ -181,11 +208,39 @@ function Header() {
               </Link>
             ))}
 
-            <div className="LongIn-box">
-              <Link to={"/LongIn"} className="inner">
-                تسجيل الدخول
-              </Link>
-            </div>
+            {isAuthenticated ? (
+              <div className="profile-image-box mobile">
+                <Link
+                  to={"/profile"}
+                  className="profile-image-link"
+                  onClick={toggleMenu}
+                >
+                  {user?.profileImage ? (
+                    <img
+                      src={user.profileImage}
+                      alt="Profile"
+                      className="profile-image"
+                      onError={(e) => {
+                        e.target.style.display = "none";
+                        e.target.nextSibling.style.display = "flex";
+                      }}
+                    />
+                  ) : null}
+                  <div
+                    className="profile-initials"
+                    style={{ display: user?.profileImage ? "none" : "flex" }}
+                  >
+                    {user?.username?.charAt(0).toUpperCase() || "U"}
+                  </div>
+                </Link>
+              </div>
+            ) : (
+              <div className="LongIn-box">
+                <Link to={"/LongIn"} className="inner">
+                  تسجيل الدخول
+                </Link>
+              </div>
+            )}
 
             <div className="currency flex">
               <div className="inner flex">

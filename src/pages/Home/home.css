@@ -158,7 +158,6 @@ main {
   height: 74vh;
   gap: 40px;
   height: 100%;
-  margin: 50px 0 150px;
 } /* تنسيق الفراغات والمسافات حوالين المحتوى */
 
 .main_text p:first-child {
@@ -238,29 +237,21 @@ main .buttun {
 } /* زر البداية */
 
 /* طبقة مخفية بتظهر عند الهوفر */
-main .buttun::before{
+main .buttun::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    at top right,
-    #1dcffc 0%,
-    #ac01ff 100%
-  );
-  transition: opacity .6s ease;
+  background: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
+  transition: opacity 0.6s ease;
   z-index: -1;
 }
 main .buttun::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    at top left,
-    #ac01ff 0%,
-    #1dcffc 100%
-  );
+  background: radial-gradient(at top left, #ac01ff 0%, #1dcffc 100%);
   opacity: 0;
-  transition: opacity .7s ease;
+  transition: opacity 0.7s ease;
   z-index: -1;
 }
 main .buttun:hover::after {
@@ -311,6 +302,9 @@ main .buttun:hover {
 
 .d3-curses .boxs_tob {
   width: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
 } /* الصف الي فيه الكروت */
 
 .d3-curses .box img {
@@ -321,11 +315,29 @@ main .buttun:hover {
   background: var(--color-bg-dark);
   color: white;
   border-radius: 30px;
-  padding: 25px;
+  padding: 25px 25px 20px 25px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 15px;
 } /* شكل البوكس الي فيه قراءة المزيد */
 
+.d3-curses .border_box p {
+  margin: 0;
+  flex: 1;
+} /* إزالة المسافة الافتراضية من الفقرات */
+
+.d3-curses .border_box h4 {
+  margin: 0;
+} /* إزالة المسافة الافتراضية من العناوين */
+
+.d3-curses .border_box img {
+  margin-bottom: 0;
+} /* إزالة المسافة السفلية من الصورة */
+
 .d3-curses .box {
-  width: 24%;
+  flex: 1;
+  min-width: 0;
   border-radius: 30px;
   padding: 0.3px;
   border: solid 0.5px #efeff31c;
@@ -376,6 +388,9 @@ main .buttun:hover {
   display: flex;
   align-items: center;
   gap: 10px;
+  margin-top: auto;
+  text-decoration: none;
+  color: white;
 } /* نص اقرأ المزيد مع السهم */
 
 .d3-curses .box:hover .FaArrow {
@@ -404,12 +419,8 @@ main .buttun:hover {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    at top right,
-    #1dcffc 0%,
-    #ac01ff 100%
-  );
-  transition: opacity .6s ease;
+  background: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
+  transition: opacity 0.6s ease;
   z-index: -1;
 }
 .d3-curses .box_text button::after {
@@ -438,7 +449,7 @@ main .buttun:hover {
 
 @media (max-width: 1300px) {
   .d3-curses .boxs_tob {
-    gap: 14px;
+    gap: 18px;
     display: flex;
     width: 100%;
     flex-wrap: wrap;
@@ -446,7 +457,8 @@ main .buttun:hover {
   } /* الكروت تنزل تحت بعض على الشاشات الصغيرة */
 
   .d3-curses .box {
-    width: 48%;
+    flex: 0 0 calc(50% - 9px);
+    max-width: calc(50% - 9px);
   } /* كل كرت ياخد نص العرض */
 
   .d3-curses .box_text {
@@ -455,7 +467,11 @@ main .buttun:hover {
 }
 
 @media (max-width: 600px) {
+  .d3-curses .boxs_tob {
+    gap: 16px;
+  }
   .d3-curses .box {
+    flex: 0 0 100%;
     width: 100%;
   } /* على الموبايل كل كرت عرض كامل */
   .elementor-section {

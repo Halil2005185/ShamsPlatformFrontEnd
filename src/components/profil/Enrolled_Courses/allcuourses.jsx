@@ -1,77 +1,55 @@
 import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
-import courseImg from "../../../../public/course-online-02.jpg"
+import courseImg from "../../../../public/course-online-02.jpg";
+import CourseCardSkeleton from "../../skeletons/CourseCardSkeleton";
+import "./cursesMain.css";
 
+function Allcuourses({ allCourses = [], user = null, loading = false }) {
+  // Check if user is enrolled in a course
+  const isEnrolled = (courseId) => {
+    if (!user?.courses || !courseId) return false;
+    return user.courses.some(
+      (id) =>
+        id === courseId || id._id === courseId || id.toString() === courseId
+    );
+  };
 
-function Allcuourses() {
-  const coursesDatasAll = [
-    {
-      couresesImg: courseImg, // صورة الدورة
-      id: 1, // معرف الدورة
-      reviewss: 3, // تقييم النجوم
-      lessonsNum: 15, // عدد الدروس
-      titles: "دورة Html", // عنوان الدورة المعروض
-      studentsNum: 54, // عدد الطلاب
-      Percentage: 100, // نسبة الإنجاز
-      reviews: 10, // عدد التقييمات
-    },
-    {
-      couresesImg: courseImg,
-      id: 2,
-      reviewss: 5,
-      lessonsNum: 10,
-      titles: "دورة Css",
-      studentsNum: 44,
-      Percentage: 98, // نسبة الإنجاز
-      reviews: 150,
-    },
-    {
-      couresesImg: courseImg,
-      id: 2,
-      reviewss: 5,
-      lessonsNum: 10,
-      titles: "دورة Javascript",
-      studentsNum: 44,
-      Percentage: 99, // نسبة الإنجاز
-      reviews: 150,
-    },
-    {
-      couresesImg: courseImg,
-      id: 3,
-      reviewss: 4,
-      lessonsNum: 110,
-      titles: "دورة Figma",
-      studentsNum: 120,
-      Percentage: 10, // نسبة الإنجاز
-      reviews: 11,
-    },
-    {
-      couresesImg: courseImg,
-      id: 3,
-      reviewss: 4,
-      lessonsNum: 110,
-      titles: "دورة #C",
-      studentsNum: 120,
-      Percentage: 100, // نسبة الإنجاز
-      reviews: 11,
-    },
-    
-  ];
+  if (loading) {
+    return (
+      <div className="courses-content-grid">
+        {[1, 2, 3, 4].map((index) => (
+          <CourseCardSkeleton key={index} />
+        ))}
+      </div>
+    );
+  }
+
+  if (!allCourses || allCourses.length === 0) {
+    return (
+      <div className="courses-content-empty">
+        <p>لا توجد دورات متاحة حالياً</p>
+      </div>
+    );
+  }
 
   return (
-    <div className="courses-content">
-      {coursesDatasAll.map((course) => (
-        <Enroled_couresescard
-          key={course.id}
-          id={course.id}
-          couresesImg={course.couresesImg}
-          titles={course.titles}
-          reviewss={course.reviewss}
-          lessonsNum={course.lessonsNum}
-          studentsNum={course.studentsNum}
-          Percentage={course.Percentage}
-          reviews={course.reviews}
-        />
-      ))}
+    <div className="courses-content-grid">
+      {allCourses.map((course) => {
+        const enrolled = isEnrolled(course._id || course.id);
+        return (
+          <Enroled_couresescard
+            key={course._id || course.id}
+            id={course._id || course.id}
+            couresesImg={course.image || courseImg}
+            titles={course.name || course.title}
+            reviewss={course.rating || 4}
+            lessonsNum={course.lessons?.length || 0}
+            studentsNum={course.students?.length || 0}
+            Percentage={course.progress || 0}
+            reviews={course.reviews || 0}
+            isEnrolled={enrolled}
+          />
+        );
+      })}
     </div>
   );
 }

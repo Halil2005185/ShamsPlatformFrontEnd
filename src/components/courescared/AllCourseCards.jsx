@@ -4,6 +4,7 @@ import "../Card/card.css";
 import "../../styles/global.css";
 import { useEffect, useState } from "react";
 import { getCourses } from "../../api/courses";
+import CourseCardSkeleton from "../skeletons/CourseCardSkeleton";
 import coursesImage3 from "../../../public/courses-image3.jpg";
 import coursesImage4 from "../../../public/courses-image4.jpg";
 import coursesImage5 from "../../../public/courses-image5.jpg";
@@ -12,6 +13,7 @@ import coursesImage1 from "../../../public/courses-image1.jpg";
 import coursesImage2 from "../../../public/courses-image2.jpg";
 
 function AllCourseCards() {
+  const [loading, setLoading] = useState(true);
   {/*
   const courses = [
     {
@@ -76,20 +78,33 @@ function AllCourseCards() {
   const [courses, setCourses] = useState([]);
   useEffect(() => {
     const fetchCourses = async () => {
-    try{
-      const data = await getCourses();
-      setCourses(data);
-      
-    }catch (error){
-      console.log("Failed to fetch courses", error);
-}};
+      try {
+        setLoading(true);
+        const data = await getCourses();
+        setCourses(data);
+      } catch (error) {
+        console.log("Failed to fetch courses", error);
+      } finally {
+        setLoading(false);
+      }
+    };
 
-fetchCourses();
-}, []);
+    fetchCourses();
+  }, []);
+
+  if (loading) {
+    return (
+      <div className="cards">
+        {[1, 2, 3, 4, 5, 6].map((index) => (
+          <CourseCardSkeleton key={index} />
+        ))}
+      </div>
+    );
+  }
 
   return (
     <div className="cards">
-      {courses.map(course =>(
+      {courses.map((course) => (
         <Card
           key={course._id}
           imageSrc={course.image ? course.image : coursesImage3}

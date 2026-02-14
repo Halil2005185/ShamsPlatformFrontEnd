@@ -224,7 +224,7 @@
 
 /* الطبقة الأساسية */
 .Halil .Testimonial .Testimonial-left .ReadMore::before {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: radial-gradient(at top right, #1dcffc 0%, #ac01ff 100%);
@@ -234,7 +234,7 @@
 
 /* طبقة الهوفر */
 .Halil .Testimonial .Testimonial-left .ReadMore::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   background: radial-gradient(at top right, #ac01ff 0%, #1dcffc 100%);
@@ -497,7 +497,7 @@
     width: 90vw;
   }
   .Testimonial {
-    margin: 20px auto 75px;
+    margin: 20px auto 15px;
   }
   .Testimonial .testimonial-header {
     width: 90px;
