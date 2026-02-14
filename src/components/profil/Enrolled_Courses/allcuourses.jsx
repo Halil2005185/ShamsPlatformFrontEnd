@@ -3,7 +3,7 @@ import courseImg from "../../../../public/course-online-02.jpg";
 import CourseCardSkeleton from "../../skeletons/CourseCardSkeleton";
 import "./cursesMain.css";
 
-function Allcuourses({ allCourses = [], user = null, loading = false }) {
+function Allcuourses({ allCourses = [], user = null, loading = false, onSaveChange }) {
   // Check if user is enrolled in a course
   const isEnrolled = (courseId) => {
     if (!user?.courses || !courseId) return false;
@@ -47,6 +47,7 @@ function Allcuourses({ allCourses = [], user = null, loading = false }) {
             Percentage={course.progress || 0}
             reviews={course.reviews || 0}
             isEnrolled={enrolled}
+            onSaveChange={onSaveChange}
           />
         );
       })}

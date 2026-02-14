@@ -13,6 +13,7 @@ function Enroled_couresescard({
   studentsNum,
   iconColor,
   isEnrolled = true,
+  onSaveChange,
 }) {
   const navigate = useNavigate();
 
@@ -51,9 +52,9 @@ function Enroled_couresescard({
             }}
           >
             {iconColor ? (
-              <BookmarkBtn fixedColor={iconColor} />
+              <BookmarkBtn fixedColor={iconColor} courseId={id} onSaveChange={onSaveChange} />
             ) : (
-              <BookmarkBtn />
+              <BookmarkBtn courseId={id} onSaveChange={onSaveChange} />
             )}
           </span>
         </div>

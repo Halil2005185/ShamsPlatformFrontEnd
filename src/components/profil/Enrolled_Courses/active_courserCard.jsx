@@ -2,7 +2,7 @@ import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
 import courseImg from "../../../../public/course-online-02.jpg";
 import CourseCardSkeleton from "../../skeletons/CourseCardSkeleton";
 
-function Ativcardcard({ userCourses = [], loading = false }) {
+function Ativcardcard({ userCourses = [], loading = false, onSaveChange }) {
   if (loading) {
     return (
       <div className="courses-content">
@@ -37,6 +37,7 @@ function Ativcardcard({ userCourses = [], loading = false }) {
           studentsNum={course.students?.length || 0}
           Percentage={course.progress || 0}
           reviews={course.reviews || 0}
+          onSaveChange={onSaveChange}
         />
       ))}
     </div>

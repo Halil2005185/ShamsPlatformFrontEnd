@@ -3,6 +3,7 @@ import { useState } from "react";
 import "./cursesMain.css"; // CSS خاص بالدورات
 import Ativcardcard from "./active_courserCard";
 import Allcuourses from "./allcuourses";
+import SavedCourses from "./savedCourses";
 function CursersMain({
   userCourses = [],
   allCourses = [],
@@ -10,7 +11,7 @@ function CursersMain({
   loading = false,
 }) {
   const [activeTab, setActiveTab] = useState(0);
-  // state لتحديد التبويب النشط: 0 = النشِطة، 1 = جميع الدورات
+  // state لتحديد التبويب النشط: 0 = النشِطة، 1 = جميع الدورات، 2 = المحفوظات
 
   // بيانات الدورات
 
@@ -29,7 +30,7 @@ function CursersMain({
           >
             الدورات النشِطة
           </li>
-          {/* تبويب الدورات المسجّلة */}
+          {/* تبويب جميع الدورات */}
 
           <li
             className={activeTab === 1 ? "active" : ""}
@@ -37,15 +38,25 @@ function CursersMain({
           >
             جميع الدورات{" "}
           </li>
+          {/* تبويب الدورات المحفوظة */}
+          <li
+            className={activeTab === 2 ? "active" : ""}
+            onClick={() => setActiveTab(2)}
+          >
+            المحفوظات
+          </li>
         </ul>
       </div>
       {/* محتوى الدورات */}
       <div className="courses-content">
-        {activeTab === 1 && (
-          <Allcuourses allCourses={allCourses} user={user} loading={loading} />
-        )}
         {activeTab === 0 && (
-          <Ativcardcard userCourses={userCourses} loading={loading} />
+          <Ativcardcard userCourses={userCourses} loading={loading} onSaveChange={() => {}} />
+        )}
+        {activeTab === 1 && (
+          <Allcuourses allCourses={allCourses} user={user} loading={loading} onSaveChange={() => {}} />
+        )}
+        {activeTab === 2 && (
+          <SavedCourses user={user} loading={loading} />
         )}
       </div>
     </div>

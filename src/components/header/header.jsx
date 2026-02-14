@@ -28,10 +28,10 @@ function Header() {
   ];
 
   const currencies = [
-    { code: "USD", label: "دولار أمريكي", symbol: "$" },
-    { code: "EUR", label: "يورو", symbol: "€" },
-    { code: "TRY", label: "ليرة تركية", symbol: "₺" },
-    { code: "SYP", label: "ليرة سورية", symbol: "£" }, // often represented with £ or LS
+    { code: "USD", label: "Dollars", symbol: "$" },
+    { code: "EUR", label: "Euro", symbol: "€" },
+    { code: "TRY", label: "TL", symbol: "₺" },
+    { code: "SYP", label: "SYP", symbol: "£" },
   ];
 
   const [isOpen, setIsOpen] = useState(false);
