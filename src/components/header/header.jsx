@@ -4,10 +4,8 @@ import "./header.css";
 import "../../styles/global.css";
 import { FaSearch, FaBars } from "react-icons/fa";
 import { MdClose } from "react-icons/md";
-// import { FiChevronDown } from "react-icons/fi";
 import { FaAngleUp, FaAngleDown } from "react-icons/fa";
-//import ReactCountryFlag from "react-country-flag";
-
+import headerlogo from "../../../public/headerlogo.png"
 // الروابط
 
 import { useCurrency } from "../../context/CurrencyContext";
@@ -89,7 +87,7 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src="/headerlogo.png" alt="logo" className="headerImg" />
+            <img src={headerlogo} alt="logo" className="headerImg" />
           </Link>
         </div>
 

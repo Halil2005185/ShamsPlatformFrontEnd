@@ -1,9 +1,11 @@
 import Enroled_couresescard from "../Enrolled_Courses/enroled_couresescard";
+import courseImg from "../../../../public/course-online-02.jpg"
+
 
 function Allcuourses() {
   const coursesDatasAll = [
     {
-      couresesImg: "/public/course-online-02.jpg", // صورة الدورة
+      couresesImg: courseImg, // صورة الدورة
       id: 1, // معرف الدورة
       reviewss: 3, // تقييم النجوم
       lessonsNum: 15, // عدد الدروس
@@ -13,7 +15,7 @@ function Allcuourses() {
       reviews: 10, // عدد التقييمات
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg,
       id: 2,
       reviewss: 5,
       lessonsNum: 10,
@@ -23,7 +25,7 @@ function Allcuourses() {
       reviews: 150,
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg,
       id: 2,
       reviewss: 5,
       lessonsNum: 10,
@@ -33,7 +35,7 @@ function Allcuourses() {
       reviews: 150,
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg,
       id: 3,
       reviewss: 4,
       lessonsNum: 110,
@@ -43,7 +45,7 @@ function Allcuourses() {
       reviews: 11,
     },
     {
-      couresesImg: "/public/course-online-02.jpg",
+      couresesImg: courseImg,
       id: 3,
       reviewss: 4,
       lessonsNum: 110,

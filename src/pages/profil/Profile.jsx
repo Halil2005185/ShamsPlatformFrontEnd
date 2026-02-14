@@ -20,7 +20,7 @@ import {
 
 // استيراد مكون لوحة التحكم
 import Dashbord from "../../components/profil/dashbord/Dashbord";
-
+import profileHeader from "../../../public/profilheader.png"
 function Profil() {
   const FullName = "Sami Simeism"; // اسم المستخدم
 
@@ -51,7 +51,7 @@ function Profil() {
       {/* الحاوية الرئيسية */}
       {/* رأس الملف الشخصي */}
       <div className="profil_header">
-        <img className="profilimgs" src="/public/profilheader.png" alt="" />
+        <img className="profilimgs" src={profileHeader} alt="" />
 
         <UserInfoCard
           profileImg="/public/prifil.img.png" 

@@ -14,6 +14,7 @@ import TeamBanner from "../../components/team-banner/team-banner.jsx";
 
 /*import imgs*/
 import aboutMainImg2 from "../../../public/aboutMainImg2.png"
+import coursesImage3 from "../../../public/courses-image3.jpg";
 import learnAndCreate from "../../../public/Copilot_20251211_204113.png";
 import whatWedo1 from "../../../public/whatWedo1.png";
 import whatWedo2 from "../../../public/whatWedo2.png";
@@ -295,16 +296,13 @@ function About() {
 
          {featuredCourses.map(course => (
           <Card
-            key={course._id}                          // unique course ID
-            title={course.name}                        // "Tailwind Css"
-            description={course.description}           // course description from backend
-            imageSrc={course.image ? course.image : "/default-course.jpg"}
+            key={course._id}
+            imageSrc={course.image ? course.image : coursesImage3}
             priceUSD={course.price ? course.price : "0"}
-            rating={course.rating ? course.rating : 4}   
-            link={`/courses/${course._id}`}             // link using course ID
-            teacherName={`${course.teacherId.firstName} ${course.teacherId.lastName}`} // teacher name
-            lessonsCount={course.lessons.length}       // number of lessons
-            studentsCount={course.students.length}     // number of enrolled students
+            rating={course.rating ? course.rating : 4}
+            title={course.name}
+            description={course.description}
+            link={`/courses/${course._id}`}
           />
         ))}
 
