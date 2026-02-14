@@ -1,7 +1,7 @@
 /* Variables */
 :root {
-  --font-primary: 'Oswald', 'Tajawal', 'Noto Sans Arabic', 'Noto Naskh Arabic',
-    'Segoe UI', Tahoma, 'Segoe UI Emoji', sans-serif;
+  --font-primary: "Oswald", "Tajawal", "Noto Sans Arabic", "Noto Naskh Arabic",
+    "Segoe UI", Tahoma, "Segoe UI Emoji", sans-serif;
 
   /* ---------------------------------------------------
      🎨 الألوان الأساسية (Primary Colors)
@@ -68,8 +68,6 @@ a {
 }
 /* Container */
 .container {
-  padding-left: 15px;
-  padding-right: 15px;
   margin-left: auto;
   margin-right: auto;
   position: relative;
