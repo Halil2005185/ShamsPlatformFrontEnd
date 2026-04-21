@@ -43,7 +43,7 @@ Web: https://shams-education.com
 
 ## 📸 Screenshots
 
-![Home](https://imgur.com/a/ebSqmoK)
+Home : https://imgur.com/a/ebSqmoK
 
 ---
 
